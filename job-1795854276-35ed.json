@@ -1,0 +1,10 @@
+{
+ "id": "1795854276-35ed",
+ "ref": "ci-wip/sidebar",
+ "sha": "c22c5eb6779801ae897595f21994d5f42d5b817d",
+ "cmd": "cargo test -p azul-layout --lib --features \"azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater\" --no-fail-fast -- widgets:: dom_lint 2>&1 | grep -E \"^test result|FAILED|panicked|failures:|^    widgets|^error\" | head -60",
+ "codegen": false,
+ "artifacts": [],
+ "by": "sidebar",
+ "created": "2026-11-28T09:24:36+0100"
+}
