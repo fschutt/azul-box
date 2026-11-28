@@ -1,0 +1,71 @@
+box job 1795838823-a4d3 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 625d3532485eae128a2366fa624550cabfedf55a = 625d3532485eae128a2366fa624550cabfedf55a
+command: set +e
+R=""
+st() { n="$1"; shift; echo "=== STEP $n: $*"; "$@"; s=$?; echo "=== STEP $n: exit $s ==="; R="$R $n=$s"; }
+rustup target add aarch64-unknown-none wasm32-unknown-unknown 2>&1 | tail -2
+st clippy_a cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets -- -D warnings
+st check_crates cargo check -p azul-css -p azul-core -p azul-layout
+st nostd_css cargo check -p azul-css --no-default-features --target aarch64-unknown-none
+st nostd_core cargo check -p azul-core --no-default-features --target aarch64-unknown-none
+st wasm_css cargo check --target wasm32-unknown-unknown -p azul-css
+st wasm_core cargo check --target wasm32-unknown-unknown -p azul-core
+st wasm_layout cargo check --target wasm32-unknown-unknown -p azul-layout --no-default-features --features text_layout,svg,xml
+st wasm_dll cargo check --target wasm32-unknown-unknown -p azul-dll --no-default-features --features link-static,logging
+st fm_a11y cargo check -p azul-dll --no-default-features --features link-static,logging,a11y
+st fm_log cargo check -p azul-dll --no-default-features --features link-static,logging
+st fm_static cargo check -p azul-dll --no-default-features --features link-static
+st fm_img cargo check -p azul-dll --no-default-features --features link-static,all_img_formats
+st fm_svgxml cargo check -p azul-dll --no-default-features --features link-static,svg,xml
+st fm_iroh cargo check -p azul-dll --no-default-features --features link-static,logging,a11y,iroh
+[ -e target/debug/libazul.so ] && mv target/debug/libazul.so target/debug/libazul.so.sweepstale
+st fm_dyn cargo check -p azul-dll --no-default-features --features link-dynamic
+[ -e target/debug/libazul.so.sweepstale ] && mv target/debug/libazul.so.sweepstale target/debug/libazul.so
+echo "SWEEP:$R"
+case "$R" in *=[1-9]*) exit 1;; esac
+exit 0
+started: 2026-11-28T05:07:13+0100
+
+=== box: checkout ===
+$ git fetch -q origin 625d3532485eae128a2366fa624550cabfedf55a
+$ git checkout -q -f --detach 625d3532485eae128a2366fa624550cabfedf55a
+$ git clean -fdxq
+=== box: begins ===
+info: downloading 2 components
+=== STEP clippy_a: cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets -- -D warnings
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+    Checking crypto-common v0.1.7
+    Checking zerocopy v0.8.56
+    Checking serde v1.0.229
+    Checking digest v0.10.7
+    Checking sha2 v0.10.9
+    Checking curve25519-dalek v5.0.0
+    Checking ouroboros v0.18.5
+    Checking enumflags2 v0.7.12
+    Checking bincode v1.3.3
+    Checking allsorts-azul v0.17.4
+    Checking ed25519-dalek v3.0.0
+    Checking x25519-dalek v3.0.0
+    Checking curve25519-dalek v4.1.3
+    Checking rustls-rustcrypto-azul v0.1.0
+    Checking ed25519-dalek v2.2.0
+    Checking cipher v0.4.4
+    Checking hmac v0.12.1
+    Checking thiserror v2.0.20
+    Checking pbkdf2 v0.12.2
+    Checking hyphenation_commons v0.8.4
+    Checking salsa20 v0.10.2
+    Checking zip v2.4.2
+    Checking hyphenation v0.8.4
+    Checking scrypt v0.11.0
+    Checking smallvec v1.15.2
+    Checking ppv-lite86 v0.2.21
+    Checking half v2.7.1
+    Checking rand_chacha v0.9.0
+    Checking tiff v0.11.3
+    Checking proptest v1.11.0
+    Checking image v0.25.10
+    Checking rust-fontconfig v5.2.0
+    Checking minisign v0.9.1
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
