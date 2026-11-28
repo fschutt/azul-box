@@ -4,18 +4,7 @@ command: set +e; V="^test result|^test .* FAILED|panicked at|^error(\[E[0-9]+\])
 codegen first: yes
 started: 2026-11-28T03:31:08+0100
 
-... (920346 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionCounterEntry_Tag.java (535 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionCounterEntryVariant_None.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionCounterEntryVariant_Some.java (906 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionCounterEntry.java (4354 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionSpeechWord_Tag.java (529 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionSpeechWordVariant_None.java (850 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionSpeechWordVariant_Some.java (894 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionSpeechWord.java (3568 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionIrohNearbyPeer_Tag.java (541 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionIrohNearbyPeerVariant_None.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionIrohNearbyPeerVariant_Some.java (918 bytes)
+... (921541 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionIrohNearbyPeer.java (3648 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamError_Tag.java (814 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_UnexpectedEndOfStream.java (925 bytes)
@@ -8413,3 +8402,15 @@ started: 2026-11-28T03:31:08+0100
 
 All language bindings generated successfully.
 === box: begins ===
+dll_lib=101
+test desktop::extra::iroh::discovery::tests::a_config_asks_for_discovery_unless_it_is_switched_off_or_has_no_udp_socket ... FAILED
+test desktop::extra::iroh::discovery::tests::an_endpoint_that_accepts_nobody_looks_and_does_not_announce_itself ... FAILED
+test desktop::extra::iroh::platform::tests::a_bind_before_the_context_exists_is_an_error_and_nothing_runs ... FAILED
+failures:
+thread 'desktop::extra::iroh::discovery::tests::a_config_asks_for_discovery_unless_it_is_switched_off_or_has_no_udp_socket' (64996) panicked at dll/src/desktop/extra/iroh/discovery_test.rs:53:5:
+thread 'desktop::extra::iroh::discovery::tests::an_endpoint_that_accepts_nobody_looks_and_does_not_announce_itself' (65001) panicked at dll/src/desktop/extra/iroh/discovery_test.rs:65:5:
+thread 'desktop::extra::iroh::platform::tests::a_bind_before_the_context_exists_is_an_error_and_nothing_runs' (65079) panicked at dll/src/desktop/extra/iroh/platform_test.rs:86:5:
+failures:
+test result: FAILED. 5015 passed; 3 failed; 14 ignored; 0 measured; 0 filtered out; finished in 182.37s
+error: test failed, to rerun pass `-p azul-dll --lib`
+error: 1 target failed:
