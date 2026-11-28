@@ -1,0 +1,10 @@
+{
+ "id": "1795845121-b3da",
+ "ref": "ci-wip/sidebar",
+ "sha": "c82e7f241ac4136143b36f28ce5bd98f78355af9",
+ "cmd": "cargo test -p azul-layout --lib --features \"azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater\" --no-fail-fast -- sidebar inspector location_bar action_sheet app_frame pie_marker 2>&1 | tail -150",
+ "codegen": false,
+ "artifacts": [],
+ "by": "sidebar",
+ "created": "2026-11-28T06:52:01+0100"
+}
