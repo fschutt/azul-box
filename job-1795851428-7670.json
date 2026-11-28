@@ -1,0 +1,10 @@
+{
+ "id": "1795851428-7670",
+ "ref": "63a33d68d5c26be27c1dba31a21b2100b864282f",
+ "sha": "63a33d68d5c26be27c1dba31a21b2100b864282f",
+ "cmd": "set +e; F=\"azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater\"; echo \"=== TESTS\"; cargo test -p azul-layout --lib --features \"$F\" --no-fail-fast -- shells:: widgets::shells 2>&1 | grep -E \"^error|^test result|FAILED|panicked|failures:|^    \" | head -60; echo \"=== CLIPPY\"; cargo clippy -p azul-layout --lib --tests --features \"$F\" -- -D warnings > /tmp/wpe1_layout_clippy.txt 2>&1; tail -3 /tmp/wpe1_layout_clippy.txt; grep -E -B2 -A8 \"mobile_shell\" /tmp/wpe1_layout_clippy.txt | head -60; echo \"=== END\"",
+ "codegen": false,
+ "artifacts": [],
+ "by": "wp-e1",
+ "created": "2026-11-28T08:37:08+0100"
+}
