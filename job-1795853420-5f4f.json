@@ -1,0 +1,16 @@
+{
+ "id": "1795853420-5f4f",
+ "ref": "ci-wip/sidebar-drive",
+ "sha": "c3c2308795e2147048bf560c30f9298e9ab24c78",
+ "cmd": "AZDRIVE_ONLY=autofix,build,scenarios bash examples/azul-drive/scripts/redesign_gate.sh 2>&1 | tail -300",
+ "codegen": false,
+ "artifacts": [
+  "api.json",
+  "api.diff",
+  "demo-out/azdrive-shots",
+  "demo-out/azdrive-e2e",
+  "demo-out/results/*.json"
+ ],
+ "by": "sidebar-drive",
+ "created": "2026-11-28T09:10:20+0100"
+}
