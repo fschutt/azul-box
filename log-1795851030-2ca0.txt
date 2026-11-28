@@ -1,0 +1,10 @@
+box job 1795851030-2ca0 on fs-To-be-filled-by-O-E-M (slot 2)
+ref: d3f911f13b5eccc12e50e113220a57966733f003 = d3f911f13b5eccc12e50e113220a57966733f003
+command: cargo test -p azul-layout --lib --features "azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater" --no-fail-fast -- transient 2>&1 | grep -E "^(error|warning)|^test result|FAILED|panicked|^ +--> |^[a-z_:]+ .*(ok|FAILED)$" | head -120
+started: 2026-11-28T08:41:01+0100
+
+=== box: checkout ===
+$ git fetch -q origin d3f911f13b5eccc12e50e113220a57966733f003
+$ git checkout -q -f --detach d3f911f13b5eccc12e50e113220a57966733f003
+$ git clean -fdxq
+=== box: begins ===
