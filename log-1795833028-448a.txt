@@ -4,1171 +4,7 @@ command: MOBILE_APPS_ONLY=dll_check,apps_check,dll_default_tests,srcgate,clippy,
 codegen first: yes
 started: 2026-11-28T03:30:49+0100
 
-... (16996516 bytes of the start of the output left out)
-    FILE: api.json - dom.SmallAriaInfo::label
-
-  [ INFO ] ProgressAriaInfo
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - dom.ProgressAriaInfo.label
-
-  [ INFO ] MeterAriaInfo
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - dom.MeterAriaInfo.label
-
-  [ INFO ] DatasetMergeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DatasetMergeCallback.callable
-
-  [ INFO ] DatasetMergeCallback
-    → constructor 'from' is a reserved keyword in: powershell, python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_from', 'from_').
-    FILE: api.json - dom.DatasetMergeCallback::from
-
-  [ INFO ] NodeDataVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.NodeDataVecSlice.len
-
-  [ INFO ] VirtualKeyCodeVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.VirtualKeyCodeVecSlice.len
-
-  [ INFO ] NodeHierarchyItemVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.NodeHierarchyItemVecSlice.len
-
-  [ INFO ] DomIdVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.DomIdVecSlice.len
-
-  [ INFO ] TagIdToNodeIdMappingVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.TagIdToNodeIdMappingVecSlice.len
-
-  [ INFO ] VertexAttributeVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.VertexAttributeVecSlice.len
-
-  [ INFO ] AccessibilityStateVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.AccessibilityStateVecSlice.len
-
-  [ INFO ] NodeHierarchyItemIdVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.NodeHierarchyItemIdVecSlice.len
-
-  [ INFO ] IdOrClassVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.IdOrClassVecSlice.len
-
-  [ INFO ] SelectionRangeVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.SelectionRangeVecSlice.len
-
-  [ INFO ] SelectionVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.SelectionVecSlice.len
-
-  [ INFO ] DomVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.DomVecSlice.len
-
-  [ INFO ] AttributeTypeVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.AttributeTypeVecSlice.len
-
-  [ INFO ] AccessibilityActionVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.AccessibilityActionVecSlice.len
-
-  [ INFO ] CoreCallbackDataVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.CoreCallbackDataVecSlice.len
-
-  [ INFO ] ScanCodeVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.ScanCodeVecSlice.len
-
-  [ INFO ] ParentWithNodeDepthVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.ParentWithNodeDepthVecSlice.len
-
-  [ INFO ] XmlNodeChildVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.XmlNodeChildVecSlice.len
-
-  [ INFO ] DragData
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - dom.DragData.data
-
-  [ INFO ] ParseIntErrorWithInput
-    → field 'error' is a reserved keyword in: fortran, go, vb, zig
-    NOTE: Language bindings will use alternative naming (e.g., 'new_error', 'error_').
-    FILE: api.json - dom.ParseIntErrorWithInput.error
-
-  [ INFO ] ParseFloatErrorWithInput
-    → field 'error' is a reserved keyword in: fortran, go, vb, zig
-    NOTE: Language bindings will use alternative naming (e.g., 'new_error', 'error_').
-    FILE: api.json - dom.ParseFloatErrorWithInput.error
-
-  [ INFO ] RibbonOnTabClickCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.RibbonOnTabClickCallback.callable
-
-  [ INFO ] TreeViewOnNodeClickCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TreeViewOnNodeClickCallback.callable
-
-  [ INFO ] CssAttributeSelector
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - dom.CssAttributeSelector.name
-
-  [ INFO ] CssAttributeSelector
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - dom.CssAttributeSelector.value
-
-  [ INFO ] OnVideoFrameCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnVideoFrameCallback.callable
-
-  [ INFO ] MapPinTapCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.MapPinTapCallback.callable
-
-  [ INFO ] OnAudioFrameCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnAudioFrameCallback.callable
-
-  [ INFO ] SwitchOnToggleCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.SwitchOnToggleCallback.callable
-
-  [ INFO ] SliderOnValueChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.SliderOnValueChangeCallback.callable
-
-  [ INFO ] SegmentedOnChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.SegmentedOnChangeCallback.callable
-
-  [ INFO ] RadioGroupOnChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.RadioGroupOnChangeCallback.callable
-
-  [ INFO ] TextAreaOnFocusLostCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TextAreaOnFocusLostCallback.callable
-
-  [ INFO ] AlertOnDismissCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.AlertOnDismissCallback.callable
-
-  [ INFO ] AccordionOnToggleCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.AccordionOnToggleCallback.callable
-
-  [ INFO ] ChipOnRemoveCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ChipOnRemoveCallback.callable
-
-  [ INFO ] PopoverOnToggleCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.PopoverOnToggleCallback.callable
-
-  [ INFO ] ComboBoxOnSelectCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ComboBoxOnSelectCallback.callable
-
-  [ INFO ] ModalOnCloseCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ModalOnCloseCallback.callable
-
-  [ INFO ] ToastOnDismissCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ToastOnDismissCallback.callable
-
-  [ INFO ] BreadcrumbOnNavigateCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.BreadcrumbOnNavigateCallback.callable
-
-  [ INFO ] PaginationOnChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.PaginationOnChangeCallback.callable
-
-  [ INFO ] StepperOnStepChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.StepperOnStepChangeCallback.callable
-
-  [ INFO ] SplitPaneOnResizeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.SplitPaneOnResizeCallback.callable
-
-  [ INFO ] DatePickerOnChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DatePickerOnChangeCallback.callable
-
-  [ INFO ] TimePickerOnChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TimePickerOnChangeCallback.callable
-
-  [ INFO ] ChipOnClickCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ChipOnClickCallback.callable
-
-  [ INFO ] TextAreaOnVirtualKeyDownCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TextAreaOnVirtualKeyDownCallback.callable
-
-  [ INFO ] CardOnClickCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.CardOnClickCallback.callable
-
-  [ INFO ] IdentifiedSelection
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - dom.IdentifiedSelection.id
-
-  [ INFO ] IdentifiedSelectionVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.IdentifiedSelectionVecSlice.len
-
-  [ INFO ] RibbonGalleryOnSelectCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.RibbonGalleryOnSelectCallback.callable
-
-  [ INFO ] OnConsumerFrameCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnConsumerFrameCallback.callable
-
-  [ INFO ] DocOpSplitNode
-    → field 'at' is a reserved keyword in: ada, cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_at', 'at_').
-    FILE: api.json - dom.DocOpSplitNode.at
-
-  [ INFO ] StatusBarOnViewSelectCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.StatusBarOnViewSelectCallback.callable
-
-  [ INFO ] BackstageOnNavSelectCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.BackstageOnNavSelectCallback.callable
-
-  [ INFO ] DomNodeIdVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.DomNodeIdVecSlice.len
-
-  [ INFO ] DocumentSelectionSpanVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.DocumentSelectionSpanVecSlice.len
-
-  [ INFO ] MapMountCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.MapMountCallback.callable
-
-  [ INFO ] VideoMountCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.VideoMountCallback.callable
-
-  [ INFO ] TreeViewOnNodeToggleCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TreeViewOnNodeToggleCallback.callable
-
-  [ INFO ] OnVideoStatusCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnVideoStatusCallback.callable
-
-  [ INFO ] OnNodeAddedCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnNodeAddedCallback.callable
-
-  [ INFO ] OnNodeDraggedCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnNodeDraggedCallback.callable
-
-  [ INFO ] OnNodeConnectedCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnNodeConnectedCallback.callable
-
-  [ INFO ] OnNodeFieldEditedCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnNodeFieldEditedCallback.callable
-
-  [ INFO ] OnNodeOutputDisconnectedCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnNodeOutputDisconnectedCallback.callable
-
-  [ INFO ] OnNodeRemovedCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnNodeRemovedCallback.callable
-
-  [ INFO ] OnNodeInputDisconnectedCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnNodeInputDisconnectedCallback.callable
-
-  [ INFO ] DialogOnCancelCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DialogOnCancelCallback.callable
-
-  [ INFO ] DialogOnCloseCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DialogOnCloseCallback.callable
-
-  [ INFO ] DateTimeLocalPickerOnChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DateTimeLocalPickerOnChangeCallback.callable
-
-  [ INFO ] FormOnSubmitCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.FormOnSubmitCallback.callable
-
-  [ INFO ] FormOnResetCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.FormOnResetCallback.callable
-
-  [ INFO ] TileOnClickCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TileOnClickCallback.callable
-
-  [ INFO ] AddressBarOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.AddressBarOnEventCallback.callable
-
-  [ INFO ] ScrollIntoViewOptions
-    → field 'block' is a reserved keyword in: cobol, fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_block', 'block_').
-    FILE: api.json - dom.ScrollIntoViewOptions.block
-
-  [ INFO ] ScrollIntoViewOptions
-    → constructor 'end' is a reserved keyword in: ada, elixir, erlang, fortran, lua, ocaml, pascal, perl, powershell, ruby, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_end', 'end_').
-    FILE: api.json - dom.ScrollIntoViewOptions::end
-
-  [ INFO ] StyledNodeState
-    → field 'checked' is a reserved keyword in: csharp
-    NOTE: Language bindings will use alternative naming (e.g., 'new_checked', 'checked_').
-    FILE: api.json - dom.StyledNodeState.checked
-
-  [ INFO ] StyledNodeVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.StyledNodeVecSlice.len
-
-  [ INFO ] NumberInputOnValueChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.NumberInputOnValueChangeCallback.callable
-
-  [ INFO ] NumberInputOnFocusLostCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.NumberInputOnFocusLostCallback.callable
-
-  [ INFO ] TextInputOnFocusLostCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TextInputOnFocusLostCallback.callable
-
-  [ INFO ] MapViewportChangedCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.MapViewportChangedCallback.callable
-
-  [ INFO ] TextInputOnTextInputCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TextInputOnTextInputCallback.callable
-
-  [ INFO ] ColorInputOnValueChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ColorInputOnValueChangeCallback.callable
-
-  [ INFO ] FileInputOnPathChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.FileInputOnPathChangeCallback.callable
-
-  [ INFO ] OnNodeGraphDraggedCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.OnNodeGraphDraggedCallback.callable
-
-  [ INFO ] ComboBoxOnTextInputCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ComboBoxOnTextInputCallback.callable
-
-  [ INFO ] TextAreaOnTextInputCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TextAreaOnTextInputCallback.callable
-
-  [ INFO ] ShellOnPaneResizeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ShellOnPaneResizeCallback.callable
-
-  [ INFO ] ShellOnPaneFocusCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ShellOnPaneFocusCallback.callable
-
-  [ INFO ] MobileShellOnTabCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.MobileShellOnTabCallback.callable
-
-  [ INFO ] SummaryListOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.SummaryListOnEventCallback.callable
-
-  [ INFO ] ShellSettingsLayoutOnCategoryCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ShellSettingsLayoutOnCategoryCallback.callable
-
-  [ INFO ] ReadingPaneOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ReadingPaneOnEventCallback.callable
-
-  [ INFO ] ShellCommandPaletteOnQueryCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ShellCommandPaletteOnQueryCallback.callable
-
-  [ INFO ] ShellSettingsLayoutOnSearchCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ShellSettingsLayoutOnSearchCallback.callable
-
-  [ INFO ] ShellNavigationPaneOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ShellNavigationPaneOnEventCallback.callable
-
-  [ INFO ] ToDoBarOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ToDoBarOnEventCallback.callable
-
-  [ INFO ] ShellCommandPaletteOnRunCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ShellCommandPaletteOnRunCallback.callable
-
-  [ INFO ] WizardOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.WizardOnEventCallback.callable
-
-  [ INFO ] TreeViewOnNodeDropCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TreeViewOnNodeDropCallback.callable
-
-  [ INFO ] StandardDialogOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.StandardDialogOnEventCallback.callable
-
-  [ INFO ] SelectionAdornerOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.SelectionAdornerOnEventCallback.callable
-
-  [ INFO ] WizardPageOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.WizardPageOnEventCallback.callable
-
-  [ INFO ] ThumbnailStripOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ThumbnailStripOnEventCallback.callable
-
-  [ INFO ] CellGridStyleSourceCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.CellGridStyleSourceCallback.callable
-
-  [ INFO ] CellGridDataSourceCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.CellGridDataSourceCallback.callable
-
-  [ INFO ] PathInputOnChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.PathInputOnChangeCallback.callable
-
-  [ INFO ] TimelineOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TimelineOnEventCallback.callable
-
-  [ INFO ] CellGridOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.CellGridOnEventCallback.callable
-
-  [ INFO ] ShortcutRecorderOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ShortcutRecorderOnEventCallback.callable
-
-  [ INFO ] ShellSettingsDialogOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ShellSettingsDialogOnEventCallback.callable
-
-  [ INFO ] RichTextEditorOnChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.RichTextEditorOnChangeCallback.callable
-
-  [ INFO ] CloseGuardOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.CloseGuardOnEventCallback.callable
-
-  [ INFO ] RichTextEditorOnLinkCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.RichTextEditorOnLinkCallback.callable
-
-  [ INFO ] DateRepeatPickerOnChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DateRepeatPickerOnChangeCallback.callable
-
-  [ INFO ] CloseGuardDirtyCheckCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.CloseGuardDirtyCheckCallback.callable
-
-  [ INFO ] ChartOnSelectCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ChartOnSelectCallback.callable
-
-  [ INFO ] DataTableDataSourceCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DataTableDataSourceCallback.callable
-
-  [ INFO ] DataTableOnEditCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DataTableOnEditCallback.callable
-
-  [ INFO ] DataTableOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DataTableOnEventCallback.callable
-
-  [ INFO ] CodeViewDataSourceCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.CodeViewDataSourceCallback.callable
-
-  [ INFO ] CodeViewOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.CodeViewOnEventCallback.callable
-
-  [ INFO ] DateRangePickerOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DateRangePickerOnEventCallback.callable
-
-  [ INFO ] IconGridDataSourceCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.IconGridDataSourceCallback.callable
-
-  [ INFO ] IconGridOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.IconGridOnEventCallback.callable
-
-  [ INFO ] MediaControlsOnActionCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.MediaControlsOnActionCallback.callable
-
-  [ INFO ] MoneyInputOnChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.MoneyInputOnChangeCallback.callable
-
-  [ INFO ] MoneyInputOnCommitCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.MoneyInputOnCommitCallback.callable
-
-  [ INFO ] ReferencePickerOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ReferencePickerOnEventCallback.callable
-
-  [ INFO ] SeekBarOnSeekCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.SeekBarOnSeekCallback.callable
-
-  [ INFO ] TerminalViewDataSourceCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TerminalViewDataSourceCallback.callable
-
-  [ INFO ] TerminalViewOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TerminalViewOnEventCallback.callable
-
-  [ INFO ] TokenInputOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TokenInputOnEventCallback.callable
-
-  [ INFO ] TokenInputOnValidateCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TokenInputOnValidateCallback.callable
-
-  [ INFO ] ToolbarOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ToolbarOnEventCallback.callable
-
-  [ INFO ] RibbonFileMenuOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.RibbonFileMenuOnEventCallback.callable
-
-  [ INFO ] MapMarkerTapCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.MapMarkerTapCallback.callable
-
-  [ INFO ] TabOverviewOnEventCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TabOverviewOnEventCallback.callable
-
-  [ INFO ] E2eCommand
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - dom.E2eCommand.name
-
-  [ INFO ] E2eCommandVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - dom.E2eCommandVecSlice.len
-
-  [ INFO ] StringMenuItem
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - menu.StringMenuItem.label
-
-  [ INFO ] MenuItemVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - menu.MenuItemVecSlice.len
-
-  [ INFO ] CssProperty
-    → constructor 'none' is a reserved keyword in: fortran, python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_none', 'none_').
-    FILE: api.json - css.CssProperty::none
-
-  [ INFO ] CssProperty
-    → constructor 'auto' is a reserved keyword in: c, cpp
-    NOTE: Language bindings will use alternative naming (e.g., 'new_auto', 'auto_').
-    FILE: api.json - css.CssProperty::auto
-
-  [ INFO ] CssProperty
-    → constructor 'inherit' is a reserved keyword in: ocaml
-    NOTE: Language bindings will use alternative naming (e.g., 'new_inherit', 'inherit_').
-    FILE: api.json - css.CssProperty::inherit
-
-  [ INFO ] CssProperty
-    → constructor 'display' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_display', 'display_').
-    FILE: api.json - css.CssProperty::display
-
-  [ INFO ] CssProperty
-    → constructor 'bottom' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_bottom', 'bottom_').
-    FILE: api.json - css.CssProperty::bottom
-
-  [ INFO ] CssProperty
-    → constructor 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - css.CssProperty::content
-
-  [ INFO ] CssProperty
-    → function 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - css.CssProperty::value
-
-  [ INFO ] Css
-    → constructor 'empty' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_empty', 'empty_').
-    FILE: api.json - css.Css::empty
-
-  [ INFO ] PixelValue
-    → constructor 'rem' is a reserved keyword in: ada, erlang, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_rem', 'rem_').
-    FILE: api.json - css.PixelValue::rem
-
-  [ INFO ] PixelValueOrSystem
-    → constructor 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - css.PixelValueOrSystem::value
-
-  [ INFO ] FloatValue
-    → function 'get' is a reserved keyword in: kotlin, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_get', 'get_').
-    FILE: api.json - css.FloatValue::get
-
-  [ INFO ] Content
-    → type 'Content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_Content', 'Content_').
-    FILE: api.json - css.Content
-
-  [ INFO ] StyleHangingPunctuation
-    → field 'last' is a reserved keyword in: perl
-    NOTE: Language bindings will use alternative naming (e.g., 'new_last', 'last_').
-    FILE: api.json - css.StyleHangingPunctuation.last
-
-  [ INFO ] ShapePath
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - css.ShapePath.data
-
-  [ INFO ] LayoutRect
-    → function 'union' is a reserved keyword in: c, cpp, zig
-    NOTE: Language bindings will use alternative naming (e.g., 'new_union', 'union_').
-    FILE: api.json - css.LayoutRect::union
-
-  [ INFO ] LayoutRectVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.LayoutRectVecSlice.len
-
-  [ INFO ] TextOpReplaceText
-    → field 'range' is a reserved keyword in: ada, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_range', 'range_').
-    FILE: api.json - css.TextOpReplaceText.range
-
-  [ INFO ] TextOpCopy
-    → field 'range' is a reserved keyword in: ada, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_range', 'range_').
-    FILE: api.json - css.TextOpCopy.range
-
-  [ INFO ] TextOpCopy
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - css.TextOpCopy.content
-
-  [ INFO ] TextOpDeleteText
-    → field 'range' is a reserved keyword in: ada, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_range', 'range_').
-    FILE: api.json - css.TextOpDeleteText.range
-
-  [ INFO ] TextOpPaste
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - css.TextOpPaste.content
-
-  [ INFO ] TextOpCut
-    → field 'range' is a reserved keyword in: ada, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_range', 'range_').
-    FILE: api.json - css.TextOpCut.range
-
-  [ INFO ] TextOpCut
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - css.TextOpCut.content
-
-  [ INFO ] CssPropertyWithConditions
-    → field 'property' is a reserved keyword in: kotlin, python, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_property', 'property_').
-    FILE: api.json - css.CssPropertyWithConditions.property
-
-  [ INFO ] GridTrackSizingVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.GridTrackSizingVecSlice.len
-
-  [ INFO ] ContentGroupVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.ContentGroupVecSlice.len
-
-  [ INFO ] StyledTextRunVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyledTextRunVecSlice.len
-
-  [ INFO ] CssRuleBlockVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.CssRuleBlockVecSlice.len
-
-  [ INFO ] CascadeInfoVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.CascadeInfoVecSlice.len
-
-  [ INFO ] NormalizedRadialColorStopVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.NormalizedRadialColorStopVecSlice.len
-
-  [ INFO ] StyleFontFamilyVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyleFontFamilyVecSlice.len
-
-  [ INFO ] StyleFilterVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyleFilterVecSlice.len
-
-  [ INFO ] StyleBackgroundSizeVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyleBackgroundSizeVecSlice.len
-
-  [ INFO ] StyleBackgroundContentVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyleBackgroundContentVecSlice.len
-
-  [ INFO ] CssDeclarationVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.CssDeclarationVecSlice.len
-
-  [ INFO ] StyleBackgroundPositionVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyleBackgroundPositionVecSlice.len
-
-  [ INFO ] NormalizedLinearColorStopVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.NormalizedLinearColorStopVecSlice.len
-
-  [ INFO ] CssPropertyWithConditionsVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.CssPropertyWithConditionsVecSlice.len
-
-  [ INFO ] CssVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.CssVecSlice.len
-
-  [ INFO ] StyleTransformVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyleTransformVecSlice.len
-
-  [ INFO ] ShapePointVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.ShapePointVecSlice.len
-
-  [ INFO ] StyleBackgroundRepeatVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyleBackgroundRepeatVecSlice.len
-
-  [ INFO ] SafeAreaInsets
-    → field 'bottom' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_bottom', 'bottom_').
-    FILE: api.json - css.SafeAreaInsets.bottom
-
-  [ INFO ] GridAreaDefinition
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - css.GridAreaDefinition.name
-
-  [ INFO ] GridAreaDefinitionVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.GridAreaDefinitionVecSlice.len
-
-  [ INFO ] PercentageParseErrorWithInput
-    → field 'error' is a reserved keyword in: fortran, go, vb, zig
-    NOTE: Language bindings will use alternative naming (e.g., 'new_error', 'error_').
-    FILE: api.json - css.PercentageParseErrorWithInput.error
-
-  [ INFO ] U16VecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.U16VecSlice.len
-
-  [ INFO ] InvalidValueErrOwned
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - css.InvalidValueErrOwned.value
-
-  [ INFO ] CalcAstItemVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.CalcAstItemVecSlice.len
-
-  [ INFO ] F32VecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.F32VecSlice.len
-
-  [ INFO ] U32VecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.U32VecSlice.len
-
-  [ INFO ] DynamicSelectorVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.DynamicSelectorVecSlice.len
-
-  [ INFO ] U8VecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.U8VecSlice.len
-
-  [ INFO ] StyleClipRect
-    → field 'bottom' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_bottom', 'bottom_').
-    FILE: api.json - css.StyleClipRect.bottom
-
-  [ INFO ] CssScopeRange
-    → field 'end' is a reserved keyword in: ada, elixir, erlang, fortran, lua, ocaml, pascal, perl, powershell, ruby, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_end', 'end_').
-    FILE: api.json - css.CssScopeRange.end
-
-  [ INFO ] CssPropertyVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.CssPropertyVecSlice.len
-
-  [ INFO ] StyleAnimation
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - css.StyleAnimation.name
-
-  [ INFO ] StyleAnimation
-    → field 'delay' is a reserved keyword in: ada
-    NOTE: Language bindings will use alternative naming (e.g., 'new_delay', 'delay_').
-    FILE: api.json - css.StyleAnimation.delay
-
-  [ INFO ] Keyframes
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - css.Keyframes.name
-
-  [ INFO ] AnimationFunction
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - css.AnimationFunction.name
-
-  [ INFO ] AnimationFunction
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - css.AnimationFunction.data
-
-  [ INFO ] StyleAnimationVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyleAnimationVecSlice.len
-
-  [ INFO ] DocOpWrapRange
-    → field 'end' is a reserved keyword in: ada, elixir, erlang, fortran, lua, ocaml, pascal, perl, powershell, ruby, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_end', 'end_').
-    FILE: api.json - css.DocOpWrapRange.end
-
-  [ INFO ] DocOpUnwrapRange
-    → field 'at' is a reserved keyword in: ada, cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_at', 'at_').
-    FILE: api.json - css.DocOpUnwrapRange.at
-
-  [ INFO ] DocumentTextEditVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.DocumentTextEditVecSlice.len
-
-  [ INFO ] SystemLanguage
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - css.SystemLanguage.id
-
-  [ INFO ] SystemLanguageVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.SystemLanguageVecSlice.len
-
-  [ INFO ] CssCustomProperty
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - css.CssCustomProperty.name
-
-  [ INFO ] CssCustomProperty
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - css.CssCustomProperty.value
-
-  [ INFO ] IconColorMapping
-    → field 'from' is a reserved keyword in: powershell, python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_from', 'from_').
-    FILE: api.json - css.IconColorMapping.from
-
-  [ INFO ] IconColorMapping
-    → field 'to' is a reserved keyword in: fortran, ocaml, pascal, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_to', 'to_').
-    FILE: api.json - css.IconColorMapping.to
-
-  [ INFO ] IconColorMappingVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.IconColorMappingVecSlice.len
-
-  [ INFO ] KeyframesVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.KeyframesVecSlice.len
-
-  [ INFO ] KeyframeStopVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.KeyframeStopVecSlice.len
-
-  [ INFO ] TextFormatSpan
-    → field 'end' is a reserved keyword in: ada, elixir, erlang, fortran, lua, ocaml, pascal, perl, powershell, ruby, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_end', 'end_').
-    FILE: api.json - css.TextFormatSpan.end
-
-  [ INFO ] TextFormatSpanVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.TextFormatSpanVecSlice.len
-
-  [ INFO ] U64VecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.U64VecSlice.len
-
-  [ INFO ] StyleBackgroundClipVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyleBackgroundClipVecSlice.len
-
-  [ INFO ] CounterEntry
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - css.CounterEntry.value
-
-  [ INFO ] CounterEntryVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.CounterEntryVecSlice.len
-
-  [ INFO ] StyleBackgroundOriginVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.StyleBackgroundOriginVecSlice.len
-
-  [ INFO ] SharedBytes
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.SharedBytes.len
-
-  [ INFO ] SharedBytes
-    → function 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - css.SharedBytes::len
-
-  [ INFO ] StyleFontVariantLigatures
-    → field 'common' is a reserved keyword in: fortran
+... (17051432 bytes of the start of the output left out)
     NOTE: Language bindings will use alternative naming (e.g., 'new_common', 'common_').
     FILE: api.json - css.StyleFontVariantLigatures.common
 
@@ -19767,3 +18603,557 @@ test codegen::v2::lang_algol68::wrappers::tests::replacing_a_string_field_releas
 test codegen::v2::bug_classes::vb6_calls_every_aggregate_function_through_its_byref_twin ... ok
 test codegen::v2::lang_cobol::types::tests::a_tagged_union_is_its_tag_padding_and_payload_not_a_64_byte_blob ... ok
 test codegen::v2::lang_cobol::types::tests::a_usize_field_is_a_64_bit_number_not_a_pointer ... ok
+test codegen::v2::lang_cobol::types::tests::every_record_is_exactly_its_c_size ... ok
+test codegen::v2::lang_c::field_helper_tests::plain_callback_and_colliding_c_fields_get_no_helper ... ok
+test codegen::v2::lang_c::field_helper_tests::a_heap_owning_c_field_gets_a_freeing_setter_and_a_deep_copy_getter ... ok
+test codegen::v2::lang_cpp::field_access_tests::an_api_method_wins_the_getter_name_but_the_field_keeps_its_setter ... ok
+test codegen::v2::lang_cpp::field_access_tests::a_cpp11_getter_deep_copies_and_a_setter_frees_the_old_value_then_takes_the_new_one ... ok
+test codegen::v2::lang_cpp::field_access_tests::callback_and_refany_fields_get_no_accessors ... ok
+test codegen::v2::lang_crystal::wrappers::tests::native_types_at_the_boundary ... ok
+test codegen::v2::lang_crystal::wrappers::tests::object_contract_names_are_never_generated ... ok
+test codegen::v2::lang_crystal::wrappers::tests::qualify_spells_lib_types_outside_the_lib_block ... ok
+test codegen::v2::lang_crystal::wrappers::tests::snake_case_of_variant_constructor_names ... ok
+test codegen::v2::lang_csharp::wrappers::tests::a_bool_field_is_a_read_write_property ... ok
+test codegen::v2::lang_csharp::wrappers::tests::a_heap_owning_field_is_a_live_view_and_its_setter_deletes_the_old_value_then_consumes_the_new ... ok
+test codegen::v2::lang_csharp::wrappers::tests::a_method_of_the_same_name_wins_but_the_field_stays_writable ... ok
+test codegen::v2::lang_csharp::wrappers::tests::a_pod_struct_field_is_a_copy_that_is_assigned_back_whole ... ok
+test codegen::v2::lang_csharp::wrappers::tests::a_string_field_is_read_without_consuming_it_and_written_after_freeing_the_old_string ... ok
+test codegen::v2::lang_csharp::wrappers::tests::an_owning_class_can_be_a_view_into_its_parent_and_moves_out_through_take ... ok
+test codegen::v2::lang_csharp::wrappers::tests::vec_and_string_classes_expose_no_field_properties ... ok
+test codegen::v2::lang_d::tests::camel_case_names ... ok
+test codegen::v2::lang_d::tests::identifiers_never_collide_with_d_keywords_or_object ... ok
+test codegen::v2::lang_d::tests::module_names_are_valid_and_never_reserved ... ok
+test codegen::v2::lang_cpp::field_access_tests::cpp03_getters_return_const_copies_and_string_setters_take_a_c_string ... ok
+test codegen::v2::lang_d::wrappers::field_access_tests::a_bool_field_reads_and_writes_in_place ... ok
+test codegen::v2::lang_d::wrappers::field_access_tests::a_string_field_setter_releases_the_old_string_before_storing_the_new_one ... ok
+test codegen::v2::lang_d::wrappers::field_access_tests::the_text_field_of_text_input_state_is_still_settable_next_to_the_get_text_method ... ok
+test codegen::v2::lang_d::wrappers::tests::case_names_are_lower_camel_unique_and_never_keywords ... ok
+test codegen::v2::lang_d::wrappers::tests::native_types_at_the_boundary ... ok
+test codegen::v2::lang_d::wrappers::field_access_tests::a_struct_field_getter_is_a_view_and_its_setter_consumes_the_new_value ... ok
+test codegen::v2::lang_d::wrappers::tests::runtime_and_trait_names_are_never_generated_as_members ... ok
+test codegen::v2::lang_cpp::field_access_tests::the_header_documents_read_modify_write_for_nested_fields ... ok
+test codegen::v2::lang_fortran::example_test::the_scan_finds_the_example_the_guide_and_the_css_goldens ... ok
+test codegen::v2::lang_fortran::example_test::the_scan_tells_a_type_name_call_from_a_declaration ... ok
+test codegen::v2::lang_fortran::split_tests::facades_reexport_by_module_and_sources_are_ordered ... ok
+test codegen::v2::lang_fortran::split_tests::ffi_units_import_only_the_types_they_name ... ok
+test codegen::v2::lang_fortran::split_tests::per_class_surface_is_grouped_by_module ... ok
+test codegen::v2::lang_fortran::split_tests::types_split_per_module_with_uses ... ok
+test codegen::v2::lang_fortran::example_test::the_guide_names_the_types_with_a_generic_and_the_types_without_one ... ok
+test codegen::v2::lang_fortran::example_test::every_type_name_call_in_hand_written_fortran_is_a_generic_the_binding_has ... ok
+test codegen::v2::lang_fortran::wrappers::field_access_tests::a_text_input_text_field_is_writable_even_though_get_text_is_a_method ... ok
+test codegen::v2::lang_fortran::wrappers::field_access_tests::a_checkbox_checked_flag_is_a_logical_field ... ok
+test codegen::v2::lang_fortran::wrappers::field_access_tests::moving_a_wrapper_into_a_call_clears_its_owned_flag ... ok
+test codegen::v2::lang_fortran::wrappers::field_access_tests::the_window_state_getter_deep_copies_and_the_setter_consumes_its_argument ... ok
+test codegen::v2::lang_fortran::wrappers::field_access_tests::reading_a_string_with_azul_string_value_never_frees_it ... ok
+test codegen::v2::lang_fortran::wrappers::field_access_tests::the_window_title_is_a_type_bound_getter_and_setter_that_release_the_old_string ... ok
+test codegen::v2::lang_cpp::field_access_tests::cpp17_and_later_getters_are_nodiscard_and_setters_are_lvalue_only ... ok
+test codegen::v2::lang_freebasic::wrappers::field_access_tests::the_string_wrapper_is_not_named_after_the_reserved_word ... ok
+test codegen::v2::lang_freebasic::wrappers::field_access_tests::a_text_input_text_field_is_writable_even_though_get_text_is_a_method ... ok
+test codegen::v2::lang_freebasic::wrappers::field_access_tests::clone_takes_no_extra_argument ... ok
+test codegen::v2::lang_freebasic::wrappers::field_access_tests::copying_a_wrapper_deep_copies_it_through_a_copy_constructor_and_let ... ok
+test codegen::v2::lang_go::functions::tests::aggregate_return_without_aggregate_args_uses_the_byref_twin_too ... ok
+test codegen::v2::lang_go::functions::tests::beyond_purego_arity_the_body_panics_instead_of_binding ... ok
+test codegen::v2::lang_go::functions::tests::byref_predicate_is_the_shared_ir_one ... ok
+test codegen::v2::lang_go::functions::tests::enum_variant_constructors_are_not_surfaced ... ok
+test codegen::v2::lang_go::functions::tests::owned_aggregate_goes_through_byref_twin ... ok
+test codegen::v2::lang_freebasic::wrappers::field_access_tests::wrapper_methods_call_the_declared_c_symbol ... ok
+test codegen::v2::lang_go::functions::tests::scalars_enums_aliases_and_pointers_are_direct ... ok
+test codegen::v2::lang_go::functions::tests::registration_is_lazy_and_pointers_are_typed ... ok
+test codegen::v2::lang_go::gomod::tests::go_mod_pins_purego_and_names_the_module ... ok
+test codegen::v2::lang_go::gomod::tests::go_sum_covers_the_pinned_version ... ok
+test codegen::v2::lang_go::types::tests::callback_typedef_is_opaque_pointer_and_struct_field_uses_it ... ok
+test codegen::v2::lang_go::types::tests::monomorphized_alias_emits_union_and_simple_alias_is_go_alias ... ok
+test codegen::v2::lang_go::types::tests::struct_is_native_with_fixed_size_fields_and_layout_check ... ok
+test codegen::v2::lang_go::types::tests::types_go_names_no_c_symbols ... ok
+test codegen::v2::lang_go::types::tests::unit_enum_is_uint32_with_sequential_consts ... ok
+test codegen::v2::lang_go::types::tests::u8_tagged_union_is_aligned_byte_blob_with_accessors ... ok
+test codegen::v2::lang_go::wrappers::tests::a_heap_owning_field_is_a_borrowed_view_so_nested_writes_reach_the_parent ... ok
+test codegen::v2::lang_go::wrappers::tests::a_method_of_the_same_name_wins_but_the_field_stays_writable ... ok
+test codegen::v2::lang_go::wrappers::tests::a_string_field_reads_as_a_go_string_without_consuming_it ... ok
+test codegen::v2::lang_go::wrappers::tests::a_string_setter_frees_the_old_string_before_storing_the_new_one ... ok
+test codegen::v2::lang_go::wrappers::tests::inner_hands_out_the_value_without_taking_ownership ... ok
+test codegen::v2::lang_go::wrappers::tests::scalar_and_pod_fields_are_plain_copies ... ok
+test codegen::v2::lang_go::wrappers::tests::vec_and_string_wrappers_get_no_field_accessors ... ok
+test codegen::v2::lang_go::wrappers::tests::the_string_helper_builds_a_fresh_native_string ... ok
+test codegen::v2::lang_freebasic::wrappers::field_access_tests::the_window_state_property_deep_copies_and_consumes ... ok
+test codegen::v2::lang_freebasic::wrappers::field_access_tests::the_window_title_is_a_string_property_that_releases_the_old_value ... ok
+test codegen::v2::abi_guard::tests::every_wrapper_a_program_can_call_first_checks_the_abi_before_entering_libazul ... ok
+test codegen::v2::abi_guard::tests::the_rust_binding_checks_the_abi_when_the_program_loads ... ok
+test codegen::v2::lang_haskell::split_tests::callbacks_are_guarded_typed_and_model_bound ... ok
+test codegen::v2::lang_haskell::split_tests::every_callback_boundary_catches_forces_and_falls_back ... ok
+test codegen::v2::lang_haskell::split_tests::facades_and_manifest_cover_every_unit ... ok
+test codegen::v2::lang_haskell::split_tests::no_generated_file_has_a_skipped_placeholder ... ok
+test codegen::v2::lang_haskell::split_tests::per_class_surface_is_grouped_by_module ... ok
+test codegen::v2::lang_haskell::split_tests::types_split_per_module_with_imports ... ok
+test codegen::v2::lang_haskell::split_tests::value_classes_and_constants_reach_the_idiomatic_api ... ok
+test codegen::v2::lang_haskell::types::tests::duplicate_declaration_guard_accepts_the_fixed_output ... ok
+test codegen::v2::lang_haskell::types::tests::duplicate_declaration_guard_ignores_non_declarations ... ok
+test codegen::v2::lang_haskell::types::tests::duplicate_declaration_guard_rejects_the_regressed_output ... ok
+test codegen::v2::lang_haskell::types::tests::every_vec_still_gets_its_own_to_list_helper ... ok
+test codegen::v2::lang_haskell::types::tests::oracle_table_matches_the_imports ... ok
+test codegen::v2::lang_haskell::types::tests::storable_layout_comes_from_the_oracle ... ok
+test codegen::v2::lang_haskell::types::tests::vec_clone_byref_foreign_import_emitted_once_per_module ... ok
+test codegen::v2::lang_java::wrappers::tests::a_bool_field_reads_and_writes_as_a_java_boolean ... ok
+test codegen::v2::lang_java::wrappers::tests::a_nested_write_through_the_window_state_getter_reaches_the_options ... ok
+test codegen::v2::lang_java::wrappers::tests::a_view_refuses_calls_once_the_object_it_lives_in_is_closed ... ok
+test codegen::v2::lang_java::wrappers::tests::storing_a_view_deep_copies_it_and_storing_an_owned_state_moves_it_in ... ok
+test codegen::v2::lang_java::wrappers::tests::the_text_field_stays_writable_although_the_api_method_get_text_takes_the_getter_name ... ok
+test codegen::v2::lang_java::wrappers::tests::the_title_getter_decodes_the_string_without_freeing_it_and_the_setter_releases_the_old_one ... ok
+test codegen::v2::lang_java::wrappers::tests::the_window_state_can_be_edited_in_place_so_nested_writes_reach_the_options ... ok
+test autofix::diff::api_json_declared_derives::every_declared_derive_is_emitted has been running for over 60 seconds
+test codegen::v2::abi_guard::tests::the_dll_and_every_binding_carry_the_same_abi_hash has been running for over 60 seconds
+test codegen::v2::lang_julia::field_access_tests::a_callback_field_gets_no_accessor ... ok
+test codegen::v2::lang_julia::field_access_tests::a_checkbox_flag_reads_and_writes_as_a_bool_in_place ... ok
+test codegen::v2::lang_julia::field_access_tests::nested_writes_reach_the_window_options_through_field_views ... ok
+test codegen::v2::lang_julia::field_access_tests::setting_the_window_state_releases_the_old_one_then_takes_the_new_one ... ok
+test codegen::v2::lang_julia::field_access_tests::setting_the_window_title_releases_the_old_string_then_stores_a_fresh_one ... ok
+test codegen::v2::lang_julia::field_access_tests::the_text_input_text_is_settable_although_get_text_exists ... ok
+test codegen::v2::lang_julia::field_access_tests::the_window_state_getter_returns_a_deep_copy ... ok
+test codegen::v2::lang_julia::field_access_tests::the_window_title_is_read_without_consuming_it ... ok
+test codegen::v2::lang_kotlin::gradle::tests::example_build_gradle_matches_generated ... ok
+test codegen::v2::lang_haskell::field_accessor_tests::a_field_whose_getter_name_is_an_api_method_is_still_settable ... ok
+test codegen::v2::lang_kotlin::tests::natives_are_direct_mapped_objects_not_library_proxies ... ok
+test codegen::v2::lang_haskell::field_accessor_tests::a_bool_field_of_a_wrapped_struct_reads_as_bool ... ok
+test codegen::v2::lang_kotlin::tests::only_the_names_jna_answers_to_are_changed ... ok
+test codegen::v2::lang_haskell::field_accessor_tests::a_borrowed_callback_info_can_be_passed_to_a_by_value_parameter ... ok
+test codegen::v2::lang_haskell::field_accessor_tests::a_window_title_can_be_set_and_the_old_title_is_released ... ok
+test codegen::v2::lang_haskell::field_accessor_tests::a_nested_heap_owning_field_is_deep_copied_out_and_moved_in ... ok
+test codegen::v2::lang_kotlin::wrappers::tests::a_bool_field_is_a_kotlin_boolean_property ... ok
+test codegen::v2::lang_kotlin::wrappers::tests::a_nested_write_through_the_window_state_property_reaches_the_options ... ok
+test codegen::v2::lang_kotlin::wrappers::tests::a_tuple_structs_fields_are_valid_kotlin_property_names ... ok
+test codegen::v2::lang_kotlin::wrappers::tests::a_view_refuses_calls_once_the_object_it_lives_in_is_closed ... ok
+test codegen::v2::lang_lisp::recipe_test::the_leg_gives_a_native_windows_sbcl_a_windows_path_to_quicklisp ... ok
+test codegen::v2::lang_lisp::recipe_test::the_load_form_uses_the_converted_path ... ok
+test codegen::v2::lang_kotlin::wrappers::tests::the_text_field_stays_writable_although_the_api_method_get_text_takes_the_jvm_getter_name ... ok
+test codegen::v2::lang_kotlin::wrappers::tests::the_title_property_decodes_the_string_without_freeing_it_and_its_setter_releases_the_old_one ... ok
+test codegen::v2::lang_kotlin::wrappers::tests::the_window_state_can_be_edited_in_place_so_nested_writes_reach_the_options ... ok
+test codegen::v2::lang_lisp::wrappers::tests::a_bool_field_reads_and_writes_in_place ... ok
+test codegen::v2::lang_lisp::wrappers::tests::a_by_value_wrapper_argument_is_consumed_after_the_call ... ok
+test codegen::v2::lang_lisp::wrappers::tests::a_wrapper_holds_a_foreign_pointer_because_by_value_returns_are_boxed_not_plists ... ok
+test codegen::v2::lang_lisp::wrappers::tests::closing_a_wrapper_deletes_the_value_and_frees_its_buffer ... ok
+test codegen::v2::lang_lisp::wrappers::tests::a_plain_value_field_reads_and_writes_as_a_keyword_plist ... ok
+test codegen::v2::lang_lisp::wrappers::tests::the_title_getter_decodes_the_string_without_consuming_it ... ok
+test codegen::v2::lang_lua::cdef::tests::drops_dllimport_and_restrict ... ok
+test codegen::v2::lang_lisp::wrappers::tests::the_title_setter_releases_the_old_string_then_moves_the_new_one_in ... ok
+test codegen::v2::lang_lisp::wrappers::tests::the_text_field_stays_writable_next_to_the_get_text_method ... ok
+test codegen::v2::lang_lua::cdef::tests::strips_includes_and_ifdef_blocks ... ok
+test codegen::v2::lang_lisp::wrappers::tests::the_window_state_getter_deep_copies_and_the_setter_deletes_then_consumes ... ok
+test codegen::v2::lang_lua::field_accessor_tests::a_bool_field_has_typed_accessors ... ok
+test codegen::v2::lang_lua::field_accessor_tests::a_field_whose_getter_name_is_an_api_method_is_still_settable ... ok
+test codegen::v2::lang_lua::field_accessor_tests::a_value_moved_into_a_field_is_deep_copied_never_aliased ... ok
+test codegen::v2::lang_lua::field_accessor_tests::the_big_registries_are_built_in_functions_of_their_own ... ok
+test codegen::v2::lang_lua::field_accessor_tests::a_window_title_reads_as_a_lua_string_and_its_setter_releases_the_old_title ... ok
+test codegen::v2::lang_lua::field_accessor_tests::apply_opts_knows_each_field_type_and_releases_the_old_value ... ok
+test codegen::v2::lang_nim::field_access_tests::setting_the_window_title_releases_the_old_string_then_stores_a_fresh_one ... ok
+test codegen::v2::lang_nim::field_access_tests::an_empty_nim_string_converts_without_indexing_it ... ok
+test codegen::v2::lang_nim::field_access_tests::setting_the_window_state_releases_the_old_one_then_takes_the_new_one ... ok
+test codegen::v2::lang_nim::field_access_tests::the_text_input_text_is_settable_although_get_text_exists ... ok
+test codegen::v2::lang_nim::field_access_tests::the_window_state_getter_returns_a_deep_copy ... ok
+test codegen::v2::lang_nim::field_access_tests::the_window_title_is_read_without_consuming_it ... ok
+test codegen::v2::lang_nim::field_access_tests::tr_copies_the_key_instead_of_borrowing_the_nim_buffer ... ok
+test codegen::v2::lang_node::wrappers::field_access_tests::apply_opts_stores_every_field_through_the_releasing_moving_setter ... ok
+test codegen::v2::lang_node::wrappers::field_access_tests::moving_a_field_view_deep_copies_it_first ... ok
+test codegen::v2::lang_node::wrappers::field_access_tests::set_field_releases_the_old_value_then_moves_and_consumes_the_new_one ... ok
+test codegen::v2::lang_node::wrappers::field_access_tests::check_box_state_checked_is_a_plain_scalar_accessor ... ok
+test codegen::v2::lang_node::wrappers::field_access_tests::the_field_type_table_knows_window_state_and_title ... ok
+test codegen::v2::lang_node::wrappers::field_access_tests::a_field_view_is_never_deleted_by_its_own_delete ... ok
+test codegen::v2::lang_node::wrappers::field_access_tests::window_create_options_window_state_is_a_view_with_a_moving_setter ... ok
+test codegen::v2::lang_node::wrappers::field_access_tests::full_window_state_title_decodes_and_sets_through_the_string_setter ... ok
+test codegen::v2::lang_kotlin::tests::a_nested_struct_field_is_built_once_by_jna_not_again_by_an_initializer ... ok
+test codegen::v2::lang_kotlin::tests::no_struct_field_hides_a_property_of_jnas_structure ... ok
+test codegen::v2::abi_guard::tests::the_dll_and_every_binding_carry_the_same_abi_hash ... ok
+test codegen::v2::lang_ocaml::field_access_tests::the_window_title_is_read_without_consuming_it ... ok
+test codegen::v2::lang_ocaml::field_access_tests::setting_the_window_state_releases_the_old_one_then_consumes_the_new_one ... ok
+test codegen::v2::lang_ocaml::split_tests::facade_includes_every_unit ... ok
+test codegen::v2::lang_ocaml::field_access_tests::a_checkbox_flag_reads_and_writes_as_a_bool_in_place ... ok
+test codegen::v2::lang_ocaml::field_access_tests::the_text_input_text_is_settable_although_get_text_exists ... ok
+test codegen::v2::lang_ocaml::split_tests::per_class_surface_is_grouped_by_module_and_sealed ... ok
+test codegen::v2::lang_ocaml::split_tests::smart_constructors_and_tag_helpers_derive_from_the_ir ... ok
+test codegen::v2::lang_ocaml::field_access_tests::the_window_state_getter_returns_a_deep_copy ... ok
+test codegen::v2::lang_ocaml::split_tests::types_split_per_module_with_opens ... ok
+test codegen::v2::lang_ocaml::field_access_tests::with_layout_releases_the_default_layout_callback_before_overwriting_it ... ok
+test codegen::v2::lang_ocaml::field_access_tests::setting_the_window_title_releases_the_old_string_then_stores_a_fresh_one ... ok
+test codegen::v2::lang_ocaml::field_access_tests::nested_writes_go_through_update_and_are_written_back ... ok
+test codegen::v2::lang_odin::field_access_tests::an_empty_odin_string_converts_without_a_nil_pointer ... ok
+test codegen::v2::lang_odin::field_access_tests::setting_the_window_state_releases_the_old_one_then_takes_the_new_one ... ok
+test codegen::v2::lang_odin::field_access_tests::the_window_state_getter_returns_a_deep_copy ... ok
+test codegen::v2::lang_odin::field_access_tests::setting_the_window_title_releases_the_old_string_then_stores_a_fresh_one ... ok
+test codegen::v2::lang_odin::import_test::the_windows_leg_of_the_board_builds_the_way_the_install_steps_say ... ok
+test codegen::v2::lang_odin::field_access_tests::the_text_input_text_is_settable_although_get_text_exists ... ok
+test codegen::v2::lang_odin::field_access_tests::the_window_title_is_read_without_consuming_it ... ok
+test codegen::v2::lang_odin::import_test::windows_imports_the_library_by_the_file_name_of_its_import_library ... ok
+test codegen::v2::lang_odin::import_test::the_other_systems_keep_the_bare_name ... ok
+test codegen::v2::lang_odin::import_test::the_file_imports_the_library_once_per_system_and_nowhere_else ... ok
+test codegen::v2::lang_odin::import_test::the_windows_install_steps_download_the_import_library_as_azul_lib_and_build_plainly ... ok
+test codegen::v2::lang_pascal::unit_test::the_lazarus_project_compiles_with_aas_and_is_what_the_generator_writes ... ok
+test codegen::v2::lang_pascal::unit_test::the_guide_compiles_with_aas_on_linux ... ok
+test codegen::v2::lang_pascal::unit_test::the_e2e_leg_compiles_with_aas_on_linux ... ok
+test codegen::v2::lang_pascal::unit_test::the_estimate_counts_the_routines_of_the_unit ... ok
+test codegen::v2::lang_pascal::unit_test::the_unit_header_tells_a_debian_user_to_compile_with_aas ... ok
+test codegen::v2::lang_pascal::unit_test::the_programs_of_the_css_compiler_say_aas_too ... ok
+test codegen::v2::lang_pascal::unit_test::the_linux_install_steps_compile_with_aas ... ok
+test codegen::v2::lang_perl::field_accessor_tests::a_wrapper_hands_a_pointer_receiver_the_address_of_its_bytes_not_the_record_object ... ok
+test codegen::v2::lang_perl::field_accessor_tests::a_window_title_reads_as_a_perl_string_and_its_setter_releases_the_old_title ... ok
+test codegen::v2::lang_perl::field_accessor_tests::checked_and_text_have_accessors ... ok
+test codegen::v2::lang_perl::field_accessor_tests::the_window_size_is_reachable_down_to_its_width ... ok
+test codegen::v2::lang_perl::field_accessor_tests::window_state_is_deep_copied_out_and_moved_back_in ... ok
+test codegen::v2::lang_php::field_accessor_tests::a_bool_field_has_typed_accessors ... ok
+test codegen::v2::lang_php::field_accessor_tests::a_borrowed_view_is_never_freed_and_moves_out_a_deep_copy ... ok
+test codegen::v2::lang_php::field_accessor_tests::a_field_whose_getter_name_is_an_api_method_is_still_settable ... ok
+test codegen::v2::lang_php::field_accessor_tests::a_window_title_reads_as_a_php_string_and_its_setter_releases_the_old_title ... ok
+test codegen::v2::lang_php::field_accessor_tests::clone_and_to_string_take_no_extra_argument ... ok
+test codegen::v2::lang_php::field_accessor_tests::the_window_state_of_create_options_is_a_live_view_and_its_setter_moves_the_value_in ... ok
+test codegen::v2::lang_php_ext::field_accessor_tests::a_pod_class_is_copied_never_through_a_clone_export_that_does_not_exist ... ok
+test codegen::v2::lang_php_ext::field_accessor_tests::a_window_title_is_a_php_string_and_its_setter_releases_the_old_title ... ok
+test codegen::v2::lang_php_ext::field_accessor_tests::the_window_size_is_reachable_down_to_its_width ... ok
+test codegen::v2::lang_php_ext::field_accessor_tests::window_create_options_reach_the_window_state_by_copy_and_move_it_back ... ok
+test codegen::v2::lang_powershell::cmdlets::cmdlets_test::a_type_that_is_not_optional_is_what_it_was ... ok
+test codegen::v2::lang_powershell::cmdlets::cmdlets_test::an_optional_string_or_wrapper_class_is_the_type_itself_and_takes_null ... ok
+test codegen::v2::lang_powershell::cmdlets::cmdlets_test::an_optional_value_is_nullable_of_its_type ... ok
+test codegen::v2::lang_powershell::cmdlets::tests::a_clone_cmdlet_takes_only_the_piped_instance ... ok
+test codegen::v2::lang_powershell::cmdlets::tests::every_argument_is_typed_like_the_csharp_method_it_forwards_to ... ok
+test codegen::v2::lang_powershell::cmdlets::tests::every_cmdlet_name_is_declared_once ... ok
+test codegen::v2::lang_powershell::cmdlets::cmdlets_test::no_parameter_of_the_real_api_keeps_a_csharp_spelling ... ok
+test codegen::v2::lang_pascal::wrappers::field_access_tests::a_text_input_text_field_is_writable_even_though_get_text_is_a_method ... ok
+test codegen::v2::lang_pascal::wrappers::field_access_tests::a_tuple_struct_field_is_a_property_named_after_its_index ... ok
+test codegen::v2::lang_pascal::wrappers::field_access_tests::the_window_size_is_a_record_property_copied_in_and_out ... ok
+test codegen::v2::lang_pascal::wrappers::field_access_tests::the_window_state_property_deep_copies_and_consumes_its_argument ... ok
+test codegen::v2::lang_pascal::wrappers::field_access_tests::the_window_title_is_a_string_property_that_releases_the_old_value ... ok
+test codegen::v2::lang_powershell::example_test::every_method_the_example_calls_exists_in_the_module ... ok
+test codegen::v2::lang_powershell::example_test::the_module_is_read ... ok
+test codegen::v2::lang_powershell::example_test::every_type_and_static_member_the_example_names_is_in_the_module ... ok
+test codegen::v2::lang_python::field_access_tests::a_bool_field_setter_writes_the_new_value_back_into_the_parent ... ok
+test codegen::v2::lang_racket::example_test::the_board_gives_the_leg_the_time_the_module_takes_to_compile ... ok
+test codegen::v2::lang_python::field_access_tests::a_mut_self_method_writes_its_receiver_back_into_the_parent ... ok
+test codegen::v2::lang_python::field_access_tests::a_string_field_setter_writes_the_new_value_back_into_the_parent ... ok
+test codegen::v2::lang_python::field_access_tests::a_struct_typed_field_getter_returns_a_deep_copy_linked_to_its_parent ... ok
+test codegen::v2::lang_python::field_access_tests::a_struct_typed_field_setter_writes_the_new_value_back_into_the_parent ... ok
+test codegen::v2::lang_python::field_access_tests::the_write_back_helpers_are_emitted_once ... ok
+test codegen::v2::lang_python::field_access_tests::every_wrapper_class_has_a_dict_to_hold_its_parent_link ... ok
+test codegen::v2::lang_racket::wrappers::tests::string_decoding_copies_the_bytes_without_make_sized_byte_string ... ok
+test codegen::v2::lang_racket::wrappers::tests::the_title_setter_releases_the_old_string_before_storing_the_new_one ... ok
+test codegen::v2::lang_racket::wrappers::tests::the_title_getter_decodes_the_field_without_consuming_it ... ok
+test codegen::v2::lang_racket::wrappers::tests::the_text_field_stays_writable_next_to_the_get_text_method ... ok
+test codegen::v2::lang_racket::wrappers::tests::the_window_state_is_a_view_with_a_deep_copy_and_a_releasing_setter ... ok
+test codegen::v2::lang_racket::example_test::the_names_are_read_from_the_module ... ok
+test codegen::v2::lang_racket::example_test::the_example_calls_only_names_the_module_or_the_example_defines ... ok
+test codegen::v2::lang_red::tests::a_64_bit_integer_field_is_two_32_bit_halves ... ok
+test codegen::v2::lang_red::tests::a_bool_field_is_one_byte_not_a_32_bit_logic ... ok
+test codegen::v2::lang_red::tests::every_struct_alias_is_exactly_its_c_size ... ok
+test codegen::v2::lang_ruby::field_accessor_tests::a_bool_field_of_a_wrapped_struct_reads_and_writes_in_place ... ok
+test codegen::v2::lang_ruby::field_accessor_tests::a_field_whose_getter_name_is_an_api_method_is_still_settable ... ok
+test codegen::v2::lang_ruby::field_accessor_tests::a_wrapper_moved_into_a_call_goes_through_own ... ok
+test codegen::v2::lang_ruby::field_accessor_tests::a_borrowed_view_has_no_finalizer_and_is_never_consumed ... ok
+test codegen::v2::lang_ruby::field_accessor_tests::apply_opts_releases_the_old_value_and_consumes_the_wrapper_it_moves_in ... ok
+test codegen::v2::lang_ruby::field_accessor_tests::a_window_title_reads_as_a_ruby_string_and_its_setter_releases_the_old_title ... ok
+test codegen::v2::lang_ruby::field_accessor_tests::the_window_state_of_create_options_is_a_live_view_and_its_setter_moves_the_value_in ... ok
+test codegen::v2::lang_ruby::field_accessor_tests::no_accessor_is_named_like_a_numbered_block_parameter ... ok
+test codegen::v2::lang_smalltalk::wrappers::tests::struct_classes_compile_their_field_accessors_on_load ... ok
+test codegen::v2::lang_swift::tests::camel_case_names ... ok
+test codegen::v2::lang_swift::tests::keywords_are_escaped ... ok
+test codegen::v2::lang_swift::tests::stdlib_names_are_not_shadowed ... ok
+test codegen::v2::lang_smalltalk::wrappers::tests::the_text_field_stays_writable_next_to_the_get_text_method ... ok
+test codegen::v2::lang_smalltalk::wrappers::tests::running_the_app_consumes_the_window_options_so_their_finalizer_cannot_free_them_again ... ok
+test codegen::v2::lang_smalltalk::wrappers::tests::a_struct_layout_is_a_fields_desc_that_unified_ffi_reads ... ok
+test codegen::v2::lang_smalltalk::wrappers::tests::the_title_setter_releases_the_old_string_then_stores_the_new_one ... ok
+test codegen::v2::lang_smalltalk::wrappers::tests::the_title_getter_decodes_the_string_without_consuming_it ... ok
+test codegen::v2::lang_smalltalk::wrappers::tests::the_window_state_getter_deep_copies_and_the_setter_deletes_then_consumes ... ok
+test codegen::v2::lang_swift::wrappers::field_access_tests::a_string_field_setter_releases_the_old_string_before_storing_the_new_one ... ok
+test codegen::v2::lang_swift::wrappers::field_access_tests::a_struct_field_getter_is_a_view_and_its_setter_consumes_the_new_value ... ok
+test codegen::v2::lang_swift::windows_test::the_estimate_counts_the_public_lines_of_the_module ... ok
+test codegen::v2::lang_swift::wrappers::tests::case_names_are_lower_camel_and_unique ... ok
+test codegen::v2::lang_swift::wrappers::tests::native_types_at_the_boundary ... ok
+test codegen::v2::lang_swift::wrappers::tests::protocol_requirements_are_never_generated_as_members ... ok
+test codegen::v2::lang_swift::wrappers::field_access_tests::the_text_field_of_text_input_state_gets_a_setter_next_to_the_get_text_property ... ok
+test codegen::v2::lang_swift::windows_test::the_header_of_the_one_file_module_says_how_to_build_it_on_windows ... ok
+test codegen::v2::lang_swift::windows_test::the_windows_leg_of_the_board_builds_a_static_library ... ok
+test codegen::v2::lang_swift::windows_test::the_package_readme_says_how_to_build_it_on_windows ... ok
+test codegen::v2::lang_swift::windows_test::the_guide_builds_a_static_library_on_windows ... ok
+test codegen::v2::lang_swift::windows_test::the_windows_install_steps_build_a_static_library ... ok
+test codegen::v2::lang_v::names_test::a_field_name_that_starts_with_an_underscore_moves_it_to_the_end ... ok
+test codegen::v2::lang_v::field_access_tests::an_azstring_converts_to_a_v_string_by_copying ... ok
+test codegen::v2::lang_v::field_access_tests::setting_the_window_title_releases_the_old_string_then_stores_a_fresh_one ... ok
+test codegen::v2::lang_v::field_access_tests::the_text_input_text_is_settable_although_get_text_exists ... ok
+test codegen::v2::lang_v::names_test::snake_field_spells_a_variant_in_lowercase_words ... ok
+test codegen::v2::lang_v::field_access_tests::the_window_title_is_read_without_consuming_it ... ok
+test codegen::v2::lang_v::names_test::the_board_builds_the_v_example_with_no_skip_unused ... ok
+test codegen::v2::lang_v::names_test::the_example_calls_only_functions_it_defines ... ok
+test codegen::v2::lang_v::field_access_tests::setting_the_window_state_releases_the_old_one_then_takes_the_new_one ... ok
+test codegen::v2::lang_v::field_access_tests::the_window_state_getter_returns_a_deep_copy ... ok
+test codegen::v2::lang_v::names_test::two_names_that_fold_to_one_word_stay_two_fields ... ok
+test codegen::v2::lang_v::names_test::the_header_of_the_module_says_to_build_with_no_skip_unused ... ok
+test codegen::v2::lang_v::names_test::no_field_name_of_the_module_starts_with_an_underscore ... ok
+test codegen::v2::lang_v::names_test::every_c_function_the_module_declares_is_marked_extern ... ok
+test codegen::v2::lang_v::names_test::no_enum_variant_or_union_field_of_the_module_has_an_uppercase_letter ... ok
+test codegen::v2::lang_v::names_test::the_example_spells_the_enum_values_it_uses_as_the_module_does ... ok
+test codegen::v2::lang_v::names_test::the_install_steps_run_the_v_example_with_no_skip_unused ... ok
+test codegen::v2::lang_zig::boundary::tests::a_unit_enum_return_always_has_a_fallback ... ok
+test codegen::v2::lang_zig::boundary::tests::no_sink_still_generates_a_valid_helper ... ok
+test codegen::v2::lang_zig::boundary::tests::the_log_sink_is_found_by_shape ... ok
+test codegen::v2::lang_zig::c_decls::tests::azul_zig_embeds_the_pretranslation_instead_of_cimport ... ok
+test codegen::v2::lang_zig::c_decls::tests::azul_zig_passes_zig_ast_check_when_zig_is_installed ... ok
+test codegen::v2::lang_zig::c_decls::tests::callback_typedefs_are_optional_c_fn_pointers ... ok
+test codegen::v2::lang_zig::c_decls::tests::functions_are_pub_extern_with_their_byref_twins ... ok
+test codegen::v2::lang_zig::c_decls::tests::structs_are_extern_with_c_pointer_fields_arrays_and_escaped_names ... ok
+test codegen::v2::lang_zig::c_decls::tests::u8_tagged_unions_have_a_u8_tag_per_variant_struct_and_an_extern_union ... ok
+test codegen::v2::lang_zig::c_decls::tests::unit_enums_keep_the_translate_c_shape ... ok
+test codegen::v2::lang_zig::wrappers::tests::a_zig_api_method_wins_the_getter_name_but_the_field_keeps_its_setter ... ok
+test codegen::v2::lang_vb6::wrappers::field_access_tests::clone_takes_no_extra_argument ... ok
+test codegen::v2::lang_zig::wrappers::tests::borrowed_slices_get_no_destructor ... ok
+test codegen::v2::lang_vb6::wrappers::field_access_tests::a_plain_record_field_is_a_friend_property_copied_in_and_out ... ok
+test codegen::v2::lang_zig::wrappers::tests::conversions_are_keyed_on_ir_categories ... ok
+test codegen::v2::lang_zig::wrappers::tests::enum_namespaces_carry_their_methods_and_destructor ... ok
+test codegen::v2::lang_zig::wrappers::tests::method_names_are_lower_camel_from_the_c_symbol_and_new_is_create ... ok
+test codegen::v2::lang_zig::wrappers::tests::monomorphized_aliases_get_a_namespace ... ok
+test codegen::v2::lang_zig::wrappers::tests::runtime_prelude_is_emitted_once_after_the_c_namespace ... ok
+test codegen::v2::lang_zig::wrappers::tests::wrapper_typed_returns_are_wrapped_and_by_value_self_is_consumed ... ok
+test codegen::v2::lang_vb6::wrappers::field_access_tests::the_window_title_is_a_string_property_that_releases_the_old_value ... ok
+test codegen::v2::lang_vb6::wrappers::field_access_tests::a_text_input_text_field_is_writable_even_though_get_text_is_a_method ... ok
+test codegen::v2::managed_host_invoker::tests::c_typename_maps_primitives ... ok
+test codegen::v2::managed_host_invoker::tests::snake_case_handles_camel_and_acronyms ... ok
+test codegen::v2::managed_host_invoker::tests::c_typename_prefixes_user_types ... ok
+test codegen::v2::managed_host_invoker::tests::kebab_case_replaces_underscores ... ok
+test codegen::v2::module_plan::tests::base_type_name_strips_decorations ... ok
+test codegen::v2::module_plan::tests::chunks_are_in_dependency_order_and_cover_every_type ... ok
+test codegen::v2::module_plan::tests::containers_follow_their_element ... ok
+test codegen::v2::module_plan::tests::mutually_recursive_types_share_a_chunk ... ok
+test codegen::v2::module_plan::tests::small_chunks_fold_into_their_predecessor ... ok
+test codegen::v2::module_plan::tests::later_slices_get_an_ordinal_suffix ... ok
+test codegen::v2::native_optionals::c_binds_a_payload_or_ends_the_block ... FAILED
+test codegen::v2::native_optionals::crystal_takes_and_gives_nil_and_raises_errors ... FAILED
+test codegen::v2::native_optionals::cpp_option_parameters_take_nullopt_an_optional_or_the_value ... FAILED
+test codegen::v2::native_optionals::a_rust_callback_uses_question_mark_on_stable_and_nightly ... FAILED
+test codegen::v2::native_optionals::csharp_takes_and_gives_nullables_and_registers_a_typed_resume_callback ... FAILED
+test codegen::v2::native_optionals::go_takes_nil_and_gives_ok_pairs_and_errors ... FAILED
+test codegen::v2::native_optionals::haskell_takes_and_gives_maybe_and_either_and_guards_a_handler ... FAILED
+test codegen::v2::native_optionals::d_takes_and_gives_nullables_throws_errors_and_downcasts_the_engines_refany ... FAILED
+test codegen::v2::native_optionals::fortran_reads_options_and_results_with_try_get ... FAILED
+test codegen::v2::lang_vb6::wrappers::field_access_tests::the_window_state_property_deep_copies_and_consumes ... ok
+test codegen::v2::native_optionals::lua_takes_and_gives_nil ... FAILED
+test codegen::v2::native_optionals::java_takes_the_value_or_null_and_gives_optionals_and_types_the_resume_callback ... FAILED
+test codegen::v2::native_optionals::node_takes_and_gives_null_and_passes_the_resume_result_to_downcast ... FAILED
+test codegen::v2::native_optionals::python_takes_and_gives_none_raises_errors_and_downcasts_the_resume_result ... FAILED
+test codegen::v2::native_optionals::kotlin_takes_and_gives_nullables_and_types_the_resume_callback ... FAILED
+test codegen::v2::native_optionals::pascal_reads_options_and_results_with_try_get ... FAILED
+test codegen::v2::lang_vb6::wrappers::field_access_tests::no_class_module_is_named_after_a_keyword_or_a_vb6_global_object ... ok
+test codegen::v2::native_optionals::ruby_takes_and_gives_nil_and_passes_the_resume_result_to_downcast ... FAILED
+test codegen::v2::native_optionals::ocaml_takes_and_gives_options_and_results ... FAILED
+test codegen::v2::native_optionals::swift_takes_and_gives_optionals_throws_errors_and_lets_a_callback_throw ... FAILED
+test codegen::v2::raw_field_access::tests::a_callback_field_gets_no_accessor ... ok
+test codegen::v2::raw_field_access::tests::the_text_input_text_is_heap_owned_even_though_get_text_exists ... ok
+test codegen::v2::native_optionals::rust_options_and_results_convert_to_std_in_both_directions ... FAILED
+test codegen::v2::raw_field_access::tests::the_window_state_is_deep_copied_and_released_through_its_delete ... ok
+test codegen::v2::raw_field_access::tests::a_checkbox_flag_is_a_bool_and_a_window_size_is_plain_data ... ok
+test codegen::v2::raw_field_access::tests::the_window_title_is_a_string_released_through_its_delete ... ok
+test codegen::v2::native_optionals::zig_gives_optionals_and_error_unions ... FAILED
+test dllgen::bundles::tests::a_directory_bundle_entry_ships_every_file_under_it ... ok
+test dllgen::bundles::tests::a_directory_entry_mapped_to_dot_slash_is_flattened_into_the_root ... ok
+test dllgen::bundles::tests::a_missing_bundle_directory_is_reported ... ok
+test dllgen::bundles::tests::archives_are_reproducible_and_padded_to_512 ... ok
+test dllgen::bundles::tests::long_names_split_on_a_slash_into_prefix_and_name ... ok
+test dllgen::bundles::tests::the_crate_manifest_names_the_release_and_the_lib_includes_its_sources ... ok
+test dllgen::bundles::tests::ustar_header_round_trips_its_fields_and_checksum ... ok
+test dllgen::demo_apps::tests::a_blank_reason_names_no_known_failure_and_a_column_is_asked_before_its_platform ... ok
+test dllgen::demo_apps::tests::a_docker_row_links_the_dockerfile_on_the_pages_tree_and_names_the_commands_that_run_it ... ok
+test dllgen::demo_apps::tests::a_key_the_reader_does_not_know_is_ignored_and_a_platform_it_does_not_know_is_an_error ... ok
+test dllgen::demo_apps::tests::a_known_failing_cell_has_the_reason_and_no_link ... ok
+test dllgen::demo_apps::tests::a_link_exists_for_exactly_the_built_columns_that_are_not_known_failing ... ok
+test dllgen::demo_apps::tests::a_phone_app_builds_both_files_of_each_phone_platform ... ok
+test dllgen::demo_apps::tests::a_problem_is_named_for_every_way_the_page_could_not_render_an_app ... ok
+test dllgen::demo_apps::tests::a_qa_only_app_is_no_app_of_the_page ... ok
+test dllgen::demo_apps::tests::a_reason_given_for_one_column_leaves_the_other_file_of_the_platform_a_link ... ok
+test dllgen::demo_apps::tests::an_app_is_shown_by_its_name_and_by_its_package_when_it_has_none ... ok
+test dllgen::demo_apps::tests::an_app_that_needs_something_says_so_under_its_name ... ok
+test dllgen::demo_apps::tests::desktop_files_are_named_after_the_package_and_the_platform ... ok
+test dllgen::demo_apps::tests::every_az_package_of_the_workspace_is_an_app_and_every_app_a_package ... FAILED
+test dllgen::demo_apps::tests::every_docker_app_has_a_dockerfile_and_only_they_have_one ... ok
+test dllgen::demo_apps::tests::every_heading_says_what_the_file_is_and_the_ios_device_one_says_who_signs_it ... ok
+test dllgen::demo_apps::tests::every_platform_and_column_is_spelled_the_way_the_manifest_and_the_status_file_spell_it ... ok
+test dllgen::demo_apps::tests::no_qa_only_app_of_the_real_manifest_is_on_the_page ... ok
+test dllgen::demo_apps::tests::no_two_assets_share_a_name ... ok
+test dllgen::demo_apps::tests::package_binary_and_asset_stem_are_one_string ... ok
+test dllgen::demo_apps::tests::the_asset_routing_gives_the_release_name_for_every_app_and_column ... ok
+test dllgen::demo_apps::tests::the_cells_of_a_row_are_in_the_order_of_the_headings ... ok
+test dllgen::demo_apps::tests::the_columns_of_an_app_come_in_column_order_whatever_the_order_of_its_platforms ... ok
+test dllgen::demo_apps::tests::the_compiled_in_manifest_is_the_file_of_the_repository ... ok
+test dllgen::demo_apps::tests::the_docker_rows_are_exactly_the_docker_apps ... ok
+test dllgen::demo_apps::tests::the_dockerfiles_the_deploy_copies_are_the_ones_the_page_links ... ok
+test dllgen::demo_apps::tests::the_golden_names_are_the_ones_scripts_test_demo_apps_py_pins_against_the_script ... ok
+test dllgen::demo_apps::tests::the_links_of_the_section_are_the_count_the_manifest_implies ... ok
+test dllgen::demo_apps::tests::the_manifest_that_is_compiled_in_has_no_problems ... ok
+test dllgen::demo_apps::tests::the_names_are_the_ones_scripts_demo_apps_py_prints ... ok
+test dllgen::demo_apps::tests::the_numbers_of_a_small_manifest_are_the_ones_one_counts_by_hand ... ok
+test dllgen::demo_apps::tests::the_old_phone_names_are_gone_from_the_page ... ok
+test dllgen::demo_apps::tests::the_page_and_the_readme_call_the_demos_self_contained_and_separate_downloads ... ok
+test dllgen::demo_apps::tests::the_phone_files_have_the_names_azreview_downloads_and_are_not_tarred ... ok
+test dllgen::demo_apps::tests::the_release_page_and_the_deploy_keep_no_list_of_apps_of_their_own ... ok
+test dllgen::demo_apps::tests::the_section_is_well_formed_html_and_every_id_of_it_is_used_once ... ok
+test dllgen::demo_apps::tests::the_section_lists_every_app_once_in_the_order_of_the_manifest ... ok
+test dllgen::demo_apps::tests::the_table_sits_in_a_box_that_scrolls_on_a_narrow_screen ... ok
+test dllgen::demo_apps::tests::the_text_of_the_manifest_is_escaped_and_a_code_span_is_code ... ok
+test dllgen::demo_apps::tests::the_two_path_prefixes_are_names_that_route_to_release_assets ... ok
+test dllgen::demo_apps::tests::without_a_docker_app_the_page_has_no_web_part ... ok
+test dllgen::deploy::tests::copy_go_package_globs_the_generated_package_and_writes_the_example_go_mod ... ok
+test dllgen::deploy::tests::copy_go_package_without_codegen_output_is_a_warning_not_an_error ... ok
+test dllgen::deploy::tests::every_cpp_dialect_ships_its_own_named_hello_world ... ok
+test dllgen::deploy::tests::generated_packages_ship_every_per_module_file ... ok
+test docgen::guide::guide_contract::no_index_card_stands_alone ... ok
+test docgen::html_root_matches_site_and_ui ... ok
+test docgen::shipped_tier_tests::the_site_ships_exactly_what_the_e2e_gate_gates ... ok
+test docgen::stylesheet_contract::dark_blocks_agree ... ok
+test docgen::stylesheet_contract::nav_and_footer_have_one_source ... ok
+test docgen::stylesheet_contract::stylesheets_keep_their_sections ... ok
+test e2erun::tests::keep_going_is_a_flag_and_the_default_stays_first_failure_only ... ok
+test e2erun::tests::keep_going_reports_every_red_step_of_a_scenario ... ok
+test e2erun::tests::results_come_back_in_the_order_of_the_tests_even_when_names_repeat ... ok
+test e2erun::tests::the_scenarios_run_under_the_settings_the_tool_was_given ... ok
+test gene2e::tests::a_critical_review_is_not_mistaken_for_a_rate_limit_message ... ok
+test gene2e::tests::a_green_batch_is_not_reported_as_a_good_batch ... ok
+test gene2e::tests::a_markdown_cell_cannot_break_the_table ... ok
+test gene2e::tests::a_missing_review_is_loud_not_silent ... ok
+test gene2e::tests::a_pending_scenario_is_parked_not_failed ... ok
+test gene2e::tests::a_png_is_not_required_but_a_stray_png_path_is_refused ... ok
+test gene2e::tests::a_scenario_name_is_made_unique_by_the_source_hash ... ok
+test gene2e::tests::a_scenario_with_no_result_is_reported_as_not_run ... ok
+test gene2e::tests::a_valid_artifact_is_done_even_with_no_done_list ... ok
+test gene2e::tests::an_assertion_whose_guard_allows_no_params_is_not_a_scanner_gap ... ok
+test gene2e::tests::an_invalid_artifact_is_not_done_and_a_done_list_cannot_override_that ... ok
+test gene2e::tests::an_op_that_always_fails_headlessly_is_not_offered ... ok
+test gene2e::tests::an_op_that_names_its_target_by_a_selector_or_an_id_has_a_targeting_row ... ok
+test gene2e::tests::an_unidentified_file_is_an_orphan ... ok
+test gene2e::tests::ansi_is_stripped_but_the_text_is_not ... ok
+test gene2e::tests::b3_d1_a_doc_is_its_first_paragraph_on_one_line ... ok
+test gene2e::tests::b3_d1_a_long_doc_is_cut_at_a_sentence_or_a_word_never_inside_one ... ok
+test gene2e::tests::b3_d1_the_prompt_teaches_the_wheel_sign_and_to_prove_the_scroll ... ok
+test gene2e::tests::b3_d1_the_schema_lines_say_which_way_is_down ... ok
+test gene2e::tests::b3_d2_d3_d4_the_fade_preamble_the_overflow_shape_and_the_pending_hatch ... ok
+test gene2e::tests::batch_id_is_content_addressed ... ok
+test gene2e::tests::colliding_png_paths_are_reported_because_the_scenarios_race ... ok
+test gene2e::tests::corpus_drift_orphans_the_artifacts_of_deleted_lines ... ok
+test gene2e::tests::declared_but_unhandled_ops_are_detected_and_rejected ... ok
+test gene2e::tests::defect4_assert_scroll_takes_a_selector_and_an_offset ... ok
+test gene2e::tests::defect4_every_committed_scroll_scenario_passes_the_gate ... ok
+test gene2e::tests::duplicate_scenario_names_are_reported_with_the_rows_that_share_them ... ok
+test gene2e::tests::e2e_m1_the_gate_refuses_a_mount_whose_virtual_view_cannot_land ... ok
+test gene2e::tests::e2e_m1_the_virtual_view_paragraph_names_only_ops_the_gate_allows ... ok
+test gene2e::tests::every_real_op_is_classified ... ok
+test gene2e::tests::every_red_step_of_a_scenario_is_listed_and_only_the_first_is_the_cause ... ok
+test gene2e::tests::every_row_of_the_engines_targeting_table_names_params_the_op_has ... ok
+test gene2e::tests::hash_is_content_addressed_and_line_number_independent ... ok
+test gene2e::tests::implementing_a_zombie_re_enables_it_automatically ... ok
+test gene2e::tests::limit_composes_with_filter_and_filter_does_not_create_orphans ... ok
+test gene2e::tests::limit_means_generate_n_more ... ok
+test gene2e::tests::no_zombie_is_reachable ... ok
+test gene2e::tests::prune_only_ever_considers_files_this_generator_wrote ... ok
+test gene2e::tests::redo_regenerates_everything ... ok
+test gene2e::tests::results_are_paired_with_their_files_not_with_their_names ... ok
+test gene2e::tests::review_batch_is_the_batch_size_and_implies_the_limit ... ok
+test gene2e::tests::review_batch_rejects_a_second_opinion_about_the_batch_size ... ok
+test gene2e::tests::schema_parses_the_real_full_rs ... ok
+test gene2e::tests::the_artifact_that_is_written_has_a_unique_name_and_still_passes_the_gate ... ok
+test gene2e::tests::the_drive_and_observe_surfaces_are_allowed ... ok
+test gene2e::tests::the_gate_follows_the_document_through_the_scenario ... ok
+test gene2e::tests::the_gate_knows_which_kind_of_node_an_op_takes ... ok
+test gene2e::tests::the_gate_reads_a_step_as_the_engine_does ... ok
+test gene2e::tests::the_gate_rejects_a_mount_whose_markup_does_not_parse ... ok
+test gene2e::tests::the_gate_rejects_a_mount_with_no_html ... ok
+test gene2e::tests::the_gate_rejects_a_node_op_before_the_mount_has_landed ... ok
+test gene2e::tests::the_gate_rejects_a_param_the_op_does_not_have ... ok
+test gene2e::tests::the_gate_rejects_a_test_that_forces_the_effect_under_test ... ok
+test gene2e::tests::the_gate_rejects_a_value_outside_a_closed_set ... ok
+test gene2e::tests::the_gate_rejects_junk ... ok
+test gene2e::tests::the_gate_rejects_the_ide_and_geometry_families ... ok
+test gene2e::tests::the_gate_resolves_a_node_id_with_the_parser_mount_uses ... ok
+test gene2e::tests::the_gate_wants_exactly_one_way_of_naming_the_node ... ok
+test gene2e::tests::the_generation_prompt_does_not_tax_every_test_with_an_image ... ok
+test gene2e::tests::the_hand_written_e2e_corpus_is_never_prunable ... ok
+test gene2e::tests::the_prompt_has_no_unescaped_braces_left ... ok
+test gene2e::tests::the_prompt_lists_every_param_an_assertion_actually_reads ... ok
+test gene2e::tests::the_prompt_measures_a_control_on_its_own_and_makes_it_visible ... ok
+test gene2e::tests::the_prompt_names_every_node_by_a_selector_and_no_longer_teaches_the_false_numbering ... ok
+test gene2e::tests::the_prompt_shows_allowed_ops_only ... ok
+test gene2e::tests::the_prompt_states_what_the_runner_does_today ... ok
+test gene2e::tests::the_prompt_tells_how_to_mount_what_a_control_needs_and_what_a_quantifier_is ... ok
+test gene2e::tests::the_recipes_in_the_prompt_pass_the_gate ... ok
+test gene2e::tests::the_report_marks_what_the_runner_attributed_itself ... ok
+test gene2e::tests::the_report_states_the_facts_including_the_ugly_ones ... ok
+test gene2e::tests::the_review_prompt_carries_the_batch_the_prompt_and_the_policy ... ok
+test gene2e::tests::the_selector_params_of_the_mutation_ops_reach_the_schema_without_hand_edits ... ok
+test gene2e::tests::the_stamp_round_trips_and_still_passes_the_gate ... ok
+test gene2e::tests::the_triage_instruction_is_derived_from_the_schema ... ok
+test gene2e::tests::the_usage_string_documents_the_review_flag ... ok
+test gene2e::tests::the_worked_example_does_not_assert_the_counters_the_prompt_calls_inert ... ok
+test gene2e::tests::the_worked_example_passes_the_gate ... ok
+test lint_links::guide_link_contract::a_link_inside_a_code_span_is_not_a_link ... ok
+test lint_links::guide_link_contract::every_guide_pointer_resolves ... ok
+test lint_links::guide_link_contract::fenced_examples_are_not_claims ... ok
+test lint_links::guide_link_contract::only_repo_rooted_tokens_are_claims ... ok
+test lint_links::guide_link_contract::relative_targets_resolve_like_the_generator ... ok
+test lint_orphans::tests::a_doc_mention_is_not_a_call_site ... ok
+test lint_orphans::tests::no_wiring_function_is_orphaned_today ... ok
+test codegen::v2::thread_safe_test::the_generated_impl_says_whose_declaration_it_mirrors ... ok
+test patch::fallback::tests::test_crate_name_normalization ... ok
+test patch::index::tests::test_deduce_full_path_lib_rs ... ok
+test patch::index::tests::test_deduce_full_path_mod_rs ... ok
+test patch::index::tests::test_deduce_full_path_nested_module ... ok
+test patch::index::tests::test_deduce_full_path_simple ... ok
+test patch::index::tests::test_deduce_full_path_with_hyphen ... ok
+test patch::locatesource::tests::test_retrieve_fn_from_dependency ... ok
+test patch::locatesource::tests::test_retrieve_function_from_inline_module ... ok
+test patch::locatesource::tests::test_retrieve_item_from_submodule_local_crate ... ok
+test patch::locatesource::tests::test_retrieve_method_from_dependency ... ok
+test patch::locatesource::tests::test_retrieve_method_local_crate ... ok
+test patch::locatesource::tests::test_retrieve_struct_from_dependency ... ok
+test patch::locatesource::tests::test_retrieve_struct_local_crate ... ok
+test patch::locatesource::tests::test_retrieve_whole_file_directly ... ok
+test patch::locatesource::tests::test_retrieve_whole_module_content_by_qname ... ok
+test patch::tests::a_patch_that_only_removes_is_not_empty_and_creates_no_class ... ok
+test patch::tests::patches_in_a_folder_apply_in_file_name_order ... ok
+test patch::tests::test_patch_can_update_fields ... ok
+test patch::tests::test_patch_preserves_existing_fields ... ok
+test patch::tests::the_apply_reports_a_function_a_later_patch_dropped ... ok
+test reftest::autodebug::tests::test_classify_cause ... ok
+test reftest::autodebug::tests::test_describe_position ... ok
+test reftest::autodebug::tests::test_flood_fill_single_block ... ok
+test reftest::autodebug::tests::test_pixel_delta ... ok
+test reftest::comment_context::tests::file_facts_tell_calls_methods_and_definitions_apart ... ok
+test reftest::comment_context::tests::function_signatures_stop_at_the_body ... ok
+test reftest::comment_context::tests::lcov_records_give_unrun_functions_lines_and_branches ... ok
+test reftest::pipeline::tests::a_wpt_page_fails_when_its_hundred_pixel_square_is_missing ... ok
+test reftest::pipeline::tests::a_wpt_pages_own_fuzzy_meta_widens_its_budget ... ok
+test reftest::pipeline::tests::any_other_page_keeps_the_global_budget ... ok
+test reftest::rewrite_source::tests::findings_parse_with_backticks_and_ranges ... ok
+test reftest::rewrite_source::tests::generated_files_are_recognised_by_their_header_comment ... ok
+test reftest::rewrite_source::tests::merge_groups_by_category_then_file_and_keeps_unparsed_lines ... ok
+test reftest::rewrite_source::tests::rewrite_kinds_default_to_comments_and_logic_kinds_are_marked ... ok
+test reftest::rewrite_source::tests::the_prompt_lists_only_the_allowed_edits ... ok
+test reftest::style_guard::tests::a_changed_code_token_is_rejected ... ok
+test reftest::style_guard::tests::a_comment_only_rewrite_passes_and_moves_line_numbers ... ok
+test reftest::style_guard::tests::a_comment_turned_into_a_doc_comment_with_no_item_after_it_is_rejected ... ok
+test reftest::style_guard::tests::a_finding_on_a_deleted_comment_line_moves_to_the_code_below ... ok
+test reftest::style_guard::tests::a_local_renamed_everywhere_in_its_function_passes ... ok
+test reftest::style_guard::tests::a_new_doc_comment_is_rejected_but_rewording_one_is_not ... ok
+test reftest::style_guard::tests::comment_markers_inside_strings_chars_and_raw_strings_are_code ... ok
+test reftest::style_guard::tests::doctests_spec_annotations_and_todos_must_survive ... ok
+test reftest::style_guard::tests::joining_two_symbols_is_rejected ... ok
+test reftest::style_guard::tests::numbers_lex_like_proc_macro2 ... ok
+test reftest::style_guard::tests::renames_that_would_change_meaning_are_rejected ... ok
+test reftest::style_guard::tests::rustfmt_may_move_trailing_commas ... ok
+test reftest::style_guard::tests::the_guard_agrees_with_proc_macro2_and_survives_stripping ... ok
+test settings::tests::a_value_that_is_not_utf8_is_set_for_var_os_questions_and_unset_for_var_questions ... ok
+test settings::tests::an_empty_environment_is_the_default_of_every_field ... ok
+test settings::tests::every_variable_reaches_its_field ... ok
+test settings::tests::home_and_path_read_as_text_like_the_calls_they_replace ... ok
+test settings::tests::the_debug_output_hides_the_bot_token ... ok
+test settings::tests::the_layout_settings_are_what_the_engine_reads_from_the_same_lookup ... ok
+test settings::tests::the_switches_of_the_core_and_css_crates_are_what_their_own_constructors_read ... ok
+test settings::tests::the_text_anti_aliasing_is_the_engine_s_reading_of_the_lookup ... ok
+test settings::tests::the_tool_s_own_telegram_names_win_and_the_standard_ones_are_the_fallback ... ok
+test spec::executor::tests::test_categorize_diff_annot_only ... ok
+test spec::executor::tests::test_categorize_diff_code_change ... ok
+test spec::executor::tests::test_extract_json_no_json_found ... ok
+test spec::executor::tests::test_extract_spec_paragraph ... ok
+test spec::executor::tests::test_parse_merge_groups_bare_code_fence ... ok
+test spec::executor::tests::test_parse_merge_groups_markdown_fenced ... ok
+test spec::executor::tests::test_parse_merge_groups_raw_json ... ok
+test spec::executor::tests::test_parse_merge_groups_with_legacy_notes ... ok
