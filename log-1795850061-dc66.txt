@@ -1,0 +1,21 @@
+box job 1795850061-dc66 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 280a5d0d1fb28632ca6f24767c31cd8016b5ef70 = 280a5d0d1fb28632ca6f24767c31cd8016b5ef70
+command: SHEET_ONLY=tests,clippy,autofix bash scripts/ci/sheet_gate.sh
+codegen first: yes
+started: 2026-11-28T08:40:25+0100
+
+=== box: checkout ===
+$ git fetch -q origin 280a5d0d1fb28632ca6f24767c31cd8016b5ef70
+$ git checkout -q -f --detach 280a5d0d1fb28632ca6f24767c31cd8016b5ef70
+$ git clean -fdxq
+=== box: codegen (cargo run -r -p azul-doc codegen all) ===
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
