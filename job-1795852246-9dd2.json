@@ -1,0 +1,10 @@
+{
+ "id": "1795852246-9dd2",
+ "ref": "9cbc4a5efd3d5e119b242fb09ccb26bd823d23b5",
+ "sha": "9cbc4a5efd3d5e119b242fb09ccb26bd823d23b5",
+ "cmd": "set +e\necho \"=== android_core lib tests\"; cargo test -p azul-dll --lib android_core 2>&1 | grep -E \"^test result|FAILED|panicked|error(\\[E[0-9]+\\])?:\" | tail -12\necho \"=== android contracts\"; cargo test -p azul-dll --test android_startup_contract --test android_manifest_contract --test android_display_features_contract --test android_capability_glue_contract 2>&1 | grep -E \"^test result|FAILED|panicked|error(\\[E[0-9]+\\])?:|Running\" | tail -20\necho \"=== lab python tests\"; python3 -I scripts/ci/test_startup_lab.py 2>&1 | tail -4\necho \"=== srcgate\"; cargo test -p azul-srcgate --no-fail-fast 2>&1 | grep -E \"^test result|FAILED|panicked|error(\\[E[0-9]+\\])?:\" | tail -20\necho \"=== clippy azul-dll lib+tests: findings in the files of this change\"; cargo clippy -p azul-dll --lib --tests 2>&1 | grep -E \"android_core/(present|display)|android_startup_contract|android_manifest_contract|android_display_features\" -B4 -A6 | head -80\necho \"=== done\"",
+ "codegen": true,
+ "artifacts": [],
+ "by": "wp-s",
+ "created": "2026-11-28T08:50:46+0100"
+}
