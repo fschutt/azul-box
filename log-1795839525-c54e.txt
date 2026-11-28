@@ -1,0 +1,38 @@
+box job 1795839525-c54e on fs-To-be-filled-by-O-E-M (slot 2)
+ref: 1cd56f624f177fbbf16cdf776d4b82eb9eaf396c = 1cd56f624f177fbbf16cdf776d4b82eb9eaf396c
+command: set +e
+R=""
+st() { n="$1"; shift; echo "=== STEP $n: $*"; "$@"; s=$?; echo "=== STEP $n: exit $s ==="; R="$R $n=$s"; }
+st wasm_dll cargo check --target wasm32-unknown-unknown -p azul-dll --no-default-features --features link-static,logging
+st fm_a11y cargo check -p azul-dll --no-default-features --features link-static,logging,a11y
+st fm_log cargo check -p azul-dll --no-default-features --features link-static,logging
+st fm_static cargo check -p azul-dll --no-default-features --features link-static
+st fm_img cargo check -p azul-dll --no-default-features --features link-static,all_img_formats
+st fm_svgxml cargo check -p azul-dll --no-default-features --features link-static,svg,xml
+st fm_iroh cargo check -p azul-dll --no-default-features --features link-static,logging,a11y,iroh
+[ -e target/debug/libazul.so ] && mv target/debug/libazul.so target/debug/libazul.so.sweepstale
+st fm_dyn cargo check -p azul-dll --no-default-features --features link-dynamic
+[ -e target/debug/libazul.so.sweepstale ] && mv target/debug/libazul.so.sweepstale target/debug/libazul.so
+echo "SWEEP2:$R"
+case "$R" in *=[1-9]*) exit 1;; esac
+exit 0
+codegen first: yes
+started: 2026-11-28T05:18:59+0100
+
+=== box: checkout ===
+$ git fetch -q origin 1cd56f624f177fbbf16cdf776d4b82eb9eaf396c
+$ git checkout -q -f --detach 1cd56f624f177fbbf16cdf776d4b82eb9eaf396c
+$ git clean -fdxq
+=== box: codegen (cargo run -r -p azul-doc codegen all) ===
+   Compiling azul-css v0.0.21 (/home/fs/azul-box/slot2/src/css)
+   Compiling azul-core v0.0.21 (/home/fs/azul-box/slot2/src/core)
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot2/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
