@@ -393,3 +393,5 @@ help: remove the unnecessary path segments
    Compiling brotli v8.0.4
    Compiling material-icons v0.3.0
    Compiling nanospinner v0.3.2
+warning: `azul-layout` (lib) generated 2 warnings (run `cargo fix --lib -p azul-layout` to apply 1 suggestion)
+   Compiling azul-doc v0.0.8 (/home/fs/azul-box/slot1/src/doc)
