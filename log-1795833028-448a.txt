@@ -4,361 +4,7 @@ command: MOBILE_APPS_ONLY=dll_check,apps_check,dll_default_tests,srcgate,clippy,
 codegen first: yes
 started: 2026-11-28T03:30:49+0100
 
-... (16010879 bytes of the start of the output left out)
-[    70543259us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 2280.0), (600.0, 2320.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 528)), clip_stack.len=1, spatial_stack.len=1
-[    70543281us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 2280.0), (600.0, 2320.0))
-[    70543305us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 2320.0), (600.0, 2360.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 528))
-[    70543333us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 2320.0), (600.0, 2360.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 528)), clip_stack.len=1, spatial_stack.len=1
-[    70543355us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 2320.0), (600.0, 2360.0))
-[    70543400us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 2360.0), (600.0, 2400.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 528))
-[    70543424us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 2360.0), (600.0, 2400.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 528)), clip_stack.len=1, spatial_stack.len=1
-[    70543446us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 2360.0), (600.0, 2400.0))
-[    70543468us][Trace][DisplayList] [compositor2] PopStackingContext
-[    70543487us][Trace][DisplayList] [compositor2] >>>>> pop_stacking_context <<<<<
-[    70543508us][Trace][DisplayList] [compositor2] >>>>> pop_stacking_context RETURNED <<<<<
-[    70543529us][Trace][DisplayList] [compositor2] >>>>> CALLING builder.end() <<<<<
-[    70543553us][Trace][DisplayList] [compositor2] >>>>> builder.end() RETURNED, dl.size_in_bytes()=13600 <<<<<
-[  62293739us] [DEBUG] [azul::displaylist] [compositor2] Builder finished, returning (0 resources, display_list)  (stub.rs:131)
-[    70543598us][Trace][DisplayList] Display List Summary:
-[    70543623us][Trace][DisplayList]   Pipeline: PipelineId(1, 528)
-[    70543649us][Trace][DisplayList]   Viewport: 800x600
-[    70543669us][Trace][DisplayList]   Total items in source: 62
-[    70543692us][Trace][DisplayList]     Item 1: PushStackingContext { z_index: 0, bounds: WindowLogicalRect(300x1200 @ (0, 0)) }
-[    70543716us][Trace][DisplayList]     Item 2: Rect { bounds: WindowLogicalRect(300x20 @ (0, 0)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543740us][Trace][DisplayList]     Item 3: Rect { bounds: WindowLogicalRect(300x20 @ (0, 20)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543763us][Trace][DisplayList]     Item 4: Rect { bounds: WindowLogicalRect(300x20 @ (0, 40)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543786us][Trace][DisplayList]     Item 5: Rect { bounds: WindowLogicalRect(300x20 @ (0, 60)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543810us][Trace][DisplayList]     Item 6: Rect { bounds: WindowLogicalRect(300x20 @ (0, 80)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543833us][Trace][DisplayList]     Item 7: Rect { bounds: WindowLogicalRect(300x20 @ (0, 100)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543856us][Trace][DisplayList]     Item 8: Rect { bounds: WindowLogicalRect(300x20 @ (0, 120)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543879us][Trace][DisplayList]     Item 9: Rect { bounds: WindowLogicalRect(300x20 @ (0, 140)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543915us][Trace][DisplayList]     Item 10: Rect { bounds: WindowLogicalRect(300x20 @ (0, 160)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543939us][Trace][DisplayList]     Item 11: Rect { bounds: WindowLogicalRect(300x20 @ (0, 180)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543968us][Trace][DisplayList]     Item 12: Rect { bounds: WindowLogicalRect(300x20 @ (0, 200)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70543991us][Trace][DisplayList]     Item 13: Rect { bounds: WindowLogicalRect(300x20 @ (0, 220)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544014us][Trace][DisplayList]     Item 14: Rect { bounds: WindowLogicalRect(300x20 @ (0, 240)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544037us][Trace][DisplayList]     Item 15: Rect { bounds: WindowLogicalRect(300x20 @ (0, 260)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544060us][Trace][DisplayList]     Item 16: Rect { bounds: WindowLogicalRect(300x20 @ (0, 280)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544083us][Trace][DisplayList]     Item 17: Rect { bounds: WindowLogicalRect(300x20 @ (0, 300)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544106us][Trace][DisplayList]     Item 18: Rect { bounds: WindowLogicalRect(300x20 @ (0, 320)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544129us][Trace][DisplayList]     Item 19: Rect { bounds: WindowLogicalRect(300x20 @ (0, 340)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544153us][Trace][DisplayList]     Item 20: Rect { bounds: WindowLogicalRect(300x20 @ (0, 360)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544176us][Trace][DisplayList]     Item 21: Rect { bounds: WindowLogicalRect(300x20 @ (0, 380)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544199us][Trace][DisplayList]     Item 22: Rect { bounds: WindowLogicalRect(300x20 @ (0, 400)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544222us][Trace][DisplayList]     Item 23: Rect { bounds: WindowLogicalRect(300x20 @ (0, 420)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544245us][Trace][DisplayList]     Item 24: Rect { bounds: WindowLogicalRect(300x20 @ (0, 440)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544268us][Trace][DisplayList]     Item 25: Rect { bounds: WindowLogicalRect(300x20 @ (0, 460)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544297us][Trace][DisplayList]     Item 26: Rect { bounds: WindowLogicalRect(300x20 @ (0, 480)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544320us][Trace][DisplayList]     Item 27: Rect { bounds: WindowLogicalRect(300x20 @ (0, 500)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544349us][Trace][DisplayList]     Item 28: Rect { bounds: WindowLogicalRect(300x20 @ (0, 520)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544372us][Trace][DisplayList]     Item 29: Rect { bounds: WindowLogicalRect(300x20 @ (0, 540)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544395us][Trace][DisplayList]     Item 30: Rect { bounds: WindowLogicalRect(300x20 @ (0, 560)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544417us][Trace][DisplayList]     Item 31: Rect { bounds: WindowLogicalRect(300x20 @ (0, 580)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544440us][Trace][DisplayList]     Item 32: Rect { bounds: WindowLogicalRect(300x20 @ (0, 600)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544463us][Trace][DisplayList]     Item 33: Rect { bounds: WindowLogicalRect(300x20 @ (0, 620)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544485us][Trace][DisplayList]     Item 34: Rect { bounds: WindowLogicalRect(300x20 @ (0, 640)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544508us][Trace][DisplayList]     Item 35: Rect { bounds: WindowLogicalRect(300x20 @ (0, 660)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544531us][Trace][DisplayList]     Item 36: Rect { bounds: WindowLogicalRect(300x20 @ (0, 680)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544553us][Trace][DisplayList]     Item 37: Rect { bounds: WindowLogicalRect(300x20 @ (0, 700)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544576us][Trace][DisplayList]     Item 38: Rect { bounds: WindowLogicalRect(300x20 @ (0, 720)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544599us][Trace][DisplayList]     Item 39: Rect { bounds: WindowLogicalRect(300x20 @ (0, 740)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544626us][Trace][DisplayList]     Item 40: Rect { bounds: WindowLogicalRect(300x20 @ (0, 760)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544654us][Trace][DisplayList]     Item 41: Rect { bounds: WindowLogicalRect(300x20 @ (0, 780)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544677us][Trace][DisplayList]     Item 42: Rect { bounds: WindowLogicalRect(300x20 @ (0, 800)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544706us][Trace][DisplayList]     Item 43: Rect { bounds: WindowLogicalRect(300x20 @ (0, 820)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544729us][Trace][DisplayList]     Item 44: Rect { bounds: WindowLogicalRect(300x20 @ (0, 840)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544757us][Trace][DisplayList]     Item 45: Rect { bounds: WindowLogicalRect(300x20 @ (0, 860)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544781us][Trace][DisplayList]     Item 46: Rect { bounds: WindowLogicalRect(300x20 @ (0, 880)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544804us][Trace][DisplayList]     Item 47: Rect { bounds: WindowLogicalRect(300x20 @ (0, 900)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544827us][Trace][DisplayList]     Item 48: Rect { bounds: WindowLogicalRect(300x20 @ (0, 920)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544850us][Trace][DisplayList]     Item 49: Rect { bounds: WindowLogicalRect(300x20 @ (0, 940)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544873us][Trace][DisplayList]     Item 50: Rect { bounds: WindowLogicalRect(300x20 @ (0, 960)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70544896us][Trace][DisplayList]     Item 51: Rect { bounds: WindowLogicalRect(300x20 @ (0, 980)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545008us][Trace][DisplayList]     Item 52: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1000)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545033us][Trace][DisplayList]     Item 53: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1020)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545056us][Trace][DisplayList]     Item 54: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1040)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545080us][Trace][DisplayList]     Item 55: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1060)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545103us][Trace][DisplayList]     Item 56: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1080)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545126us][Trace][DisplayList]     Item 57: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1100)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545150us][Trace][DisplayList]     Item 58: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1120)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545178us][Trace][DisplayList]     Item 59: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1140)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545203us][Trace][DisplayList]     Item 60: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1160)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545232us][Trace][DisplayList]     Item 61: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1180)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70545258us][Trace][DisplayList]     Item 62: PopStackingContext
-[    70545315us][Trace][DisplayList] 
-[  62295508us] [DEBUG] [azul::render] [submit_display_lists] Adding display list for DOM 1 (pipeline PipelineId(1, 528), epoch Epoch(0)), display_list_size_in_bytes=13600  (stub.rs:131)
-[  62295461us] [DEBUG] [azul::timer] [test] Closed timerfd 9 for timer 9  (stub.rs:131)
-[  62295660us] [DEBUG] [azul::render] [submit_display_lists] 2 DOMs, epoch Epoch(0), force_all=false  (stub.rs:131)
-test desktop::shell2::linux::timer::tests::a_drained_periodic_timer_is_quiet_until_its_next_tick ... ok
-test desktop::wr_translate2::display_list_submission_tests::a_new_scale_or_a_new_image_key_sends_every_list_again ... ok
-[  62299049us] [DEBUG] [azul::render] [submit_display_lists] 2 DOMs, epoch Epoch(0), force_all=false  (stub.rs:131)
-[  62299106us] [DEBUG] [azul::displaylist] [compositor2::translate_displaylist_to_wr] START - 6 items, viewport=400x300, dpi_factor=1, 0 resources  (stub.rs:131)
-[    70548972us][Trace][DisplayList] [compositor2] Calling builder.begin()
-[    70549003us][Trace][DisplayList] [compositor2] Builder started, translating 6 items
-[    70549058us][Trace][DisplayList] [compositor2] PushStackingContext: z_index=0, bounds=WindowLogicalRect(384x238 @ (8, 8)), dpi=1
-[    70549089us][Trace][DisplayList] [compositor2] >>>>> push_simple_stacking_context RETURNED <<<<<
-[    70549120us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((8.0, 16.0), (392.0, 46.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(1, PipelineId(0, 529))
-[    70549147us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((8.0, 16.0), (392.0, 46.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(1, PipelineId(0, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70549175us][Trace][DisplayList] [compositor2] push_rect: Box2D((8.0, 16.0), (392.0, 46.0))
-[    70549205us][Trace][DisplayList] [compositor2] PushClip: bounds=WindowLogicalRect(300x200 @ (8, 46)) -> rect=Box2D((8.0, 46.0), (308.0, 246.0)), spatial_stack.len=1, clip_stack.len=1, current_spatial=SpatialId(1, PipelineId(0, 529)), current_clip=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295))
-[    70549251us][Trace][DisplayList] [compositor2] PushClip (rect): clip_id=ClipId(1, PipelineId(0, 529)), parent=None, new_clip_chain_id=ClipChainId(0, PipelineId(0, 529)), pushing to clip_stack
-[    70549274us][Trace][DisplayList] [compositor2] PushClip DONE: clip_stack.len now = 2
-[    70549300us][Trace][DisplayList] [compositor2] VirtualView: child_dom_id=DomId { inner: 1 }, child_pipeline_id=PipelineId(1, 529), bounds=WindowLogicalRect(300x200 @ (8, 46)), clip_rect=WindowLogicalRect(300x200 @ (8, 46))
-[    70549326us][Trace][DisplayList] [compositor2] PopClip: popped Some(ClipChainId(0, PipelineId(0, 529))), clip_stack.len 2 -> 1
-[    70549347us][Trace][DisplayList] [compositor2] PopStackingContext
-[    70549368us][Trace][DisplayList] [compositor2] >>>>> pop_stacking_context <<<<<
-[    70549390us][Trace][DisplayList] [compositor2] >>>>> pop_stacking_context RETURNED <<<<<
-[    70549427us][Trace][DisplayList] [compositor2] >>>>> CALLING builder.end() <<<<<
-[    70549452us][Trace][DisplayList] [compositor2] >>>>> builder.end() RETURNED, dl.size_in_bytes()=1312 <<<<<
-[  62299639us] [DEBUG] [azul::displaylist] [compositor2] Builder finished, returning (0 resources, display_list)  (stub.rs:131)
-[    70549499us][Trace][DisplayList] Display List Summary:
-[    70549520us][Trace][DisplayList]   Pipeline: PipelineId(0, 529)
-[    70549541us][Trace][DisplayList]   Viewport: 400x300
-[    70549569us][Trace][DisplayList]   Total items in source: 6
-[    70549594us][Trace][DisplayList]     Item 1: PushStackingContext { z_index: 0, bounds: WindowLogicalRect(384x238 @ (8, 8)) }
-[    70549627us][Trace][DisplayList]     Item 2: Rect { bounds: WindowLogicalRect(384x30 @ (8, 16)), color: ColorU { r: 68, g: 68, b: 68, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70549657us][Trace][DisplayList]     Item 3: PushClip { bounds: WindowLogicalRect(300x200 @ (8, 46)), border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70549682us][Trace][DisplayList]     Item 4: VirtualView { child_dom_id: DomId { inner: 1 }, bounds: WindowLogicalRect(300x200 @ (8, 46)), clip_rect: WindowLogicalRect(300x200 @ (8, 46)), content_offset: (0, 0) }
-[    70549703us][Trace][DisplayList]     Item 5: PopClip
-[    70549724us][Trace][DisplayList]     Item 6: PopStackingContext
-[    70549744us][Trace][DisplayList] 
-[  62299942us] [DEBUG] [azul::render] [submit_display_lists] Adding display list for DOM 0 (pipeline PipelineId(0, 529), epoch Epoch(0)), display_list_size_in_bytes=1312  (stub.rs:131)
-[  62299981us] [DEBUG] [azul::displaylist] [compositor2::translate_displaylist_to_wr] START - 62 items, viewport=400x300, dpi_factor=1, 0 resources  (stub.rs:131)
-[    70549841us][Trace][DisplayList] [compositor2] Calling builder.begin()
-[    70549866us][Trace][DisplayList] [compositor2] Builder started, translating 62 items
-[    70549904us][Trace][DisplayList] [compositor2] PushStackingContext: z_index=0, bounds=WindowLogicalRect(300x1200 @ (0, 0)), dpi=1
-[    70549929us][Trace][DisplayList] [compositor2] >>>>> push_simple_stacking_context RETURNED <<<<<
-[    70549954us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 0.0), (300.0, 20.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70549977us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 0.0), (300.0, 20.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70550001us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 0.0), (300.0, 20.0))
-[    70550026us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 20.0), (300.0, 40.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70550050us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 20.0), (300.0, 40.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70550073us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 20.0), (300.0, 40.0))
-[    70550098us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 40.0), (300.0, 60.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70550121us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 40.0), (300.0, 60.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70550144us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 40.0), (300.0, 60.0))
-[    70550169us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 60.0), (300.0, 80.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70550200us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 60.0), (300.0, 80.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70550224us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 60.0), (300.0, 80.0))
-[    70550256us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 80.0), (300.0, 100.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70550280us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 80.0), (300.0, 100.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70550304us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 80.0), (300.0, 100.0))
-[    70550329us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 100.0), (300.0, 120.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70550352us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 100.0), (300.0, 120.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70550375us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 100.0), (300.0, 120.0))
-[    70550399us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 120.0), (300.0, 140.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70550422us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 120.0), (300.0, 140.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70550447us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 120.0), (300.0, 140.0))
-[    70550471us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 140.0), (300.0, 160.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70550495us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 140.0), (300.0, 160.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70550517us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 140.0), (300.0, 160.0))
-[    70550543us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 160.0), (300.0, 180.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70550597us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 160.0), (300.0, 180.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70550685us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 160.0), (300.0, 180.0))
-[    70550751us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 180.0), (300.0, 200.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70550812us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 180.0), (300.0, 200.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70550875us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 180.0), (300.0, 200.0))
-[    70550974us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 200.0), (300.0, 220.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70551036us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 200.0), (300.0, 220.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70551112us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 200.0), (300.0, 220.0))
-[    70551178us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 220.0), (300.0, 240.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70551238us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 220.0), (300.0, 240.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70551298us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 220.0), (300.0, 240.0))
-[    70551363us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 240.0), (300.0, 260.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70551424us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 240.0), (300.0, 260.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70551486us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 240.0), (300.0, 260.0))
-[    70551555us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 260.0), (300.0, 280.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70551657us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 260.0), (300.0, 280.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70551734us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 260.0), (300.0, 280.0))
-[    70551801us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 280.0), (300.0, 300.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70551863us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 280.0), (300.0, 300.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70551925us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 280.0), (300.0, 300.0))
-[    70551989us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 300.0), (300.0, 320.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70552051us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 300.0), (300.0, 320.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70552114us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 300.0), (300.0, 320.0))
-[    70552181us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 320.0), (300.0, 340.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70552241us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 320.0), (300.0, 340.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70552318us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 320.0), (300.0, 340.0))
-[    70552384us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 340.0), (300.0, 360.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70552445us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 340.0), (300.0, 360.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70552521us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 340.0), (300.0, 360.0))
-[    70552590us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 360.0), (300.0, 380.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70552675us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 360.0), (300.0, 380.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70552737us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 360.0), (300.0, 380.0))
-[    70552802us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 380.0), (300.0, 400.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70552862us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 380.0), (300.0, 400.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70552924us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 380.0), (300.0, 400.0))
-[    70552989us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 400.0), (300.0, 420.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70553050us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 400.0), (300.0, 420.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70553111us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 400.0), (300.0, 420.0))
-[    70553177us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 420.0), (300.0, 440.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70553237us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 420.0), (300.0, 440.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70553298us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 420.0), (300.0, 440.0))
-[    70553360us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 440.0), (300.0, 460.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70553418us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 440.0), (300.0, 460.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70553477us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 440.0), (300.0, 460.0))
-[    70553537us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 460.0), (300.0, 480.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70553601us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 460.0), (300.0, 480.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70553702us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 460.0), (300.0, 480.0))
-[    70553727us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 480.0), (300.0, 500.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70553743us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 480.0), (300.0, 500.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70553761us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 480.0), (300.0, 500.0))
-[    70553779us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 500.0), (300.0, 520.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70553794us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 500.0), (300.0, 520.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70553809us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 500.0), (300.0, 520.0))
-[    70553827us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 520.0), (300.0, 540.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70553843us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 520.0), (300.0, 540.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70553858us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 520.0), (300.0, 540.0))
-[    70553876us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 540.0), (300.0, 560.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70553891us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 540.0), (300.0, 560.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70553906us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 540.0), (300.0, 560.0))
-[    70553924us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 560.0), (300.0, 580.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70553938us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 560.0), (300.0, 580.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70553954us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 560.0), (300.0, 580.0))
-[    70553971us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 580.0), (300.0, 600.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70553987us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 580.0), (300.0, 600.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554002us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 580.0), (300.0, 600.0))
-[    70554030us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 600.0), (300.0, 620.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554036us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 600.0), (300.0, 620.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554041us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 600.0), (300.0, 620.0))
-[    70554048us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 620.0), (300.0, 640.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554053us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 620.0), (300.0, 640.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554059us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 620.0), (300.0, 640.0))
-[    70554066us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 640.0), (300.0, 660.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554072us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 640.0), (300.0, 660.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554078us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 640.0), (300.0, 660.0))
-[    70554084us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 660.0), (300.0, 680.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554090us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 660.0), (300.0, 680.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554096us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 660.0), (300.0, 680.0))
-[    70554102us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 680.0), (300.0, 700.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554108us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 680.0), (300.0, 700.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554113us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 680.0), (300.0, 700.0))
-[    70554120us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 700.0), (300.0, 720.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554126us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 700.0), (300.0, 720.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554131us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 700.0), (300.0, 720.0))
-[    70554138us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 720.0), (300.0, 740.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554144us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 720.0), (300.0, 740.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554149us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 720.0), (300.0, 740.0))
-[    70554156us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 740.0), (300.0, 760.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554164us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 740.0), (300.0, 760.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554170us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 740.0), (300.0, 760.0))
-[    70554177us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 760.0), (300.0, 780.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554183us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 760.0), (300.0, 780.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554189us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 760.0), (300.0, 780.0))
-[    70554195us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 780.0), (300.0, 800.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554200us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 780.0), (300.0, 800.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554206us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 780.0), (300.0, 800.0))
-[    70554212us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 800.0), (300.0, 820.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554218us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 800.0), (300.0, 820.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554223us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 800.0), (300.0, 820.0))
-[    70554230us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 820.0), (300.0, 840.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554236us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 820.0), (300.0, 840.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554241us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 820.0), (300.0, 840.0))
-[    70554247us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 840.0), (300.0, 860.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554253us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 840.0), (300.0, 860.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554259us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 840.0), (300.0, 860.0))
-[    70554265us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 860.0), (300.0, 880.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554270us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 860.0), (300.0, 880.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554276us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 860.0), (300.0, 880.0))
-[    70554284us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 880.0), (300.0, 900.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554290us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 880.0), (300.0, 900.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554296us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 880.0), (300.0, 900.0))
-[    70554303us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 900.0), (300.0, 920.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554308us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 900.0), (300.0, 920.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554313us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 900.0), (300.0, 920.0))
-[    70554320us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 920.0), (300.0, 940.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554325us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 920.0), (300.0, 940.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554331us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 920.0), (300.0, 940.0))
-[    70554338us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 940.0), (300.0, 960.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554343us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 940.0), (300.0, 960.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554349us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 940.0), (300.0, 960.0))
-[    70554355us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 960.0), (300.0, 980.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554361us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 960.0), (300.0, 980.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554366us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 960.0), (300.0, 980.0))
-[    70554373us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 980.0), (300.0, 1000.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554379us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 980.0), (300.0, 1000.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554384us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 980.0), (300.0, 1000.0))
-[    70554391us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 1000.0), (300.0, 1020.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554397us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 1000.0), (300.0, 1020.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554404us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 1000.0), (300.0, 1020.0))
-[    70554411us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 1020.0), (300.0, 1040.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554416us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 1020.0), (300.0, 1040.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554422us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 1020.0), (300.0, 1040.0))
-[    70554428us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 1040.0), (300.0, 1060.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554434us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 1040.0), (300.0, 1060.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554440us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 1040.0), (300.0, 1060.0))
-[    70554446us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 1060.0), (300.0, 1080.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554451us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 1060.0), (300.0, 1080.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554457us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 1060.0), (300.0, 1080.0))
-[    70554463us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 1080.0), (300.0, 1100.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554469us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 1080.0), (300.0, 1100.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554475us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 1080.0), (300.0, 1100.0))
-[    70554481us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 1100.0), (300.0, 1120.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554487us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 1100.0), (300.0, 1120.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554493us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 1100.0), (300.0, 1120.0))
-[    70554499us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 1120.0), (300.0, 1140.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554504us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 1120.0), (300.0, 1140.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554510us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 1120.0), (300.0, 1140.0))
-[    70554516us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 1140.0), (300.0, 1160.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554523us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 1140.0), (300.0, 1160.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554529us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 1140.0), (300.0, 1160.0))
-[    70554536us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 1160.0), (300.0, 1180.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554541us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 1160.0), (300.0, 1180.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554547us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 1160.0), (300.0, 1180.0))
-[    70554553us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((0.0, 1180.0), (300.0, 1200.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(2, PipelineId(1, 529))
-[    70554558us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((0.0, 1180.0), (300.0, 1200.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(2, PipelineId(1, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70554564us][Trace][DisplayList] [compositor2] push_rect: Box2D((0.0, 1180.0), (300.0, 1200.0))
-[    70554568us][Trace][DisplayList] [compositor2] PopStackingContext
-[    70554572us][Trace][DisplayList] [compositor2] >>>>> pop_stacking_context <<<<<
-[    70554576us][Trace][DisplayList] [compositor2] >>>>> pop_stacking_context RETURNED <<<<<
-[    70554580us][Trace][DisplayList] [compositor2] >>>>> CALLING builder.end() <<<<<
-[    70554587us][Trace][DisplayList] [compositor2] >>>>> builder.end() RETURNED, dl.size_in_bytes()=13600 <<<<<
-[  62304756us] [DEBUG] [azul::displaylist] [compositor2] Builder finished, returning (0 resources, display_list)  (stub.rs:131)
-[    70554599us][Trace][DisplayList] Display List Summary:
-[    70554603us][Trace][DisplayList]   Pipeline: PipelineId(1, 529)
-[    70554607us][Trace][DisplayList]   Viewport: 400x300
-[    70554611us][Trace][DisplayList]   Total items in source: 62
-[    70554623us][Trace][DisplayList]     Item 1: PushStackingContext { z_index: 0, bounds: WindowLogicalRect(300x1200 @ (0, 0)) }
-[    70554631us][Trace][DisplayList]     Item 2: Rect { bounds: WindowLogicalRect(300x20 @ (0, 0)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554638us][Trace][DisplayList]     Item 3: Rect { bounds: WindowLogicalRect(300x20 @ (0, 20)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554645us][Trace][DisplayList]     Item 4: Rect { bounds: WindowLogicalRect(300x20 @ (0, 40)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554652us][Trace][DisplayList]     Item 5: Rect { bounds: WindowLogicalRect(300x20 @ (0, 60)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554659us][Trace][DisplayList]     Item 6: Rect { bounds: WindowLogicalRect(300x20 @ (0, 80)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554665us][Trace][DisplayList]     Item 7: Rect { bounds: WindowLogicalRect(300x20 @ (0, 100)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554673us][Trace][DisplayList]     Item 8: Rect { bounds: WindowLogicalRect(300x20 @ (0, 120)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554680us][Trace][DisplayList]     Item 9: Rect { bounds: WindowLogicalRect(300x20 @ (0, 140)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554687us][Trace][DisplayList]     Item 10: Rect { bounds: WindowLogicalRect(300x20 @ (0, 160)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554693us][Trace][DisplayList]     Item 11: Rect { bounds: WindowLogicalRect(300x20 @ (0, 180)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554700us][Trace][DisplayList]     Item 12: Rect { bounds: WindowLogicalRect(300x20 @ (0, 200)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554706us][Trace][DisplayList]     Item 13: Rect { bounds: WindowLogicalRect(300x20 @ (0, 220)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554712us][Trace][DisplayList]     Item 14: Rect { bounds: WindowLogicalRect(300x20 @ (0, 240)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554719us][Trace][DisplayList]     Item 15: Rect { bounds: WindowLogicalRect(300x20 @ (0, 260)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554725us][Trace][DisplayList]     Item 16: Rect { bounds: WindowLogicalRect(300x20 @ (0, 280)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554731us][Trace][DisplayList]     Item 17: Rect { bounds: WindowLogicalRect(300x20 @ (0, 300)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554737us][Trace][DisplayList]     Item 18: Rect { bounds: WindowLogicalRect(300x20 @ (0, 320)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554743us][Trace][DisplayList]     Item 19: Rect { bounds: WindowLogicalRect(300x20 @ (0, 340)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554749us][Trace][DisplayList]     Item 20: Rect { bounds: WindowLogicalRect(300x20 @ (0, 360)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554755us][Trace][DisplayList]     Item 21: Rect { bounds: WindowLogicalRect(300x20 @ (0, 380)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554762us][Trace][DisplayList]     Item 22: Rect { bounds: WindowLogicalRect(300x20 @ (0, 400)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554768us][Trace][DisplayList]     Item 23: Rect { bounds: WindowLogicalRect(300x20 @ (0, 420)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554775us][Trace][DisplayList]     Item 24: Rect { bounds: WindowLogicalRect(300x20 @ (0, 440)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554781us][Trace][DisplayList]     Item 25: Rect { bounds: WindowLogicalRect(300x20 @ (0, 460)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554788us][Trace][DisplayList]     Item 26: Rect { bounds: WindowLogicalRect(300x20 @ (0, 480)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554794us][Trace][DisplayList]     Item 27: Rect { bounds: WindowLogicalRect(300x20 @ (0, 500)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554800us][Trace][DisplayList]     Item 28: Rect { bounds: WindowLogicalRect(300x20 @ (0, 520)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554806us][Trace][DisplayList]     Item 29: Rect { bounds: WindowLogicalRect(300x20 @ (0, 540)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554812us][Trace][DisplayList]     Item 30: Rect { bounds: WindowLogicalRect(300x20 @ (0, 560)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554818us][Trace][DisplayList]     Item 31: Rect { bounds: WindowLogicalRect(300x20 @ (0, 580)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554824us][Trace][DisplayList]     Item 32: Rect { bounds: WindowLogicalRect(300x20 @ (0, 600)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554830us][Trace][DisplayList]     Item 33: Rect { bounds: WindowLogicalRect(300x20 @ (0, 620)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554836us][Trace][DisplayList]     Item 34: Rect { bounds: WindowLogicalRect(300x20 @ (0, 640)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554842us][Trace][DisplayList]     Item 35: Rect { bounds: WindowLogicalRect(300x20 @ (0, 660)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554848us][Trace][DisplayList]     Item 36: Rect { bounds: WindowLogicalRect(300x20 @ (0, 680)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554854us][Trace][DisplayList]     Item 37: Rect { bounds: WindowLogicalRect(300x20 @ (0, 700)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554860us][Trace][DisplayList]     Item 38: Rect { bounds: WindowLogicalRect(300x20 @ (0, 720)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554866us][Trace][DisplayList]     Item 39: Rect { bounds: WindowLogicalRect(300x20 @ (0, 740)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554874us][Trace][DisplayList]     Item 40: Rect { bounds: WindowLogicalRect(300x20 @ (0, 760)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554880us][Trace][DisplayList]     Item 41: Rect { bounds: WindowLogicalRect(300x20 @ (0, 780)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
+... (16080853 bytes of the start of the output left out)
 [    70554886us][Trace][DisplayList]     Item 42: Rect { bounds: WindowLogicalRect(300x20 @ (0, 800)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
 [    70554892us][Trace][DisplayList]     Item 43: Rect { bounds: WindowLogicalRect(300x20 @ (0, 820)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
 [    70554898us][Trace][DisplayList]     Item 44: Rect { bounds: WindowLogicalRect(300x20 @ (0, 840)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
@@ -9704,5 +9350,905 @@ test a_picked_document_is_copied_off_the_ui_thread ... ok
 test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
 
      Running tests/android_jni_scopes_release_their_local_references.rs (/home/fs/azul-box/slot1/target/debug/deps/android_jni_scopes_release_their_local_references-8d3d90278e16a1a2)
+
+running 1 test
+test every_attach_to_the_jvm_pushes_a_local_frame ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 36.24s
+
+     Running tests/android_jni_symbols_match_the_java_glue.rs (/home/fs/azul-box/slot1/target/debug/deps/android_jni_symbols_match_the_java_glue-f30b799a7d8afaf3)
+
+running 3 tests
+test the_parser_reads_a_known_declaration ... ok
+test every_rust_jni_entry_point_is_exported ... ok
+test every_native_method_of_the_java_glue_has_an_exported_rust_symbol_with_the_right_arity ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests/android_language_contract.rs (/home/fs/azul-box/slot1/target/debug/deps/android_language_contract-6fee692e10b399c0)
+
+running 3 tests
+test the_language_is_made_of_the_configurations_language_and_country_by_the_engines_function ... ok
+test a_changed_language_is_adopted_by_the_engine_and_not_by_the_shell ... ok
+test the_window_is_made_with_the_phones_language_not_the_platform_defaults ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/android_libraries_are_linked_for_16_kb_pages.rs (/home/fs/azul-box/slot1/target/debug/deps/android_libraries_are_linked_for_16_kb_pages-8dabe703c040f912)
+
+running 2 tests
+test the_dll_build_script_links_libazul_for_16_kb_pages ... ok
+test every_android_target_links_the_apps_cdylib_for_16_kb_pages ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/android_permission_flow_contract.rs (/home/fs/azul-box/slot1/target/debug/deps/android_permission_flow_contract-2013e44b17af9869)
+
+running 7 tests
+test permission_requests_wait_for_the_dialog_of_the_one_before ... ok
+test a_worker_asks_once_and_waits_for_the_answer ... ok
+test a_request_the_system_dropped_is_not_a_denial ... ok
+test a_subscribe_tells_the_manager_what_the_system_says ... ok
+test a_dialog_is_marked_requested_first_and_never_made_twice ... ok
+test camera_microphone_and_speech_ask_once_and_never_stand_in_for_a_refusal ... ok
+test a_location_subscription_made_before_the_answer_starts_at_the_grant ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+
+     Running tests/android_surface_resize_repaints_in_full_contract.rs (/home/fs/azul-box/slot1/target/debug/deps/android_surface_resize_repaints_in_full_contract-6cdad34542f1544f)
+
+running 2 tests
+test the_surface_events_write_the_size_through_it ... ok
+test a_size_that_changed_asks_for_the_full_repaint ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/android_touch_slop_contract.rs (/home/fs/azul-box/slot1/target/debug/deps/android_touch_slop_contract-bf903702a016a9bd)
+
+running 3 tests
+test a_move_inside_the_slop_moves_neither_the_pointer_nor_the_pan ... ok
+test the_lift_of_a_pan_is_an_aborted_gesture_to_the_mouse ... ok
+test a_contact_is_told_to_the_slop_and_a_mouse_or_a_stylus_has_none ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/android_ui_thread_entry_points_never_touch_the_window.rs (/home/fs/azul-box/slot1/target/debug/deps/android_ui_thread_entry_points_never_touch_the_window-6d68a6105abf7a9a)
+
+running 4 tests
+test the_accessibility_entry_points_reach_only_the_adapter_of_the_bridge ... ok
+test the_bridge_that_java_calls_never_names_the_window ... ok
+test the_soft_keyboard_is_raised_after_the_mirror_it_reads_is_published ... ok
+test the_window_module_has_no_jni_entry_point_and_no_window_address_is_published ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/app_shell_animations.rs (/home/fs/azul-box/slot1/target/debug/deps/app_shell_animations-ebf7a1701e28c052)
+
+running 4 tests
+test a_spinner_in_the_first_frame_is_spinning ... ok
+test a_spinner_a_rebuild_mounts_inside_a_card_starts_spinning ... ok
+test a_rebuild_that_changes_a_transitioned_width_tweens_it ... ok
+test a_node_a_rebuild_removes_plays_its_exit_animation ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/app_theme_headless.rs (/home/fs/azul-box/slot1/target/debug/deps/app_theme_headless-1aa18e35df082e8a)
+
+running 6 tests
+test every_window_rebuilds_under_the_apps_new_theme ... ok
+test set_theme_recreates_the_dom_under_the_new_theme ... ok
+test setting_the_theme_the_window_already_shows_costs_nothing ... ok
+test the_first_layout_builds_in_the_default_theme_flat ... ok
+test a_theme_switch_reflows_in_place_without_sliding_nodes ... ok
+test a_dom_identical_in_every_theme_still_repaints_in_the_new_theme ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.30s
+
+     Running tests/backend_feature_parity.rs (/home/fs/azul-box/slot1/target/debug/deps/backend_feature_parity-8faa2c0c5a7346f3)
+
+running 4 tests
+test every_backend_reacts_to_a_runtime_theme_change ... ok
+test every_backend_dispatches_accessibility_actions ... ok
+test every_backend_pumps_timers_and_threads ... ok
+test every_backend_names_the_os_notification_it_observes ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/blur_releases_mouse_buttons.rs (/home/fs/azul-box/slot1/target/debug/deps/blur_releases_mouse_buttons-485d800d3337c016)
+
+running 2 tests
+test every_blur_handler_releases_the_mouse_buttons ... ok
+test every_blur_handler_drops_held_keys ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/build_link_native_libs.rs (/home/fs/azul-box/slot1/target/debug/deps/build_link_native_libs-fb0df3f0f2ed428f)
+
+running 7 tests
+test a_framework_flag_without_a_name_is_reported ... ok
+test an_ios_archive_names_its_frameworks_and_libraries_in_order ... ok
+test the_list_sits_next_to_the_archive_under_the_archives_own_name ... ok
+test an_empty_list_is_an_empty_answer ... ok
+test a_search_path_is_kept_and_a_linker_argument_is_reported_not_dropped ... ok
+test an_msvc_archive_names_import_libraries_by_their_file ... ok
+test a_windows_consumer_of_the_prebuilt_lib_links_crypt32_for_the_certificate_verifier ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/clearing_a_text_input_tells_its_app.rs (/home/fs/azul-box/slot1/target/debug/deps/clearing_a_text_input_tells_its_app-b59a874e92455f58)
+
+running 2 tests
+test backspace_over_the_last_character_tells_the_app_the_text_area_is_empty ... ok
+test backspace_over_the_last_character_tells_the_app_the_field_is_empty ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.03s
+
+     Running tests/close_requested_headless.rs (/home/fs/azul-box/slot1/target/debug/deps/close_requested_headless-3bd5bcd58f845542)
+
+running 7 tests
+test the_window_managers_close_asks_close_requested_and_a_veto_keeps_the_window_open ... ok
+test close_requested_reaches_the_dom_the_apps_last_callback_asked_for ... ok
+test a_clean_window_closes_at_once ... ok
+test the_titlebars_close_button_asks_close_requested_too ... ok
+test close_window_from_app_code_asks_close_requested_too ... ok
+test the_close_guard_holds_the_window_managers_close_and_asks ... ok
+test a_close_nobody_vetoes_closes_after_one_close_requested ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.43s
+
+     Running tests/contenteditable_enter_headless.rs (/home/fs/azul-box/slot1/target/debug/deps/contenteditable_enter_headless-22af5e52d830072d)
+
+running 2 tests
+test typed_overlay_text_survives_a_virtual_view_rematerialization ... ok
+test enter_splits_the_paragraph_and_moves_the_caret_through_the_shell_pipeline ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s
+
+     Running tests/demo_naming_contract.rs (/home/fs/azul-box/slot1/target/debug/deps/demo_naming_contract-f0e3149aa3d5a11c)
+
+running 4 tests
+test the_reader_of_the_manifest_takes_the_package_and_the_dir_of_each_app ... ok
+test every_demo_follows_the_azxxx_convention ... ok
+test a_demos_binary_is_named_after_its_package ... ok
+test every_demo_of_the_manifest_exists ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/env_process.rs (/home/fs/azul-box/slot1/target/debug/deps/env_process-afcc6d7ea1e51ea8)
+
+running 3 tests
+test the_reader_of_a_desktop_is_the_process_environment ... ok
+test the_real_environment_reaches_the_settings_once ... ok
+test a_probe_before_the_app_exists_sees_the_headless_backend ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/font_cache_regression.rs (/home/fs/azul-box/slot1/target/debug/deps/font_cache_regression-e54caef97c50da0d)
+
+running 5 tests
+test should_request_fonts_truth_table ... ok
+test an_apps_font_manager_carries_the_text_settings_its_environment_asked_for ... ok
+test app_startup_persists_the_font_cache ... ok
+test an_apps_shipped_face_is_in_the_font_manager_of_its_app ... ok
+test incomplete_build_with_nonempty_cache_still_loads_system_fonts ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.01s
+
+     Running tests/font_lifecycle.rs (/home/fs/azul-box/slot1/target/debug/deps/font_lifecycle-07c1ede1f711c04a)
+
+running 1 test
+test a_font_no_longer_drawn_is_deleted_after_the_retention_window ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/headless_decoration_flip.rs (/home/fs/azul-box/slot1/target/debug/deps/headless_decoration_flip-3a1335b9201654c3)
+
+running 3 tests
+[azul][font] UNRESOLVED font-family "Cantarell": no font file and no registered in-memory font matches this family. Text that asks for it renders in a FALLBACK font. Register it with FontManager::register_named_font(), or install it.
+[azul][font] UNRESOLVED font-family "Noto Sans": no font file and no registered in-memory font matches this family. Text that asks for it renders in a FALLBACK font. Register it with FontManager::register_named_font(), or install it.
+[azul][font] UNRESOLVED font-family "Ubuntu": no font file and no registered in-memory font matches this family. Text that asks for it renders in a FALLBACK font. Register it with FontManager::register_named_font(), or install it.
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (3 nodes: node 7 (#csd-button-minimize .csd-button .csd-minimize), node 9 (#csd-button-maximize .csd-button .csd-maximize), node 11 (#csd-button-close .csd-button .csd-close)). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+test an_unchanged_decoration_mode_still_takes_the_skip ... ok
+test dropping_the_decoration_flip_drops_the_titlebar_again ... ok
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (3 nodes: node 7 (#csd-button-minimize .csd-button .csd-minimize), node 9 (#csd-button-maximize .csd-button .csd-maximize), node 11 (#csd-button-close .csd-button .csd-close)). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+test a_refused_server_side_decoration_grows_the_titlebar_in_the_same_pass ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.78s
+
+     Running tests/headless_global_hotkeys.rs (/home/fs/azul-box/slot1/target/debug/deps/headless_global_hotkeys-5c70251ceff5cbd2)
+
+running 7 tests
+test an_app_config_hotkey_is_grabbed_and_pressed_without_any_layout ... ok
+test a_status_read_costs_exactly_one_extra_layout ... ok
+test a_sync_without_a_new_layout_keeps_the_grab ... ok
+test a_second_identical_layout_touches_nothing_at_the_os ... ok
+test closing_the_window_releases_what_only_it_declared ... ok
+test a_refresh_that_stops_declaring_releases ... ok
+test the_first_layout_grabs_what_it_declares ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+
+     Running tests/headless_lifecycle.rs (/home/fs/azul-box/slot1/target/debug/deps/headless_lifecycle-4b8a1c392ee8a5e9)
+
+running 8 tests
+test window_create_options_theme_seeds_the_initial_window_theme ... ok
+test after_mount_fires_on_initial_render_with_widget_in_first_dom ... ok
+test re_asserting_the_current_theme_costs_nothing ... ok
+test a_mount_callback_asking_for_refresh_gets_another_layout_pass ... ok
+test initial_mount_does_not_refire_on_identical_relayout ... ok
+test initial_render_mounts_all_widgets_in_first_dom ... ok
+test a_theme_switch_changes_the_theme_and_requests_a_frame ... ok
+test lifecycle_callbacks_fire_through_headless_event_loop ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s
+
+     Running tests/headless_moved_only_frame.rs (/home/fs/azul-box/slot1/target/debug/deps/headless_moved_only_frame-a0adee873ab85a89)
+
+running 4 tests
+test a_justify_content_that_moves_only_the_second_item_is_painted ... ok
+test a_flex_direction_that_moves_the_second_item_diagonally_is_painted ... ok
+test a_justify_content_that_moves_every_item_by_one_delta_is_painted ... ok
+test a_justify_content_center_is_painted ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+
+     Running tests/headless_patch_blit.rs (/home/fs/azul-box/slot1/target/debug/deps/headless_patch_blit-25e921b3c4941f05)
+
+running 1 test
+test blitted_resize_frame_is_pixel_identical_to_a_full_repaint ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.12s
+
+     Running tests/headless_resize_relayout.rs (/home/fs/azul-box/slot1/target/debug/deps/headless_resize_relayout-38a8e3316ad00a14)
+
+running 3 tests
+test initial_layout_call_reports_reason_initial ... ok
+test resize_re_invokes_layout_with_resize_reason_and_new_size ... ok
+test untagged_relayout_after_resize_reports_refresh_dom ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+
+     Running tests/headless_safe_area_moved.rs (/home/fs/azul-box/slot1/target/debug/deps/headless_safe_area_moved-2c19534e23c4b91c)
+
+running 4 tests
+test insets_that_did_not_move_still_take_the_skip ... ok
+test a_window_that_draws_under_the_bars_ignores_their_arrival ... ok
+test the_bars_that_arrive_after_the_first_frame_move_the_root_of_a_ui_that_never_changes ... ok
+test insets_that_moved_with_a_rotation_take_the_root_with_them ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.42s
+
+     Running tests/headless_touch_floor_on_a_phone.rs (/home/fs/azul-box/slot1/target/debug/deps/headless_touch_floor_on_a_phone-2052c4776385c221)
+
+running 4 tests
+test a_button_of_an_android_window_is_48_dp_on_the_first_pass_and_on_the_next_ones ... ok
+test a_desktop_window_keeps_the_size_of_its_buttons ... ok
+test a_button_of_an_ios_window_is_44_pt_on_the_first_pass_and_on_the_next_ones ... ok
+test the_floor_stays_when_the_system_style_is_replaced_by_one_of_another_language ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.67s
+
+     Running tests/headless_user_property_override.rs (/home/fs/azul-box/slot1/target/debug/deps/headless_user_property_override-4050350190721654)
+
+running 1 test
+test override_node_css_properties_lands_in_user_overridden_cache ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.52s
+
+     Running tests/headless_window_features.rs (/home/fs/azul-box/slot1/target/debug/deps/headless_window_features-27ed2a543810c29f)
+
+running 7 tests
+test virtual_key_code_get_lowercase_returns_locale_independent_char ... ok
+test headless_event_queue_round_trip_for_keyboard_input ... ok
+test synthesize_character_input_uses_get_lowercase_fallback ... ok
+test accelerator_key_matches_individual_modifiers ... ok
+test process_system_scroll_returns_populated_scroll_result ... ok
+test fullscreen_mode_toggles_window_frame_state ... ok
+test touch_points_are_recorded_on_window_state ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+     Running tests/image_lifecycle.rs (/home/fs/azul-box/slot1/target/debug/deps/image_lifecycle-75ee6e39dc043937)
+
+running 3 tests
+test image_ref_hash_round_trips_losslessly ... ok
+[azul][a11y-shape] IMAGES with no accessibility info (1 node: node 1). A screen reader announces nothing where a sighted user sees a picture. Give it .with_accessibility_info(AccessibilityInfo::named("what it shows", AccessibilityRole::Graphic)), or, when it only decorates something named elsewhere, mark it decorative with `role: AccessibilityRole::Nothing` and no name. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] IMAGES with no accessibility info (1 node: node 1). A screen reader announces nothing where a sighted user sees a picture. Give it .with_accessibility_info(AccessibilityInfo::named("what it shows", AccessibilityRole::Graphic)), or, when it only decorates something named elsewhere, mark it decorative with `role: AccessibilityRole::Nothing` and no name. (suppress with AZ_SUPPRESS=a11y_shape)
+test image_lifecycle_produces_add_then_disappears_from_scan ... ok
+test stale_image_is_deleted_after_retention_window ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/lifecycle_headless.rs (/home/fs/azul-box/slot1/target/debug/deps/lifecycle_headless-42d2aa100401f7b5)
+
+running 5 tests
+test a_paused_app_runs_its_handler_with_the_event ... ok
+test a_second_handler_replaces_the_first ... ok
+test every_event_runs_the_handler_once_and_in_order ... ok
+test an_app_without_a_handler_hears_nothing_and_what_it_missed_is_not_replayed ... ok
+test nothing_is_current_outside_a_delivery ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.40s
+
+     Running tests/localization_headless.rs (/home/fs/azul-box/slot1/target/debug/deps/localization_headless-02978b006f1b11ec)
+
+running 7 tests
+test an_app_that_registered_no_translations_has_no_localizer_to_hand_over ... ok
+test a_layout_that_read_is_rtl_is_rebuilt_when_the_locale_turns_rtl ... ok
+test the_layout_callback_gets_the_windows_localizer_and_it_speaks_on_another_thread ... ok
+test a_translation_key_in_the_app_dom_is_laid_out_as_its_translation ... ok
+test the_chosen_locale_outlives_the_next_rebuild ... ok
+test set_locale_relocalizes_the_laid_out_text_without_rebuilding_the_dom ... ok
+test a_changed_argument_is_laid_out_after_the_next_rebuild ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/map_binding_contract.rs (/home/fs/azul-box/slot1/target/debug/deps/map_binding_contract-ade0bee085bc2630)
+
+running 3 tests
+test the_wiring_function_still_exists_under_the_name_api_json_calls ... ok
+test ffi_map_dom_is_wired_to_the_tile_fetch_worker ... ok
+test every_dll_side_wiring_function_is_reachable_from_api_json ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/menu_rows_are_a_touch_target_on_a_phone.rs (/home/fs/azul-box/slot1/target/debug/deps/menu_rows_are_a_touch_target_on_a_phone-412ceddb703a8b12)
+
+running 2 tests
+test an_item_is_48_dp_on_android_and_44_pt_on_ios ... ok
+test a_desktop_menu_is_as_it_was_and_the_separators_and_the_frame_keep_their_padding_on_a_phone ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mode_headless.rs (/home/fs/azul-box/slot1/target/debug/deps/mode_headless-e5a607ba9a569c73)
+
+running 16 tests
+test a_desktop_flip_while_pinned_does_not_flip_the_window ... ok
+test a_pin_that_matches_the_desktop_still_holds_the_chrome_when_the_desktop_flips ... ok
+test a_window_opened_under_a_dark_pin_starts_on_a_dark_canvas ... ok
+test a_background_the_app_set_survives_a_mode_change ... ok
+test a_dark_pin_clears_the_window_dark_on_a_light_desktop ... ok
+test a_mode_switch_restyles_without_running_layout_again ... ok
+test an_unseeded_canvas_takes_the_system_background_of_the_mode_the_window_shows ... ok
+test a_per_mode_background_follows_the_pin ... ok
+test a_window_opened_after_the_switch_starts_in_the_apps_mode ... ok
+test a_layout_that_read_the_mode_is_rebuilt_and_sees_the_pin ... ok
+test modify_window_state_does_not_override_the_apps_pin ... ok
+test switching_back_to_system_follows_the_desktop_immediately ... ok
+test modify_window_state_with_a_new_theme_moves_the_seeded_background ... ok
+test modify_window_state_with_a_new_mode_switches_the_window ... ok
+test switching_back_to_system_returns_the_desktop_background ... ok
+test the_native_chrome_is_forced_into_a_pinned_mode_and_inherits_otherwise ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.73s
+
+     Running tests/present_path.rs (/home/fs/azul-box/slot1/target/debug/deps/present_path-60cfd06632b6e5b6)
+
+running 2 tests
+test a_mounted_dom_reaches_the_framebuffer ... ok
+test the_framebuffer_is_not_uniformly_blank ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s
+
+     Running tests/run_mode_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/run_mode_gate-b5f860ba36c8d162)
+
+running 12 tests
+test the_parse_finds_the_feature_table_it_is_about_to_judge ... ok
+test the_feature_closure_of_dist_holds_no_debug_server_no_e2e_scripting_and_no_test_hooks ... ok
+test the_feature_closure_of_dist_holds_the_hyphenation_of_every_language_and_the_clock ... ok
+test the_gate_sees_a_door_named_in_the_list_or_reached_through_another_feature ... ok
+test the_dlls_test_hooks_switch_on_the_hooks_of_core_and_layout ... ok
+test the_feature_closure_of_the_defaults_holds_no_door ... ok
+test build_dll_is_dist_plus_the_two_engines_and_nothing_of_the_test_hooks ... ok
+test the_recipe_scanner_sees_build_dll_a_door_by_name_and_a_missing_dist ... ok
+test the_python_and_the_php_extension_are_shipped_and_hold_no_door ... ok
+test the_named_features_reach_the_crate_features_they_name_and_no_shipped_set_has_them ... ok
+test the_shared_gate_names_the_http_client_for_the_desktop_and_the_mobile_sets ... ok
+test the_recipes_that_ship_libazul_build_dist_and_never_build_dll ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/shells_reach_the_create_callback.rs (/home/fs/azul-box/slot1/target/debug/deps/shells_reach_the_create_callback-e623a144553025b9)
+
+running 4 tests
+test the_shared_function_makes_the_call_and_applies_what_the_callback_asked ... ok
+test the_android_shell_fires_it_once_when_the_surface_exists_and_before_the_first_layout ... ok
+test the_ios_shell_fires_it_once_when_the_window_exists_and_before_the_first_layout ... ok
+test every_desktop_shell_and_headless_fires_the_create_callback ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests/sparse_checkout_contract.rs (/home/fs/azul-box/slot1/target/debug/deps/sparse_checkout_contract-e0ed0146798c8ce9)
+
+running 1 test
+test deploy_pages_checks_out_every_script_it_runs ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/speech_builtin_engine.rs (/home/fs/azul-box/slot1/target/debug/deps/speech_builtin_engine-d97bd2518d1f6216)
+
+running 1 test
+test the_real_engine_turns_a_recorded_english_and_german_sentence_into_timed_words ... ignored, X-EDGE-C-2: a hand-run measurement; it needs scripts/fetch_whistle.sh target/speech-engine and two recordings, en.wav and de.wav, there
+
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/speech_model_download.rs (/home/fs/azul-box/slot1/target/debug/deps/speech_model_download-ca45b5ffb95e9e8b)
+
+running 1 test
+test the_real_model_is_fetched_stopped_resumed_and_checked_against_its_pin ... ignored, needs the network: it fetches the 16.9 MB model from huggingface.co (run by hand)
+
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/text_changed_headless.rs (/home/fs/azul-box/slot1/target/debug/deps/text_changed_headless-fe27ff315c4b5057)
+
+running 4 tests
+test text_changed_fires_from_the_timer_pass_after_the_commit ... ok
+test text_changed_fires_for_a_direct_create_text_input_outside_any_pass ... ok
+test backspace_reports_an_edit_the_app_can_map_to_its_block ... ok
+test an_ack_without_a_re_render_survives_the_next_relayout_and_is_not_re_committed ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.65s
+
+     Running tests/theme_and_mode_are_two_names.rs (/home/fs/azul-box/slot1/target/debug/deps/theme_and_mode_are_two_names-810aa15b9280d884)
+
+running 4 tests
+test the_signatures_say_which_call_is_the_mode_and_which_the_theme ... ok
+test the_relayout_reasons_keep_their_values_across_the_rename ... ok
+test app_config_with_mode_sets_the_mode_and_leaves_the_theme_alone ... ok
+test layout_reads_the_mode_and_the_theme_and_a_callback_sets_the_mode ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.73s
+
+     Running tests/transient_window_layout.rs (/home/fs/azul-box/slot1/target/debug/deps/transient_window_layout-48052fa8da2b6f50)
+
+running 51 tests
+[azul][div-as-text] node 3 is a <div> whose only child is the text "Choose your colour". A div is a generic container and says nothing about what the text IS. Use create_span_with_text for a label or a control's text (inline, stays inside its line box) or create_p_with_text for prose (block, announced as a paragraph). Assistive technology reads the element to decide what a thing is, and a div tells it nothing. (suppress with AZ_SUPPRESS=div_as_text)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (3 nodes: node 1 (.dialog-stop), node 3 (a Dialog "Delete it?"), node 9 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (1 node: node 5). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (3 nodes: node 1 (.dialog-stop), node 3 (a Dialog "Delete it?"), node 9 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] nodes that declare accessibility but have neither an `accessibility_name` nor a `labelled_by` (1 node: node 2 (a Combobox "\u{e5c5}") as ComboBox). It is in the tree and anonymous, with no text of its own to derive a name from, and only the CALL SITE knows what it is called: add `.with_accessibility_name("...")` there - it MERGES, so the role, value and states survive - or point at the label you already render with `.with_accessibility_labelled_by(node)`, which cannot drift out of sync the way a copied string does. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_closed_transient_window_opens_nothing ... ok
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (1 node: node 3). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)test a_clip_mask_on_the_node_is_the_popups_shape ... ok
+
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 0 (a Dialog "Delete it?"), node 6 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_control_inside_the_dialog_closes_it_with_its_return_value ... ok
+test a_dismissed_node_stays_closed_while_the_app_still_says_open ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 0 (a Dialog "Delete it?"), node 6 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_drop_on_a_zone_re_anchors_and_the_torn_attribute_is_followed ... ok
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (1 node: node 3). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 3). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_cancel_that_prevents_default_keeps_the_modal_dialog_open ... ok
+[azul][a11y-shape] nodes that declare accessibility but have neither an `accessibility_name` nor a `labelled_by` (1 node: node 2 (a Combobox "\u{e5c5}") as ComboBox). It is in the tree and anonymous, with no text of its own to derive a name from, and only the CALL SITE knows what it is called: add `.with_accessibility_name("...")` there - it MERGES, so the role, value and states survive - or point at the label you already render with `.with_accessibility_labelled_by(node)`, which cannot drift out of sync the way a copied string does. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (3 nodes: node 1 (.dialog-stop), node 3 (a Dialog "Delete it?"), node 9 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (1 node: node 1). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 1). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_combobox_list_popup_does_not_take_focus ... ok
+test a_light_dismiss_blurs_the_popups_focused_field_before_it_closes ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 2 (a Dialog "Modal body goes here.")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] nodes that declare accessibility but have neither an `accessibility_name` nor a `labelled_by` (1 node: node 2 (a Combobox "\u{e5c5}") as ComboBox). It is in the tree and anonymous, with no text of its own to derive a name from, and only the CALL SITE knows what it is called: add `.with_accessibility_name("...")` there - it MERGES, so the role, value and states survive - or point at the label you already render with `.with_accessibility_labelled_by(node)`, which cannot drift out of sync the way a copied string does. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 0 (a Dialog "Delete it?"), node 6 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_list_popup_closes_when_its_parent_window_is_deactivated ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 0 (a Dialog "Modal body goes here.")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_modal_dialog_opens_in_a_titled_window_of_its_own_centred_over_its_parent ... ok
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (1 node: node 2 (a Dialog)). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 4 (a Dialog "Switch branch")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 1 (.stop-before), node 4 (.stop-after)). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_modal_the_app_reopens_after_its_close_button_closed_it_shows_again ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 1). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 0 (a Dialog "Switch branch")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_focus_taking_popup_survives_its_parent_resigning_the_keyboard ... ok
+test a_drag_on_the_plane_keeps_following_the_pointer_outside_it ... ok
+test a_navigation_key_the_list_window_receives_moves_its_active_option_not_focus ... ok
+test a_popup_opened_by_its_attribute_owes_focus_back_on_dismissal ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (3 nodes: node 1 (.dialog-stop), node 3 (a Dialog "Delete it?"), node 9 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (3 nodes: node 1 (.dialog-stop), node 3 (a Dialog "Delete it?"), node 9 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (1 node: node 3). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+test a_key_the_parent_receives_while_its_picker_is_open_drives_the_picker ... ok
+test a_rebuild_that_only_makes_fresh_callback_payloads_is_no_content_change ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 0 (a Dialog "Switch branch")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_press_in_the_parent_dismisses_an_outside_popup_once ... ok
+test a_keyboard_opened_picker_leaves_exactly_one_ring ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 0 (a Dialog "Delete it?"), node 6 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (3 nodes: node 1 (.dialog-stop), node 3 (a Dialog "Delete it?"), node 9 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 0 (a Dialog "Delete it?"), node 6 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_transparent_popup_renders_alpha_and_a_non_rectangular_shape ... ok
+[azul][div-as-text] node 1 is a <div> whose only child is the text "Choose your colour". A div is a generic container and says nothing about what the text IS. Use create_span_with_text for a label or a control's text (inline, stays inside its line box) or create_p_with_text for prose (block, announced as a paragraph). Assistive technology reads the element to decide what a thing is, and a div tells it nothing. (suppress with AZ_SUPPRESS=div_as_text)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 0 (a Dialog "Switch branch")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_press_in_the_parent_of_a_modal_dialog_reaches_nothing_there ... ok
+test an_escape_at_the_owner_of_a_popup_child_window_tells_the_app_it_was_dismissed ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (3 nodes: node 1 (.dialog-stop), node 3 (a Dialog "Delete it?"), node 9 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (3 nodes: node 1 (.dialog-stop), node 3 (a Dialog "Delete it?"), node 9 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 0 (a Dialog "Delete it?"), node 6 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 0 (a Dialog "Switch branch")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test a_popup_autofocuses_only_once ... ok
+test a_press_inside_a_modal_dialog_never_closes_it ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 0 (a Dialog "Delete it?"), node 6 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 0 (a Dialog "Delete it?"), node 6 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test an_escape_at_the_owner_reaches_its_modal_dialogs_child_window_at_once ... ok
+test an_escape_in_the_parent_does_not_reach_the_dialog_it_shows ... ok
+test an_inline_panel_the_first_dom_opens_costs_one_layout_pass ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 0 (a Dialog "Switch branch")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test an_inline_docked_panel_is_content_of_its_zone_and_moves_between_zones ... ok
+test an_open_transient_window_becomes_a_child_window_of_its_measured_size ... ok
+[azul][a11y-shape] nodes that declare accessibility but have neither an `accessibility_name` nor a `labelled_by` (1 node: node 2 (a Combobox "\u{e5c5}") as ComboBox). It is in the tree and anonymous, with no text of its own to derive a name from, and only the CALL SITE knows what it is called: add `.with_accessibility_name("...")` there - it MERGES, so the role, value and states survive - or point at the label you already render with `.with_accessibility_labelled_by(node)`, which cannot drift out of sync the way a copied string does. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (1 node: node 5). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+test an_outside_only_popup_leaves_escape_to_its_content_but_closes_on_an_outside_press ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 0 (a Dialog "Switch branch")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] nodes that declare accessibility but have neither an `accessibility_name` nor a `labelled_by` (1 node: node 2 (a Combobox "\u{e5c5}") as ComboBox). It is in the tree and anonymous, with no text of its own to derive a name from, and only the CALL SITE knows what it is called: add `.with_accessibility_name("...")` there - it MERGES, so the role, value and states survive - or point at the label you already render with `.with_accessibility_labelled_by(node)`, which cannot drift out of sync the way a copied string does. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (1 node: node 3). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+test closing_a_torn_off_toplevel_dismisses_the_node ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 0 (a Dialog "Switch branch")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] nodes that declare accessibility but have neither an `accessibility_name` nor a `labelled_by` (1 node: node 2 (a Combobox "\u{e5c5}") as ComboBox). It is in the tree and anonymous, with no text of its own to derive a name from, and only the CALL SITE knows what it is called: add `.with_accessibility_name("...")` there - it MERGES, so the role, value and states survive - or point at the label you already render with `.with_accessibility_labelled_by(node)`, which cannot drift out of sync the way a copied string does. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 0 (a Dialog "Switch branch")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test an_arrow_in_the_picker_popup_moves_saturation_by_one_percent ... ok
+test a_popover_opened_and_dismissed_by_a_press_outside_eight_times_closes_its_window_each_time ... ok
+test down_on_a_closed_combobox_opens_its_list ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 1 (.stop-before), node 4 (.stop-after)). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test down_in_the_field_makes_an_option_active_and_focus_stays_on_the_field ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (3 nodes: node 1 (.dialog-stop), node 3 (a Dialog "Delete it?"), node 9 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test enter_in_the_field_picks_the_active_option_and_closes_the_list ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 1 (.stop-before), node 4 (.stop-after)). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 1 (.stop-before), node 4 (.stop-after)). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 0 (a Dialog "Delete it?"), node 6 (.dialog-ok "OK")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test escape_in_a_modal_dialog_runs_cancel_then_closes_it_and_hands_focus_back ... ok
+test escape_in_the_parent_dismisses_its_popups ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (2 nodes: node 1 (.stop-before), node 4 (.stop-after)). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test escape_in_the_key_window_picker_returns_focus_through_the_activation_round_trip ... ok
+test escape_in_the_parent_closes_the_picker_without_blurring_the_swatch ... ok
+test escape_in_the_parent_closes_the_picker_and_shift_tab_moves_back_from_the_swatch ... ok
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (1 node: node 5). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (1 node: node 5). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+test clicking_a_color_input_opens_and_closes_its_picker_popup ... ok
+test an_arrow_off_the_last_day_turns_the_month_and_focus_lands_on_the_day_it_aimed_at ... ok
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (1 node: node 6 (a Dialog "Popover content")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+test set_transient_window_torn_tears_off_and_docks_with_events ... ok
+test escape_in_the_popup_dismisses_it_and_reaches_the_parent ... ok
+test toggling_open_across_rebuilds_opens_keeps_refreshes_and_closes ... ok
+test the_widgets_demo_popover_closes_again_on_a_second_click ... ok
+test dragging_the_grip_tears_the_picker_off_and_dragging_it_back_docks_it ... ok
+test escape_in_the_picker_closes_it_and_tab_moves_on_from_the_swatch ... ok
+test escape_after_the_picker_changed_the_colour_and_the_app_rebuilt_still_returns_to_the_swatch ... ok
+test the_eyedropper_answer_is_routed_to_the_picker_that_asked ... ok
+
+test result: ok. 51 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.72s
+
+   Doc-tests azul
+
+running 3 tests
+test /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs - __ffi_internal::__dll_api_inner::dll::AzRefAny::new_serde (line 196874) ... ignored
+test dll/src/desktop/shell2/common/event.rs - desktop::shell2::common::event::LatchedRequest (line 3025) ... ignored
+test dll/src/desktop/shell2/common/event.rs - desktop::shell2::common::event::PlatformWindow::rearm_debug_poll (line 14629) ... ignored
+
+test result: ok. 0 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+zero-test-guard: OK — every test binary in dll-default-tests.txt ran at least one test.
+=== STEP dll_default_tests: exit 0 ===
+=== STEP srcgate: srcgate ===
+   Compiling azul-srcgate v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-srcgate)
+    Finished `test` profile [unoptimized] target(s) in 28.85s
+     Running unittests src/lib.rs (/home/fs/azul-box/slot1/target/debug/deps/azul_srcgate-7de8446f1b2e7b6a)
+
+running 15 tests
+test find::tests::a_call_is_its_path_as_written_and_a_method_or_a_definition_is_none ... ok
+test find::tests::a_macro_is_the_name_a_bang_and_an_opening_delimiter ... ok
+test find::tests::lines_are_the_files_and_comments_and_test_items_are_not_read ... ok
+test gate::tests::a_rule_finds_its_planted_case_and_not_its_clean_one_nor_in_tests_or_comments ... ok
+test find::tests::methods_are_found_with_a_turbofish_and_idents_and_strings_by_value ... ok
+test gate::tests::allowances_take_their_hits_count_them_and_go_stale ... ok
+test lex::tests::a_test_function_outside_a_test_module_is_blanked_too ... ok
+test lex::tests::test_items_are_left_out_and_any_test_is_not ... ok
+test lex::tests::code_blanks_test_items_and_comments_and_keeps_every_line ... ok
+test tree::tests::a_module_without_a_file_is_a_problem_not_a_panic ... ok
+test lex::tests::the_lexer_reads_strings_and_skips_comments_chars_and_lifetimes ... ok
+test tree::tests::the_tree_follows_modules_beside_and_below_their_parent_and_path_attributes ... ok
+test gate::tests::a_rule_that_misses_its_planted_case_fails - should panic ... ok
+test gate::tests::a_rule_without_its_cases_fails - should panic ... ok
+test gate::tests::a_rule_that_finds_its_clean_case_fails - should panic ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running tests/alloc_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/alloc_gate-e1ac114d248a68ef)
+
+running 3 tests
+test every_allowance_names_a_parser_file ... ok
+test the_rule_reads_the_size_of_each_form ... ok
+test a_size_reserved_in_a_parser_is_bounded_by_something_the_reader_holds ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+     Running tests/azlin_handle_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/azlin_handle_gate-ade60ef3719e1365)
+
+running 5 tests
+test a_planted_job_that_names_the_bytes_and_a_second_opener_are_caught ... ok
+test x_delta_struct3_12_every_spelling_of_the_opener_and_a_new_kit_function_that_makes_the_bytes_are_caught ... ok
+test x_delta_struct4_1_every_place_that_makes_the_encryptions_gate_is_a_counted_line_whatever_its_spelling ... ok
+test x_delta_struct4_6_every_place_that_opens_the_plain_bytes_of_a_drive_is_a_counted_line ... ok
+test the_bytes_of_an_azlin_drive_are_named_in_the_kit_only_and_one_place_opens_a_drive ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.80s
+
+     Running tests/chose_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/chose_gate-af055a30690c6815)
+
+running 3 tests
+test a_row_of_the_list_that_no_module_uses_is_a_finding ... ok
+test a_planted_chose_in_a_module_that_is_not_listed_is_caught_and_the_listed_job_is_not ... ok
+test only_the_listed_modules_name_a_chose ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.98s
+
+     Running tests/ci_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/ci_gate-5a2d7180d1bba375)
+
+running 2 tests
+test the_step_finder_reads_steps_by_their_name_line ... ok
+test a_ci_step_runs_the_source_gates_and_fails_a_run_in_which_no_test_ran ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ci_storage_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/ci_storage_gate-67006a5a7287eb5d)
+
+running 4 tests
+test the_step_finder_reads_the_scripts_of_steps_and_not_their_comments ... ok
+test a_step_runs_clippy_over_the_crates_that_deny_the_panic_family ... ok
+test a_step_of_the_preflight_checks_the_panic_surface_against_its_list ... ok
+test every_cargo_fuzz_project_is_built_by_a_ci_step ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ci_updater_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/ci_updater_gate-a23d2cdca4958d4e)
+
+running 3 tests
+test the_command_finder_joins_continued_lines ... ok
+test the_ci_runs_the_layout_tests_with_the_updater_feature ... ok
+test the_updater_and_its_tests_are_behind_the_feature_the_ci_passes ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/confirm_purge_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/confirm_purge_gate-b9af7d2385450eef)
+
+running 3 tests
+test a_row_of_the_list_that_no_module_uses_is_a_finding ... ok
+test a_planted_confirmation_in_a_module_that_is_not_listed_is_caught_and_the_listed_command_is_not ... ok
+test only_the_listed_modules_record_a_purge_confirmation ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.03s
+
+     Running tests/conformance_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/conformance_gate-75efeed895242966)
+
+running 11 tests
+test a_program_is_a_renderer_in_the_generator_and_a_runner_in_the_script ... ok
+test cases::a_language_that_is_not_shipped_is_skipped ... ok
+test cases::a_pending_binding_is_reported_pending_and_does_not_fail ... ok
+test cases::a_ledger_line_of_a_language_that_is_not_shipped_must_go ... ok
+test cases::a_pending_binding_is_pending_under_the_memtest_too ... ok
+test the_ledger_is_exactly_the_shipped_bindings_that_have_no_program ... ok
+test cases::half_a_program_fails_whatever_the_ledger_says ... ok
+test cases::a_ledger_line_of_a_binding_that_has_a_program_now_must_go ... ok
+test cases::a_shipped_binding_with_neither_a_program_nor_a_ledger_line_fails ... ok
+test cases::a_passing_program_passes_next_to_the_pending_bindings ... ok
+test cases::a_failing_program_still_fails_the_script ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.95s
+
+     Running tests/durable_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/durable_gate-14cc2817e0956229)
+
+running 5 tests
+test print_writes ... ignored, X-EDGE-C-1: prints the raw writes; the list above is written from it
+test every_allowance_names_a_file_that_exists ... ok
+test a_write_named_in_a_comment_a_test_a_message_or_made_by_a_folder_handle_is_no_raw_write ... ok
+test a_planted_raw_write_in_an_unlisted_file_is_caught_and_a_listed_one_is_counted ... ok
+test files_are_put_in_place_only_through_the_durable_module_and_the_counted_allowances ... ok
+
+test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.24s
+
+     Running tests/enc_state_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/enc_state_gate-23620e9e131f1353)
+
+running 3 tests
+test x_ar5b_3_a_plant_of_each_of_the_three_forms_is_caught_with_its_line ... ok
+test x_ar5b_3_the_gate_reads_every_drive_method_of_the_auto_encrypted_drive ... ok
+test x_ar5b_3_the_encryption_state_is_asked_in_one_shape ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.44s
+
+     Running tests/env_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/env_gate-970d80ab9737ebdf)
+
+running 6 tests
+test print_reads ... ignored, ENV-1: prints the reads; the lists above are written from it
+test the_rules_tell_the_five_kinds_apart ... ok
+test a_planted_read_is_caught_in_an_unlisted_file_counted_in_a_listed_one_and_goes_stale ... ok
+test every_allowance_names_its_reason ... ok
+test a_name_in_a_settings_file_a_comment_or_a_test_is_no_finding ... ok
+test the_environment_is_read_only_where_the_list_says ... ok
+
+test result: ok. 5 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 8.77s
+
+     Running tests/footprint_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/footprint_gate-13d934345050042c)
+
+running 3 tests
+test lane_az_2_each_of_the_three_plants_is_caught_with_its_line ... ok
+test x_delta_integrity3_1_a_lying_witness_and_the_calls_that_turn_it_into_a_proof_are_caught ... ok
+test lane_az_2_an_entry_name_is_written_in_one_place_and_a_keyring_says_what_it_is ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.60s
+
+     Running tests/ignore_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/ignore_gate-80b435b372a584ad)
+
+running 4 tests
+test an_ignore_planted_in_a_raw_string_is_no_ignore ... ok
+test the_scanner_reads_every_spelling_of_an_ignore_and_nothing_that_only_looks_like_one ... ok
+test an_ignore_with_no_reason_or_no_id_fails_and_one_that_names_its_row_passes ... ok
+test every_ignored_test_of_the_apps_names_the_row_that_tracks_it ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.47s
+
+     Running tests/index_profile_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/index_profile_gate-6d85fb7acaefa725)
+
+running 4 tests
+test a_register_id_is_upper_case_words_that_end_in_a_number ... ok
+test a_default_source_and_a_test_profile_in_shipped_code_are_caught_and_the_tests_are_not_read ... ok
+test a_planted_none_source_without_its_reason_is_caught_and_an_annotated_one_passes ... ok
+test every_way_out_of_a_restore_source_in_shipped_code_says_why_and_a_test_profile_is_in_none ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.66s
+
+     Running tests/key_consumers_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/key_consumers_gate-32de6162761929f4)
+
+running 9 tests
+test a_consumer_that_is_also_a_function_of_the_data_path_is_a_finding ... ok
+test a_macro_is_named_by_its_macro_rules_line ... ok
+test the_e2e_harness_is_no_consumer_and_no_finding ... ok
+test x_delta_keys3_2_a_planted_writer_of_the_drop_key_file_is_found_and_a_reader_is_not ... ok
+test x_delta_azdrive_keys_5_a_planted_function_that_uses_the_key_unlisted_and_a_stale_entry_are_caught ... ok
+test x_delta_struct_keystate_8_an_alias_a_path_call_and_a_macro_body_are_found ... ok
+test the_registry_names_its_functions_in_strings_the_gate_can_read ... ok
+test the_baseline_is_what_the_scanner_finds ... ok
+test x_delta_azdrive_keys_5_every_function_that_seals_or_opens_with_the_drive_key_is_a_consumer_or_the_data_path ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.64s
+
+     Running tests/keyring_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/keyring_gate-b44beb49b2812375)
+
+running 5 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the reads; the list above is written from it
+test a_switch_named_in_a_comment_a_test_or_a_message_is_no_read ... ok
+test a_planted_read_of_a_switch_in_an_unlisted_file_is_caught_and_a_listed_one_is_counted ... ok
+test every_consumer_of_a_stand_in_asks_the_run_modes_hooks ... ok
+test the_test_switches_are_read_only_in_the_listed_files ... ok
+
+test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 11.55s
+
+     Running tests/lint_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/lint_gate-3ef985baa4feace3)
+
+running 9 tests
+test a_free_function_is_told_from_a_method_of_the_same_name ... ok
+test a_function_denies_indexing_by_the_attribute_above_it_and_by_no_other ... ok
+test a_second_function_of_the_same_name_has_to_deny_it_too ... ok
+test the_panic_family_is_found_whole_in_an_inner_attribute_and_nowhere_else ... ok
+test a_later_allow_a_function_s_allow_and_an_expect_are_found_with_their_lines ... ok
+test a_counted_site_is_counted_and_one_more_is_a_new_site ... ok
+test the_parsers_of_a_header_a_key_file_and_a_hex_text_cannot_index_out_of_bounds ... ok
+test the_modules_that_read_untrusted_bytes_deny_the_panic_family_outside_tests ... ok
+test nothing_in_the_shipped_code_of_these_crates_lowers_a_panic_lint_below_the_deny ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+     Running tests/memory_keyring_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/memory_keyring_gate-bcf261e9b96b661a)
+
+running 7 tests
+test a_header_is_told_from_a_line_of_an_array ... ok
+test a_planted_resolver_that_is_not_2_or_3_is_caught_and_those_are_not ... ok
+test the_workspace_resolves_features_with_resolver_2 ... ok
+test a_planted_name_outside_a_dev_dependencies_table_is_caught_and_the_dev_ones_are_not ... ok
+test a_definition_that_lists_something_or_stands_in_another_manifest_is_a_finding ... ok
+test the_feature_is_named_in_dev_dependencies_only ... ok
+test the_feature_is_defined_once_as_an_empty_list_and_the_crates_that_reach_the_keyring_name_it ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/names_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/names_gate-78e5c3722ef62766)
+
+running 11 tests
+test print_hits ... ignored, X-EDGE-C-1: prints the hits; the list above is written from it
+test every_allowance_names_a_file_that_exists ... ok
+test x_delta_struct3_18_the_dependency_is_found_in_every_spelling_of_a_manifest ... ok
+test x_delta_struct3_18_a_path_call_and_a_purpose_in_a_variable_are_caught_in_a_crate_nobody_listed ... ok
+test the_drives_protocol_keys_urls_and_messages_are_no_bookkeeping_name ... ok
+test a_planted_bookkeeping_literal_and_a_parent_of_call_in_an_unlisted_file_are_caught ... ok
+test x_delta_struct4_7_a_bare_call_an_alias_and_a_function_value_of_the_walks_are_counted_lines ... ok
+test a_planted_walk_local_an_on_disk_key_and_the_two_new_walks_are_caught_and_counted ... ok
+test a_planted_use_of_the_deleted_walks_is_caught_and_the_makers_are_counted ... ok
+test the_bookkeeping_name_is_spelled_in_names_rs_and_parent_of_is_called_from_the_list ... ok
+test x_delta_struct3_18_no_other_crate_that_depends_on_azul_storage_admits_or_makes_a_name ... ok
+
+test result: ok. 10 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.53s
+
+     Running tests/platform_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/platform_gate-11bcee95664811bf)
+
+running 4 tests
+test print_hits ... ignored, X-EDGE-C-1: prints the hits; the list above is written from it
+test every_allowance_names_a_file_that_exists ... ok
+test the_rules_find_what_they_plant_and_leave_the_clean_code_alone ... ok
+test the_system_is_asked_in_one_place_and_a_probe_that_cannot_answer_is_never_endless ... ok
+
+test result: ok. 3 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.17s
+
+     Running tests/read_targets.rs (/home/fs/azul-box/slot1/target/debug/deps/read_targets-987dac2c76958ac9)
+
+running 4 tests
+test a_table_whose_path_names_no_file_is_no_target ... ok
+test without_the_table_the_same_files_are_files_no_build_compiles ... ok
+test a_bin_that_stands_where_its_manifest_says_is_read_with_its_modules ... ok
+test the_tray_binary_of_the_bridge_is_read_by_the_gates_that_read_the_bridge ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.01s
+
+     Running tests/retired_delete_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/retired_delete_gate-fb3ac865c8215957)
+
+running 4 tests
+test a_deleter_that_does_not_ask_is_found_and_one_that_does_is_not ... ok
+test a_deleter_in_a_crate_the_gate_used_to_leave_out_is_found ... ok
+test the_table_of_the_evidence_is_asked_in_one_place_and_that_is_the_one_gate ... ok
+test every_deleter_of_data_the_history_may_still_name_asks_the_one_gate ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.59s
+
+     Running tests/scratch_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/scratch_gate-7ca6303977286781)
+
+running 8 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the reads; the list above is written from it
+test every_allowance_names_a_file_that_exists ... ok
+test a_local_named_temp_dir_a_comment_a_message_and_a_test_are_no_read ... ok
+test another_types_keep_a_definition_a_comment_and_a_test_are_no_piece_of_the_procedure ... ok
+test a_planted_temp_dir_read_in_an_unlisted_file_is_caught_and_a_listed_one_is_counted ... ok
+test a_planted_mark_downloaded_outside_scratch_rs_is_caught_and_a_listed_one_is_counted ... ok
+test a_planted_open_copy_composed_by_hand_is_caught_and_a_listed_one_is_counted ... ok
+test the_temp_folder_is_read_in_scratch_rs_and_the_counted_allowances_only ... ok
+
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.18s
+
+     Running tests/speech_engine_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/speech_engine_gate-c10165ef55a36991)
+
+running 5 tests
+test the_check_script_may_test_and_compile_it_but_never_make_a_thing_to_ship_and_no_workflow_runs_it ... ok
+test a_workflow_or_a_script_or_another_manifest_that_names_it_fails ... ok
+test a_feature_list_of_azul_dll_that_holds_it_fails_and_its_definition_and_comments_do_not ... ok
+test the_code_it_gates_documentation_and_the_fetch_script_comments_may_name_it ... ok
+test nothing_that_ships_or_builds_for_others_names_the_static_speech_engine ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.44s
+
+     Running tests/todo_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/todo_gate-676410e14847dd76)
+
+running 5 tests
+test a_root_that_holds_too_few_files_was_read_in_the_wrong_place ... ok
+test a_planted_todo_or_unimplemented_is_caught_with_its_file_and_line ... ok
+test a_todo_in_test_code_or_a_comment_is_no_finding_and_a_file_no_build_compiles_is ... ok
+test the_gate_reads_the_shipped_files_of_the_three_crates_and_not_their_tests ... ok
+test the_storage_crates_hold_no_todo_and_no_unimplemented ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
+
+     Running tests/token_server_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/token_server_gate-4d6046ca6033d8f1)
+
+running 6 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
+test the_identifier_in_a_comment_a_string_or_a_test_is_no_site ... ok
+test a_new_reader_of_the_entrys_address_is_caught_and_a_listed_one_is_counted ... ok
+test x_delta_struct4_5_a_use_of_the_resolver_with_a_bool_is_a_counted_line_whatever_its_spelling ... ok
+test a_third_place_that_chooses_the_token_server_is_caught_whatever_its_spelling ... ok
+test the_drive_entrys_token_server_address_is_named_only_in_the_listed_files ... ok
+
+test result: ok. 5 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 4.69s
+
+     Running tests/transport_class_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/transport_class_gate-3bd27194cbf8ccb4)
+
+running 4 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
+test a_new_foreign_site_is_caught_and_a_listed_one_is_counted ... ok
+test an_azlin_transport_a_comment_and_a_test_are_no_foreign_site ... ok
+test a_foreign_transport_is_made_only_in_the_listed_files ... ok
+
+test result: ok. 3 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.76s
+
+     Running tests/tree_reads.rs (/home/fs/azul-box/slot1/target/debug/deps/tree_reads-bf3f8fb6a5cff4c6)
 
 running 1 test
