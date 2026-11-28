@@ -1,0 +1,10 @@
+box job 1795845121-b3da on fs-To-be-filled-by-O-E-M (slot 1)
+ref: ci-wip/sidebar = c82e7f241ac4136143b36f28ce5bd98f78355af9
+command: cargo test -p azul-layout --lib --features "azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater" --no-fail-fast -- sidebar inspector location_bar action_sheet app_frame pie_marker 2>&1 | tail -150
+started: 2026-11-28T06:52:19+0100
+
+=== box: checkout ===
+$ git fetch -q origin c82e7f241ac4136143b36f28ce5bd98f78355af9
+$ git checkout -q -f --detach c82e7f241ac4136143b36f28ce5bd98f78355af9
+$ git clean -fdxq
+=== box: begins ===
