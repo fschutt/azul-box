@@ -1,0 +1,13 @@
+{
+ "id": "1795835695-2609",
+ "ref": "ci-wip/keymodel",
+ "sha": "e91507131cebc40b63adae2b91216273f7b24052",
+ "cmd": "set +e; V=\"^test result|^test .* FAILED|panicked at|^error(\\[E[0-9]+\\])?:|^failures:|could not compile\"; cargo test -p azul-dll --lib --features build-dll --no-fail-fast iroh > dll_iroh.txt 2>&1; echo \"dll_iroh=$?\"; grep -E \"$V\" dll_iroh.txt | head -40; cargo test -p azul-dll --lib --features build-dll --no-fail-fast keyring > dll_keyring.txt 2>&1; echo \"dll_keyring=$?\"; grep -E \"$V\" dll_keyring.txt | head -20",
+ "codegen": true,
+ "artifacts": [
+  "dll_iroh.txt",
+  "dll_keyring.txt"
+ ],
+ "by": "model",
+ "created": "2026-11-28T04:14:55+0100"
+}
