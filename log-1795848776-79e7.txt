@@ -1,0 +1,29 @@
+box job 1795848776-79e7 on fs-To-be-filled-by-O-E-M (slot 2)
+ref: 6f91b5a78a973595921a8dc7bf15e8b0e41e39f7 = 6f91b5a78a973595921a8dc7bf15e8b0e41e39f7
+command: set -o pipefail; cargo build -p azul-dll --features build-dll 2>&1 | tail -2; D=$(mktemp -d); cp target/debug/libazul.so $D/ && export AZ_LINK_PATH=$D; cargo test -p AzClock --lib --no-fail-fast 2>&1 | grep -E "^(error|warning: unused)|^test result|FAILED|panicked|^  --> |^error\[" | head -60
+codegen first: yes
+started: 2026-11-28T08:10:47+0100
+
+=== box: checkout ===
+$ git fetch -q origin 6f91b5a78a973595921a8dc7bf15e8b0e41e39f7
+$ git checkout -q -f --detach 6f91b5a78a973595921a8dc7bf15e8b0e41e39f7
+$ git clean -fdxq
+=== box: codegen (cargo run -r -p azul-doc codegen all) ===
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+   Compiling azul-doc v0.0.8 (/home/fs/azul-box/slot2/src/doc)
+    Finished `release` profile [optimized + debuginfo] target(s) in 2m 24s
+     Running `/home/fs/azul-box/slot2/target/release/azul-doc codegen all`
+[CODEGEN] Generating all language bindings using v2...
+
+Building IR from api.json...
+IR built: 1713 structs, 1375 enums, 27875 functions
+[1/35] Generating DLL internal API...
