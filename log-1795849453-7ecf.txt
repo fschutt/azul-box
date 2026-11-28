@@ -1,0 +1,22 @@
+box job 1795849453-7ecf on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 7e5b0e1e74bf0c8c3ea6414d84fd867edffe3cef = 7e5b0e1e74bf0c8c3ea6414d84fd867edffe3cef
+command: bash scripts/ci/azcode_phone_check.sh
+codegen first: yes
+started: 2026-11-28T08:25:00+0100
+
+=== box: checkout ===
+$ git fetch -q origin 7e5b0e1e74bf0c8c3ea6414d84fd867edffe3cef
+$ git checkout -q -f --detach 7e5b0e1e74bf0c8c3ea6414d84fd867edffe3cef
+$ git clean -fdxq
+=== box: codegen (cargo run -r -p azul-doc codegen all) ===
+   Compiling azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
