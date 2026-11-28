@@ -1,0 +1,14 @@
+box job 1795848723-0eec on fs-To-be-filled-by-O-E-M (slot 2)
+ref: 87d7bb705b2201f8ba82a4cb4cda31ac29e3e952 = 87d7bb705b2201f8ba82a4cb4cda31ac29e3e952
+command: set +e; rustup target add aarch64-apple-ios 2>&1 | tail -2; cargo check --target aarch64-apple-ios -p azcloud-kit -p azul-storage -p azul-bridge -p azul-mail-core 2>&1 | grep -E "^(error|warning: unused)|could not compile|Finished|cannot find|E0" | head -30; echo "RESULT done"
+started: 2026-11-28T08:09:58+0100
+
+=== box: checkout ===
+$ git fetch -q origin 87d7bb705b2201f8ba82a4cb4cda31ac29e3e952
+$ git checkout -q -f --detach 87d7bb705b2201f8ba82a4cb4cda31ac29e3e952
+$ git clean -fdxq
+=== box: begins ===
+info: downloading component rust-std
+error: failed to run custom build command for `zstd-sys v2.1.2+zstd.1.5.7`
+RESULT done
+=== box: finished with exit 0 ===
