@@ -1,0 +1,10 @@
+{
+ "id": "1795833174-f04e",
+ "ref": "ci-wip/iokey3",
+ "sha": "2b9ce1aca29e06962710e79bf6db45ec4c4759ca",
+ "cmd": "d=$(mktemp -d); rustup target add aarch64-apple-ios-sim aarch64-apple-darwin >/dev/null 2>&1; F=\"std,logging,link-static,a11y,map-tiles,pdf,debug-server,e2e-scripting,test-hooks,iroh\"; scripts/ci/ios_cross_check.sh \"$F\"; ios=$?; echo \"IOS_CHECK_EXIT=$ios\"; AZ_IOS_CHECK_TARGET=aarch64-apple-darwin scripts/ci/ios_cross_check.sh \"$F\"; mac=$?; echo \"MAC_CHECK_EXIT=$mac\"; cargo check -p AzSelfTest --all-targets > $d/st1.txt 2>&1; st1=$?; echo \"SELFTEST_CHECK_EXIT=$st1\"; grep -E \"^error\" -A12 $d/st1.txt | head -60; python3 scripts/ci/test_ios_sim_feed.py > $d/py1.txt 2>&1; p1=$?; python3 scripts/ci/test_ios_phone_selftest.py > $d/py2.txt 2>&1; p2=$?; python3 scripts/ci/test_ios_sim_selftest.py > $d/py3.txt 2>&1; p3=$?; python3 scripts/test_ios_symbol_gate.py > $d/py4.txt 2>&1; p4=$?; echo \"PY_EXITS=$p1,$p2,$p3,$p4\"; cargo test -p azul-dll --lib -- ios_display ios_logic apple_logic apple_invariants ios_shell_invariants ios_gpu_invariants keyring biometric permission sensors capability lifecycle > $d/dll-lib.txt 2>&1; dll=$?; echo \"DLL_FILTER_EXIT=$dll\"; grep -E \"^test result|^failures:|FAILED|panicked at|^error\" $d/dll-lib.txt | head -40; cargo test -p azul-srcgate --no-fail-fast > $d/srcgate.txt 2>&1; sg=$?; echo \"SRCGATE_EXIT=$sg\"; grep -E \"FAILED|panicked at|^error\" $d/srcgate.txt | head -10; cargo test -p AzSelfTest > $d/st2.txt 2>&1; st2=$?; echo \"SELFTEST_TEST_EXIT=$st2\"; grep -E \"^test result|FAILED|panicked at|^error\" $d/st2.txt | head -20; exit $((ios + mac + st1 + p1 + p2 + p3 + p4 + dll + sg + st2))",
+ "codegen": true,
+ "artifacts": [],
+ "by": "ios",
+ "created": "2026-11-28T03:32:54+0100"
+}
