@@ -1,0 +1,27 @@
+{
+ "id": "1795846553-75ea",
+ "exit": 1,
+ "started": "2026-11-28T07:19:42+0100",
+ "finished": "2026-11-28T07:27:53+0100",
+ "seconds": 492,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "9537dbb5811a2a2e88f0004465eb75940a4df065",
+ "ref": "ci-wip/sidebar",
+ "slot": 1,
+ "artifacts": [
+  {
+   "path": "artifacts/1795846553-75ea/api.json",
+   "bytes": 10536686
+  }
+ ],
+ "artifacts_skipped": [
+  {
+   "path": "api.diff",
+   "reason": "no match"
+  },
+  {
+   "path": "api.round1.json",
+   "reason": "no match"
+  }
+ ]
+}
