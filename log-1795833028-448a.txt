@@ -4,575 +4,7 @@ command: MOBILE_APPS_ONLY=dll_check,apps_check,dll_default_tests,srcgate,clippy,
 codegen first: yes
 started: 2026-11-28T03:30:49+0100
 
-... (16971912 bytes of the start of the output left out)
-test the_table_of_the_evidence_is_asked_in_one_place_and_that_is_the_one_gate ... ok
-test every_deleter_of_data_the_history_may_still_name_asks_the_one_gate ... ok
-
-test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.59s
-
-     Running tests/scratch_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/scratch_gate-7ca6303977286781)
-
-running 8 tests
-test print_reads ... ignored, X-EDGE-C-1: prints the reads; the list above is written from it
-test every_allowance_names_a_file_that_exists ... ok
-test a_local_named_temp_dir_a_comment_a_message_and_a_test_are_no_read ... ok
-test another_types_keep_a_definition_a_comment_and_a_test_are_no_piece_of_the_procedure ... ok
-test a_planted_temp_dir_read_in_an_unlisted_file_is_caught_and_a_listed_one_is_counted ... ok
-test a_planted_mark_downloaded_outside_scratch_rs_is_caught_and_a_listed_one_is_counted ... ok
-test a_planted_open_copy_composed_by_hand_is_caught_and_a_listed_one_is_counted ... ok
-test the_temp_folder_is_read_in_scratch_rs_and_the_counted_allowances_only ... ok
-
-test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.18s
-
-     Running tests/speech_engine_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/speech_engine_gate-c10165ef55a36991)
-
-running 5 tests
-test the_check_script_may_test_and_compile_it_but_never_make_a_thing_to_ship_and_no_workflow_runs_it ... ok
-test a_workflow_or_a_script_or_another_manifest_that_names_it_fails ... ok
-test a_feature_list_of_azul_dll_that_holds_it_fails_and_its_definition_and_comments_do_not ... ok
-test the_code_it_gates_documentation_and_the_fetch_script_comments_may_name_it ... ok
-test nothing_that_ships_or_builds_for_others_names_the_static_speech_engine ... ok
-
-test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.44s
-
-     Running tests/todo_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/todo_gate-676410e14847dd76)
-
-running 5 tests
-test a_root_that_holds_too_few_files_was_read_in_the_wrong_place ... ok
-test a_planted_todo_or_unimplemented_is_caught_with_its_file_and_line ... ok
-test a_todo_in_test_code_or_a_comment_is_no_finding_and_a_file_no_build_compiles_is ... ok
-test the_gate_reads_the_shipped_files_of_the_three_crates_and_not_their_tests ... ok
-test the_storage_crates_hold_no_todo_and_no_unimplemented ... ok
-
-test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
-
-     Running tests/token_server_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/token_server_gate-4d6046ca6033d8f1)
-
-running 6 tests
-test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
-test the_identifier_in_a_comment_a_string_or_a_test_is_no_site ... ok
-test a_new_reader_of_the_entrys_address_is_caught_and_a_listed_one_is_counted ... ok
-test x_delta_struct4_5_a_use_of_the_resolver_with_a_bool_is_a_counted_line_whatever_its_spelling ... ok
-test a_third_place_that_chooses_the_token_server_is_caught_whatever_its_spelling ... ok
-test the_drive_entrys_token_server_address_is_named_only_in_the_listed_files ... ok
-
-test result: ok. 5 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 4.69s
-
-     Running tests/transport_class_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/transport_class_gate-3bd27194cbf8ccb4)
-
-running 4 tests
-test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
-test a_new_foreign_site_is_caught_and_a_listed_one_is_counted ... ok
-test an_azlin_transport_a_comment_and_a_test_are_no_foreign_site ... ok
-test a_foreign_transport_is_made_only_in_the_listed_files ... ok
-
-test result: ok. 3 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.76s
-
-     Running tests/tree_reads.rs (/home/fs/azul-box/slot1/target/debug/deps/tree_reads-bf3f8fb6a5cff4c6)
-
-running 1 test
-test every_rs_file_of_the_workspace_is_lexed_and_blanked_without_losing_a_byte_or_a_line ... ok
-
-test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.88s
-
-     Running tests/vault_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/vault_gate-5f05c95c6092d1aa)
-
-running 3 tests
-test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
-test a_new_plain_store_is_caught_and_a_sealed_one_a_comment_and_a_test_are_not ... ok
-test a_plain_period_store_is_made_only_in_the_listed_files ... ok
-
-test result: ok. 2 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.71s
-
-   Doc-tests azul_srcgate
-
-running 0 tests
-
-test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-
-zero-test-guard: OK — every test binary in azul-srcgate-tests.txt ran at least one test.
-=== STEP srcgate: exit 0 ===
-=== STEP clippy: cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets --features azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater -- -D warnings ===
-    Checking zeroize v1.9.0
-   Compiling syn v2.0.119
-   Compiling syn v3.0.4
-    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
-    Checking hybrid-array v0.4.14
-    Checking crypto-common v0.2.2
-    Checking block-buffer v0.12.1
-    Checking num-traits v0.2.19
-    Checking digest v0.11.3
-    Checking der v0.8.1
-    Checking stable_deref_trait v1.2.1
-   Compiling displaydoc v0.2.7
-   Compiling synstructure v0.13.2
-    Checking spki v0.8.0
-   Compiling zerovec-derive v0.11.6
-    Checking crypto-bigint v0.7.10
-   Compiling serde_derive v1.0.229
-   Compiling zerofrom-derive v0.1.7
-    Checking zerofrom v0.1.8
-   Compiling yoke-derive v0.8.2
-    Checking pkcs8 v0.11.0
-    Checking yoke v0.8.3
-    Checking hmac v0.13.0
-    Checking inout v0.2.2
-    Checking zerovec v0.11.8
-    Checking signature v3.0.0
-    Checking litemap v0.8.3
-    Checking writeable v0.6.4
-    Checking sec1 v0.8.1
-    Checking cipher v0.5.2
-    Checking zerotrie v0.2.5
-    Checking tinystr v0.8.4
-    Checking potential_utf v0.1.6
-    Checking icu_locale_core v2.3.0
-    Checking hkdf v0.13.0
-   Compiling curve25519-dalek-derive v0.1.1
-   Compiling zerocopy-derive v0.8.56
-    Checking serde_core v1.0.229
-    Checking universal-hash v0.6.1
-    Checking rustls-pki-types v1.15.1
-    Checking once_cell v1.21.4
-    Checking icu_collections v2.3.0
-    Checking icu_provider v2.3.1
-    Checking zerocopy v0.8.56
-    Checking elliptic-curve v0.14.1
-    Checking primefield v0.14.0
-    Checking sha2 v0.11.0
-   Compiling proc-macro2-diagnostics v0.10.1
-    Checking serde v1.0.229
-    Checking wnaf v0.14.1
-    Checking crossbeam-epoch v0.9.20
-    Checking rfc6979 v0.6.0
-    Checking smallvec v1.15.2
-    Checking rustls-webpki v0.103.16
-    Checking icu_normalizer v2.3.0
-    Checking ecdsa v0.17.0
-   Compiling ouroboros_macro v0.18.5
-    Checking crossbeam-deque v0.8.7
-    Checking icu_properties v2.3.0
-    Checking primeorder v0.14.0
-    Checking curve25519-dalek v5.0.0
-    Checking polyval v0.7.3
-    Checking aead v0.6.1
-   Compiling enumflags2_derive v0.7.12
-    Checking dirs-sys v0.5.0
-    Checking ouroboros v0.18.5
-    Checking ghash v0.6.0
-    Checking pathfinder_geometry v0.5.1
-    Checking idna_adapter v1.2.2
-    Checking enumflags2 v0.7.12
-    Checking rayon-core v1.13.0
-    Checking rustls v0.23.46
-    Checking bincode v1.3.3
-    Checking poly1305 v0.9.1
-    Checking ctr v0.10.1
-    Checking aes v0.9.3
-    Checking chacha20 v0.10.2
-    Checking ed25519 v3.0.0
-    Checking crypto-primes v0.7.2
-    Checking pkcs1 v0.8.0-rc.4
-    Checking either v1.18.0
-    Checking allsorts-azul v0.17.4
-    Checking rsa v0.10.0-rc.18
-    Checking rayon v1.12.0
-    Checking aes-gcm v0.11.1
-    Checking ed25519-dalek v3.0.0
-    Checking chacha20poly1305 v0.11.0
-    Checking x25519-dalek v3.0.0
-    Checking idna v1.1.0
-    Checking curve25519-dalek v4.1.3
-    Checking dirs v6.0.0
-    Checking form_urlencoded v1.2.3
-    Checking p256 v0.14.0
-    Checking p384 v0.14.0
-    Checking url v2.5.9
-    Checking serde_json v1.0.151
-    Checking rust-fontconfig v5.2.0
-    Checking ed25519-dalek v2.2.0
-    Checking webpki-root-certs v1.0.10
-    Checking getrandom v0.3.4
-   Compiling rustix v1.1.4
-    Checking rand_core v0.9.5
-    Checking linux-raw-sys v0.12.1
-    Checking ppv-lite86 v0.2.21
-    Checking wait-timeout v0.2.1
-    Checking bit-vec v0.8.0
-    Checking quick-error v1.2.3
-    Checking bit-set v0.8.0
-    Checking rustls-rustcrypto-azul v0.1.0
-    Checking rand_chacha v0.9.0
-    Checking rand v0.9.5
-    Checking rand_xorshift v0.4.0
-    Checking unarray v0.1.4
-    Checking euclid v0.22.14
-   Compiling hyphenation_commons v0.8.4
-    Checking lyon_geom v1.0.19
-    Checking tempfile v3.27.0
-    Checking rusty-fork v0.3.1
-    Checking proptest v1.11.0
-    Checking lyon_path v1.0.19
-   Compiling hyphenation v0.8.4
-    Checking cipher v0.4.4
-    Checking half v2.7.1
-   Compiling thiserror-impl v2.0.20
-    Checking uuid v1.26.0
-    Checking tiff v0.11.3
-    Checking thiserror v2.0.20
-    Checking lyon_tessellation v1.0.20
-    Checking socks v0.3.4
-    Checking moxcms v0.8.1
-    Checking zopfli v0.8.3
-    Checking accesskit v0.24.1
-    Checking png v0.18.1
-    Checking pbkdf2 v0.12.2
-    Checking salsa20 v0.10.2
-    Checking lyon_algorithms v1.0.20
-    Checking webpki-roots v1.0.10
-    Checking rtoolbox v0.0.6
-    Checking bytemuck v1.25.2
-    Checking rpassword v7.5.4
-    Checking pulldown-cmark v0.9.6
-    Checking ureq v3.4.0
-    Checking lyon v1.0.19
-    Checking scrypt v0.11.0
-    Checking zip v2.4.2
-    Checking unicode-normalization v0.1.25
-    Checking regex-lite v0.1.9
-    Checking lru v0.18.3
-    Checking ct-codecs v1.1.7
-    Checking unicode-bidi v0.3.18
-    Checking minisign v0.9.1
-    Checking accesskit_consumer v0.38.0
-    Checking image v0.25.10
-    Checking azul-fonts-calmet v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-fonts-calmet)
-    Checking brotli v8.0.4
-    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
-    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
-error: unnecessary qualification
-    --> layout/src/callbacks.rs:6230:42
-     |
-6230 |     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
-     |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-     = note: `-D unused-qualifications` implied by `-D warnings`
-     = help: to override `-D warnings` add `#[allow(unused_qualifications)]`
-help: remove the unnecessary path segments
-     |
-6230 -     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
-6230 +     pub fn set_lifecycle_handler<I: Into<CoreCallback>>(
-     |
-
-error: could not compile `azul-layout` (lib) due to 1 previous error
-warning: build failed, waiting for other jobs to finish...
-=== STEP clippy: exit 101 ===
-=== STEP autofix: autofix ===
-warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
-   |
-   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
-note: the lint level is defined here
-  --> layout/src/lib.rs:41:5
-   |
-41 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: unnecessary qualification
-    --> layout/src/callbacks.rs:6230:42
-     |
-6230 |     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
-     |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-note: the lint level is defined here
-    --> layout/src/lib.rs:37:5
-     |
-  37 |     unused_qualifications,
-     |     ^^^^^^^^^^^^^^^^^^^^^
-help: remove the unnecessary path segments
-     |
-6230 -     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
-6230 +     pub fn set_lifecycle_handler<I: Into<CoreCallback>>(
-     |
-
-warning: `azul-layout` (lib) generated 2 warnings (run `cargo fix --lib -p azul-layout` to apply 1 suggestion)
-    Finished `release` profile [optimized + debuginfo] target(s) in 1.08s
-     Running `/home/fs/azul-box/slot1/target/release/azul-doc autofix`
-
-Autofix: Starting analysis...
-
-[Diff] Building type index from workspace...
-[TypeIndex] Found 1076 Rust files to parse
-[TypeIndex] Indexed 6928 unique type names, 7109 total paths
-[Diff] Resolving types from api.json functions using workspace index...
-[Diff] Processed 5928 api.json functions
-[Diff] Collecting current api.json types...
-[Diff] Expected (workspace-resolved): 3608 types, Current (api.json): 3626 types
-[Diff] Generated 0 path fixes, 0 additions, 0 removals
-
-[ WARN ] 1879 FFI safety warnings (non-blocking):
-  [ INFO ] XlibHandle
-    → field 'display' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_display', 'display_').
-    FILE: api.json - window.XlibHandle.display
-
-  [ INFO ] WaylandHandle
-    → field 'display' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_display', 'display_').
-    FILE: api.json - window.WaylandHandle.display
-
-  [ INFO ] WebHandle
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - window.WebHandle.id
-
-  [ INFO ] VideoModeVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - window.VideoModeVecSlice.len
-
-  [ INFO ] MonitorVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - window.MonitorVecSlice.len
-
-  [ INFO ] XWindowTypeVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - window.XWindowTypeVecSlice.len
-
-  [ INFO ] MimeTypeData
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - window.MimeTypeData.data
-
-  [ INFO ] MimeTypeDataVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - window.MimeTypeDataVecSlice.len
-
-  [ INFO ] TouchPoint
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - window.TouchPoint.id
-
-  [ INFO ] TouchPointVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - window.TouchPointVecSlice.len
-
-  [ INFO ] PlatformCapability
-    → constructor 'sync' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_sync', 'sync_').
-    FILE: api.json - window.PlatformCapability::sync
-
-  [ INFO ] FullWindowStateVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - window.FullWindowStateVecSlice.len
-
-  [ INFO ] TransientWindowConfig
-    → field 'open' is a reserved keyword in: fortran, ocaml
-    NOTE: Language bindings will use alternative naming (e.g., 'new_open', 'open_').
-    FILE: api.json - window.TransientWindowConfig.open
-
-  [ INFO ] PointerSeat
-    → field 'state' is a reserved keyword in: perl
-    NOTE: Language bindings will use alternative naming (e.g., 'new_state', 'state_').
-    FILE: api.json - window.PointerSeat.state
-
-  [ INFO ] PointerSeatVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - window.PointerSeatVecSlice.len
-
-  [ INFO ] KeyboardSeat
-    → field 'state' is a reserved keyword in: perl
-    NOTE: Language bindings will use alternative naming (e.g., 'new_state', 'state_').
-    FILE: api.json - window.KeyboardSeat.state
-
-  [ INFO ] KeyboardSeatVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - window.KeyboardSeatVecSlice.len
-
-  [ INFO ] CompositionCursor
-    → field 'begin' is a reserved keyword in: ada, erlang, ocaml, pascal, perl, powershell, ruby
-    NOTE: Language bindings will use alternative naming (e.g., 'new_begin', 'begin_').
-    FILE: api.json - window.CompositionCursor.begin
-
-  [ INFO ] CompositionCursor
-    → field 'end' is a reserved keyword in: ada, elixir, erlang, fortran, lua, ocaml, pascal, perl, powershell, ruby, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_end', 'end_').
-    FILE: api.json - window.CompositionCursor.end
-
-  [ INFO ] HttpHeader
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - http.HttpHeader.name
-
-  [ INFO ] HttpHeader
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - http.HttpHeader.value
-
-  [ INFO ] HttpResponse
-    → field 'body' is a reserved keyword in: ada
-    NOTE: Language bindings will use alternative naming (e.g., 'new_body', 'body_').
-    FILE: api.json - http.HttpResponse.body
-
-  [ INFO ] HttpHeaderVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - http.HttpHeaderVecSlice.len
-
-  [ INFO ] HttpGetResult
-    → field 'result' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_result', 'result_').
-    FILE: api.json - http.HttpGetResult.result
-
-  [ INFO ] HttpBytesResult
-    → field 'result' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_result', 'result_').
-    FILE: api.json - http.HttpBytesResult.result
-
-  [ INFO ] HttpReachableResult
-    → field 'error' is a reserved keyword in: fortran, go, vb, zig
-    NOTE: Language bindings will use alternative naming (e.g., 'new_error', 'error_').
-    FILE: api.json - http.HttpReachableResult.error
-
-  [ INFO ] ColorPickerDialog
-    → function 'open' is a reserved keyword in: fortran, ocaml
-    NOTE: Language bindings will use alternative naming (e.g., 'new_open', 'open_').
-    FILE: api.json - dialog.ColorPickerDialog::open
-
-  [ INFO ] DialogAriaInfo
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - dialog.DialogAriaInfo.label
-
-  [ INFO ] SaveTarget
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - dialog.SaveTarget.kind
-
-  [ INFO ] SaveTargetResult
-    → field 'target' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_target', 'target_').
-    FILE: api.json - dialog.SaveTargetResult.target
-
-  [ INFO ] TextChangeset
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - callbacks.TextChangeset.id
-
-  [ INFO ] TextChangeset
-    → field 'target' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_target', 'target_').
-    FILE: api.json - callbacks.TextChangeset.target
-
-  [ INFO ] UpdateCheckInfo
-    → field 'result' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_result', 'result_').
-    FILE: api.json - callbacks.UpdateCheckInfo.result
-
-  [ INFO ] DocumentChangeset
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - callbacks.DocumentChangeset.id
-
-  [ INFO ] DocumentChangeset
-    → field 'target' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_target', 'target_').
-    FILE: api.json - callbacks.DocumentChangeset.target
-
-  [ INFO ] DocumentChangeset
-    → field 'resume' is a reserved keyword in: vb, zig
-    NOTE: Language bindings will use alternative naming (e.g., 'new_resume', 'resume_').
-    FILE: api.json - callbacks.DocumentChangeset.resume
-
-  [ INFO ] DomBuilder
-    → function 'open' is a reserved keyword in: fortran, ocaml
-    NOTE: Language bindings will use alternative naming (e.g., 'new_open', 'open_').
-    FILE: api.json - dom.DomBuilder::open
-
-  [ INFO ] DomBuilder
-    → function 'close' is a reserved keyword in: cobol, fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_close', 'close_').
-    FILE: api.json - dom.DomBuilder::close
-
-  [ INFO ] AccessibilityInfo
-    → function 'assign' is a reserved keyword in: cobol, fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_assign', 'assign_').
-    FILE: api.json - dom.AccessibilityInfo::assign
-
-  [ INFO ] ListViewOnColumnClickCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ListViewOnColumnClickCallback.callable
-
-  [ INFO ] CoreCallbackData
-    → field 'event' is a reserved keyword in: csharp, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_event', 'event_').
-    FILE: api.json - dom.CoreCallbackData.event
-
-  [ INFO ] ListViewOnRowClickCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ListViewOnRowClickCallback.callable
-
-  [ INFO ] AttributeNameValue
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - dom.AttributeNameValue.value
-
-  [ INFO ] CheckBoxOnToggleCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.CheckBoxOnToggleCallback.callable
-
-  [ INFO ] DropDownOnChoiceChangeCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.DropDownOnChoiceChangeCallback.callable
-
-  [ INFO ] TabOnClickCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TabOnClickCallback.callable
-
-  [ INFO ] ListViewOnLazyLoadScrollCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ListViewOnLazyLoadScrollCallback.callable
-
-  [ INFO ] NodeHierarchyItem
-    → field 'parent' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_parent', 'parent_').
-    FILE: api.json - dom.NodeHierarchyItem.parent
-
-  [ INFO ] ButtonOnClickCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.ButtonOnClickCallback.callable
-
-  [ INFO ] SelectionRange
-    → field 'end' is a reserved keyword in: ada, elixir, erlang, fortran, lua, ocaml, pascal, perl, powershell, ruby, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_end', 'end_').
-    FILE: api.json - dom.SelectionRange.end
-
-  [ INFO ] TextInputOnVirtualKeyDownCallback
-    → field 'callable' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_callable', 'callable_').
-    FILE: api.json - dom.TextInputOnVirtualKeyDownCallback.callable
-
-  [ INFO ] SmallAriaInfo
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - dom.SmallAriaInfo.label
-
-  [ INFO ] SmallAriaInfo
-    → constructor 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
+... (16996516 bytes of the start of the output left out)
     FILE: api.json - dom.SmallAriaInfo::label
 
   [ INFO ] ProgressAriaInfo
@@ -20043,3 +19475,295 @@ help: remove the unnecessary path segments
    Compiling brotli v8.0.4
    Compiling nanospinner v0.3.2
    Compiling material-icons v0.3.0
+warning: `azul-layout` (lib) generated 2 warnings (run `cargo fix --lib -p azul-layout` to apply 1 suggestion)
+   Compiling azul-doc v0.0.8 (/home/fs/azul-box/slot1/src/doc)
+    Finished `release` profile [optimized + debuginfo] target(s) in 14m 42s
+     Running unittests src/main.rs (/home/fs/azul-box/slot1/target/release/deps/azul_doc-43b6aea3af88c143)
+
+running 845 tests
+test api::tests::test_extract_base_type_complex ... ok
+test api::tests::test_extract_base_type_nested ... ok
+test api::tests::test_extract_base_type_pointers ... ok
+test api::tests::test_extract_base_type_generic ... ok
+test api::tests::test_extract_base_type_simple ... ok
+test assemble_context::tests::a_bindings_spelling_of_a_real_function_is_not_a_finding ... ok
+test assemble_context::tests::a_header_only_symbol_counts_as_public_api ... ok
+test assemble_context::tests::a_missing_header_is_reported_not_papered_over ... ok
+test assemble_context::tests::a_long_marker_list_is_capped_and_says_what_it_elided ... ok
+test assemble_context::tests::demangling_does_not_accept_an_invented_member ... ok
+test assemble_context::tests::an_empty_marker_list_is_stated_explicitly ... ok
+test assemble_context::tests::markers_are_found_with_their_line_numbers ... ok
+test assemble_context::tests::only_api_shaped_backticks_are_collected ... ok
+test assemble_context::tests::nested_pages_get_distinct_bundle_names ... ok
+test assemble_context::tests::the_bundle_ends_with_the_writing_brief ... ok
+test assemble_context::tests::the_embedded_page_cannot_break_out_of_its_fence ... ok
+test assemble_context::tests::the_prompt_admits_a_dirty_tree ... ok
+test autofix::add::tests::an_add_of_a_type_behind_a_private_module_is_refused ... ok
+test autofix::addition_patch_module_tests::a_scanned_core_type_carries_the_module_the_scan_keeps ... ok
+test autofix::analysis::extractor::tests::test_invalid_borrow_mode_detected ... ok
+test autofix::addition_patch_module_tests::a_scanned_widget_type_is_placed_in_the_widgets_module ... ok
+test autofix::analysis::extractor::tests::test_multiple_args_in_single_object_error ... ok
+test autofix::analysis::extractor::tests::test_extract_from_function_with_array ... ok
+test autofix::analysis::extractor::tests::test_reject_mixed_keys_in_arg ... ok
+test autofix::analysis::extractor::tests::test_reject_flat_object_fn_args ... ok
+test autofix::analysis::extractor::tests::test_skip_self_in_fn_args_array ... ok
+test autofix::analysis::reachability::tests::reachability_is_seeded_from_entry_points_only ... ok
+test autofix::analysis::reachability::tests::test_transitive_reachability ... ok
+test autofix::debug::tests::test_enum_variants_extracted ... ok
+test autofix::debug::tests::test_cycle_detection ... ok
+test autofix::add::tests::an_add_with_fn_writes_the_entry_into_the_class ... ok
+test autofix::debug::tests::test_missing_type_detection ... ok
+test autofix::add::tests::two_add_patches_for_one_new_type_keep_both_methods ... ok
+test autofix::debug::tests::test_prefer_same_crate ... ok
+test autofix::debug::tests::test_struct_fields_extracted ... ok
+test autofix::debug::tests::test_use_imports_not_indexed ... ok
+test autofix::debug::tests::test_recursive_type_resolution ... ok
+test autofix::diff::path_fix_tests::a_missing_external_path_is_fixed_and_an_equal_one_is_not ... ok
+test autofix::diff::no_byte_level_trait_impls::the_transmute_emitter_still_delegates_to_the_real_type ... ok
+test autofix::diff::repr_loss_tests::a_type_that_lost_its_c_repr_gets_no_repr_patch ... ok
+test autofix::diff::tests::test_deduplication ... ok
+test autofix::diff::no_byte_level_trait_impls::no_emitter_compares_a_value_as_a_byte_array ... ok
+test autofix::diff::repr_loss_tests::an_unreachable_type_without_a_c_repr_is_removed ... ok
+test autofix::diff::path_fix_tests::a_path_through_a_private_module_is_fixed_to_the_public_re_export ... ok
+test autofix::diff::tests::test_paths_are_equivalent ... ok
+test autofix::diff::tests::test_extract_simple_type_name ... ok
+test autofix::diff::tests::test_strip_az_prefix ... ok
+test autofix::diff::tests::test_type_names_match ... ok
+test autofix::discovery::crates::tests::test_blacklist ... ok
+test autofix::diff::tests::test_workspace_name_to_api_name ... ok
+test autofix::discovery::crates::tests::test_path_blacklist ... ok
+test autofix::discovery::crates::tests::test_search_order ... ok
+test autofix::discovery::parallel::tests::test_extract_type_name_fast ... ok
+test autofix::discovery::crates::tests::test_crate_priority ... ok
+test autofix::discovery::workspace::tests::test_extract_identifier ... ok
+test autofix::field_order_lint::matching_order_is_clean ... ok
+test autofix::discovery::parallel::tests::test_parallel_safety ... ok
+test autofix::discovery::workspace::tests::test_extract_type_name ... ok
+test autofix::field_order_lint::the_bool_u32_swap_class_is_caught ... ok
+test autofix::field_order_lint::membership_drift_is_left_to_the_diff_engine ... ok
+test autofix::function_diff::tests::a_destroy_method_is_called_and_no_body_passes_a_bare_object ... ok
+test autofix::function_diff::tests::a_borrowed_return_added_by_name_is_cloned ... ok
+test autofix::function_diff::tests::a_borrowed_str_return_is_exported_as_an_owned_string ... ok
+test autofix::function_diff::tests::a_fn_body_calling_around_the_unified_facade_is_pointed_at_it ... ok
+test autofix::function_diff::tests::a_callback_info_argument_crosses_by_value_and_is_re_borrowed ... ok
+test autofix::function_diff::tests::a_matching_signature_is_not_reported ... ok
+test autofix::function_diff::tests::a_real_create_is_not_shadowed_by_a_renamed_new ... ok
+test autofix::function_diff::tests::a_remove_spec_names_a_function_or_a_whole_class ... ok
+test autofix::function_diff::tests::a_slice_argument_crosses_as_its_vec_slice ... ok
+test autofix::function_diff::tests::a_free_function_becomes_a_function_of_the_class ... ok
+test autofix::function_diff::tests::a_wrapper_argument_declared_as_its_typedef_is_reported ... ok
+test autofix::function_diff::tests::a_std_string_argument_passed_unconverted_is_reported ... ok
+test autofix::function_diff::tests::an_accessor_never_hits_an_argument_whose_name_ends_with_another ... ok
+test autofix::function_diff::tests::a_vec_ref_argument_is_passed_as_a_vec_and_a_mut_slice_as_a_mut_slice ... ok
+test autofix::function_diff::tests::an_api_function_whose_rust_method_is_gone_is_found ... ok
+test autofix::function_diff::tests::a_std_string_argument_is_converted_in_the_fn_body ... ok
+test autofix::function_diff::tests::equivalent_representations_are_not_reported ... ok
+test autofix::function_diff::tests::the_wildcard_exports_only_methods_whose_signature_crosses_the_ffi ... ok
+test autofix::function_signature_tests::a_class_behind_a_private_module_nothing_re_exports_is_a_critical_error ... ok
+test autofix::function_diff::tests::an_option_argument_crosses_as_its_ffi_option ... ok
+test autofix::function_signature_tests::a_function_naming_an_undefined_type_is_a_critical_ffi_error ... ok
+test autofix::function_diff::tests::the_add_candidates_skip_trait_impls_rename_new_and_skip_what_the_api_reaches ... ok
+test autofix::function_signature_tests::a_raw_str_in_a_function_signature_is_a_critical_ffi_error ... ok
+test autofix::function_signature_tests::a_fn_body_passing_a_bare_object_receiver_is_a_critical_error ... ok
+test autofix::module_map::tests::a_keyword_counts_only_as_a_whole_word_of_the_name ... ok
+test autofix::module_map::tests::a_pdf_page_size_is_placed_with_the_parsed_pdf ... ok
+test autofix::module_map::tests::a_widget_enum_misfiled_by_its_name_is_moved_to_widgets ... ok
+test autofix::module_map::tests::global_hotkey_types_resolve_to_app_not_gl ... ok
+test autofix::module_map::tests::a_new_type_goes_where_the_scan_keeps_it ... ok
+test autofix::macro_path_tests::the_exported_macros_name_their_helpers_by_crate_path ... ok
+test autofix::module_map::tests::ordinary_names_are_still_classified_automatically ... ok
+test autofix::module_map::tests::haptic_and_dial_types_resolve_to_gesture ... ok
+test autofix::module_map::tests::difficult_names_are_matched_before_the_keyword_heuristic ... ok
+test autofix::module_map::tests::structural_types_still_win_over_the_override ... ok
+test autofix::module_map::tests::test_exclude_paths ... ok
+test autofix::module_map::tests::test_error_types ... ok
+test autofix::module_map::tests::a_widget_vec_slice_is_placed_by_the_widget_rule_not_by_its_name ... ok
+test autofix::module_map::tests::test_get_correct_module ... ok
+test autofix::module_map::tests::shell_types_resolve_to_shells_by_name_and_by_path ... ok
+test autofix::module_map::tests::test_device_state_readings_live_in_sensor ... ok
+test autofix::module_map::tests::test_keyword_matching ... ok
+test autofix::module_map::tests::test_longest_match_wins ... ok
+test autofix::module_map::tests::test_option_types ... ok
+test autofix::module_map::tests::test_module_name_matching ... ok
+test autofix::module_map::tests::test_misc_fallback ... ok
+test autofix::module_map::tests::test_vec_types ... ok
+test autofix::module_map::tests::the_by_concern_widget_placements_are_not_moved ... ok
+test autofix::module_map::tests::the_dial_override_does_not_capture_dialog_types ... ok
+test autofix::module_map::tests::the_input_sample_override_lands_with_the_other_callback_types ... ok
+test autofix::module_map::tests::the_hid_override_does_not_capture_hidpi ... ok
+test autofix::module_map::tests::the_media_session_entries_do_not_capture_the_css_media_type ... ok
+test autofix::module_map::tests::the_move_check_uses_the_widget_rule_of_the_add_command ... ok
+test autofix::module_map::tests::the_tablet_override_does_not_capture_table_types ... ok
+test autofix::module_map::tests::test_resumable_api_classes_stay_put ... ok
+test autofix::module_map::tests::transport_events_stay_with_their_transport ... ok
+test autofix::module_map::tests::the_three_vec_rules_agree_and_a_vec_slice_is_not_a_vec ... ok
+test autofix::new_style_name_tests::create_names_and_the_refany_entry_point_pass ... ok
+test autofix::module_map::tests::the_text_modules_types_stay_in_text ... ok
+test autofix::new_style_name_tests::new_and_new_prefixed_names_are_rejected ... ok
+test autofix::output::report::tests::test_report_generation ... ok
+test autofix::output::apply::tests::test_dry_run ... ok
+test autofix::output::report::tests::test_report_to_text ... ok
+test autofix::patch_format::tests::test_add_patch ... ok
+test autofix::patch_format::tests::a_removal_targets_the_module_the_class_is_in ... ok
+test autofix::patch_format::tests::test_convert_to_api_patch ... ok
+test autofix::patches::deduplication::tests::test_deduplication ... ok
+test autofix::patch_format::tests::test_modify_patch_serialization ... ok
+test autofix::patch_format::tests::test_remove_patch ... ok
+test autofix::patch_format::tests::test_path_fix_patch ... ok
+test autofix::patches::path_correction::tests::test_no_correction_needed ... ok
+test autofix::patches::path_correction::tests::test_correct_blacklisted_path ... ok
+test autofix::patches::deduplication::tests::test_validate_no_op ... ok
+test autofix::type_index::opaque_handle_fields::a_manually_drop_value_is_still_its_inner_type ... ok
+test autofix::type_index::opaque_handle_fields::manually_drop_box_is_an_opaque_mut_pointer ... ok
+test autofix::type_index::opaque_handle_fields::the_pointer_rules_are_unchanged ... ok
+test autofix::type_index::tests::a_cross_file_method_is_seen_by_the_path_lookup_too ... ok
+test autofix::type_index::tests::a_free_function_is_found_through_a_re_export_or_a_path_module ... ok
+test autofix::type_index::tests::a_methods_summary_shows_every_argument_with_its_ref_kind ... ok
+test autofix::type_index::tests::a_desktop_extra_type_reexported_by_the_unified_facade_takes_the_facade_path ... ok
+test autofix::type_index::tests::a_module_private_type_does_not_shadow_a_public_one_of_the_same_name ... ok
+test autofix::type_index::tests::a_standard_traits_impl_method_is_not_an_api_function ... ok
+test autofix::type_index::tests::a_private_types_impl_methods_stay_off_a_public_type_of_the_same_name ... ok
+test autofix::type_index::tests::methods_written_by_a_local_macro_are_seen ... ok
+test autofix::type_index::tests::test_callback_typedef_mixed_args ... ok
+test autofix::type_index::tests::a_type_in_a_private_module_is_indexed_by_its_public_re_export_path ... ok
+test autofix::type_index::tests::test_callback_typedef_with_raw_pointer ... ok
+test autofix::type_index::tests::test_callback_typedef_with_ref ... ok
+test autofix::type_index::tests::test_callback_typedef_with_ref_mut ... ok
+test autofix::type_index::tests::test_concrete_callback_type_unchanged ... ok
+test autofix::type_index::tests::test_callback_typedef_no_return ... ok
+test autofix::type_index::tests::test_expands_impl_option_macro ... ok
+test autofix::type_index::tests::test_expands_impl_vec_macro ... ok
+test autofix::type_index::tests::test_expands_impl_widget_callback_macro ... ok
+test autofix::type_index::tests::test_extract_into_bounds_rewrites_generic_callback_arg ... ok
+test autofix::type_index::tests::test_extract_into_bounds_where_clause ... ok
+test autofix::type_index::tests::test_extracts_enum_definition ... ok
+test autofix::type_index::tests::test_extracts_struct_definition ... ok
+test autofix::type_index::tests::test_extracts_type_alias ... ok
+test autofix::type_index::tests::test_is_primitive ... ok
+test autofix::type_index::tests::test_module_path_inference ... ok
+test autofix::type_index::tests::test_non_into_generic_is_skipped_entirely ... ok
+test autofix::type_index::tests::test_parse_realistic_callbacks_file ... ok
+test autofix::type_index::tests::test_refkind_to_json_representation ... ok
+test autofix::type_index::tests::test_simple_type_alias ... ok
+test autofix::type_index::tests::test_skips_use_imports ... ok
+test autofix::type_index::type_index_custom_impls_test::a_type_without_them_has_none_and_the_other_traits_are_still_read ... ok
+test autofix::type_index::type_index_custom_impls_test::an_unsafe_impl_of_send_and_sync_is_a_custom_impl_of_the_type ... ok
+test autofix::type_resolver::tests::test_check_c_compatibility ... ok
+test autofix::type_resolver::tests::test_extract_all_types_from_expr ... ok
+test autofix::type_resolver::tests::test_extract_all_types_with_pointer_tracing ... ok
+test autofix::type_resolver::tests::test_resolution_context ... ok
+test autofix::types::borrow::tests::test_borrow_mode_is_keyword ... ok
+test autofix::types::borrow::tests::test_borrow_mode_parse ... ok
+test autofix::types::borrow::tests::test_borrow_mode_serde ... ok
+test autofix::types::borrow::tests::test_get_type_strings_excludes_self ... ok
+test autofix::types::borrow::tests::test_parsed_fn_args ... ok
+test autofix::types::ffi::tests::test_pointer_ffi_safe ... ok
+test autofix::types::ffi::tests::test_primitive_ffi_safe ... ok
+test autofix::types::ffi::tests::test_reference_not_ffi_safe ... ok
+test autofix::types::parser::tests::test_bare_comma_invalid ... ok
+test autofix::types::parser::tests::test_collect_user_types ... ok
+test autofix::types::parser::tests::test_parse_borrow_keywords ... ok
+test autofix::types::parser::tests::test_parse_generic ... ok
+test autofix::types::parser::tests::test_parse_primitive ... ok
+test autofix::types::parser::tests::test_parse_user_defined ... ok
+test autofix::types::ref_kind::tests::test_ref_kind_parse ... ok
+test autofix::types::ref_kind::tests::test_ref_kind_serde ... ok
+test autofix::types::ref_kind::tests::test_rust_syntax ... ok
+test bundle::tests::a_bundle_identifier_uses_only_the_characters_apple_allows ... ok
+test bundle::tests::a_bundle_is_never_put_where_notifications_are_refused ... ok
+test bundle::tests::a_bundled_dylib_is_found_next_to_the_executable ... ok
+test bundle::tests::a_bundled_dylibs_own_dependencies_are_bundled_and_relinked_too ... ok
+test bundle::tests::a_crates_usage_descriptions_go_into_the_info_plist ... ok
+test bundle::tests::a_fat_binary_lists_each_dylib_once ... ok
+test bundle::tests::a_library_two_dylibs_share_is_bundled_once_and_a_cycle_ends ... ok
+test bundle::tests::a_png_is_read_for_its_size_and_only_a_png_is ... ok
+test bundle::tests::a_png_is_wrapped_into_an_icns_as_it_is ... ok
+test bundle::tests::a_portable_bundle_also_carries_homebrews_libraries_but_never_the_systems ... ok
+test bundle::tests::a_prerelease_version_keeps_only_its_numbers ... ok
+test bundle::tests::each_square_size_an_icns_holds_has_its_element_type ... ok
+test bundle::tests::only_the_builds_own_dylibs_are_bundled ... ok
+test bundle::tests::plist_text_is_xml_escaped ... ok
+test bundle::tests::several_pngs_share_one_icns_and_a_size_it_has_no_type_for_is_refused ... ok
+test bundle::tests::the_bundle_identifier_is_read_from_the_bundle_metadata ... ok
+test bundle::tests::the_bundle_is_the_minimal_app_layout ... ok
+test bundle::tests::the_configured_icons_are_read_from_the_bundle_metadata ... ok
+test bundle::tests::the_configured_identifier_is_the_default_bundle_id ... ok
+test bundle::tests::the_executable_key_names_the_binary_not_the_app ... ok
+test bundle::tests::the_info_plist_carries_what_launch_services_and_notifications_need ... ok
+test bundle::tests::the_info_plist_names_the_icon_only_when_the_bundle_has_one ... ok
+test bundle::tests::the_package_version_comes_from_the_package_table_only ... ok
+test autofix::type_index::tests::test_parse_actual_callbacks_file ... ok
+test autofix::pending::tests::an_add_after_a_pending_removal_of_the_whole_class_replaces_its_entries ... ok
+test autofix::pending::tests::an_add_after_a_pending_remove_of_the_same_entry_goes_through_in_one_round ... ok
+test api::priority_contract::declared_priorities_are_in_range ... ok
+test api::promises_tests::the_now_functions_the_docs_promise_are_declared ... ok
+test autofix::module_map::tests::test_exclude_paths_covers_the_test_files_and_only_them ... ok
+test codegen::v2::abi_guard::tests::azul_h_checks_the_abi_at_load_on_msvc_c_too ... ok
+test codegen::v2::abi_guard::tests::reordering_two_fields_of_a_struct_changes_the_abi_hash ... ok
+test codegen::v2::abi_guard::tests::the_abi_hash_does_not_depend_on_the_order_api_json_lists_classes_in ... ok
+test codegen::v2::abi_guard::tests::the_abi_hash_is_deterministic ... ok
+test codegen::v2::bug_classes::a_function_pointer_variable_the_binding_defines_is_not_an_import ... ok
+test codegen::v2::abi_guard::tests::a_doc_only_change_keeps_the_abi_hash ... ok
+test codegen::v2::abi_guard::tests::the_mismatch_message_names_both_hashes_and_the_rebuild_hint ... ok
+test codegen::v2::abi_guard::tests::a_changed_field_type_repr_variant_order_or_signature_changes_the_abi_hash ... ok
+test codegen::v2::bug_classes::azul_h_never_emits_one_name_as_macro_and_function_or_with_two_linkages ... ok
+test codegen::v2::bug_classes::bindings_only_reference_symbols_libazul_exports ... FAILED
+test codegen::v2::bug_classes::a_union_variant_payload_starts_where_rust_puts_it ... ok
+test codegen::v2::bug_classes::callback_arguments_are_recognised_by_type ... ok
+test codegen::v2::bug_classes::callback_return_sizes_are_the_c_layout ... ok
+test codegen::v2::bug_classes::callback_wrappers_are_recognised_by_structure ... ok
+test codegen::v2::bug_classes::copies_of_owning_values_are_never_freed_twice ... FAILED
+test codegen::v2::bug_classes::emitters_never_key_behaviour_on_api_names ... ok
+test codegen::v2::bug_classes::azul_h_checks_every_padded_variant_payload_at_compile_time ... ok
+test codegen::v2::bug_classes::emitters_recognise_a_vec_through_the_shared_field_count_rule ... ok
+test codegen::v2::bug_classes::equality_is_always_paired_with_a_consistent_hash ... FAILED
+test codegen::v2::bug_classes::c_layout_sizes_every_tagged_union_like_rust ... ok
+test codegen::v2::bug_classes::every_api_function_is_declared_by_every_binding ... FAILED
+test codegen::v2::bug_classes::every_api_function_is_reachable_from_the_idiomatic_api ... FAILED
+test codegen::v2::bug_classes::every_callback_argument_has_the_ctx_shadow_api ... FAILED
+test codegen::v2::bug_classes::every_binding_pads_a_union_variant_payload_like_azul_h ... FAILED
+test codegen::v2::bug_classes::every_constant_reaches_every_binding ... FAILED
+test codegen::v2::bug_classes::every_enum_variant_has_a_constructor_with_a_free_name ... ok
+test codegen::v2::bug_classes::every_rust_binding_vec_has_from_vec ... FAILED
+test codegen::v2::bug_classes::every_user_facing_callback_typedef_has_a_ctx_carrying_wrapper ... ok
+test codegen::v2::bug_classes::every_wrapped_vec_field_has_a_python_accessor ... FAILED
+test codegen::v2::bug_classes::every_callback_wrapper_is_host_invokable ... ok
+test codegen::v2::bug_classes::generated_code_has_no_skipped_placeholders ... FAILED
+test codegen::v2::bug_classes::generated_rust_has_no_colliding_inherent_methods ... FAILED
+test codegen::v2::bug_classes::generic_aliases_carry_their_targets_derives ... ok
+test codegen::v2::bug_classes::no_api_function_drops_a_callback_context ... ok
+test codegen::v2::bug_classes::package_versions_are_the_api_version ... FAILED
+test codegen::v2::bug_classes::python_exposes_every_method_of_every_class ... FAILED
+test codegen::v2::bug_classes::engine_calls_callback_wrappers_through_invoke ... ok
+test codegen::v2::bug_classes::the_rust_bindings_string_has_a_const_constructor_for_static_names ... FAILED
+test codegen::v2::bug_classes::ada_records_cross_by_copy_and_u8_union_tags_are_one_byte ... ok
+test codegen::v2::bug_classes::vec_category_is_exactly_the_vec_layout ... ok
+test codegen::v2::bug_classes::vecref_category_is_exactly_the_borrowed_slice_layout ... ok
+test codegen::v2::c_layout::tests::a_small_payload_is_padded_to_the_largest_variant_alignment ... ok
+test codegen::v2::c_layout::tests::a_union_of_one_alignment_needs_no_padding ... ok
+test codegen::v2::c_layout::tests::an_int_tag_pads_to_the_largest_variant_alignment_too ... ok
+test codegen::v2::c_layout::tests::mono_u8_union_tag_matches_lang_c ... ok
+test codegen::v2::bug_classes::red_declares_every_alias_before_use_and_sizes_unions_like_c ... ok
+test codegen::v2::conformance::c::tests::the_payload_of_optiontimer_some_is_compared_with_a_clone_of_the_timer_that_went_in ... ok
+test codegen::v2::conformance::c::tests::every_payload_that_can_be_cloned_is_compared_with_a_clone_of_what_went_in ... ok
+test codegen::v2::bug_classes::freebasic_declares_every_type_before_use_with_c_sized_fields ... ok
+test codegen::v2::conformance::c::tests::the_process_wide_byte_count_is_read_after_a_quiet_longer_than_the_font_savers_poll ... ok
+test codegen::v2::examples_test::every_example_names_only_what_azul_h_declares ... FAILED
+test codegen::v2::examples_test::the_names_are_read_from_the_examples ... ok
+test codegen::v2::field_access_classic::tests::a_checkbox_checked_flag_is_a_bool_primitive ... ok
+test codegen::v2::field_access_classic::tests::the_window_state_is_a_value_field_with_a_deep_copy_and_a_delete ... ok
+test codegen::v2::field_access_classic::tests::the_window_title_is_a_string_field_released_through_the_string_delete ... ok
+test codegen::v2::conformance::tests::plan_covers_every_constant_and_every_case_kind ... ok
+test codegen::v2::conformance::tests::the_c_program_reads_every_variant_payload_back_through_the_union ... ok
+test codegen::v2::lang_ada::wrappers::field_access_tests::copying_a_wrapper_deep_copies_the_record_instead_of_leaving_the_copy_dangling ... ok
+test codegen::v2::lang_ada::wrappers::field_access_tests::the_window_size_is_a_plain_record_copy_in_both_directions ... ok
+test codegen::v2::lang_ada::wrappers::field_access_tests::a_text_input_text_field_is_writable_even_though_get_text_is_a_method ... ok
+test codegen::v2::lang_ada::wrappers::field_access_tests::a_wrapper_without_a_deep_copy_cannot_be_copied_at_all ... ok
+test codegen::v2::lang_ada::wrappers::field_access_tests::the_window_state_getter_deep_copies_and_its_setter_consumes_the_argument ... ok
+test codegen::v2::lang_ada::wrappers::field_access_tests::the_window_title_reads_as_an_ada_string_and_its_setter_releases_the_old_string ... ok
+test codegen::v2::lang_algol68::wrappers::tests::replacing_a_window_state_releases_the_old_one_first ... ok
+test codegen::v2::lang_algol68::wrappers::tests::a_string_is_read_into_an_algol_string_without_consuming_it ... ok
+test codegen::v2::lang_algol68::wrappers::tests::replacing_a_string_field_releases_the_old_one_first ... ok
+test codegen::v2::bug_classes::vb6_calls_every_aggregate_function_through_its_byref_twin ... ok
+test codegen::v2::lang_cobol::types::tests::a_tagged_union_is_its_tag_padding_and_payload_not_a_64_byte_blob ... ok
+test codegen::v2::lang_cobol::types::tests::a_usize_field_is_a_64_bit_number_not_a_pointer ... ok
