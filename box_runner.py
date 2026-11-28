@@ -311,11 +311,11 @@ class Runner:
                 return True
             except Conflict:
                 raise
-            except BoardError as e:
+            except (BoardError, OSError) as e:
                 say(f"board write failed ({kw.get('message')}): {e}")
                 if self.stop.is_set() and i >= 1:
                     break
-                time.sleep(min(30, 5 * (i + 1)))
+                time.sleep(min(60, 5 * (i + 1)))
         return False
 
     def heartbeat(self, state="up"):
@@ -504,7 +504,7 @@ class Runner:
             result["artifacts"], result["artifacts_error"] = [], "the artifacts could not be pushed"
             common["puts"][f"result-{ctx.id}.json"] = json.dumps(result, indent=1)
         if not ok:
-            ok = self.put_retry(10, **common)
+            ok = self.put_retry(60, **common)  # about an hour of network trouble; the commit stays local after that and goes with the next push
         say(f"job {ctx.id}: exit {rc} after {result['seconds']} s" + ("" if ok else " (the result could NOT be written)"))
 
     def fail_job(self, jid, code, reason):
@@ -534,6 +534,8 @@ class Runner:
         self.reap()
         with self.lock:
             free = [n for n in range(1, self.slots + 1) if n not in self.running]
+        if not free:
+            return 0  # every slot is busy: nothing to take, so no pull either
         files = self.board.read_all(("job-", "claim-", "result-"))
         ids = sorted({n[4:-5] for n in files if n.startswith("job-")}, key=order_key)
         pending = [i for i in ids if f"claim-{i}.json" not in files and f"result-{i}.json" not in files and i not in self.ignored]
@@ -595,7 +597,7 @@ class Runner:
                    and time.time() - job_epoch(a) > self.prune_after]
         paths = prune_paths(old + old_art, names, set(self.board.artifact_ids()))
         if paths:
-            self.board.delete(paths, message=f"prune {len(old) + len(old_art)} job(s) older than {self.prune_after / 3600:.0f} h")
+            self.board.delete(paths, message=f"prune {len(old) + len(old_art)} job(s) older than {self.prune_after / 3600:g} h")
             say(f"pruned {len(old) + len(old_art)} old job(s)")
 
     def run(self, once=False):

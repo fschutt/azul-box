@@ -86,7 +86,7 @@ the release night is over**.
   repository (`gh auth login --with-token`) is a better login for the box than the full one: the azul repository is public, so the box
   needs no more.
 - The **sanity filter** refuses (exit 126, one line in the log) a command that contains `sudo`, `mkfs`, `dd if=`, `curl ... | sh` or
-  `bash <(curl ...)`, or that starts `su`, `shutdown`, `reboot`, `poweroff` or `halt` as a command. It is a net for accidents and
+  `bash <(curl ...)`, `systemctl reboot|poweroff|halt|suspend`, or that starts `su`, `shutdown`, `reboot`, `poweroff` or `halt` as a command. It is a net for accidents and
   pasted commands, **not a security boundary**: a shell has a thousand other ways to do the same.
 
 ## Stop it, and delete everything
@@ -109,7 +109,7 @@ the release night is over**.
 | `BOX_NAME` | the host name | the name in claims and results |
 | `BOX_JOB_TIMEOUT_SEC` | 7200 | per job, codegen included |
 | `BOX_POLL_SEC` / `BOX_LOG_EVERY_SEC` / `BOX_HEARTBEAT_SEC` | 15 / 180 / 600 | |
-| `BOX_PRUNE_AFTER_SEC` | 21600 | age after which a job is deleted from the tree |
+| `BOX_PRUNE_AFTER_SEC` / `BOX_PRUNE_EVERY_SEC` | 21600 / 1800 | age after which a job is deleted from the tree / how often that is checked |
 | `BOX_MIN_FREE_GB` | 4 | below this much free disk no new job is taken |
 
 ## Troubleshooting
