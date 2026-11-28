@@ -1,0 +1,14 @@
+{
+ "id": "1795833046-dd60",
+ "ref": "ci-wip/keymodel",
+ "sha": "3a812bfa5aecdb4c26b5b3eaa88b289ceef78f01",
+ "cmd": "set +e; V=\"^test result|^test .* FAILED|panicked at|^error(\\[E[0-9]+\\])?:|could not compile|^failures:\"; cargo build -p azul-dll --features build-dll > build_dll.txt 2>&1; echo \"libazul=$?\"; grep -E -A8 \"^error\" build_dll.txt | head -80; CABI=\"$PWD/target/azul-cabi\"; mkdir -p \"$CABI\"; cp target/debug/libazul.so \"$CABI/\"; export AZ_LINK_PATH=\"$CABI\"; for p in AzPasswordManager AzDrive AzMail AzMeet AzPdf AzReview AzSelfTest; do cargo test -p $p --lib --no-fail-fast > app_$p.txt 2>&1; echo \"$p=$?\"; grep -E \"$V\" app_$p.txt | head -30; done; cargo test -p azul-storage --features encryption --no-fail-fast > storage.txt 2>&1; echo \"storage=$?\"; grep -E \"$V\" storage.txt | head -30",
+ "codegen": true,
+ "artifacts": [
+  "build_dll.txt",
+  "app_*.txt",
+  "storage.txt"
+ ],
+ "by": "model",
+ "created": "2026-11-28T03:30:46+0100"
+}
