@@ -1,0 +1,10 @@
+box job 1795846183-ce49 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: c1bb53f70bcefea1b826bf46037eb122dcec4296 = c1bb53f70bcefea1b826bf46037eb122dcec4296
+command: set +e; cargo test -p azul-layout --lib permission 2>&1 | tail -25; T=$?; cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets -- -D warnings 2>&1 | tail -25; C=$?; STRICT_WASM_CFG=1 bash scripts/check_wasm_instant.sh 2>&1 | tail -3; W=$?; echo "RESULT test=$T clippy=$C wasm=$W"
+started: 2026-11-28T07:13:14+0100
+
+=== box: checkout ===
+$ git fetch -q origin c1bb53f70bcefea1b826bf46037eb122dcec4296
+$ git checkout -q -f --detach c1bb53f70bcefea1b826bf46037eb122dcec4296
+$ git clean -fdxq
+=== box: begins ===
