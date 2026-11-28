@@ -1,0 +1,10 @@
+box job 1795851875-f0fa on fs-To-be-filled-by-O-E-M (slot 1)
+ref: ci-wip/sidebar-drive = e88e94b8b181036b1b9bb42eedb51373e5558ec4
+command: AZDRIVE_ONLY=autofix,check,tests bash examples/azul-drive/scripts/redesign_gate.sh 2>&1 | tail -250
+started: 2026-11-28T09:19:35+0100
+
+=== box: checkout ===
+$ git fetch -q origin e88e94b8b181036b1b9bb42eedb51373e5558ec4
+$ git checkout -q -f --detach e88e94b8b181036b1b9bb42eedb51373e5558ec4
+$ git clean -fdxq
+=== box: begins ===
