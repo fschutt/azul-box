@@ -61,3 +61,17 @@ error: could not compile `azul-layout` (lib) due to 1 previous error
 warning: build failed, waiting for other jobs to finish...
 === STEP clippy exit 101
 === STEP clippy_features: bash -c cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets --features azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater -- -D warnings 2>&1 | grep -v "^    Checking\|^   Compiling\|^  Downloaded\|^ Downloading" | tail -80; exit ${PIPESTATUS[0]}
+error: redundant closure
+    --> layout/src/window.rs:9990:48
+     |
+9990 |                     .fold(RelayoutScope::None, |widest, scope| widest.max(scope));
+     |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: replace the closure with the method itself: `std::cmp::Ord::max`
+     |
+     = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.91.0/index.html#redundant_closure_for_method_calls
+     = note: `-D clippy::redundant-closure-for-method-calls` implied by `-D warnings`
+     = help: to override `-D warnings` add `#[allow(clippy::redundant_closure_for_method_calls)]`
+
+error: could not compile `azul-layout` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+=== STEP clippy_features exit 101
+=== STEP tests: bash -c AZ_REQUIRE_TEST_FONTS=1 cargo test -p azul-css -p azul-core -p azul-layout -p webrender --lib --tests --features azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater --no-fail-fast > tests.log 2>&1; rc=$?; echo "TOTAL: $(grep "^test result" tests.log | awk "{p+=\$4; f+=\$6} END {print \"passed\", p, \"failed\", f}")"; echo "--- failures"; awk "/^failures:\$/{p=1} p" tests.log | grep -E "^---- |panicked|^    [a-z_:0-9]+\$" | head -60; ./scripts/zero_test_guard.sh tests.log; g=$?; echo "zero_test_guard exit $g"; [ $rc -eq 0 ] && [ $g -eq 0 ]
