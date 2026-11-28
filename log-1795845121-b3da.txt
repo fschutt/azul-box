@@ -8,3 +8,154 @@ $ git fetch -q origin c82e7f241ac4136143b36f28ce5bd98f78355af9
 $ git checkout -q -f --detach c82e7f241ac4136143b36f28ce5bd98f78355af9
 $ git clean -fdxq
 === box: begins ===
+test widgets::sidebar::sidebar_test::the_handle_is_a_grab_pill_and_a_click_on_it_asks_for_the_rail ... ok
+test widgets::sidebar::sidebar_test::the_foot_is_help_then_the_status_pies_then_the_toggle_in_the_rail ... ok
+test widgets::sidebar::sidebar_test::the_header_slot_is_in_the_expanded_sidebar_and_dropped_from_the_rail ... ok
+test widgets::sidebar::sidebar_test::the_help_row_reports_help ... ok
+test widgets::sidebar::sidebar_test::the_foot_is_the_same_order_expanded_and_the_toggle_is_still_last ... ok
+test widgets::sidebar::sidebar_test::the_limit_counts_across_the_sections ... ok
+test widgets::sidebar::sidebar_test::the_phone_drawer_is_a_share_of_the_frame_and_the_phone_rail_is_48 ... ok
+test widgets::sidebar::sidebar_test::the_expanded_status_row_shows_its_label_and_its_text ... ok
+test widgets::sidebar::sidebar_test::the_rail_keeps_the_width_of_the_window_controls ... ok
+test widgets::sidebar::sidebar_test::the_rail_has_a_button_for_each_top_level_row_with_an_icon ... ok
+test widgets::sidebar::sidebar_test::the_rail_separates_the_sections_with_a_hairline_and_has_one_over_the_foot ... ok
+test widgets::sidebar::sidebar_test::the_pie_reports_the_document_and_does_not_choose_its_row ... ok
+test widgets::sidebar::sidebar_test::the_rows_are_one_tab_stop_the_selected_row ... ok
+test widgets::sidebar::sidebar_test::the_surface_paints_the_theme_ground_or_a_material_or_nothing ... ok
+test widgets::sidebar::sidebar_test::the_sidebar_is_a_named_landmark ... ok
+test widgets::sidebar::sidebar_test::the_toggle_visits_the_handle_only_when_the_sidebar_asks_for_it ... ok
+test widgets::sidebar_layout::sidebar_layout_test::a_click_on_the_handle_opens_the_rail_and_nothing_else_moves ... ok
+test widgets::sidebar::sidebar_test::the_selected_row_is_marked_for_the_eye_and_for_a_screen_reader ... ok
+test widgets::sidebar_layout::sidebar_layout_test::a_fixed_column_ignores_the_frame ... ok
+test widgets::sidebar_layout::sidebar_layout_test::a_dock_width_that_is_no_number_is_the_default_held_to_the_limits ... ok
+test widgets::sidebar_layout::sidebar_layout_test::a_pane_released_near_an_end_settles_on_it_and_one_between_stays ... ok
+test widgets::sidebar_layout::sidebar_layout_test::a_phone_s_drawer_is_76_percent_of_the_frame_up_to_360 ... ok
+test widgets::sidebar_layout::sidebar_layout_test::an_arrow_key_moves_the_pane_by_16_and_with_ctrl_by_64 ... ok
+test widgets::sidebar_layout::sidebar_layout_test::an_expanded_desktop_sidebar_is_its_width_held_to_its_limits ... ok
+test widgets::sidebar_layout::sidebar_layout_test::an_expanded_desktop_sidebar_is_never_narrower_than_the_window_controls ... ok
+test widgets::sidebar_layout::sidebar_layout_test::form_factor_auto_is_a_desktop_where_no_window_is_being_built ... ok
+test widgets::sidebar::sidebar_test::with_nothing_selected_the_first_row_is_the_tab_stop ... ok
+test widgets::sidebar_layout::sidebar_layout_test::home_and_end_go_to_the_ends_of_the_range ... ok
+test widgets::sidebar_layout::sidebar_layout_test::only_a_phone_s_open_drawer_pushes_the_main_view ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_bottom_pane_stays_between_the_peek_and_85_percent_of_its_container ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_default_state_is_the_rail ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_grip_is_a_finger_sized_strip ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_handle_is_16_wide_in_both ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_inspector_docks_right_on_a_desktop_and_at_the_bottom_on_a_phone ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_rail_is_54_on_a_desktop_and_48_on_a_phone ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_rail_is_never_narrower_than_the_window_controls_beside_it ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_right_dock_s_width_stays_between_200_and_60_percent_and_leaves_the_body_240 ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_tab_row_keeps_the_controls_the_sidebar_does_not_cover ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_toggle_swaps_expanded_and_rail_and_never_shows_the_handle_by_default ... ok
+test widgets::sidebar_layout::sidebar_layout_test::the_window_controls_band_is_the_title_bar_s_height_where_the_controls_are_at_the_left ... ok
+test widgets::sidebar_layout::sidebar_layout_test::with_the_handle_in_the_round_the_toggle_goes_expanded_rail_handle_expanded ... ok
+test widgets::sidebar::sidebar_test::the_toggle_asks_for_the_other_state ... ok
+test widgets::app_frame::app_frame_test::a_phones_open_drawer_pushes_the_main_view_and_a_tap_on_what_is_left_closes_it ... FAILED
+test widgets::inspector::inspector_test::a_size_is_held_to_the_limits_and_a_bad_number_is_the_default ... FAILED
+test widgets::inspector::inspector_test::the_grip_is_a_named_focusable_splitter_with_the_size_as_its_value ... FAILED
+test widgets::inspector::inspector_test::the_pane_starts_at_320_wide_or_168_tall_when_the_app_says_nothing ... FAILED
+test widgets::sidebar_layout::sidebar_layout_test::a_key_never_takes_the_pane_past_its_limits ... FAILED
+test widgets::sidebar_layout::sidebar_layout_test::the_pane_grows_as_the_finger_goes_up_and_the_right_dock_as_the_pointer_goes_left ... FAILED
+
+failures:
+
+---- widgets::app_frame::app_frame_test::a_phones_open_drawer_pushes_the_main_view_and_a_tap_on_what_is_left_closes_it stdout ----
+
+thread 'widgets::app_frame::app_frame_test::a_phones_open_drawer_pushes_the_main_view_and_a_tap_on_what_is_left_closes_it' (167371) panicked at layout/src/widgets/app_frame_test.rs:136:5:
+assertion `left == right` failed: no callback without a sidebar callback to tell
+  left: 1
+ right: 0
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::assert_failed_inner
+   3: core::panicking::assert_failed
+   4: azul_layout::widgets::app_frame::app_frame_test::a_phones_open_drawer_pushes_the_main_view_and_a_tap_on_what_is_left_closes_it
+   5: azul_layout::widgets::app_frame::app_frame_test::a_phones_open_drawer_pushes_the_main_view_and_a_tap_on_what_is_left_closes_it::{{closure}}
+   6: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- widgets::inspector::inspector_test::a_size_is_held_to_the_limits_and_a_bad_number_is_the_default stdout ----
+
+thread 'widgets::inspector::inspector_test::a_size_is_held_to_the_limits_and_a_bad_number_is_the_default' (167387) panicked at layout/src/widgets/inspector_test.rs:164:5:
+assertion failed: near(inspector().with_form(FormFactor::Phone).with_size(f32::INFINITY).built_size(),
+    168.0)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::panic
+   3: azul_layout::widgets::inspector::inspector_test::a_size_is_held_to_the_limits_and_a_bad_number_is_the_default
+   4: azul_layout::widgets::inspector::inspector_test::a_size_is_held_to_the_limits_and_a_bad_number_is_the_default::{{closure}}
+   5: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- widgets::inspector::inspector_test::the_grip_is_a_named_focusable_splitter_with_the_size_as_its_value stdout ----
+
+thread 'widgets::inspector::inspector_test::the_grip_is_a_named_focusable_splitter_with_the_size_as_its_value' (167391) panicked at layout/src/widgets/inspector_test.rs:126:5:
+assertion `left == right` failed
+  left: Some("56")
+ right: Some("200")
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::assert_failed_inner
+   3: core::panicking::assert_failed
+   4: azul_layout::widgets::inspector::inspector_test::the_grip_is_a_named_focusable_splitter_with_the_size_as_its_value
+   5: azul_layout::widgets::inspector::inspector_test::the_grip_is_a_named_focusable_splitter_with_the_size_as_its_value::{{closure}}
+   6: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- widgets::inspector::inspector_test::the_pane_starts_at_320_wide_or_168_tall_when_the_app_says_nothing stdout ----
+
+thread 'widgets::inspector::inspector_test::the_pane_starts_at_320_wide_or_168_tall_when_the_app_says_nothing' (167396) panicked at layout/src/widgets/inspector_test.rs:156:5:
+assertion failed: near(inspector().with_form(FormFactor::Phone).built_size(), 168.0)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::panic
+   3: azul_layout::widgets::inspector::inspector_test::the_pane_starts_at_320_wide_or_168_tall_when_the_app_says_nothing
+   4: azul_layout::widgets::inspector::inspector_test::the_pane_starts_at_320_wide_or_168_tall_when_the_app_says_nothing::{{closure}}
+   5: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- widgets::sidebar_layout::sidebar_layout_test::a_key_never_takes_the_pane_past_its_limits stdout ----
+
+thread 'widgets::sidebar_layout::sidebar_layout_test::a_key_never_takes_the_pane_past_its_limits' (167486) panicked at layout/src/widgets/sidebar_layout_test.rs:259:5:
+assertion failed: near(step_size(InspectorDock::Bottom, GripKey::Shrink, 56.0, true, 400.0,
+        800.0), PANE_PEEK)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::panic
+   3: azul_layout::widgets::sidebar_layout::sidebar_layout_test::a_key_never_takes_the_pane_past_its_limits
+   4: azul_layout::widgets::sidebar_layout::sidebar_layout_test::a_key_never_takes_the_pane_past_its_limits::{{closure}}
+   5: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- widgets::sidebar_layout::sidebar_layout_test::the_pane_grows_as_the_finger_goes_up_and_the_right_dock_as_the_pointer_goes_left stdout ----
+
+thread 'widgets::sidebar_layout::sidebar_layout_test::the_pane_grows_as_the_finger_goes_up_and_the_right_dock_as_the_pointer_goes_left' (167500) panicked at layout/src/widgets/sidebar_layout_test.rs:215:5:
+down: no lower than the peek
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: azul_layout::widgets::sidebar_layout::sidebar_layout_test::the_pane_grows_as_the_finger_goes_up_and_the_right_dock_as_the_pointer_goes_left
+   3: azul_layout::widgets::sidebar_layout::sidebar_layout_test::the_pane_grows_as_the_finger_goes_up_and_the_right_dock_as_the_pointer_goes_left::{{closure}}
+   4: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+
+failures:
+    widgets::app_frame::app_frame_test::a_phones_open_drawer_pushes_the_main_view_and_a_tap_on_what_is_left_closes_it
+    widgets::inspector::inspector_test::a_size_is_held_to_the_limits_and_a_bad_number_is_the_default
+    widgets::inspector::inspector_test::the_grip_is_a_named_focusable_splitter_with_the_size_as_its_value
+    widgets::inspector::inspector_test::the_pane_starts_at_320_wide_or_168_tall_when_the_app_says_nothing
+    widgets::sidebar_layout::sidebar_layout_test::a_key_never_takes_the_pane_past_its_limits
+    widgets::sidebar_layout::sidebar_layout_test::the_pane_grows_as_the_finger_goes_up_and_the_right_dock_as_the_pointer_goes_left
+
+test result: FAILED. 148 passed; 6 failed; 0 ignored; 0 measured; 11528 filtered out; finished in 0.20s
+
+error: test failed, to rerun pass `-p azul-layout --lib`
+error: 1 target failed:
+    `-p azul-layout --lib`
+=== box: finished with exit 0 ===
