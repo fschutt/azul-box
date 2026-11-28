@@ -1,0 +1,10 @@
+{
+ "id": "1795846425-7eaa",
+ "ref": "ci-wip/sidebar",
+ "sha": "73b17770059ca8c7a4261782fa858133326e6167",
+ "cmd": "SIDEBAR_ONLY=workspace bash scripts/ci/sidebar_gate.sh 2>&1 | grep -E \"^test result|FAILED|panicked|failures:|^    [a-z_:]+::|^error|^STEP|zero\" | head -120",
+ "codegen": false,
+ "artifacts": [],
+ "by": "sidebar",
+ "created": "2026-11-28T07:13:45+0100"
+}
