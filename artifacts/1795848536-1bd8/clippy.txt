@@ -1,0 +1,36 @@
+    Checking allsorts-azul v0.17.4
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+    Checking image v0.25.10
+    Checking rust-fontconfig v5.2.0
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+error: item in documentation is missing backticks
+   --> layout/src/widgets/bottom_sheet.rs:177:9
+    |
+177 | /// The BottomSheet: its content under a grip, at a detent.
+    |         ^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.91.0/index.html#doc_markdown
+    = note: `-D clippy::doc-markdown` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::doc_markdown)]`
+help: try
+    |
+177 - /// The BottomSheet: its content under a grip, at a detent.
+177 + /// The `BottomSheet`: its content under a grip, at a detent.
+    |
+
+error: missing `#[must_use]` attribute on a method returning `Self`
+   --> layout/src/widgets/bottom_sheet.rs:414:5
+    |
+414 | /     pub fn swap_with_default(&mut self) -> Self {
+415 | |         core::mem::take(self)
+416 | |     }
+    | |_____^
+    |
+    = help: consider adding the `#[must_use]` attribute to the method or directly to the `Self` type
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.91.0/index.html#return_self_not_must_use
+    = note: `-D clippy::return-self-not-must-use` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::return_self_not_must_use)]`
+
+error: could not compile `azul-layout` (lib) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...

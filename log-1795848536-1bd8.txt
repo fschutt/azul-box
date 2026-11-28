@@ -4,28 +4,7 @@ command: SHEET_ONLY=tests,clippy,autofix bash scripts/ci/sheet_gate.sh
 codegen first: yes
 started: 2026-11-28T07:49:12+0100
 
-... (979394 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefVariant_Some.java (906 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDef.java (2160 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentCallbackArg_Tag.java (559 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentCallbackArgVariant_None.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentCallbackArgVariant_Some.java (954 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentCallbackArg.java (4562 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRibbonGroup_Tag.java (532 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRibbonGroupVariant_None.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRibbonGroupVariant_Some.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRibbonGroup.java (2910 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarZoom_Tag.java (538 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarZoomVariant_None.java (865 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarZoomVariant_Some.java (912 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarZoom.java (3628 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarViewSwitcher_Tag.java (562 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarViewSwitcherVariant_None.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarViewSwitcherVariant_Some.java (960 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarViewSwitcher.java (3060 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionQuickAccessAction_Tag.java (550 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionQuickAccessActionVariant_None.java (885 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionQuickAccessActionVariant_Some.java (936 bytes)
+... (981755 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionQuickAccessAction.java (3000 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarSegment_Tag.java (547 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarSegmentVariant_None.java (880 bytes)
@@ -9248,3 +9227,69 @@ All patches applied successfully.
   - Types to add: 0
   - Type modifications: 0
 Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.61s
+     Running `/home/fs/azul-box/slot1/target/release/azul-doc normalize`
+[NORMALIZE] Normalizing api.json...
+
+[OK] api.json already normalized, no changes needed
+
+api.json:  1 file changed, 736 insertions(+)
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.56s
+     Running `/home/fs/azul-box/slot1/target/release/azul-doc normalize`
+[NORMALIZE] Normalizing api.json...
+
+[OK] api.json already normalized, no changes needed
+
+autofix round 2 changed nothing
+=== STEP autofix: exit 0
+
+STEP tests 101
+STEP clippy 101
+STEP autofix 0
+=== box: finished with exit 1 ===
+=== box: 4 artifact file(s) in artifacts/1795848536-1bd8/ ===
