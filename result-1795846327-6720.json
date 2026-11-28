@@ -1,0 +1,13 @@
+{
+ "id": "1795846327-6720",
+ "exit": 0,
+ "started": "2026-11-28T07:14:18+0100",
+ "finished": "2026-11-28T07:17:25+0100",
+ "seconds": 188,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "1aea278106fb2ac9a76fcc7e1bc76c094d582788",
+ "ref": "ci-wip/sidebar",
+ "slot": 2,
+ "artifacts": [],
+ "artifacts_skipped": []
+}
