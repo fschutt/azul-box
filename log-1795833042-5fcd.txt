@@ -329,3 +329,15 @@ note: the lint level is defined here
    Compiling tempfile v3.27.0
    Compiling zip v9.0.5
    Compiling ureq v3.4.0
+   Compiling tiktoken-rs v0.6.0
+   Compiling cargo-license v0.7.0
+   Compiling rustls-rustcrypto-azul v0.1.0
+   Compiling ignore v0.4.33
+   Compiling rayon v1.12.0
+   Compiling open v5.4.2
+   Compiling colored v2.2.0
+   Compiling cargo_toml v0.22.3
+   Compiling sha2 v0.10.9
+   Compiling brotli v8.0.4
+   Compiling nanospinner v0.3.2
+   Compiling material-icons v0.3.0
