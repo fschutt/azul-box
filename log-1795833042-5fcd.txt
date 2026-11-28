@@ -4,61 +4,7 @@ command: set +e; V="^test result|^test .* FAILED|panicked at|^error(\[E[0-9]+\])
 codegen first: yes
 started: 2026-11-28T03:31:08+0100
 
-... (921541 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionIrohNearbyPeer.java (3648 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamError_Tag.java (814 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_UnexpectedEndOfStream.java (925 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidName.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_NonXmlChar.java (967 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidChar.java (973 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidCharMultiple.java (973 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidQuote.java (979 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidSpace.java (979 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidString.java (937 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidReference.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidExternalID.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidCommentData.java (910 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidCommentEnd.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidCharacterData.java (920 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamError.java (4944 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultRawImageDecodeImageError_Tag.java (568 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultRawImageDecodeImageErrorVariant_Ok.java (952 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultRawImageDecodeImageErrorVariant_Err.java (998 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultRawImageDecodeImageError.java (3709 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzIcuResult_Tag.java (505 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzIcuResultVariant_Ok.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzIcuResultVariant_Err.java (852 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzIcuResult.java (3987 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpError_Tag.java (651 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpErrorVariant_InvalidUrl.java (885 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpErrorVariant_ConnectionFailed.java (915 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpErrorVariant_Timeout.java (830 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpErrorVariant_TlsError.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpErrorVariant_HttpStatus.java (894 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpErrorVariant_IoError.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpErrorVariant_ResponseTooLarge.java (934 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpErrorVariant_Other.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpErrorVariant_DnsFailed.java (880 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzHttpError.java (4686 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultEmptyStructFileError_Tag.java (556 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultEmptyStructFileErrorVariant_Ok.java (983 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultEmptyStructFileErrorVariant_Err.java (938 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultEmptyStructFileError.java (3644 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultu64FileError_Tag.java (532 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultu64FileErrorVariant_Ok.java (886 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultu64FileErrorVariant_Err.java (898 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultu64FileError.java (3499 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultU8VecFileError_Tag.java (538 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultU8VecFileErrorVariant_Ok.java (899 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultU8VecFileErrorVariant_Err.java (908 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultU8VecFileError.java (3536 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultFileMetadataFileError_Tag.java (559 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultFileMetadataFileErrorVariant_Ok.java (941 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultFileMetadataFileErrorVariant_Err.java (943 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultFileMetadataFileError.java (3662 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultStringFileError_Tag.java (541 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultStringFileErrorVariant_Ok.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultStringFileErrorVariant_Err.java (913 bytes)
+... (927588 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultStringFileError.java (3554 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultDirEntryVecFileError_Tag.java (556 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultDirEntryVecFileErrorVariant_Ok.java (935 bytes)
@@ -8414,3 +8360,68 @@ failures:
 test result: FAILED. 5015 passed; 3 failed; 14 ignored; 0 measured; 0 filtered out; finished in 182.37s
 error: test failed, to rerun pass `-p azul-dll --lib`
 error: 1 target failed:
+dll_integration=101
+test desktop::extra::iroh::discovery::tests::a_config_asks_for_discovery_unless_it_is_switched_off_or_has_no_udp_socket ... FAILED
+test desktop::extra::iroh::discovery::tests::an_endpoint_that_accepts_nobody_looks_and_does_not_announce_itself ... FAILED
+test desktop::extra::iroh::platform::tests::a_bind_before_the_context_exists_is_an_error_and_nothing_runs ... FAILED
+failures:
+thread 'desktop::extra::iroh::discovery::tests::a_config_asks_for_discovery_unless_it_is_switched_off_or_has_no_udp_socket' (85688) panicked at dll/src/desktop/extra/iroh/discovery_test.rs:53:5:
+thread 'desktop::extra::iroh::discovery::tests::an_endpoint_that_accepts_nobody_looks_and_does_not_announce_itself' (85690) panicked at dll/src/desktop/extra/iroh/discovery_test.rs:65:5:
+thread 'desktop::extra::iroh::platform::tests::a_bind_before_the_context_exists_is_an_error_and_nothing_runs' (85804) panicked at dll/src/desktop/extra/iroh/platform_test.rs:86:5:
+failures:
+test result: FAILED. 5015 passed; 3 failed; 14 ignored; 0 measured; 0 filtered out; finished in 185.49s
+error: test failed, to rerun pass `-p azul-dll --lib`
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.34s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.40s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.31s
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.34s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.57s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+test result: ok. 51 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.32s
+error: 1 target failed:
+=== box: finished with exit 0 ===
+=== box: 2 artifact file(s) in artifacts/1795833042-5fcd/ ===
