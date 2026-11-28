@@ -4,23 +4,7 @@ command: MOBILE_APPS_ONLY=dll_check,apps_check,dll_default_tests,srcgate,clippy,
 codegen first: yes
 started: 2026-11-28T03:30:49+0100
 
-... (17051432 bytes of the start of the output left out)
-    NOTE: Language bindings will use alternative naming (e.g., 'new_common', 'common_').
-    FILE: api.json - css.StyleFontVariantLigatures.common
-
-  [ INFO ] DesktopState
-    → field 'pointer' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_pointer', 'pointer_').
-    FILE: api.json - css.DesktopState.pointer
-
-  [ INFO ] Button
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.Button.label
-
-  [ INFO ] ButtonOnClick
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
+... (17052196 bytes of the start of the output left out)
     FILE: api.json - widgets.ButtonOnClick.data
 
   [ INFO ] FileInputStateWrapper
@@ -19157,3 +19141,10 @@ test spec::executor::tests::test_parse_merge_groups_bare_code_fence ... ok
 test spec::executor::tests::test_parse_merge_groups_markdown_fenced ... ok
 test spec::executor::tests::test_parse_merge_groups_raw_json ... ok
 test spec::executor::tests::test_parse_merge_groups_with_legacy_notes ... ok
+test codegen::v2::lang_zig::wrappers::tests::a_zig_getter_copies_the_field_and_a_setter_frees_the_old_value_before_moving_in ... ok
+test codegen::v2::lang_zig::wrappers::tests::the_zig_wrappers_document_read_modify_write_for_nested_fields ... ok
+test codegen::v2::thread_safe_test::the_font_handle_is_declared_once_in_the_internal_mirror ... ok
+test codegen::v2::thread_safe_test::the_generated_apis_declare_the_speech_handles_send_and_sync ... ok
+test codegen::v2::thread_safe_test::each_type_gets_the_traits_the_engine_declares_for_it_and_no_more ... ok
+test lint_orphans::tests::the_general_lint_stays_small_enough_to_read has been running for over 60 seconds
+test autofix::diff::api_json_declared_derives::every_declared_derive_is_emitted ... ok
