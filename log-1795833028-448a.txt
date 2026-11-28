@@ -4,393 +4,7 @@ command: MOBILE_APPS_ONLY=dll_check,apps_check,dll_default_tests,srcgate,clippy,
 codegen first: yes
 started: 2026-11-28T03:30:49+0100
 
-... (2217533 bytes of the start of the output left out)
-     |
-  53 |     trivial_numeric_casts,
-     |     ^^^^^^^^^^^^^^^^^^^^^
-
-warning: trivial cast: `Box<AlsaPcm>` as `Box<dyn OutputDevice>`
-   --> dll/src/desktop/extra/audio/mod.rs:158:24
-    |
-158 |             .map(|pcm| Box::new(pcm) as Box<dyn OutputDevice>)
-    |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-note: the lint level is defined here
-   --> dll/src/lib.rs:52:5
-    |
- 52 |     trivial_casts,
-    |     ^^^^^^^^^^^^^
-
-warning: trivial cast: `std::sync::Arc<HttpFetch>` as `std::sync::Arc<dyn RangeFetch>`
-   --> dll/src/desktop/extra/byte_source.rs:377:13
-    |
-377 |             Arc::new(HttpFetch::new(url, &client)) as Arc<dyn RangeFetch>
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_capability` as `*mut v4l2_capability`
-   --> dll/src/desktop/extra/camera/v4l2.rs:365:45
-    |
-365 |         if (f.ioctl)(fd, vidioc_querycap(), &mut cap as *mut _ as *mut c_void) < 0 {
-    |                                             ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_format` as `*mut v4l2_format`
-   --> dll/src/desktop/extra/camera/v4l2.rs:385:42
-    |
-385 |         if (f.ioctl)(fd, vidioc_s_fmt(), &mut fmt as *mut _ as *mut c_void) < 0 {
-    |                                          ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_streamparm` as `*mut v4l2_streamparm`
-   --> dll/src/desktop/extra/camera/v4l2.rs:415:47
-    |
-415 |             if (f.ioctl)(fd, vidioc_s_parm(), &mut parm as *mut _ as *mut c_void) < 0 {
-    |                                               ^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_requestbuffers` as `*mut v4l2_requestbuffers`
-   --> dll/src/desktop/extra/camera/v4l2.rs:436:44
-    |
-436 |         if (f.ioctl)(fd, vidioc_reqbufs(), &mut req as *mut _ as *mut c_void) < 0 || req.count == 0
-    |                                            ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
-   --> dll/src/desktop/extra/camera/v4l2.rs:448:49
-    |
-448 |             if (f.ioctl)(fd, vidioc_querybuf(), &mut buf as *mut _ as *mut c_void) < 0 {
-    |                                                 ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
-   --> dll/src/desktop/extra/camera/v4l2.rs:469:45
-    |
-469 |             if (f.ioctl)(fd, vidioc_qbuf(), &mut buf as *mut _ as *mut c_void) < 0 {
-    |                                             ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut i32` as `*mut i32`
-   --> dll/src/desktop/extra/camera/v4l2.rs:477:45
-    |
-477 |         if (f.ioctl)(fd, vidioc_streamon(), &mut ty as *mut _ as *mut c_void) < 0 {
-    |                                             ^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
-   --> dll/src/desktop/extra/camera/v4l2.rs:515:50
-    |
-515 |             if (f.ioctl)(cam.fd, vidioc_dqbuf(), &mut buf as *mut _ as *mut c_void) >= 0 {
-    |                                                  ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
-   --> dll/src/desktop/extra/camera/v4l2.rs:542:50
-    |
-542 |         let _ = (f.ioctl)(cam.fd, vidioc_qbuf(), &mut buf as *mut _ as *mut c_void);
-    |                                                  ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut i32` as `*mut i32`
-   --> dll/src/desktop/extra/camera/v4l2.rs:569:55
-    |
-569 |         let _ = (f.ioctl)(cam.fd, vidioc_streamoff(), &mut ty as *mut _ as *mut c_void);
-    |                                                       ^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&unsafe extern "C" fn()` as `*const unsafe extern "C" fn()`
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:234:12
-    |
-234 |     Some(*(&p as *const PFN as *const T))
-    |            ^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `fn(f32) -> f32 {kpa_to_hpa}` as `fn(f32) -> f32`
-   --> dll/src/desktop/extra/sensors/linux.rs:122:22
-    |
-122 |                 Some(units::kpa_to_hpa as fn(f32) -> f32),
-    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `fn(f32) -> f32 {m_to_cm}` as `fn(f32) -> f32`
-   --> dll/src/desktop/extra/sensors/linux.rs:127:22
-    |
-127 |                 Some(units::m_to_cm as fn(f32) -> f32),
-    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `fn(f32) -> f32 {rad_to_deg}` as `fn(f32) -> f32`
-   --> dll/src/desktop/extra/sensors/linux.rs:133:22
-    |
-133 |                 Some(units::rad_to_deg as fn(f32) -> f32),
-    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial numeric cast: `u64` as `u64`
-   --> dll/src/desktop/extra/window_activation.rs:175:25
-    |
-175 |                 window: window as _,
-    |                         ^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_error_handler}` as `unsafe extern "C" fn(*mut libc::c_void, *mut desktop::global_hotkey::x11::XErrorEvent) -> i32`
-   --> dll/src/desktop/global_hotkey/x11.rs:417:55
-    |
-417 |             let previous = (x.set_error_handler)(Some(grab_error_handler as XErrorHandler));
-    |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-b9242b15e4ba4498.long-type-5953440746170902728.txt'
-    = note: consider using `--verbose` to print the full type name to the console
-
-warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_error_handler}` as `unsafe extern "C" fn(*mut libc::c_void, *mut desktop::global_hotkey::x11::XErrorEvent) -> i32`
-   --> dll/src/desktop/global_hotkey/x11.rs:436:59
-    |
-436 |                 let previous = (x.set_error_handler)(Some(grab_error_handler as XErrorHandler));
-    |                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-b9242b15e4ba4498.long-type-5953440746170902728.txt'
-    = note: consider using `--verbose` to print the full type name to the console
-
-warning: trivial cast: `&desktop::global_hotkey::x11::XEvent` as `*const desktop::global_hotkey::x11::XEvent`
-   --> dll/src/desktop/global_hotkey/x11.rs:503:29
-    |
-503 |                 let key = &*(&event as *const XEvent).cast::<XKeyEvent>();
-    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {pump_timer_marker_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
-   --> dll/src/desktop/shell2/common/capability_pump.rs:271:9
-    |
-271 |         pump_timer_marker_callback as TimerCallbackType,
-    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-b9242b15e4ba4498.long-type-1440002124786060401.txt'
-    = note: consider using `--verbose` to print the full type name to the console
-
-warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {one_shot_pass_marker_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
-   --> dll/src/desktop/shell2/common/capability_pump.rs:322:9
-    |
-322 |         one_shot_pass_marker_callback as TimerCallbackType,
-    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-b9242b15e4ba4498.long-type-269505576980933183.txt'
-    = note: consider using `--verbose` to print the full type name to the console
-
-warning: trivial cast: `&LayoutWindow` as `*const LayoutWindow`
-    --> dll/src/desktop/shell2/common/event.rs:4292:25
-     |
-4292 |             Some(lw) => lw as *const LayoutWindow,
-     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-     = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {auto_scroll_timer_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
-     --> dll/src/desktop/shell2/common/event.rs:10037:29
-      |
-10037 | ...                   auto_scroll_timer_callback as TimerCallbackType,
-      |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-b9242b15e4ba4498.long-type-4252831861115530829.txt'
-      = note: consider using `--verbose` to print the full type name to the console
-
-warning: trivial cast: `&DocumentEditEventProvider` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12400:34
-      |
-12400 |             event_providers.push(p as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&TextInputManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12405:34
-      |
-12405 |             event_providers.push(tm as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&SensorManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12406:34
-      |
-12406 |             event_providers.push(sm as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&GamepadManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12407:34
-      |
-12407 |             event_providers.push(gm as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&GeolocationManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12408:34
-      |
-12408 |             event_providers.push(geo as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&PermissionManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12409:34
-      |
-12409 |             event_providers.push(pm as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&BiometricManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12410:34
-      |
-12410 |             event_providers.push(bm as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&KeyringManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12411:34
-      |
-12411 |             event_providers.push(km as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&EyedropperManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12412:34
-      |
-12412 |             event_providers.push(ed as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&ScrollManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12413:34
-      |
-12413 |             event_providers.push(scroll as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&TextEditManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12414:34
-      |
-12414 |             event_providers.push(te as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&DeviceEventManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12415:34
-      |
-12415 |             event_providers.push(dev as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&GestureAndDragManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12416:34
-      |
-12416 |             event_providers.push(dial as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&MediaSessionManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12417:34
-      |
-12417 |             event_providers.push(media as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&MediaPlayerManager` as `&dyn EventProvider`
-     --> dll/src/desktop/shell2/common/event.rs:12418:34
-      |
-12418 |             event_providers.push(player as &dyn azul_core::events::EventProvider);
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&InputInterpreterInfo<'_>` as `*const InputInterpreterInfo<'_>`
-     --> dll/src/desktop/shell2/common/event.rs:13182:17
-      |
-13182 |                 &info as *const InputInterpreterInfo as *const InputInterpreterInfo<'static>;
-      |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-      = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `extern "C" fn(i32) {on_quit_signal}` as `extern "C" fn(i32)`
-  --> dll/src/desktop/shell2/common/session_end.rs:48:39
-   |
-48 |                 action.sa_sigaction = on_quit_signal as extern "C" fn(libc::c_int) as usize;
-   |                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-   |
-   = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial numeric cast: `i8` as `i8`
-   --> dll/src/desktop/shell2/linux/common/compose.rs:254:26
-    |
-254 |         let mut stack = [0 as c_char; COMPOSED_STACK_BYTES];
-    |                          ^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial numeric cast: `i8` as `i8`
-   --> dll/src/desktop/shell2/linux/common/compose.rs:265:29
-    |
-265 |         let mut heap = vec![0 as c_char; needed + 1];
-    |                             ^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&DBusObjectPathVTable` as `*const DBusObjectPathVTable`
-  --> dll/src/desktop/shell2/linux/gnome_menu/protocol_impl.rs:69:13
-   |
-69 |             &vtable as *const _,
-   |             ^^^^^^^^^^^^^^^^^^^
-   |
-   = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&DBusObjectPathVTable` as `*const DBusObjectPathVTable`
-   --> dll/src/desktop/shell2/linux/gnome_menu/protocol_impl.rs:120:13
-    |
-120 |             &vtable as *const _,
-    |             ^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut u32` as `*mut u32`
-   --> dll/src/desktop/shell2/linux/gnome_menu/protocol_impl.rs:218:17
-    |
-218 |                 &mut value as *mut u32 as *mut c_void,
-    |                 ^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
+... (2236862 bytes of the start of the output left out)
 
 warning: trivial cast: `&*const i8` as `*const *const i8`
    --> dll/src/desktop/shell2/linux/gnome_menu/protocol_impl.rs:387:13
@@ -19449,3 +19063,579 @@ warning: method `ladder_kbps` is never used
    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
 
 warning: `AzMeet` (lib test) generated 1 warning
+warning: unused import: `str::String as AzString`
+  --> examples/azul-maps/src/offline_ui.rs:28:5
+   |
+28 |     str::String as AzString,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `AzMaps` (lib test) generated 1 warning (run `cargo fix --lib -p AzMaps --tests` to apply 1 suggestion)
+    Finished `test` profile [unoptimized] target(s) in 1m 28s
+=== STEP apps_check: exit 0 ===
+=== STEP dll_default_tests: dll_default_tests ===
+ Downloading crates ...
+  Downloaded clipboard-win v5.4.3
+   Compiling serde_core v1.0.229
+   Compiling zeroize v1.9.0
+   Compiling subtle v2.6.1
+   Compiling typenum v1.20.1
+   Compiling rand_core v0.10.1
+   Compiling zerofrom v0.1.8
+   Compiling stable_deref_trait v1.2.1
+   Compiling libm v0.2.16
+   Compiling yoke v0.8.3
+   Compiling cmov v0.5.4
+   Compiling ctutils v0.4.6
+   Compiling libc v0.2.189
+   Compiling hybrid-array v0.4.14
+   Compiling num-traits v0.2.19
+   Compiling either v1.18.0
+   Compiling thiserror v2.0.20
+   Compiling crypto-common v0.2.2
+   Compiling serde v1.0.229
+   Compiling bitflags v2.13.1
+   Compiling writeable v0.6.4
+   Compiling block-buffer v0.12.1
+   Compiling const-oid v0.10.2
+   Compiling litemap v0.8.3
+   Compiling cobs v0.3.0
+   Compiling crossbeam-utils v0.8.22
+   Compiling zerovec v0.11.8
+   Compiling postcard v1.1.3
+   Compiling digest v0.11.3
+   Compiling cpubits v0.1.1
+   Compiling pin-project-lite v0.2.17
+   Compiling base64ct v1.8.3
+   Compiling cpufeatures v0.3.1
+   Compiling smallvec v1.15.2
+   Compiling simd-adler32 v0.3.10
+   Compiling enumflags2 v0.7.12
+   Compiling pem-rfc7468 v1.0.0
+   Compiling parking v2.2.1
+   Compiling crypto-bigint v0.7.10
+   Compiling utf8_iter v1.0.4
+   Compiling der v0.8.1
+   Compiling futures-core v0.3.34
+   Compiling adler2 v2.0.1
+   Compiling once_cell v1.21.4
+   Compiling rustix v1.1.4
+   Compiling tinystr v0.8.4
+   Compiling zerotrie v0.2.5
+   Compiling icu_locale_core v2.3.0
+   Compiling potential_utf v0.1.6
+   Compiling spki v0.8.0
+   Compiling icu_collections v2.3.0
+   Compiling pkcs8 v0.11.0
+   Compiling icu_locale_fallback_data v2.3.0
+   Compiling crc32fast v1.5.1
+   Compiling icu_provider v2.3.1
+   Compiling ff v0.14.0
+   Compiling linux-raw-sys v0.12.1
+   Compiling memchr v2.8.3
+   Compiling icu_locale_fallback v2.3.0
+   Compiling miniz_oxide v0.9.1
+   Compiling hmac v0.13.0
+   Compiling uuid v1.26.0
+   Compiling inout v0.2.2
+   Compiling static_assertions v1.1.0
+   Compiling fastrand v2.5.0
+   Compiling futures-io v0.3.34
+   Compiling flate2 v1.1.10
+   Compiling icu_properties_data v2.3.0
+   Compiling group v0.14.0
+   Compiling event-listener v5.4.2
+   Compiling signature v3.0.0
+   Compiling concurrent-queue v2.5.0
+   Compiling base16ct v1.0.0
+   Compiling event-listener-strategy v0.5.4
+   Compiling sec1 v0.8.1
+   Compiling icu_properties v2.3.0
+   Compiling generic-array v0.14.7
+   Compiling futures-lite v2.6.1
+   Compiling icu_normalizer_data v2.3.0
+   Compiling cipher v0.5.2
+   Compiling hkdf v0.13.0
+   Compiling euclid v0.22.14
+   Compiling universal-hash v0.6.1
+   Compiling rustls-pki-types v1.15.1
+   Compiling syn v3.0.4
+   Compiling rustc-hash v2.1.3
+   Compiling write16 v1.0.0
+   Compiling rclip-core v0.1.0
+   Compiling slab v0.4.12
+   Compiling utf16_iter v1.0.5
+   Compiling icu_normalizer v2.3.0
+   Compiling elliptic-curve v0.14.1
+   Compiling primefield v0.14.0
+   Compiling sha2 v0.11.0
+   Compiling zcheapstr v1.1.0
+   Compiling wnaf v0.14.1
+   Compiling polling v3.11.0
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling rfc6979 v0.6.0
+   Compiling unic-langid-impl v0.9.6
+   Compiling errno v0.3.14
+   Compiling zvariant_utils v4.2.0
+   Compiling core_maths v0.1.1
+   Compiling arrayvec v0.7.8
+   Compiling itoa v1.0.18
+   Compiling async-task v4.7.1
+   Compiling tinyvec_macros v0.1.1
+   Compiling untrusted v0.9.0
+   Compiling rustls-webpki v0.103.16
+   Compiling tinyvec v1.12.0
+   Compiling zvariant v5.15.0
+   Compiling unic-langid v0.9.6
+   Compiling signal-hook-registry v1.4.8
+   Compiling ecdsa v0.17.0
+   Compiling digest v0.10.7
+   Compiling async-io v2.6.0
+   Compiling primeorder v0.14.0
+   Compiling pathfinder_simd v0.5.6
+   Compiling curve25519-dalek v5.0.0
+   Compiling polyval v0.7.3
+   Compiling async-channel v2.5.0
+   Compiling aead v0.6.1
+   Compiling brotli-decompressor v5.0.3
+   Compiling percent-encoding v2.3.2
+   Compiling aliasable v0.1.3
+   Compiling cpufeatures v0.2.17
+   Compiling option-ext v0.2.0
+   Compiling atomic-waker v1.1.2
+   Compiling piper v0.2.5
+   Compiling zbus_names v4.3.4
+   Compiling dirs-sys v0.5.0
+   Compiling ouroboros v0.18.5
+   Compiling ghash v0.6.0
+   Compiling pathfinder_geometry v0.5.1
+   Compiling async-signal v0.2.14
+   Compiling unicode-joining-type v1.0.0
+   Compiling unicode-canonical-combining-class v1.0.0
+   Compiling rustls v0.23.46
+   Compiling unicode-general-category v1.1.0
+   Compiling icu_calendar_data v2.3.0
+   Compiling lyon_geom v1.0.19
+   Compiling calendrical_calculations v0.2.4
+   Compiling idna_adapter v1.2.2
+   Compiling poly1305 v0.9.1
+   Compiling aes v0.9.3
+   Compiling ctr v0.10.1
+   Compiling chacha20 v0.10.2
+   Compiling async-lock v3.4.2
+   Compiling ed25519 v3.0.0
+   Compiling crypto-primes v0.7.2
+   Compiling pkcs1 v0.8.0-rc.4
+   Compiling tracing-core v0.1.36
+   Compiling fixed_decimal v0.7.2
+   Compiling encoding_rs v0.8.35
+   Compiling crossbeam-epoch v0.9.20
+   Compiling signature v2.2.0
+   Compiling glyph-names v0.2.0
+   Compiling byteorder v1.5.0
+   Compiling ucd-trie v0.1.7
+   Compiling ixdtf v0.6.6
+   Compiling rsa v0.10.0-rc.18
+   Compiling icu_calendar v2.3.0
+   Compiling allsorts-azul v0.17.4
+   Compiling ed25519 v2.2.3
+   Compiling zerocopy v0.8.56
+   Compiling tracing v0.1.44
+   Compiling async-process v2.5.0
+   Compiling ed25519-dalek v3.0.0
+   Compiling aes-gcm v0.11.1
+   Compiling chacha20poly1305 v0.11.0
+   Compiling idna v1.1.0
+   Compiling lyon_path v1.0.19
+   Compiling dirs v6.0.0
+   Compiling zbus_xml v5.2.1
+   Compiling curve25519-dalek v4.1.3
+   Compiling getrandom v0.4.3
+   Compiling icu_time_data v2.3.0
+   Compiling blocking v1.7.0
+   Compiling x25519-dalek v3.0.0
+   Compiling icu_decimal_data v2.3.0
+   Compiling zmij v1.0.23
+   Compiling icu_plurals_data v2.3.0
+   Compiling sha2 v0.10.9
+   Compiling form_urlencoded v1.2.3
+   Compiling p256 v0.14.0
+   Compiling p384 v0.14.0
+   Compiling async-executor v1.14.1
+   Compiling type-map v0.5.1
+   Compiling async-broadcast v0.7.2
+   Compiling accesskit v0.24.1
+   Compiling miniz_oxide v0.8.9
+   Compiling ordered-stream v0.2.0
+   Compiling bincode v1.3.3
+   Compiling mmapio v0.9.1
+   Compiling zune-core v0.5.3
+   Compiling weezl v0.1.12
+   Compiling azul-simplecss v0.2.3
+   Compiling quick-error v2.0.1
+   Compiling bytes v1.12.1
+   Compiling hex v0.4.3
+   Compiling xmlparser v0.13.6
+   Compiling zune-jpeg v0.5.15
+   Compiling http v1.5.0
+   Compiling zbus v5.19.0
+   Compiling azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+   Compiling rust-fontconfig v5.2.0
+   Compiling rustls-rustcrypto-azul v0.1.0
+   Compiling intl-memoizer v0.5.3
+   Compiling url v2.5.9
+   Compiling ed25519-dalek v2.2.0
+   Compiling serde_json v1.0.151
+   Compiling icu_plurals v2.3.0
+   Compiling icu_decimal v2.3.0
+   Compiling icu_time v2.3.0
+   Compiling half v2.7.1
+   Compiling zbus-lockstep v0.5.2
+   Compiling icu_datetime_data v2.3.0
+   Compiling icu_collator_data v2.3.0
+   Compiling httparse v1.10.1
+   Compiling icu_locale_data v2.3.0
+   Compiling icu_segmenter_data v2.3.0
+   Compiling icu_casemap_data v2.3.0
+   Compiling icu_list_data v2.3.0
+   Compiling intl_pluralrules v7.0.2
+   Compiling fluent-langneg v0.13.1
+   Compiling webpki-root-certs v1.0.10
+   Compiling fluent-syntax v0.12.0
+   Compiling icu_pattern v0.5.0
+   Compiling fdeflate v0.3.7
+   Compiling fax v0.2.7
+   Compiling pxfm v0.1.30
+   Compiling gl-context-loader v0.1.10
+   Compiling color_quant v1.1.0
+   Compiling byteorder-lite v0.1.0
+   Compiling self_cell v1.3.0
+   Compiling float_next_after v1.0.0
+   Compiling regex-automata v0.4.18
+   Compiling base64 v0.23.1
+   Compiling ureq-proto v0.6.1
+   Compiling lyon_tessellation v1.0.20
+   Compiling moxcms v0.8.1
+   Compiling icu_list v2.3.0
+   Compiling fluent-bundle v0.16.0
+   Compiling image-webp v0.2.4
+   Compiling azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+   Compiling gif v0.14.2
+   Compiling tiff v0.11.3
+   Compiling zopfli v0.8.3
+   Compiling png v0.18.1
+   Compiling icu_datetime v2.3.0
+   Compiling icu_casemap v2.3.0
+   Compiling icu_segmenter v2.3.0
+   Compiling icu_locale v2.3.1
+   Compiling crossbeam-deque v0.8.7
+   Compiling icu_collator v2.3.1
+   Compiling atspi-common v0.13.0
+   Compiling slotmap v1.1.1
+   Compiling lyon_algorithms v1.0.20
+   Compiling socks v0.3.4
+   Compiling webpki-roots v1.0.10
+   Compiling num-conv v0.2.2
+   Compiling unicase v2.9.0
+   Compiling powerfmt v0.2.0
+   Compiling grid v1.0.1
+   Compiling time-core v0.1.9
+   Compiling bytemuck v1.25.2
+   Compiling iana-time-zone v0.1.65
+   Compiling utf8-zero v0.8.1
+   Compiling foldhash v0.2.0
+   Compiling deranged v0.5.8
+   Compiling webrender_build v0.0.2 (/home/fs/azul-box/slot1/src/webrender/build)
+   Compiling hashbrown v0.16.1
+   Compiling ureq v3.4.0
+   Compiling chrono v0.4.45
+   Compiling time v0.3.55
+   Compiling image v0.25.10
+   Compiling taffy v0.10.1
+   Compiling pulldown-cmark v0.9.6
+   Compiling icu v2.3.1
+   Compiling lyon v1.0.19
+   Compiling rayon-core v1.13.0
+   Compiling zip v2.4.2
+   Compiling fluent v0.17.0
+   Compiling inotify-sys v0.1.8
+   Compiling phf_shared v0.13.1
+   Compiling unicode-normalization v0.1.25
+   Compiling roxmltree v0.21.1
+   Compiling icu_provider_blob v2.3.0
+   Compiling crossbeam-channel v0.5.16
+   Compiling app_units v0.7.8
+   Compiling serde_bytes v0.11.19
+   Compiling agg-rust-azul v1.1.5
+   Compiling xmlwriter v0.1.0
+   Compiling tfd v0.1.2
+   Compiling regex-lite v0.1.9
+   Compiling strfmt v0.2.5
+   Compiling material-icons v0.3.0
+   Compiling unicode-bidi v0.3.18
+   Compiling minisign-verify v0.2.5
+   Compiling lru v0.18.3
+   Compiling base64 v0.22.1
+   Compiling libudev-sys-azul v0.1.4
+   Compiling webrender_api v0.62.0 (/home/fs/azul-box/slot1/src/webrender/api)
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+   Compiling phf v0.13.1
+   Compiling inotify v0.11.5
+   Compiling nix v0.31.3
+   Compiling rayon v1.12.0
+   Compiling accesskit_consumer v0.36.0
+   Compiling webrender v0.62.0 (/home/fs/azul-box/slot1/src/webrender/core)
+   Compiling atspi-proxies v0.13.0
+   Compiling fxhash v0.2.1
+   Compiling gethostname v1.1.0
+   Compiling derive_more-impl v2.1.1
+warning: extern crate `icu_provider_blob` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use icu_provider_blob as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: extern crate `intl_memoizer` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use intl_memoizer as _;` to the crate root
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1166:9
+     |
+1166 |         azul_css::corety::AzString::from(locale),
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:37:5
+     |
+  37 |     unused_qualifications,
+     |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+     |
+1166 -         azul_css::corety::AzString::from(locale),
+1166 +         AzString::from(locale),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1167:9
+     |
+1167 |         azul_css::corety::AzString::from(key.as_str()),
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1167 -         azul_css::corety::AzString::from(key.as_str()),
+1167 +         AzString::from(key.as_str()),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1179:36
+     |
+1179 |     node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
+     |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1179 -     node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
+1179 +     node.set_localization_key(Some(AzString::from(key)));
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1228:17
+     |
+1228 |                 azul_css::corety::AzString::from(locale),
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1228 -                 azul_css::corety::AzString::from(locale),
+1228 +                 AzString::from(locale),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1229:17
+     |
+1229 |                 azul_css::corety::AzString::from(key.as_str()),
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1229 -                 azul_css::corety::AzString::from(key.as_str()),
+1229 +                 AzString::from(key.as_str()),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1240:40
+     |
+1240 |         node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
+     |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1240 -         node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
+1240 +         node.set_localization_key(Some(AzString::from(key)));
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1252:6
+     |
+1252 | ) -> crate::fmt::FmtArgVec {
+     |      ^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1252 - ) -> crate::fmt::FmtArgVec {
+1252 + ) -> FmtArgVec {
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1254:16
+     |
+1254 |         return crate::fmt::FmtArgVec::new();
+     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1254 -         return crate::fmt::FmtArgVec::new();
+1254 +         return FmtArgVec::new();
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1261:53
+     |
+1261 |             azul_core::dom::FluentArg::String(s) => crate::fmt::FmtValue::Str(s.clone()),
+     |                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1261 -             azul_core::dom::FluentArg::String(s) => crate::fmt::FmtValue::Str(s.clone()),
+1261 +             azul_core::dom::FluentArg::String(s) => FmtValue::Str(s.clone()),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1262:50
+     |
+1262 |             azul_core::dom::FluentArg::I32(i) => crate::fmt::FmtValue::Sint(*i),
+     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1262 -             azul_core::dom::FluentArg::I32(i) => crate::fmt::FmtValue::Sint(*i),
+1262 +             azul_core::dom::FluentArg::I32(i) => FmtValue::Sint(*i),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1263:50
+     |
+1263 |             azul_core::dom::FluentArg::F32(f) => crate::fmt::FmtValue::Float(*f),
+     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1263 -             azul_core::dom::FluentArg::F32(f) => crate::fmt::FmtValue::Float(*f),
+1263 +             azul_core::dom::FluentArg::F32(f) => FmtValue::Float(*f),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1272:5
+     |
+1272 |     crate::fmt::FmtArgVec::from_vec(fmt_args_vec)
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1272 -     crate::fmt::FmtArgVec::from_vec(fmt_args_vec)
+1272 +     FmtArgVec::from_vec(fmt_args_vec)
+     |
+
+warning: unnecessary qualification
+    --> layout/src/callbacks.rs:6230:42
+     |
+6230 |     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
+     |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+6230 -     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
+6230 +     pub fn set_lifecycle_handler<I: Into<CoreCallback>>(
+     |
+
+warning: unnecessary qualification
+    --> layout/src/window.rs:2251:13
+     |
+2251 |             azul_css::AzString::from(language),
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+2251 -             azul_css::AzString::from(language),
+2251 +             AzString::from(language),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/window.rs:2252:13
+     |
+2252 |             azul_css::AzString::from(key),
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+2252 -             azul_css::AzString::from(key),
+2252 +             AzString::from(key),
+     |
+
+   Compiling svg_fmt v0.4.5
+   Compiling futures-task v0.3.34
+   Compiling x11rb-protocol v0.13.2
+   Compiling tracy-rs v0.1.2
+   Compiling unty v0.0.4
+   Compiling gimli v0.32.3
+   Compiling vec_map v0.8.2
+   Compiling gilrs-core-azul v0.6.9
+   Compiling bincode v2.0.1
+   Compiling derive_more v2.1.1
+   Compiling futures-util v0.3.34
+   Compiling addr2line v0.25.1
+   Compiling etagere v0.2.15
+   Compiling atspi v0.29.0
+   Compiling x11rb v0.13.2
+   Compiling accesskit_atspi_common v0.18.1
+   Compiling object v0.37.3
+   Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot1/src/dll)
+warning: function `check_tool` is never used
+   --> dll/build.rs:859:4
+    |
+859 | fn check_tool(name: &str, args: &[&str], install_hint: &str) {
+    |    ^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `azul-dll` (build script) generated 1 warning
+   Compiling rclip-cf-html v0.1.0
+   Compiling rclip-webloc v0.1.0
+   Compiling rclip-bookmark v0.1.0
+   Compiling rclip-desktop-entry v0.1.0
+   Compiling rclip-dropfiles v0.1.0
+   Compiling rclip-rtf v0.1.0
+   Compiling rclip-url-file v0.1.0
+   Compiling rclip-html v0.1.0
+   Compiling rclip-uri-list v0.1.0
+   Compiling rclip-dib v0.1.0
+   Compiling plane-split v0.18.0
+   Compiling allocator-api2 v0.3.1
+   Compiling fnv v1.0.7
+   Compiling rustc-demangle v0.1.28
+   Compiling topological-sort v0.2.2
+   Compiling backtrace v0.3.76
+   Compiling gilrs-azul v0.11.3
+   Compiling rich-clipboard v0.1.0
+   Compiling accesskit_unix v0.21.1
+   Compiling x11-clipboard v0.9.3
+   Compiling getrandom v0.2.17
+   Compiling spmc v0.3.0
+   Compiling strum v0.28.0
