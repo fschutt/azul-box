@@ -95,3 +95,7 @@ zero-test-guard: OK — the only empty binaries are allowlisted.
 zero_test_guard exit 0
 === STEP tests exit 1
 === STEP e2e_json: bash -c cargo test -p azul-layout --test e2e_json --features e2e-server 2>&1 | tee e2e-json.txt | grep -E "test result|FAILED|^error" | tail -5; ./scripts/zero_test_guard.sh --strict e2e-json.txt
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 43.97s
+zero-test-guard: OK — every test binary in e2e-json.txt ran at least one test.
+=== STEP e2e_json exit 0
+=== STEP wpt: bash -c set -o pipefail; AZ_WPT_OUT=$PWD/wpt-out cargo test -p azul-layout --features wpt_tests --test wpt 2>&1 | grep -E "test result|^error|panicked|expected not to pass" | cut -c1-300 | tail -20; [ -s wpt-out/reftest_results.tsv ] && [ "$(awk -F"\t" "NR>1 && ((\$2!=\"PASS\" && \$4==\"-\") || (\$2==\"PASS\" && \$4!=\"-\"))" wpt-out/reftest_results.tsv | wc -l)" -eq 0 ]
