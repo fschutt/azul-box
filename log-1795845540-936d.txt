@@ -2556,3 +2556,94 @@ azul-layout builds with all 11 feature sets.
     Checking spin v0.9.9
     Checking lazy_static v1.5.0
     Checking icu_provider v2.3.1
+    Checking getrandom v0.4.3
+    Checking icu_collections v2.3.0
+    Checking curve25519-dalek v4.1.3
+    Checking crypto-common v0.2.2
+    Checking block-buffer v0.12.1
+    Checking ppv-lite86 v0.2.21
+    Checking tracing-core v0.1.36
+   Compiling rustix v1.1.4
+    Checking winnow v1.0.4
+    Checking digest v0.11.3
+    Checking chrono v0.4.45
+    Checking toml_parser v1.1.3+spec-1.1.0
+    Checking password-hash v0.5.0
+    Checking poly1305 v0.8.0
+    Checking serde_spanned v1.1.1
+    Checking toml_datetime v0.7.5+spec-1.1.0
+    Checking chacha20 v0.9.1
+    Checking blake2 v0.10.6
+    Checking hmac v0.12.1
+    Checking linux-raw-sys v0.12.1
+    Checking toml_writer v1.1.2+spec-1.1.0
+    Checking winnow v0.7.15
+    Checking argon2 v0.5.3
+    Checking tracing v0.1.44
+    Checking hkdf v0.12.4
+    Checking chacha20poly1305 v0.10.1
+    Checking icu_locale_fallback v2.3.0
+    Checking md-5 v0.11.0
+    Checking tracing-log v0.2.0
+    Checking x25519-dalek v2.0.1
+    Checking sharded-slab v0.1.7
+    Checking toml v0.9.12+spec-1.1.0
+    Checking azlin-contract v0.1.0 (/home/fs/azul-box/slot1/src/examples/azlin-contract)
+    Checking chacha20 v0.10.2
+   Compiling simsimd v6.5.16
+   Compiling aegis v0.9.15
+    Checking icu_normalizer v2.3.0
+    Checking tracing-subscriber v0.3.23
+    Checking zstd v0.14.3
+    Checking rand v0.10.3
+    Checking azlin-compress v0.1.0 (/home/fs/azul-box/slot1/src/examples/azlin-compress)
+    Checking rand_chacha v0.9.0
+    Checking parking_lot_core v0.9.12
+   Compiling clang-sys v1.9.1
+    Checking icu_properties v2.3.0
+    Checking uuid v1.26.0
+    Checking fastbloom v0.14.1
+   Compiling bindgen v0.69.5
+    Checking icu_collator v2.3.1
+    Checking tempfile v3.27.0
+    Checking parking_lot v0.12.5
+    Checking icu_locale v2.3.1
+    Checking turso_parser v0.7.2
+    Checking rand v0.9.5
+    Checking twox-hash v2.1.4
+    Checking azul-storage v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-storage)
+    Checking turso_ext v0.7.2
+    Checking polling v3.11.0
+    Checking pem-rfc7468 v0.7.0
+    Checking pack1 v1.1.0
+    Checking roaring v0.11.5
+    Checking time v0.3.55
+    Checking turso_core v0.7.2
+   Compiling turso-sdk-kit-azul v0.7.2
+    Checking der v0.7.10
+    Checking spki v0.7.3
+    Checking tracing-appender v0.2.5
+    Checking rand_chacha v0.3.1
+    Checking signature v2.2.0
+   Compiling num-bigint-dig v0.8.6
+    Checking rand v0.8.8
+    Checking pkcs8 v0.10.2
+    Checking num-iter v0.1.46
+    Checking pkcs1 v0.7.5
+    Checking ed25519 v2.2.3
+    Checking fluent-syntax v0.12.0
+    Checking azul-srcgate v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-srcgate)
+    Checking azul-icons-haiku v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-icons-haiku)
+    Checking ed25519-dalek v2.2.0
+    Checking miniz_oxide v0.8.9
+    Checking rsa v0.9.10
+    Checking azul-pim v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-pim)
+    Checking azul-appkit v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-appkit)
+    Checking turso_sync_engine v0.7.2
+    Checking turso-sync-sdk-kit-azul v0.7.2
+    Checking turso-azul v0.7.2
+    Checking azcloud-kit v0.1.0 (/home/fs/azul-box/slot1/src/examples/azcloud-kit)
+    Finished `dev` profile [unoptimized] target(s) in 1m 47s
+=== STEP clippy_panic: exit 0 ===
+FIRSTWAVE: layout_features=0 clippy_a=0 clippy_features=0 clippy_panic=0
+=== box: finished with exit 0 ===
