@@ -1,0 +1,13 @@
+{
+ "id": "1795833214-fa05",
+ "exit": 0,
+ "started": "2026-11-28T04:13:03+0100",
+ "finished": "2026-11-28T04:13:08+0100",
+ "seconds": 5,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "b51ec1caf779e1e8169ed2d58fc223ff831d2785",
+ "ref": "origin/master",
+ "slot": 2,
+ "artifacts": [],
+ "artifacts_skipped": []
+}
