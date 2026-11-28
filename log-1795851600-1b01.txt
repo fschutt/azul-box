@@ -3,219 +3,7 @@ ref: ci-wip/sidebar = 285f25aff5f7b3d77ae153b12bf4cea295d284a4
 command: SIDEBAR_ONLY=dll_check,widgets_check,doc_check bash scripts/ci/sidebar_gate.sh
 started: 2026-11-28T08:44:52+0100
 
-... (4048938 bytes of the start of the output left out)
-     |
-9229 |                 defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-9229 -                 defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
-9229 +                 SubstructureNotifyMask | defines::SubstructureRedirectMask,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:9229:51
-     |
-9229 |                 defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
-     |                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-9229 -                 defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
-9229 +                 defines::SubstructureNotifyMask | SubstructureRedirectMask,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:9230:46
-     |
-9230 |                 &mut event as *mut _ as *mut defines::XEvent,
-     |                                              ^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-9230 -                 &mut event as *mut _ as *mut defines::XEvent,
-9230 +                 &mut event as *mut _ as *mut XEvent,
-     |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10062:65
-      |
-10062 | unsafe fn handle_xi_gesture_event(win: &mut X11Window, cookie: &defines::XGenericEventCookie) {
-      |                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10062 - unsafe fn handle_xi_gesture_event(win: &mut X11Window, cookie: &defines::XGenericEventCookie) {
-10062 + unsafe fn handle_xi_gesture_event(win: &mut X11Window, cookie: &XGenericEventCookie) {
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10075:9
-      |
-10075 |         defines::XI_GesturePinchBegin => {
-      |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10075 -         defines::XI_GesturePinchBegin => {
-10075 +         XI_GesturePinchBegin => {
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10079:9
-      |
-10079 |         defines::XI_GesturePinchUpdate => {
-      |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10079 -         defines::XI_GesturePinchUpdate => {
-10079 +         XI_GesturePinchUpdate => {
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10080:47
-      |
-10080 |             let ev = &*(cookie.data as *const defines::XIGesturePinchEvent);
-      |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10080 -             let ev = &*(cookie.data as *const defines::XIGesturePinchEvent);
-10080 +             let ev = &*(cookie.data as *const XIGesturePinchEvent);
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10114:9
-      |
-10114 |         defines::XI_GesturePinchEnd => {
-      |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10114 -         defines::XI_GesturePinchEnd => {
-10114 +         XI_GesturePinchEnd => {
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10115:47
-      |
-10115 |             let ev = &*(cookie.data as *const defines::XIGesturePinchEvent);
-      |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10115 -             let ev = &*(cookie.data as *const defines::XIGesturePinchEvent);
-10115 +             let ev = &*(cookie.data as *const XIGesturePinchEvent);
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10119:44
-      |
-10119 |             let was_cancelled = ev.flags & defines::XIGesturePinchEventCancelled != 0;
-      |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10119 -             let was_cancelled = ev.flags & defines::XIGesturePinchEventCancelled != 0;
-10119 +             let was_cancelled = ev.flags & XIGesturePinchEventCancelled != 0;
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10137:9
-      |
-10137 |         defines::XI_GestureSwipeBegin => {
-      |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10137 -         defines::XI_GestureSwipeBegin => {
-10137 +         XI_GestureSwipeBegin => {
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10140:9
-      |
-10140 |         defines::XI_GestureSwipeUpdate => {
-      |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10140 -         defines::XI_GestureSwipeUpdate => {
-10140 +         XI_GestureSwipeUpdate => {
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10141:47
-      |
-10141 |             let ev = &*(cookie.data as *const defines::XIGestureSwipeEvent);
-      |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10141 -             let ev = &*(cookie.data as *const defines::XIGestureSwipeEvent);
-10141 +             let ev = &*(cookie.data as *const XIGestureSwipeEvent);
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10145:9
-      |
-10145 |         defines::XI_GestureSwipeEnd => {
-      |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10145 -         defines::XI_GestureSwipeEnd => {
-10145 +         XI_GestureSwipeEnd => {
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10146:47
-      |
-10146 |             let ev = &*(cookie.data as *const defines::XIGestureSwipeEvent);
-      |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10146 -             let ev = &*(cookie.data as *const defines::XIGestureSwipeEvent);
-10146 +             let ev = &*(cookie.data as *const XIGestureSwipeEvent);
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10151:27
-      |
-10151 |             if ev.flags & defines::XIGestureSwipeEventCancelled != 0 {
-      |                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10151 -             if ev.flags & defines::XIGestureSwipeEventCancelled != 0 {
-10151 +             if ev.flags & XIGestureSwipeEventCancelled != 0 {
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10183:62
-      |
-10183 | unsafe fn handle_xi_raw_motion(win: &mut X11Window, cookie: &defines::XGenericEventCookie) {
-      |                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10183 - unsafe fn handle_xi_raw_motion(win: &mut X11Window, cookie: &defines::XGenericEventCookie) {
-10183 + unsafe fn handle_xi_raw_motion(win: &mut X11Window, cookie: &XGenericEventCookie) {
-      |
-
-warning: unnecessary qualification
-     --> dll/src/desktop/shell2/linux/x11/mod.rs:10192:39
-      |
-10192 |     let ev = &*(cookie.data as *const defines::XIRawEvent);
-      |                                       ^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-10192 -     let ev = &*(cookie.data as *const defines::XIRawEvent);
-10192 +     let ev = &*(cookie.data as *const XIRawEvent);
+... (4056972 bytes of the start of the output left out)
       |
 
 warning: unnecessary qualification
@@ -19336,3 +19124,152 @@ running 4 tests
 test a_bin_that_stands_where_its_manifest_says_is_read_with_its_modules ... ok
 test without_the_table_the_same_files_are_files_no_build_compiles ... ok
 test a_table_whose_path_names_no_file_is_no_target ... ok
+test the_tray_binary_of_the_bridge_is_read_by_the_gates_that_read_the_bridge ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.18s
+
+     Running tests/retired_delete_gate.rs (/home/fs/azul-box/slot2/target/debug/deps/retired_delete_gate-fb3ac865c8215957)
+
+running 4 tests
+test a_deleter_that_does_not_ask_is_found_and_one_that_does_is_not ... ok
+test a_deleter_in_a_crate_the_gate_used_to_leave_out_is_found ... ok
+test the_table_of_the_evidence_is_asked_in_one_place_and_that_is_the_one_gate ... ok
+test every_deleter_of_data_the_history_may_still_name_asks_the_one_gate ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.67s
+
+     Running tests/scratch_gate.rs (/home/fs/azul-box/slot2/target/debug/deps/scratch_gate-7ca6303977286781)
+
+running 8 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the reads; the list above is written from it
+test every_allowance_names_a_file_that_exists ... ok
+test a_local_named_temp_dir_a_comment_a_message_and_a_test_are_no_read ... ok
+test another_types_keep_a_definition_a_comment_and_a_test_are_no_piece_of_the_procedure ... ok
+test a_planted_temp_dir_read_in_an_unlisted_file_is_caught_and_a_listed_one_is_counted ... ok
+test a_planted_open_copy_composed_by_hand_is_caught_and_a_listed_one_is_counted ... ok
+test a_planted_mark_downloaded_outside_scratch_rs_is_caught_and_a_listed_one_is_counted ... ok
+test the_temp_folder_is_read_in_scratch_rs_and_the_counted_allowances_only ... ok
+
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.21s
+
+     Running tests/speech_engine_gate.rs (/home/fs/azul-box/slot2/target/debug/deps/speech_engine_gate-c10165ef55a36991)
+
+running 5 tests
+test a_workflow_or_a_script_or_another_manifest_that_names_it_fails ... ok
+test the_check_script_may_test_and_compile_it_but_never_make_a_thing_to_ship_and_no_workflow_runs_it ... ok
+test a_feature_list_of_azul_dll_that_holds_it_fails_and_its_definition_and_comments_do_not ... ok
+test the_code_it_gates_documentation_and_the_fetch_script_comments_may_name_it ... ok
+test nothing_that_ships_or_builds_for_others_names_the_static_speech_engine ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.58s
+
+     Running tests/todo_gate.rs (/home/fs/azul-box/slot2/target/debug/deps/todo_gate-676410e14847dd76)
+
+running 5 tests
+test a_root_that_holds_too_few_files_was_read_in_the_wrong_place ... ok
+test a_planted_todo_or_unimplemented_is_caught_with_its_file_and_line ... ok
+test a_todo_in_test_code_or_a_comment_is_no_finding_and_a_file_no_build_compiles_is ... ok
+test the_gate_reads_the_shipped_files_of_the_three_crates_and_not_their_tests ... ok
+test the_storage_crates_hold_no_todo_and_no_unimplemented ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.46s
+
+     Running tests/token_server_gate.rs (/home/fs/azul-box/slot2/target/debug/deps/token_server_gate-4d6046ca6033d8f1)
+
+running 6 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
+test the_identifier_in_a_comment_a_string_or_a_test_is_no_site ... ok
+test a_new_reader_of_the_entrys_address_is_caught_and_a_listed_one_is_counted ... ok
+test a_third_place_that_chooses_the_token_server_is_caught_whatever_its_spelling ... ok
+test x_delta_struct4_5_a_use_of_the_resolver_with_a_bool_is_a_counted_line_whatever_its_spelling ... ok
+test the_drive_entrys_token_server_address_is_named_only_in_the_listed_files ... ok
+
+test result: ok. 5 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.91s
+
+     Running tests/transport_class_gate.rs (/home/fs/azul-box/slot2/target/debug/deps/transport_class_gate-3bd27194cbf8ccb4)
+
+running 4 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
+test an_azlin_transport_a_comment_and_a_test_are_no_foreign_site ... ok
+test a_new_foreign_site_is_caught_and_a_listed_one_is_counted ... ok
+test a_foreign_transport_is_made_only_in_the_listed_files ... ok
+
+test result: ok. 3 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.90s
+
+     Running tests/tree_reads.rs (/home/fs/azul-box/slot2/target/debug/deps/tree_reads-bf3f8fb6a5cff4c6)
+
+running 1 test
+test every_rs_file_of_the_workspace_is_lexed_and_blanked_without_losing_a_byte_or_a_line ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.45s
+
+     Running tests/vault_gate.rs (/home/fs/azul-box/slot2/target/debug/deps/vault_gate-5f05c95c6092d1aa)
+
+running 3 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
+test a_new_plain_store_is_caught_and_a_sealed_one_a_comment_and_a_test_are_not ... ok
+test a_plain_period_store_is_made_only_in_the_listed_files ... ok
+
+test result: ok. 2 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.74s
+
+   Doc-tests azul_srcgate
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+=== STEP dll_check: exit 0
+=== STEP widgets_check: widgets_check
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.60s
+     Running `/home/fs/azul-box/slot2/target/release/azul-doc codegen all`
+[CODEGEN] Generating all language bindings using v2...
+
+Building IR from api.json...
+IR built: 1753 structs, 1411 enums, 28579 functions
+[1/35] Generating DLL internal API...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/dll_api_internal.rs (26343195 bytes)
+[2/35] Generating DLL external API...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/dll_api_external.rs (10707565 bytes)
+[3/35] Generating re-exports...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/reexports.rs (403652 bytes)
+[4/35] Generating C header...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.h (11558369 bytes)
+[5-10/35] Generating C++ headers for all versions...
+  Generating azul03.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul03.hpp (10985066 bytes)
+  Generating azul11.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul11.hpp (10526013 bytes)
+  Generating azul14.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul14.hpp (10526262 bytes)
+  Generating azul17.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul17.hpp (10671350 bytes)
+  Generating azul20.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul20.hpp (10526090 bytes)
+  Generating azul23.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul23.hpp (11005356 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.cppm (1209393 bytes)
+[11/35] Generating public Rust API...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.rs (10436073 bytes)
+[12/35] Generating Python extension...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/python_api.rs (18612046 bytes)
+[12b/35] Generating PHP extension...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/php_api.rs (199268 bytes)
+[13/35] Generating memtest...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/memtest.rs (28429028 bytes)
+[14/35] Generating C# bindings...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/Azul.cs (31289654 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/Azul.csproj (3456 bytes)
+[15/35] Generating Ruby bindings...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.rb (14466251 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.gemspec (934 bytes)
+[16/35] Generating Lua bindings...
