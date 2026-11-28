@@ -26,179 +26,7 @@ case "$R" in *=[1-9]*) exit 1;; esac
 exit 0
 started: 2026-11-28T05:07:13+0100
 
-... (4010497 bytes of the start of the output left out)
-    |                                 -------------------------------------------- in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                            ------------------^--- expected lifetime parameter
-...
-372 |                 tex_image_2d: gl_sym!(GlTexImage2D, b"glTexImage2D"),
-    |                               -------------------------------------- in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                            ------------------^--- expected lifetime parameter
-...
-373 |                 gen_framebuffers: gl_sym!(GlGenObj, b"glGenFramebuffers"),
-    |                                   --------------------------------------- in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                            ------------------^--- expected lifetime parameter
-...
-374 |                 bind_framebuffer: gl_sym!(GlBind, b"glBindFramebuffer"),
-    |                                   ------------------------------------- in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                            ------------------^--- expected lifetime parameter
-...
-375 |                 framebuffer_texture_2d: gl_sym!(GlFramebufferTexture2D, b"glFramebufferTexture2D"),
-    |                                         ---------------------------------------------------------- in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                       let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                              ------------------^--- expected lifetime parameter
-...
-376 |                   check_framebuffer_status: gl_sym!(
-    |  ___________________________________________-
-377 | |                     GlCheckFramebufferStatus,
-378 | |                     b"glCheckFramebufferStatus"
-379 | |                 ),
-    | |_________________- in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                            ------------------^--- expected lifetime parameter
-...
-380 |                 viewport: gl_sym!(GlViewport, b"glViewport"),
-    |                           ---------------------------------- in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                            ------------------^--- expected lifetime parameter
-...
-381 |                 create_shader: gl_sym!(GlCreateShader, b"glCreateShader"),
-    |                                ------------------------------------------ in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                            ------------------^--- expected lifetime parameter
-...
-382 |                 shader_source: gl_sym!(GlShaderSource, b"glShaderSource"),
-    |                                ------------------------------------------ in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                            ------------------^--- expected lifetime parameter
-...
-383 |                 compile_shader: gl_sym!(GlCompileShader, b"glCompileShader"),
-    |                                 -------------------------------------------- in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                            ------------------^--- expected lifetime parameter
-...
-384 |                 get_shaderiv: gl_sym!(GlGetShaderiv, b"glGetShaderiv"),
-    |                               ---------------------------------------- in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
-help: indicate the anonymous lifetime
-    |
-364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
-    |                                               +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
-    |
-364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
-    |                            ------------------^--- expected lifetime parameter
-...
-385 |                 create_program: gl_sym!(GlCreateProgram, b"glCreateProgram"),
-    |                                 -------------------------------------------- in this macro invocation
-    |
-    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+... (4978187 bytes of the start of the output left out)
 help: indicate the anonymous lifetime
     |
 364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
@@ -542,6 +370,43 @@ help: indicate the anonymous lifetime
 263 |         let destroy_instance: libloading::Symbol<'_, PfnDestroyInstance> =
     |                                                  +++
 
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/logging.rs:122:30
+    |
+122 |     fn panic_fn(panic_info: &PanicInfo, unattended: bool) {
+    |                              ^^^^^^^^^ expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+122 |     fn panic_fn(panic_info: &PanicInfo<'_>, unattended: bool) {
+    |                                       ++++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/logging.rs:420:39
+    |
+420 |     fn enabled(&self, metadata: &log::Metadata) -> bool {
+    |                                  -----^^^^^^^^
+    |                                  |
+    |                                  expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+420 |     fn enabled(&self, metadata: &log::Metadata<'_>) -> bool {
+    |                                               ++++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/logging.rs:424:33
+    |
+424 |     fn log(&self, record: &log::Record) {
+    |                            -----^^^^^^
+    |                            |
+    |                            expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+424 |     fn log(&self, record: &log::Record<'_>) {
+    |                                       ++++
+
 warning: unnecessary qualification
     --> dll/src/desktop/shell2/common/event.rs:4779:17
      |
@@ -648,6 +513,18 @@ help: remove the unnecessary path segments
       |
 10291 -         events: &[azul_core::events::SyntheticEvent],
 10291 +         events: &[SyntheticEvent],
+      |
+
+warning: unnecessary qualification
+     --> dll/src/desktop/shell2/common/event.rs:13316:33
+      |
+13316 | ...                   azul_core::dom::EventFilter::Focus(
+      |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13316 -                                 azul_core::dom::EventFilter::Focus(
+13316 +                                 EventFilter::Focus(
       |
 
 warning: hidden lifetime parameters in types are deprecated
@@ -9428,7 +9305,7 @@ warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_erro
     |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eef17d0b2573b40d.long-type-18402511917765207017.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eac270c1316fb1c8.long-type-1738274214575560529.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_error_handler}` as `unsafe extern "C" fn(*mut libc::c_void, *mut desktop::global_hotkey::x11::XErrorEvent) -> i32`
@@ -9438,7 +9315,7 @@ warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_erro
     |                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eef17d0b2573b40d.long-type-18402511917765207017.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eac270c1316fb1c8.long-type-1738274214575560529.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `&desktop::global_hotkey::x11::XEvent` as `*const desktop::global_hotkey::x11::XEvent`
@@ -9456,7 +9333,7 @@ warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {pump_timer_marker_cal
     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eef17d0b2573b40d.long-type-3305802600099487275.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eac270c1316fb1c8.long-type-7456595589734589304.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {one_shot_pass_marker_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
@@ -9466,7 +9343,7 @@ warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {one_shot_pass_marker_
     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eef17d0b2573b40d.long-type-15224884855774765917.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eac270c1316fb1c8.long-type-12931909891623960848.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `&LayoutWindow` as `*const LayoutWindow`
@@ -9484,7 +9361,7 @@ warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {auto_scroll_timer_cal
       |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
       |
       = help: cast can be replaced by coercion; this might require a temporary variable
-      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eef17d0b2573b40d.long-type-5952975802162198161.txt'
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eac270c1316fb1c8.long-type-410672494434271281.txt'
       = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `&DocumentEditEventProvider` as `&dyn EventProvider`
@@ -19506,3 +19383,168 @@ error[E0512]: cannot transmute between types of different sizes, or dependently-
        = note: source type: `Ribbon` (28864 bits)
        = note: target type: `AzRibbon` (28288 bits)
 
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:380706:94
+       |
+380706 | ...abContent) -> AzTabContent { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>((*(instance  as *const AzTab...
+       |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabContent` (4160 bits)
+       = note: target type: `AzTabContent` (3072 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:380714:73
+       |
+380714 | ...eDefault() -> AzTabContent { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>(azul_layout::widgets::tabs::...
+       |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabContent` (4160 bits)
+       = note: target type: `AzTabContent` (3072 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:417836:115
+       |
+417836 | ... -> AzOptionWindowFlags { core::mem::transmute::<azul_core::window::OptionWindowFlags, AzOptionWindowFlags>((*(instance  as *const AzO...
+       |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionWindowFlags` (480 bits)
+       = note: target type: `AzOptionWindowFlags` (320 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:422550:127
+       |
+422550 | ...FullWindowState { core::mem::transmute::<azul_layout::window_state::OptionFullWindowState, AzOptionFullWindowState>((*(instance  as *c...
+       |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionFullWindowState` (12736 bits)
+       = note: target type: `AzOptionFullWindowState` (12544 bits)
+
+Some errors have detailed explanations: E0061, E0133, E0433, E0512, E0599.
+For more information about an error, try `rustc --explain E0061`.
+warning: `azul-dll` (lib) generated 1689 warnings
+error: could not compile `azul-dll` (lib) due to 156 previous errors; 1689 warnings emitted
+=== STEP fm_iroh: exit 101 ===
+=== STEP fm_dyn: cargo check -p azul-dll --no-default-features --features link-dynamic
+   Compiling syn v2.0.119
+    Checking serde v1.0.229
+   Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot1/src/dll)
+    Checking uuid v1.26.0
+warning: function `check_tool` is never used
+   --> dll/build.rs:859:4
+    |
+859 | fn check_tool(name: &str, args: &[&str], install_hint: &str) {
+    |    ^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+    Checking zvariant_utils v4.2.0
+    Checking zcheapstr v1.1.0
+warning: `azul-dll` (build script) generated 1 warning
+   Compiling enumflags2_derive v0.7.12
+   Compiling tracing-attributes v0.1.31
+   Compiling async-recursion v1.1.1
+   Compiling enumflags2 v0.7.12
+    Checking zvariant v5.15.0
+    Checking tracing v0.1.44
+    Checking zbus_names v4.3.4
+   Compiling zbus_macros v5.19.0
+warning: azul-dll@0.0.8: Linking against /usr/lib/libazul.so [system]
+    Checking zbus v5.19.0
+warning: extern crate `libloading` is unused in crate `azul`
+   |
+   = help: remove the dependency or add `use libloading as _;` to the crate root
+note: the lint level is defined here
+  --> dll/src/lib.rs:50:5
+   |
+50 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: extern crate `zbus` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use zbus as _;` to the crate root
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:155145:6
+       |
+155145 | impl<'a, T> Drop for AzRef<'a, T> {
+       |      ^^ this lifetime...   -- ...is used only here
+       |
+note: the lint level is defined here
+      --> dll/src/lib.rs:55:5
+       |
+    55 |     single_use_lifetimes,
+       |     ^^^^^^^^^^^^^^^^^^^^
+help: elide the single-use lifetime
+       |
+155145 - impl<'a, T> Drop for AzRef<'a, T> {
+155145 + impl<T> Drop for AzRef<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:155149:6
+       |
+155149 | impl<'a, T> core::ops::Deref for AzRef<'a, T> {
+       |      ^^ this lifetime...               -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+155149 - impl<'a, T> core::ops::Deref for AzRef<'a, T> {
+155149 + impl<T> core::ops::Deref for AzRef<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:155161:6
+       |
+155161 | impl<'a, T> Drop for AzRefMut<'a, T> {
+       |      ^^ this lifetime...      -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+155161 - impl<'a, T> Drop for AzRefMut<'a, T> {
+155161 + impl<T> Drop for AzRefMut<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:155165:6
+       |
+155165 | impl<'a, T> core::ops::Deref for AzRefMut<'a, T> {
+       |      ^^ this lifetime...                  -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+155165 - impl<'a, T> core::ops::Deref for AzRefMut<'a, T> {
+155165 + impl<T> core::ops::Deref for AzRefMut<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:155170:6
+       |
+155170 | impl<'a, T> core::ops::DerefMut for AzRefMut<'a, T> {
+       |      ^^ this lifetime...                     -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+155170 - impl<'a, T> core::ops::DerefMut for AzRefMut<'a, T> {
+155170 + impl<T> core::ops::DerefMut for AzRefMut<'_, T> {
+       |
+
+warning: unreachable `pub` item
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:244118:9
+       |
+244118 | pub use __dll_api_inner::dll::*;
+       | ---     ^^^^^^^^^^^^^^^^^^^^
+       | |
+       | help: consider restricting its visibility: `pub(crate)`
+       |
+       = help: or consider exporting it for use by other crates
+note: the lint level is defined here
+      --> dll/src/lib.rs:45:5
+       |
+    45 |     unreachable_pub,
+       |     ^^^^^^^^^^^^^^^
+
+warning: `azul-dll` (lib) generated 8 warnings (run `cargo fix --lib -p azul-dll` to apply 6 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 29.53s
+=== STEP fm_dyn: exit 0 ===
+SWEEP: clippy_a=0 check_crates=0 nostd_css=0 nostd_core=0 wasm_css=0 wasm_core=0 wasm_layout=0 wasm_dll=101 fm_a11y=101 fm_log=101 fm_static=101 fm_img=101 fm_svgxml=101 fm_iroh=101 fm_dyn=0
+=== box: finished with exit 1 ===
