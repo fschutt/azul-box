@@ -1,0 +1,2305 @@
+box job 1795845540-936d on fs-To-be-filled-by-O-E-M (slot 1)
+ref: b9ed0f5a3e3e4b0dd5c3510488ac89f8f5e56422 = b9ed0f5a3e3e4b0dd5c3510488ac89f8f5e56422
+command: set +e
+R=""
+st() { n="$1"; shift; echo "=== STEP $n: $*"; "$@"; s=$?; echo "=== STEP $n: exit $s ==="; R="$R $n=$s"; }
+st layout_features bash -c './scripts/check_layout_features.sh'
+st clippy_a bash -c 'cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets -- -D warnings'
+st clippy_features bash -c 'cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets --features azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater -- -D warnings'
+st clippy_panic bash -c 'cargo clippy -p azul-storage -p azlin-compress -p azlin-preflate -p azcloud-kit --features azul-storage/encryption,azcloud-kit/encryption,azcloud-kit/state-db --all-targets -- -A clippy::all -D warnings'
+echo "FIRSTWAVE:$R"
+case "$R" in *=[1-9]*) exit 1;; esac
+exit 0
+started: 2026-11-28T06:59:19+0100
+
+=== box: checkout ===
+$ git fetch -q origin b9ed0f5a3e3e4b0dd5c3510488ac89f8f5e56422
+$ git checkout -q -f --detach b9ed0f5a3e3e4b0dd5c3510488ac89f8f5e56422
+$ git clean -fdxq
+=== box: begins ===
+=== STEP layout_features: bash -c ./scripts/check_layout_features.sh
+::group::azul-layout --no-default-features --features ""
+   Compiling libm v0.2.16
+   Compiling thiserror v2.0.20
+    Checking taffy v0.10.1
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+warning: unnecessary qualification
+    --> core/src/callbacks.rs:1230:41
+     |
+1230 | pub fn take_recorded_size_queries() -> (alloc::vec::Vec<SizeQuery>, bool) {
+     |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:33:5
+     |
+  33 |     unused_qualifications,
+     |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+     |
+1230 - pub fn take_recorded_size_queries() -> (alloc::vec::Vec<SizeQuery>, bool) {
+1230 + pub fn take_recorded_size_queries() -> (Vec<SizeQuery>, bool) {
+     |
+
+warning: unnecessary qualification
+    --> core/src/callbacks.rs:1231:6
+     |
+1231 |     (alloc::vec::Vec::new(), false)
+     |      ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1231 -     (alloc::vec::Vec::new(), false)
+1231 +     (Vec::new(), false)
+     |
+
+warning: unnecessary qualification
+    --> core/src/dom.rs:2083:17
+     |
+2083 |         points: alloc::vec::Vec<azul_css::props::basic::SvgPoint>,
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+2083 -         points: alloc::vec::Vec<azul_css::props::basic::SvgPoint>,
+2083 +         points: Vec<azul_css::props::basic::SvgPoint>,
+     |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:126:10
+    |
+126 |     impl<'a, T> Deref for MutexGuard<'a, T> {
+    |          ^^ this lifetime...         -- ...is used only here
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:42:5
+    |
+ 42 |     single_use_lifetimes,
+    |     ^^^^^^^^^^^^^^^^^^^^
+help: elide the single-use lifetime
+    |
+126 -     impl<'a, T> Deref for MutexGuard<'a, T> {
+126 +     impl<T> Deref for MutexGuard<'_, T> {
+    |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:133:10
+    |
+133 |     impl<'a, T> DerefMut for MutexGuard<'a, T> {
+    |          ^^ this lifetime...            -- ...is used only here
+    |
+help: elide the single-use lifetime
+    |
+133 -     impl<'a, T> DerefMut for MutexGuard<'a, T> {
+133 +     impl<T> DerefMut for MutexGuard<'_, T> {
+    |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:139:10
+    |
+139 |     impl<'a, T> Drop for MutexGuard<'a, T> {
+    |          ^^ this lifetime...        -- ...is used only here
+    |
+help: elide the single-use lifetime
+    |
+139 -     impl<'a, T> Drop for MutexGuard<'a, T> {
+139 +     impl<T> Drop for MutexGuard<'_, T> {
+    |
+
+warning: unnecessary qualification
+    --> core/src/icon.rs:1715:23
+     |
+1715 |     let mut derived = alloc::string::String::new();
+     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1715 -     let mut derived = alloc::string::String::new();
+1715 +     let mut derived = String::new();
+     |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:734:30
+    |
+734 |                 .map_or(&[], alloc::vec::Vec::as_slice)
+    |                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+734 -                 .map_or(&[], alloc::vec::Vec::as_slice)
+734 +                 .map_or(&[], Vec::as_slice)
+    |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:878:50
+    |
+878 |         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+    |                                                  ^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+878 -         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+878 +         let total: usize = self.build.iter().map(Vec::len).sum();
+    |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:917:50
+    |
+917 |         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+    |                                                  ^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+917 -         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+917 +         let total: usize = self.build.iter().map(Vec::len).sum();
+    |
+
+warning: unnecessary qualification
+    --> core/src/styled_dom.rs:1216:49
+     |
+1216 | pub(crate) fn cascade_trace(_: impl FnOnce() -> alloc::string::String) {}
+     |                                                 ^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1216 - pub(crate) fn cascade_trace(_: impl FnOnce() -> alloc::string::String) {}
+1216 + pub(crate) fn cascade_trace(_: impl FnOnce() -> String) {}
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1078:54
+     |
+1078 |     pub fn flatten_to_points(&self, steps: usize) -> alloc::vec::Vec<SvgPoint> {
+     |                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1078 -     pub fn flatten_to_points(&self, steps: usize) -> alloc::vec::Vec<SvgPoint> {
+1078 +     pub fn flatten_to_points(&self, steps: usize) -> Vec<SvgPoint> {
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1082:22
+     |
+1082 |         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1082 -         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+1082 +         let mut out: Vec<SvgPoint> = alloc::vec::Vec::new();
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1082:50
+     |
+1082 |         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+     |                                                  ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1082 -         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+1082 +         let mut out: alloc::vec::Vec<SvgPoint> = Vec::new();
+     |
+
+warning: unnecessary qualification
+   --> core/src/task.rs:691:6
+    |
+691 | impl core::fmt::Debug for InstantPtr {
+    |      ^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+691 - impl core::fmt::Debug for InstantPtr {
+691 + impl fmt::Debug for InstantPtr {
+    |
+
+warning: hidden lifetime parameters in types are deprecated
+   --> core/src/task.rs:692:40
+    |
+692 |     fn fmt(&self, f: &mut ::core::fmt::Formatter) -> ::core::fmt::Result {
+    |                           -------------^^^^^^^^^
+    |                           |
+    |                           expected lifetime parameter
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:41:5
+    |
+ 41 |     elided_lifetimes_in_paths,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+help: indicate the anonymous lifetime
+    |
+692 |     fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+    |                                                 ++++
+
+warning: unnecessary qualification
+   --> core/src/xml.rs:748:26
+    |
+748 |                     .map(alloc::string::ToString::to_string)
+    |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+748 -                     .map(alloc::string::ToString::to_string)
+748 +                     .map(ToString::to_string)
+    |
+
+warning: irrefutable `if let` pattern
+    --> core/src/icon.rs:1217:12
+     |
+1217 |         if let Ok(mut inner) = self.inner.lock() {
+     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `if let` is useless
+     = help: consider replacing the `if let` with a `let`
+     = note: `#[warn(irrefutable_let_patterns)]` on by default
+
+warning: irrefutable `if let` pattern
+    --> core/src/icon.rs:1220:12
+     |
+1220 |         if let Ok(mut cache) = self.cache.lock() {
+     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `if let` is useless
+     = help: consider replacing the `if let` with a `let`
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1233:9
+     |
+1233 |         let Ok(mut cache) = self.cache.lock() else {
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1260:9
+     |
+1260 |         let Ok(mut cache) = self.cache.lock() else {
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1303:13
+     |
+1303 |             let Ok(guard) = self.inner.lock() else {
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: non-binding let on a type that has a destructor
+   --> core/src/app_theme.rs:222:9
+    |
+222 |         let _ = name;
+    |         ^^^^^^^^^^^^^
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:46:5
+    |
+ 46 |     let_underscore_drop,
+    |     ^^^^^^^^^^^^^^^^^^^
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+222 |         let _unused = name;
+    |              ++++++
+help: consider immediately dropping the value
+    |
+222 -         let _ = name;
+222 +         drop(name);
+    |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> core/src/diff.rs:1816:1
+     |
+1816 | / pub struct ImageChurn {
+1817 | |     /// By node index: `(count, window_start, warned)`. The clock is `std::time::Instant`, which
+1818 | |     /// panics where there is no system clock (wasm32), so the detector is absent there.
+1819 | |     #[cfg(all(feature = "std", not(target_arch = "wasm32")))]
+1820 | |     nodes: BTreeMap<usize, (u32, std::time::Instant, bool)>,
+1821 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:31:5
+     |
+  31 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unreachable `pub` item
+  --> core/src/icon.rs:93:5
+   |
+93 |     pub struct Mutex<T> {
+   |     ---^^^^^^^^^^^^^^^^
+   |     |
+   |     help: consider restricting its visibility: `pub(crate)`
+   |
+   = help: or consider exporting it for use by other crates
+note: the lint level is defined here
+  --> core/src/lib.rs:32:5
+   |
+32 |     unreachable_pub,
+   |     ^^^^^^^^^^^^^^^
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:101:5
+    |
+101 |     pub struct MutexGuard<'a, T> {
+    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     |
+    |     help: consider restricting its visibility: `pub(crate)`
+    |
+    = help: or consider exporting it for use by other crates
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:106:9
+    |
+106 |         pub fn new(data: T) -> Self {
+    |         ---^^^^^^^^^^^^^^^^^^^^^^^^
+    |         |
+    |         help: consider restricting its visibility: `pub(crate)`
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:114:9
+    |
+114 |         pub fn lock(&self) -> Result<MutexGuard<'_, T>, core::convert::Infallible> {
+    |         ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |         |
+    |         help: consider restricting its visibility: `pub(crate)`
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> core/src/prop_cache.rs:158:1
+    |
+158 | / pub struct PropWalks {
+159 | |     #[cfg(feature = "std")]
+160 | |     counts: std::sync::Mutex<alloc::collections::BTreeMap<CssPropertyType, usize>>,
+161 | | }
+    | |_^
+
+warning: `azul-core` (lib) generated 29 warnings (run `cargo fix --lib -p azul-core` to apply 21 suggestions)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `base64` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use base64 as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: extern crate `serde` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use serde as _;` to the crate root
+
+warning: extern crate `smallvec` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use smallvec as _;` to the crate root
+
+warning: extern crate `taffy` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use taffy as _;` to the crate root
+
+warning: extern crate `thiserror` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use thiserror as _;` to the crate root
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:194:5
+    |
+194 |     pub struct StyleProperties;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+note: the lint level is defined here
+   --> layout/src/lib.rs:35:5
+    |
+ 35 |     missing_copy_implementations,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:197:5
+    |
+197 |     pub struct Glyph;
+    |     ^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:217:5
+    |
+217 |     pub struct LayoutError;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:220:5
+    |
+220 |     pub struct FontSelector;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:223:5
+    |
+223 |     pub struct FontManager;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:226:5
+    |
+226 |     pub struct LayoutCache;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:233:5
+    |
+233 |     pub struct InlineContent;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:236:5
+    |
+236 |     pub struct StyledRun;
+    |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:239:5
+    |
+239 |     pub struct LayoutFragment;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:242:5
+    |
+242 |     pub struct UnifiedConstraints;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:245:5
+    |
+245 |     pub struct InlineImage;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:248:5
+    |
+248 |     pub struct InlineShape;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:251:5
+    |
+251 |     pub struct ShapeDefinition;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:254:5
+    |
+254 |     pub struct ShapeBoundary;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:257:5
+    |
+257 |     pub struct ShapedItem;
+    |     ^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:285:5
+    |
+285 |     pub struct UnifiedLayout;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 21 warnings
+    Finished `dev` profile [unoptimized] target(s) in 24.65s
+::endgroup::
+::group::azul-layout --no-default-features --features "std,text_layout"
+   Compiling crc32fast v1.5.1
+    Checking simd-adler32 v0.3.10
+    Checking miniz_oxide v0.9.1
+    Checking flate2 v1.1.10
+    Checking allsorts-azul v0.17.4
+    Checking rust-fontconfig v5.2.0
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: unnecessary qualification
+     --> layout/src/window.rs:32720:15
+      |
+32720 |         _now: azul_core::task::Instant,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+note: the lint level is defined here
+     --> layout/src/lib.rs:37:5
+      |
+   37 |     unused_qualifications,
+      |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+      |
+32720 -         _now: azul_core::task::Instant,
+32720 +         _now: Instant,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32721:35
+      |
+32721 |     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32721 -     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+32721 +     ) -> BTreeMap<DomNodeId, (Vec<EventFilter>, bool)> {
+      |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> layout/src/managers/a11y.rs:3119:1
+     |
+3119 | / pub struct A11yManager {
+3120 | |     _private: (),
+3121 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:35:5
+     |
+  35 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/solver3/svg_masks.rs:60:1
+   |
+60 | / pub struct SvgMaskMemo {
+61 | |     #[cfg(feature = "cpurender")]
+62 | |     memo: ImageMemo<Key, ImageRef>,
+63 | | }
+   | |_^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/text3/cache/line_layout.rs:40:1
+   |
+40 | pub struct Standard;
+   | ^^^^^^^^^^^^^^^^^^^^
+
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> layout/src/text3/cache/line_layout.rs:40:1
+   |
+40 | pub struct Standard;
+   | ^^^^^^^^^^^^^^^^^^^^
+   |
+note: the lint level is defined here
+  --> layout/src/lib.rs:34:5
+   |
+34 |     missing_debug_implementations,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> layout/src/text3/cache/line_layout.rs:52:1
+   |
+52 | / pub struct StubHyphenationBreaks {
+53 | |     pub breaks: Vec<usize>,
+54 | | }
+   | |_^
+
+warning: `azul-layout` (lib) generated 7 warnings (run `cargo fix --lib -p azul-layout` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 33.84s
+::endgroup::
+::group::azul-layout --no-default-features --features "font_loading"
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+warning: unnecessary qualification
+    --> core/src/callbacks.rs:1230:41
+     |
+1230 | pub fn take_recorded_size_queries() -> (alloc::vec::Vec<SizeQuery>, bool) {
+     |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:33:5
+     |
+  33 |     unused_qualifications,
+     |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+     |
+1230 - pub fn take_recorded_size_queries() -> (alloc::vec::Vec<SizeQuery>, bool) {
+1230 + pub fn take_recorded_size_queries() -> (Vec<SizeQuery>, bool) {
+     |
+
+warning: unnecessary qualification
+    --> core/src/callbacks.rs:1231:6
+     |
+1231 |     (alloc::vec::Vec::new(), false)
+     |      ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1231 -     (alloc::vec::Vec::new(), false)
+1231 +     (Vec::new(), false)
+     |
+
+warning: unnecessary qualification
+    --> core/src/dom.rs:2083:17
+     |
+2083 |         points: alloc::vec::Vec<azul_css::props::basic::SvgPoint>,
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+2083 -         points: alloc::vec::Vec<azul_css::props::basic::SvgPoint>,
+2083 +         points: Vec<azul_css::props::basic::SvgPoint>,
+     |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:126:10
+    |
+126 |     impl<'a, T> Deref for MutexGuard<'a, T> {
+    |          ^^ this lifetime...         -- ...is used only here
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:42:5
+    |
+ 42 |     single_use_lifetimes,
+    |     ^^^^^^^^^^^^^^^^^^^^
+help: elide the single-use lifetime
+    |
+126 -     impl<'a, T> Deref for MutexGuard<'a, T> {
+126 +     impl<T> Deref for MutexGuard<'_, T> {
+    |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:133:10
+    |
+133 |     impl<'a, T> DerefMut for MutexGuard<'a, T> {
+    |          ^^ this lifetime...            -- ...is used only here
+    |
+help: elide the single-use lifetime
+    |
+133 -     impl<'a, T> DerefMut for MutexGuard<'a, T> {
+133 +     impl<T> DerefMut for MutexGuard<'_, T> {
+    |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:139:10
+    |
+139 |     impl<'a, T> Drop for MutexGuard<'a, T> {
+    |          ^^ this lifetime...        -- ...is used only here
+    |
+help: elide the single-use lifetime
+    |
+139 -     impl<'a, T> Drop for MutexGuard<'a, T> {
+139 +     impl<T> Drop for MutexGuard<'_, T> {
+    |
+
+warning: unnecessary qualification
+    --> core/src/icon.rs:1715:23
+     |
+1715 |     let mut derived = alloc::string::String::new();
+     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1715 -     let mut derived = alloc::string::String::new();
+1715 +     let mut derived = String::new();
+     |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:734:30
+    |
+734 |                 .map_or(&[], alloc::vec::Vec::as_slice)
+    |                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+734 -                 .map_or(&[], alloc::vec::Vec::as_slice)
+734 +                 .map_or(&[], Vec::as_slice)
+    |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:878:50
+    |
+878 |         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+    |                                                  ^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+878 -         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+878 +         let total: usize = self.build.iter().map(Vec::len).sum();
+    |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:917:50
+    |
+917 |         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+    |                                                  ^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+917 -         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+917 +         let total: usize = self.build.iter().map(Vec::len).sum();
+    |
+
+warning: unnecessary qualification
+    --> core/src/styled_dom.rs:1216:49
+     |
+1216 | pub(crate) fn cascade_trace(_: impl FnOnce() -> alloc::string::String) {}
+     |                                                 ^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1216 - pub(crate) fn cascade_trace(_: impl FnOnce() -> alloc::string::String) {}
+1216 + pub(crate) fn cascade_trace(_: impl FnOnce() -> String) {}
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1078:54
+     |
+1078 |     pub fn flatten_to_points(&self, steps: usize) -> alloc::vec::Vec<SvgPoint> {
+     |                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1078 -     pub fn flatten_to_points(&self, steps: usize) -> alloc::vec::Vec<SvgPoint> {
+1078 +     pub fn flatten_to_points(&self, steps: usize) -> Vec<SvgPoint> {
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1082:22
+     |
+1082 |         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1082 -         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+1082 +         let mut out: Vec<SvgPoint> = alloc::vec::Vec::new();
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1082:50
+     |
+1082 |         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+     |                                                  ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1082 -         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+1082 +         let mut out: alloc::vec::Vec<SvgPoint> = Vec::new();
+     |
+
+warning: unnecessary qualification
+   --> core/src/task.rs:691:6
+    |
+691 | impl core::fmt::Debug for InstantPtr {
+    |      ^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+691 - impl core::fmt::Debug for InstantPtr {
+691 + impl fmt::Debug for InstantPtr {
+    |
+
+warning: hidden lifetime parameters in types are deprecated
+   --> core/src/task.rs:692:40
+    |
+692 |     fn fmt(&self, f: &mut ::core::fmt::Formatter) -> ::core::fmt::Result {
+    |                           -------------^^^^^^^^^
+    |                           |
+    |                           expected lifetime parameter
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:41:5
+    |
+ 41 |     elided_lifetimes_in_paths,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+help: indicate the anonymous lifetime
+    |
+692 |     fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+    |                                                 ++++
+
+warning: unnecessary qualification
+   --> core/src/xml.rs:748:26
+    |
+748 |                     .map(alloc::string::ToString::to_string)
+    |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+748 -                     .map(alloc::string::ToString::to_string)
+748 +                     .map(ToString::to_string)
+    |
+
+warning: irrefutable `if let` pattern
+    --> core/src/icon.rs:1217:12
+     |
+1217 |         if let Ok(mut inner) = self.inner.lock() {
+     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `if let` is useless
+     = help: consider replacing the `if let` with a `let`
+     = note: `#[warn(irrefutable_let_patterns)]` on by default
+
+warning: irrefutable `if let` pattern
+    --> core/src/icon.rs:1220:12
+     |
+1220 |         if let Ok(mut cache) = self.cache.lock() {
+     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `if let` is useless
+     = help: consider replacing the `if let` with a `let`
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1233:9
+     |
+1233 |         let Ok(mut cache) = self.cache.lock() else {
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1260:9
+     |
+1260 |         let Ok(mut cache) = self.cache.lock() else {
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1303:13
+     |
+1303 |             let Ok(guard) = self.inner.lock() else {
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: non-binding let on a type that has a destructor
+   --> core/src/app_theme.rs:222:9
+    |
+222 |         let _ = name;
+    |         ^^^^^^^^^^^^^
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:46:5
+    |
+ 46 |     let_underscore_drop,
+    |     ^^^^^^^^^^^^^^^^^^^
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+222 |         let _unused = name;
+    |              ++++++
+help: consider immediately dropping the value
+    |
+222 -         let _ = name;
+222 +         drop(name);
+    |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> core/src/diff.rs:1816:1
+     |
+1816 | / pub struct ImageChurn {
+1817 | |     /// By node index: `(count, window_start, warned)`. The clock is `std::time::Instant`, which
+1818 | |     /// panics where there is no system clock (wasm32), so the detector is absent there.
+1819 | |     #[cfg(all(feature = "std", not(target_arch = "wasm32")))]
+1820 | |     nodes: BTreeMap<usize, (u32, std::time::Instant, bool)>,
+1821 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:31:5
+     |
+  31 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unreachable `pub` item
+  --> core/src/icon.rs:93:5
+   |
+93 |     pub struct Mutex<T> {
+   |     ---^^^^^^^^^^^^^^^^
+   |     |
+   |     help: consider restricting its visibility: `pub(crate)`
+   |
+   = help: or consider exporting it for use by other crates
+note: the lint level is defined here
+  --> core/src/lib.rs:32:5
+   |
+32 |     unreachable_pub,
+   |     ^^^^^^^^^^^^^^^
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:101:5
+    |
+101 |     pub struct MutexGuard<'a, T> {
+    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     |
+    |     help: consider restricting its visibility: `pub(crate)`
+    |
+    = help: or consider exporting it for use by other crates
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:106:9
+    |
+106 |         pub fn new(data: T) -> Self {
+    |         ---^^^^^^^^^^^^^^^^^^^^^^^^
+    |         |
+    |         help: consider restricting its visibility: `pub(crate)`
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:114:9
+    |
+114 |         pub fn lock(&self) -> Result<MutexGuard<'_, T>, core::convert::Infallible> {
+    |         ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |         |
+    |         help: consider restricting its visibility: `pub(crate)`
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> core/src/prop_cache.rs:158:1
+    |
+158 | / pub struct PropWalks {
+159 | |     #[cfg(feature = "std")]
+160 | |     counts: std::sync::Mutex<alloc::collections::BTreeMap<CssPropertyType, usize>>,
+161 | | }
+    | |_^
+
+warning: `azul-core` (lib) generated 29 warnings (run `cargo fix --lib -p azul-core` to apply 21 suggestions)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `base64` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use base64 as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: extern crate `rust_fontconfig` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use rust_fontconfig as _;` to the crate root
+
+warning: extern crate `serde` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use serde as _;` to the crate root
+
+warning: extern crate `smallvec` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use smallvec as _;` to the crate root
+
+warning: extern crate `taffy` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use taffy as _;` to the crate root
+
+warning: extern crate `thiserror` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use thiserror as _;` to the crate root
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:194:5
+    |
+194 |     pub struct StyleProperties;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+note: the lint level is defined here
+   --> layout/src/lib.rs:35:5
+    |
+ 35 |     missing_copy_implementations,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:197:5
+    |
+197 |     pub struct Glyph;
+    |     ^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:217:5
+    |
+217 |     pub struct LayoutError;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:220:5
+    |
+220 |     pub struct FontSelector;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:223:5
+    |
+223 |     pub struct FontManager;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:226:5
+    |
+226 |     pub struct LayoutCache;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:233:5
+    |
+233 |     pub struct InlineContent;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:236:5
+    |
+236 |     pub struct StyledRun;
+    |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:239:5
+    |
+239 |     pub struct LayoutFragment;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:242:5
+    |
+242 |     pub struct UnifiedConstraints;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:245:5
+    |
+245 |     pub struct InlineImage;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:248:5
+    |
+248 |     pub struct InlineShape;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:251:5
+    |
+251 |     pub struct ShapeDefinition;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:254:5
+    |
+254 |     pub struct ShapeBoundary;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:257:5
+    |
+257 |     pub struct ShapedItem;
+    |     ^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:285:5
+    |
+285 |     pub struct UnifiedLayout;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 22 warnings
+    Finished `dev` profile [unoptimized] target(s) in 13.15s
+::endgroup::
+::group::azul-layout --no-default-features --features "svg"
+    Checking euclid v0.22.14
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+    Checking memchr v2.8.3
+    Checking roxmltree v0.21.1
+    Checking lyon_geom v1.0.19
+    Checking lyon_path v1.0.19
+    Checking lyon_tessellation v1.0.20
+    Checking lyon_algorithms v1.0.20
+    Checking lyon v1.0.19
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+warning: unnecessary qualification
+    --> core/src/callbacks.rs:1230:41
+     |
+1230 | pub fn take_recorded_size_queries() -> (alloc::vec::Vec<SizeQuery>, bool) {
+     |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:33:5
+     |
+  33 |     unused_qualifications,
+     |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+     |
+1230 - pub fn take_recorded_size_queries() -> (alloc::vec::Vec<SizeQuery>, bool) {
+1230 + pub fn take_recorded_size_queries() -> (Vec<SizeQuery>, bool) {
+     |
+
+warning: unnecessary qualification
+    --> core/src/callbacks.rs:1231:6
+     |
+1231 |     (alloc::vec::Vec::new(), false)
+     |      ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1231 -     (alloc::vec::Vec::new(), false)
+1231 +     (Vec::new(), false)
+     |
+
+warning: unnecessary qualification
+    --> core/src/dom.rs:2083:17
+     |
+2083 |         points: alloc::vec::Vec<azul_css::props::basic::SvgPoint>,
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+2083 -         points: alloc::vec::Vec<azul_css::props::basic::SvgPoint>,
+2083 +         points: Vec<azul_css::props::basic::SvgPoint>,
+     |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:126:10
+    |
+126 |     impl<'a, T> Deref for MutexGuard<'a, T> {
+    |          ^^ this lifetime...         -- ...is used only here
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:42:5
+    |
+ 42 |     single_use_lifetimes,
+    |     ^^^^^^^^^^^^^^^^^^^^
+help: elide the single-use lifetime
+    |
+126 -     impl<'a, T> Deref for MutexGuard<'a, T> {
+126 +     impl<T> Deref for MutexGuard<'_, T> {
+    |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:133:10
+    |
+133 |     impl<'a, T> DerefMut for MutexGuard<'a, T> {
+    |          ^^ this lifetime...            -- ...is used only here
+    |
+help: elide the single-use lifetime
+    |
+133 -     impl<'a, T> DerefMut for MutexGuard<'a, T> {
+133 +     impl<T> DerefMut for MutexGuard<'_, T> {
+    |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:139:10
+    |
+139 |     impl<'a, T> Drop for MutexGuard<'a, T> {
+    |          ^^ this lifetime...        -- ...is used only here
+    |
+help: elide the single-use lifetime
+    |
+139 -     impl<'a, T> Drop for MutexGuard<'a, T> {
+139 +     impl<T> Drop for MutexGuard<'_, T> {
+    |
+
+warning: unnecessary qualification
+    --> core/src/icon.rs:1715:23
+     |
+1715 |     let mut derived = alloc::string::String::new();
+     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1715 -     let mut derived = alloc::string::String::new();
+1715 +     let mut derived = String::new();
+     |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:734:30
+    |
+734 |                 .map_or(&[], alloc::vec::Vec::as_slice)
+    |                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+734 -                 .map_or(&[], alloc::vec::Vec::as_slice)
+734 +                 .map_or(&[], Vec::as_slice)
+    |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:878:50
+    |
+878 |         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+    |                                                  ^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+878 -         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+878 +         let total: usize = self.build.iter().map(Vec::len).sum();
+    |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:917:50
+    |
+917 |         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+    |                                                  ^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+917 -         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+917 +         let total: usize = self.build.iter().map(Vec::len).sum();
+    |
+
+warning: unnecessary qualification
+    --> core/src/styled_dom.rs:1216:49
+     |
+1216 | pub(crate) fn cascade_trace(_: impl FnOnce() -> alloc::string::String) {}
+     |                                                 ^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1216 - pub(crate) fn cascade_trace(_: impl FnOnce() -> alloc::string::String) {}
+1216 + pub(crate) fn cascade_trace(_: impl FnOnce() -> String) {}
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1078:54
+     |
+1078 |     pub fn flatten_to_points(&self, steps: usize) -> alloc::vec::Vec<SvgPoint> {
+     |                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1078 -     pub fn flatten_to_points(&self, steps: usize) -> alloc::vec::Vec<SvgPoint> {
+1078 +     pub fn flatten_to_points(&self, steps: usize) -> Vec<SvgPoint> {
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1082:22
+     |
+1082 |         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1082 -         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+1082 +         let mut out: Vec<SvgPoint> = alloc::vec::Vec::new();
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1082:50
+     |
+1082 |         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+     |                                                  ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1082 -         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+1082 +         let mut out: alloc::vec::Vec<SvgPoint> = Vec::new();
+     |
+
+warning: unnecessary qualification
+   --> core/src/task.rs:691:6
+    |
+691 | impl core::fmt::Debug for InstantPtr {
+    |      ^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+691 - impl core::fmt::Debug for InstantPtr {
+691 + impl fmt::Debug for InstantPtr {
+    |
+
+warning: hidden lifetime parameters in types are deprecated
+   --> core/src/task.rs:692:40
+    |
+692 |     fn fmt(&self, f: &mut ::core::fmt::Formatter) -> ::core::fmt::Result {
+    |                           -------------^^^^^^^^^
+    |                           |
+    |                           expected lifetime parameter
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:41:5
+    |
+ 41 |     elided_lifetimes_in_paths,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+help: indicate the anonymous lifetime
+    |
+692 |     fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+    |                                                 ++++
+
+warning: unnecessary qualification
+   --> core/src/xml.rs:748:26
+    |
+748 |                     .map(alloc::string::ToString::to_string)
+    |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+748 -                     .map(alloc::string::ToString::to_string)
+748 +                     .map(ToString::to_string)
+    |
+
+warning: irrefutable `if let` pattern
+    --> core/src/icon.rs:1217:12
+     |
+1217 |         if let Ok(mut inner) = self.inner.lock() {
+     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `if let` is useless
+     = help: consider replacing the `if let` with a `let`
+     = note: `#[warn(irrefutable_let_patterns)]` on by default
+
+warning: irrefutable `if let` pattern
+    --> core/src/icon.rs:1220:12
+     |
+1220 |         if let Ok(mut cache) = self.cache.lock() {
+     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `if let` is useless
+     = help: consider replacing the `if let` with a `let`
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1233:9
+     |
+1233 |         let Ok(mut cache) = self.cache.lock() else {
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1260:9
+     |
+1260 |         let Ok(mut cache) = self.cache.lock() else {
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1303:13
+     |
+1303 |             let Ok(guard) = self.inner.lock() else {
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: non-binding let on a type that has a destructor
+   --> core/src/app_theme.rs:222:9
+    |
+222 |         let _ = name;
+    |         ^^^^^^^^^^^^^
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:46:5
+    |
+ 46 |     let_underscore_drop,
+    |     ^^^^^^^^^^^^^^^^^^^
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+222 |         let _unused = name;
+    |              ++++++
+help: consider immediately dropping the value
+    |
+222 -         let _ = name;
+222 +         drop(name);
+    |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> core/src/diff.rs:1816:1
+     |
+1816 | / pub struct ImageChurn {
+1817 | |     /// By node index: `(count, window_start, warned)`. The clock is `std::time::Instant`, which
+1818 | |     /// panics where there is no system clock (wasm32), so the detector is absent there.
+1819 | |     #[cfg(all(feature = "std", not(target_arch = "wasm32")))]
+1820 | |     nodes: BTreeMap<usize, (u32, std::time::Instant, bool)>,
+1821 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:31:5
+     |
+  31 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unreachable `pub` item
+  --> core/src/icon.rs:93:5
+   |
+93 |     pub struct Mutex<T> {
+   |     ---^^^^^^^^^^^^^^^^
+   |     |
+   |     help: consider restricting its visibility: `pub(crate)`
+   |
+   = help: or consider exporting it for use by other crates
+note: the lint level is defined here
+  --> core/src/lib.rs:32:5
+   |
+32 |     unreachable_pub,
+   |     ^^^^^^^^^^^^^^^
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:101:5
+    |
+101 |     pub struct MutexGuard<'a, T> {
+    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     |
+    |     help: consider restricting its visibility: `pub(crate)`
+    |
+    = help: or consider exporting it for use by other crates
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:106:9
+    |
+106 |         pub fn new(data: T) -> Self {
+    |         ---^^^^^^^^^^^^^^^^^^^^^^^^
+    |         |
+    |         help: consider restricting its visibility: `pub(crate)`
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:114:9
+    |
+114 |         pub fn lock(&self) -> Result<MutexGuard<'_, T>, core::convert::Infallible> {
+    |         ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |         |
+    |         help: consider restricting its visibility: `pub(crate)`
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> core/src/prop_cache.rs:158:1
+    |
+158 | / pub struct PropWalks {
+159 | |     #[cfg(feature = "std")]
+160 | |     counts: std::sync::Mutex<alloc::collections::BTreeMap<CssPropertyType, usize>>,
+161 | | }
+    | |_^
+
+warning: `azul-core` (lib) generated 29 warnings (run `cargo fix --lib -p azul-core` to apply 21 suggestions)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `base64` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use base64 as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: extern crate `png` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use png as _;` to the crate root
+
+warning: extern crate `serde` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use serde as _;` to the crate root
+
+warning: extern crate `smallvec` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use smallvec as _;` to the crate root
+
+warning: extern crate `taffy` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use taffy as _;` to the crate root
+
+warning: extern crate `thiserror` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use thiserror as _;` to the crate root
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:194:5
+    |
+194 |     pub struct StyleProperties;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+note: the lint level is defined here
+   --> layout/src/lib.rs:35:5
+    |
+ 35 |     missing_copy_implementations,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:197:5
+    |
+197 |     pub struct Glyph;
+    |     ^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:217:5
+    |
+217 |     pub struct LayoutError;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:220:5
+    |
+220 |     pub struct FontSelector;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:223:5
+    |
+223 |     pub struct FontManager;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:226:5
+    |
+226 |     pub struct LayoutCache;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:233:5
+    |
+233 |     pub struct InlineContent;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:236:5
+    |
+236 |     pub struct StyledRun;
+    |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:239:5
+    |
+239 |     pub struct LayoutFragment;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:242:5
+    |
+242 |     pub struct UnifiedConstraints;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:245:5
+    |
+245 |     pub struct InlineImage;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:248:5
+    |
+248 |     pub struct InlineShape;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:251:5
+    |
+251 |     pub struct ShapeDefinition;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:254:5
+    |
+254 |     pub struct ShapeBoundary;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:257:5
+    |
+257 |     pub struct ShapedItem;
+    |     ^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:285:5
+    |
+285 |     pub struct UnifiedLayout;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 22 warnings
+    Finished `dev` profile [unoptimized] target(s) in 21.93s
+::endgroup::
+::group::azul-layout --no-default-features --features "xml"
+warning: unnecessary qualification
+    --> core/src/callbacks.rs:1230:41
+     |
+1230 | pub fn take_recorded_size_queries() -> (alloc::vec::Vec<SizeQuery>, bool) {
+     |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:33:5
+     |
+  33 |     unused_qualifications,
+     |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+     |
+1230 - pub fn take_recorded_size_queries() -> (alloc::vec::Vec<SizeQuery>, bool) {
+1230 + pub fn take_recorded_size_queries() -> (Vec<SizeQuery>, bool) {
+     |
+
+warning: unnecessary qualification
+    --> core/src/callbacks.rs:1231:6
+     |
+1231 |     (alloc::vec::Vec::new(), false)
+     |      ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1231 -     (alloc::vec::Vec::new(), false)
+1231 +     (Vec::new(), false)
+     |
+
+warning: unnecessary qualification
+    --> core/src/dom.rs:2083:17
+     |
+2083 |         points: alloc::vec::Vec<azul_css::props::basic::SvgPoint>,
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+2083 -         points: alloc::vec::Vec<azul_css::props::basic::SvgPoint>,
+2083 +         points: Vec<azul_css::props::basic::SvgPoint>,
+     |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:126:10
+    |
+126 |     impl<'a, T> Deref for MutexGuard<'a, T> {
+    |          ^^ this lifetime...         -- ...is used only here
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:42:5
+    |
+ 42 |     single_use_lifetimes,
+    |     ^^^^^^^^^^^^^^^^^^^^
+help: elide the single-use lifetime
+    |
+126 -     impl<'a, T> Deref for MutexGuard<'a, T> {
+126 +     impl<T> Deref for MutexGuard<'_, T> {
+    |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:133:10
+    |
+133 |     impl<'a, T> DerefMut for MutexGuard<'a, T> {
+    |          ^^ this lifetime...            -- ...is used only here
+    |
+help: elide the single-use lifetime
+    |
+133 -     impl<'a, T> DerefMut for MutexGuard<'a, T> {
+133 +     impl<T> DerefMut for MutexGuard<'_, T> {
+    |
+
+warning: lifetime parameter `'a` only used once
+   --> core/src/icon.rs:139:10
+    |
+139 |     impl<'a, T> Drop for MutexGuard<'a, T> {
+    |          ^^ this lifetime...        -- ...is used only here
+    |
+help: elide the single-use lifetime
+    |
+139 -     impl<'a, T> Drop for MutexGuard<'a, T> {
+139 +     impl<T> Drop for MutexGuard<'_, T> {
+    |
+
+warning: unnecessary qualification
+    --> core/src/icon.rs:1715:23
+     |
+1715 |     let mut derived = alloc::string::String::new();
+     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1715 -     let mut derived = alloc::string::String::new();
+1715 +     let mut derived = String::new();
+     |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:734:30
+    |
+734 |                 .map_or(&[], alloc::vec::Vec::as_slice)
+    |                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+734 -                 .map_or(&[], alloc::vec::Vec::as_slice)
+734 +                 .map_or(&[], Vec::as_slice)
+    |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:878:50
+    |
+878 |         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+    |                                                  ^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+878 -         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+878 +         let total: usize = self.build.iter().map(Vec::len).sum();
+    |
+
+warning: unnecessary qualification
+   --> core/src/prop_cache.rs:917:50
+    |
+917 |         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+    |                                                  ^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+917 -         let total: usize = self.build.iter().map(alloc::vec::Vec::len).sum();
+917 +         let total: usize = self.build.iter().map(Vec::len).sum();
+    |
+
+warning: unnecessary qualification
+    --> core/src/styled_dom.rs:1216:49
+     |
+1216 | pub(crate) fn cascade_trace(_: impl FnOnce() -> alloc::string::String) {}
+     |                                                 ^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1216 - pub(crate) fn cascade_trace(_: impl FnOnce() -> alloc::string::String) {}
+1216 + pub(crate) fn cascade_trace(_: impl FnOnce() -> String) {}
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1078:54
+     |
+1078 |     pub fn flatten_to_points(&self, steps: usize) -> alloc::vec::Vec<SvgPoint> {
+     |                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1078 -     pub fn flatten_to_points(&self, steps: usize) -> alloc::vec::Vec<SvgPoint> {
+1078 +     pub fn flatten_to_points(&self, steps: usize) -> Vec<SvgPoint> {
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1082:22
+     |
+1082 |         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1082 -         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+1082 +         let mut out: Vec<SvgPoint> = alloc::vec::Vec::new();
+     |
+
+warning: unnecessary qualification
+    --> core/src/svg.rs:1082:50
+     |
+1082 |         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+     |                                                  ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1082 -         let mut out: alloc::vec::Vec<SvgPoint> = alloc::vec::Vec::new();
+1082 +         let mut out: alloc::vec::Vec<SvgPoint> = Vec::new();
+     |
+
+warning: unnecessary qualification
+   --> core/src/task.rs:691:6
+    |
+691 | impl core::fmt::Debug for InstantPtr {
+    |      ^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+691 - impl core::fmt::Debug for InstantPtr {
+691 + impl fmt::Debug for InstantPtr {
+    |
+
+warning: hidden lifetime parameters in types are deprecated
+   --> core/src/task.rs:692:40
+    |
+692 |     fn fmt(&self, f: &mut ::core::fmt::Formatter) -> ::core::fmt::Result {
+    |                           -------------^^^^^^^^^
+    |                           |
+    |                           expected lifetime parameter
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:41:5
+    |
+ 41 |     elided_lifetimes_in_paths,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+help: indicate the anonymous lifetime
+    |
+692 |     fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+    |                                                 ++++
+
+warning: unnecessary qualification
+   --> core/src/xml.rs:748:26
+    |
+748 |                     .map(alloc::string::ToString::to_string)
+    |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+748 -                     .map(alloc::string::ToString::to_string)
+748 +                     .map(ToString::to_string)
+    |
+
+warning: irrefutable `if let` pattern
+    --> core/src/icon.rs:1217:12
+     |
+1217 |         if let Ok(mut inner) = self.inner.lock() {
+     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `if let` is useless
+     = help: consider replacing the `if let` with a `let`
+     = note: `#[warn(irrefutable_let_patterns)]` on by default
+
+warning: irrefutable `if let` pattern
+    --> core/src/icon.rs:1220:12
+     |
+1220 |         if let Ok(mut cache) = self.cache.lock() {
+     |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `if let` is useless
+     = help: consider replacing the `if let` with a `let`
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1233:9
+     |
+1233 |         let Ok(mut cache) = self.cache.lock() else {
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1260:9
+     |
+1260 |         let Ok(mut cache) = self.cache.lock() else {
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: irrefutable `let...else` pattern
+    --> core/src/icon.rs:1303:13
+     |
+1303 |             let Ok(guard) = self.inner.lock() else {
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this pattern will always match, so the `else` clause is useless
+     = help: consider removing the `else` clause
+
+warning: non-binding let on a type that has a destructor
+   --> core/src/app_theme.rs:222:9
+    |
+222 |         let _ = name;
+    |         ^^^^^^^^^^^^^
+    |
+note: the lint level is defined here
+   --> core/src/lib.rs:46:5
+    |
+ 46 |     let_underscore_drop,
+    |     ^^^^^^^^^^^^^^^^^^^
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+222 |         let _unused = name;
+    |              ++++++
+help: consider immediately dropping the value
+    |
+222 -         let _ = name;
+222 +         drop(name);
+    |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> core/src/diff.rs:1816:1
+     |
+1816 | / pub struct ImageChurn {
+1817 | |     /// By node index: `(count, window_start, warned)`. The clock is `std::time::Instant`, which
+1818 | |     /// panics where there is no system clock (wasm32), so the detector is absent there.
+1819 | |     #[cfg(all(feature = "std", not(target_arch = "wasm32")))]
+1820 | |     nodes: BTreeMap<usize, (u32, std::time::Instant, bool)>,
+1821 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:31:5
+     |
+  31 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unreachable `pub` item
+  --> core/src/icon.rs:93:5
+   |
+93 |     pub struct Mutex<T> {
+   |     ---^^^^^^^^^^^^^^^^
+   |     |
+   |     help: consider restricting its visibility: `pub(crate)`
+   |
+   = help: or consider exporting it for use by other crates
+note: the lint level is defined here
+  --> core/src/lib.rs:32:5
+   |
+32 |     unreachable_pub,
+   |     ^^^^^^^^^^^^^^^
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:101:5
+    |
+101 |     pub struct MutexGuard<'a, T> {
+    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^
+    |     |
+    |     help: consider restricting its visibility: `pub(crate)`
+    |
+    = help: or consider exporting it for use by other crates
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:106:9
+    |
+106 |         pub fn new(data: T) -> Self {
+    |         ---^^^^^^^^^^^^^^^^^^^^^^^^
+    |         |
+    |         help: consider restricting its visibility: `pub(crate)`
+
+warning: unreachable `pub` item
+   --> core/src/icon.rs:114:9
+    |
+114 |         pub fn lock(&self) -> Result<MutexGuard<'_, T>, core::convert::Infallible> {
+    |         ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |         |
+    |         help: consider restricting its visibility: `pub(crate)`
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> core/src/prop_cache.rs:158:1
+    |
+158 | / pub struct PropWalks {
+159 | |     #[cfg(feature = "std")]
+160 | |     counts: std::sync::Mutex<alloc::collections::BTreeMap<CssPropertyType, usize>>,
+161 | | }
+    | |_^
+
+warning: `azul-core` (lib) generated 29 warnings (run `cargo fix --lib -p azul-core` to apply 21 suggestions)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `base64` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use base64 as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: extern crate `serde` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use serde as _;` to the crate root
+
+warning: extern crate `smallvec` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use smallvec as _;` to the crate root
+
+warning: extern crate `taffy` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use taffy as _;` to the crate root
+
+warning: extern crate `thiserror` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use thiserror as _;` to the crate root
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:194:5
+    |
+194 |     pub struct StyleProperties;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+note: the lint level is defined here
+   --> layout/src/lib.rs:35:5
+    |
+ 35 |     missing_copy_implementations,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:197:5
+    |
+197 |     pub struct Glyph;
+    |     ^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:217:5
+    |
+217 |     pub struct LayoutError;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:220:5
+    |
+220 |     pub struct FontSelector;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:223:5
+    |
+223 |     pub struct FontManager;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:226:5
+    |
+226 |     pub struct LayoutCache;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:233:5
+    |
+233 |     pub struct InlineContent;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:236:5
+    |
+236 |     pub struct StyledRun;
+    |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:239:5
+    |
+239 |     pub struct LayoutFragment;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:242:5
+    |
+242 |     pub struct UnifiedConstraints;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:245:5
+    |
+245 |     pub struct InlineImage;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:248:5
+    |
+248 |     pub struct InlineShape;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:251:5
+    |
+251 |     pub struct ShapeDefinition;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:254:5
+    |
+254 |     pub struct ShapeBoundary;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:257:5
+    |
+257 |     pub struct ShapedItem;
+    |     ^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/font_traits.rs:285:5
+    |
+285 |     pub struct UnifiedLayout;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 21 warnings
+    Finished `dev` profile [unoptimized] target(s) in 1.37s
+::endgroup::
+::group::azul-layout --no-default-features --features "text_layout,font_loading,svg,xml"
+    Checking rust-fontconfig v5.2.0
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `png` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use png as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32720:15
+      |
+32720 |         _now: azul_core::task::Instant,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+note: the lint level is defined here
+     --> layout/src/lib.rs:37:5
+      |
+   37 |     unused_qualifications,
+      |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+      |
+32720 -         _now: azul_core::task::Instant,
+32720 +         _now: Instant,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32721:35
+      |
+32721 |     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32721 -     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+32721 +     ) -> BTreeMap<DomNodeId, (Vec<EventFilter>, bool)> {
+      |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> layout/src/managers/a11y.rs:3119:1
+     |
+3119 | / pub struct A11yManager {
+3120 | |     _private: (),
+3121 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:35:5
+     |
+  35 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/solver3/svg_masks.rs:60:1
+   |
+60 | / pub struct SvgMaskMemo {
+61 | |     #[cfg(feature = "cpurender")]
+62 | |     memo: ImageMemo<Key, ImageRef>,
+63 | | }
+   | |_^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/text3/cache/line_layout.rs:40:1
+   |
+40 | pub struct Standard;
+   | ^^^^^^^^^^^^^^^^^^^^
+
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> layout/src/text3/cache/line_layout.rs:40:1
+   |
+40 | pub struct Standard;
+   | ^^^^^^^^^^^^^^^^^^^^
+   |
+note: the lint level is defined here
+  --> layout/src/lib.rs:34:5
+   |
+34 |     missing_debug_implementations,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> layout/src/text3/cache/line_layout.rs:52:1
+   |
+52 | / pub struct StubHyphenationBreaks {
+53 | |     pub breaks: Vec<usize>,
+54 | | }
+   | |_^
+
+warning: `azul-layout` (lib) generated 8 warnings (run `cargo fix --lib -p azul-layout` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 28.22s
+::endgroup::
+::group::azul-layout --no-default-features --features "std,text_layout,font_loading,text_layout_hyphenation"
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: unnecessary qualification
+     --> layout/src/window.rs:32720:15
+      |
+32720 |         _now: azul_core::task::Instant,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+note: the lint level is defined here
+     --> layout/src/lib.rs:37:5
+      |
+   37 |     unused_qualifications,
+      |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+      |
+32720 -         _now: azul_core::task::Instant,
+32720 +         _now: Instant,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32721:35
+      |
+32721 |     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32721 -     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+32721 +     ) -> BTreeMap<DomNodeId, (Vec<EventFilter>, bool)> {
+      |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> layout/src/managers/a11y.rs:3119:1
+     |
+3119 | / pub struct A11yManager {
+3120 | |     _private: (),
+3121 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:35:5
+     |
+  35 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/solver3/svg_masks.rs:60:1
+   |
+60 | / pub struct SvgMaskMemo {
+61 | |     #[cfg(feature = "cpurender")]
+62 | |     memo: ImageMemo<Key, ImageRef>,
+63 | | }
+   | |_^
+
+warning: `azul-layout` (lib) generated 4 warnings (run `cargo fix --lib -p azul-layout` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 15.09s
+::endgroup::
+::group::azul-layout --no-default-features --features "std,text_layout,text_layout_hyphenation,font_loading,xml,pdf"
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: unnecessary qualification
+    --> layout/src/window.rs:4898:23
+     |
+4898 |     ) -> Result<Self, crate::solver3::LayoutError> {
+     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:37:5
+     |
+  37 |     unused_qualifications,
+     |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+     |
+4898 -     ) -> Result<Self, crate::solver3::LayoutError> {
+4898 +     ) -> Result<Self, solver3::LayoutError> {
+     |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32720:15
+      |
+32720 |         _now: azul_core::task::Instant,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32720 -         _now: azul_core::task::Instant,
+32720 +         _now: Instant,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32721:35
+      |
+32721 |     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32721 -     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+32721 +     ) -> BTreeMap<DomNodeId, (Vec<EventFilter>, bool)> {
+      |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> layout/src/managers/a11y.rs:3119:1
+     |
+3119 | / pub struct A11yManager {
+3120 | |     _private: (),
+3121 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:35:5
+     |
+  35 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/solver3/svg_masks.rs:60:1
+   |
+60 | / pub struct SvgMaskMemo {
+61 | |     #[cfg(feature = "cpurender")]
+62 | |     memo: ImageMemo<Key, ImageRef>,
+63 | | }
+   | |_^
+
+warning: `azul-layout` (lib) generated 5 warnings (run `cargo fix --lib -p azul-layout` to apply 3 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 15.12s
+::endgroup::
+::group::azul-layout --no-default-features --features "std,text_layout,text_layout_hyphenation,font_loading,xml,pdf,font_loading_multithreaded"
+    Checking rust-fontconfig v5.2.0
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
