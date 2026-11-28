@@ -1,0 +1,12 @@
+{
+ "id": "1795833067-c22c",
+ "ref": "20c3c7476fd2560e916a780af6f6f325b3b2ceab",
+ "sha": "20c3c7476fd2560e916a780af6f6f325b3b2ceab",
+ "cmd": "bash scripts/ci/startup_push_gate.sh layout",
+ "codegen": true,
+ "artifacts": [
+  "out/gate-*.log"
+ ],
+ "by": "engperf",
+ "created": "2026-11-28T03:31:07+0100"
+}
