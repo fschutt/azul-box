@@ -1,0 +1,10 @@
+{
+ "id": "1795850237-878a",
+ "ref": "fc7354e84106dd3141076ddf98004780225e3f72",
+ "sha": "fc7354e84106dd3141076ddf98004780225e3f72",
+ "cmd": "set +e; cargo build -p azul-dll --features build-dll 2>&1 | tail -2; D=$(mktemp -d); cp target/debug/libazul.so $D/; export AZ_LINK_PATH=$D; echo \"=== TESTS\"; cargo test -p AzClock -p AzReader --lib --no-fail-fast 2>&1 | grep -E \"^(error|warning: unused)|^test result|FAILED|panicked|^  --> |^error\\[|^running\" | head -80; echo \"=== APPKIT\"; cargo test -p azul-appkit --features azul --lib insets 2>&1 | grep -E \"^error|^test result|FAILED|panicked|^  --> \" | head -30; echo \"=== CLIPPY\"; cargo clippy -p AzClock -p AzReader -p azul-appkit --features azul-appkit/azul --all-targets -- -D warnings 2>&1 | grep -E \"^(error|warning)|^  --> \" | head -80",
+ "codegen": true,
+ "artifacts": [],
+ "by": "wp-e1",
+ "created": "2026-11-28T08:17:17+0100"
+}
