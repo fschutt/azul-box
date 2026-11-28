@@ -1,0 +1,10 @@
+{
+ "id": "1795851081-97a2",
+ "ref": "43cf8edbd919683b1d2d3aa63b1503787de6139b",
+ "sha": "43cf8edbd919683b1d2d3aa63b1503787de6139b",
+ "cmd": "set +e; cargo build -p azul-dll --features build-dll 2>&1 | tail -2; D=$(mktemp -d); cp target/debug/libazul.so $D/; export AZ_LINK_PATH=$D; echo \"=== TESTS\"; cargo test -p AzClock -p AzCalculator -p AzReader --lib --no-fail-fast > /tmp/wpe1_test.txt 2>&1; grep -E \"^test result|FAILED|panicked|^running\" /tmp/wpe1_test.txt | head -40; grep -E -A7 \"^error\" /tmp/wpe1_test.txt | head -150; echo \"=== APPKIT\"; cargo test -p azul-appkit --features azul --lib insets 2>&1 | grep -E -A7 \"^error|^test result|FAILED|panicked\" | head -40; echo \"=== CLIPPY\"; cargo clippy -p AzClock -p AzCalculator -p AzReader -p azul-appkit --features azul-appkit/azul --all-targets -- -D warnings > /tmp/wpe1_clippy.txt 2>&1; grep -E -A6 \"^(error|warning)\" /tmp/wpe1_clippy.txt | head -220; echo \"=== END\"",
+ "codegen": true,
+ "artifacts": [],
+ "by": "wp-e1",
+ "created": "2026-11-28T08:31:21+0100"
+}
