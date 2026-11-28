@@ -4,8 +4,7 @@ command: set -o pipefail; cargo build -p azul-dll --features build-dll 2>&1 | ta
 codegen first: yes
 started: 2026-11-28T08:10:47+0100
 
-... (919937 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidCharacterData.java (920 bytes)
+... (920062 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlStreamError.java (4944 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultRawImageDecodeImageError_Tag.java (568 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzResultRawImageDecodeImageErrorVariant_Ok.java (952 bytes)
@@ -8416,3 +8415,6 @@ All language bindings generated successfully.
 === box: begins ===
 warning: `azul-dll` (lib) generated 2754 warnings (run `cargo fix --lib -p azul-dll` to apply 1409 suggestions)
     Finished `dev` profile [unoptimized] target(s) in 1m 53s
+  --> dll/src/lib.rs:50:5
+test result: ok. 70 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+=== box: finished with exit 0 ===
