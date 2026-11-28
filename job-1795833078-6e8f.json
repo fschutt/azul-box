@@ -1,0 +1,12 @@
+{
+ "id": "1795833078-6e8f",
+ "ref": "4fe380f4e0f2f567af7d693935b55fd8bef0602e",
+ "sha": "4fe380f4e0f2f567af7d693935b55fd8bef0602e",
+ "cmd": "bash scripts/engperf-autofix.sh",
+ "codegen": false,
+ "artifacts": [
+  "out/*"
+ ],
+ "by": "engperf",
+ "created": "2026-11-28T03:31:18+0100"
+}
