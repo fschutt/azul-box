@@ -8,3 +8,12 @@ $ git fetch -q origin 85390da845cea8dca603a57c6c823617fa87b300
 $ git checkout -q -f --detach 85390da845cea8dca603a57c6c823617fa87b300
 $ git clean -fdxq
 === box: begins ===
+test widgets::sidebar_layout::sidebar_layout_test::a_pane_released_near_an_end_settles_on_it_and_one_between_stays ... FAILED
+failures:
+thread 'widgets::sidebar_layout::sidebar_layout_test::a_pane_released_near_an_end_settles_on_it_and_one_between_stays' (170539) panicked at layout/src/widgets/sidebar_layout_test.rs:216:5:
+failures:
+    widgets::sidebar_layout::sidebar_layout_test::a_pane_released_near_an_end_settles_on_it_and_one_between_stays
+test result: FAILED. 620 passed; 1 failed; 0 ignored; 0 measured; 11115 filtered out; finished in 6.89s
+error: test failed, to rerun pass `-p azul-layout --lib`
+error: 1 target failed:
+=== box: finished with exit 0 ===
