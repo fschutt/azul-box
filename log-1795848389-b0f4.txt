@@ -8,3 +8,5 @@ $ git fetch -q origin 19770c0a7272ed1431947d76314a09c98a813b33
 $ git checkout -q -f --detach 19770c0a7272ed1431947d76314a09c98a813b33
 $ git clean -fdxq
 === box: begins ===
+test result: ok. 683 passed; 0 failed; 0 ignored; 0 measured; 11092 filtered out; finished in 7.63s
+=== box: finished with exit 0 ===
