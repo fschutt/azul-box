@@ -26,47 +26,521 @@ case "$R" in *=[1-9]*) exit 1;; esac
 exit 0
 started: 2026-11-28T05:07:13+0100
 
-... (1167637 bytes of the start of the output left out)
+... (4010497 bytes of the start of the output left out)
+    |                                 -------------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+372 |                 tex_image_2d: gl_sym!(GlTexImage2D, b"glTexImage2D"),
+    |                               -------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+373 |                 gen_framebuffers: gl_sym!(GlGenObj, b"glGenFramebuffers"),
+    |                                   --------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+374 |                 bind_framebuffer: gl_sym!(GlBind, b"glBindFramebuffer"),
+    |                                   ------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+375 |                 framebuffer_texture_2d: gl_sym!(GlFramebufferTexture2D, b"glFramebufferTexture2D"),
+    |                                         ---------------------------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                       let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                              ------------------^--- expected lifetime parameter
+...
+376 |                   check_framebuffer_status: gl_sym!(
+    |  ___________________________________________-
+377 | |                     GlCheckFramebufferStatus,
+378 | |                     b"glCheckFramebufferStatus"
+379 | |                 ),
+    | |_________________- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+380 |                 viewport: gl_sym!(GlViewport, b"glViewport"),
+    |                           ---------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+381 |                 create_shader: gl_sym!(GlCreateShader, b"glCreateShader"),
+    |                                ------------------------------------------ in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+382 |                 shader_source: gl_sym!(GlShaderSource, b"glShaderSource"),
+    |                                ------------------------------------------ in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+383 |                 compile_shader: gl_sym!(GlCompileShader, b"glCompileShader"),
+    |                                 -------------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+384 |                 get_shaderiv: gl_sym!(GlGetShaderiv, b"glGetShaderiv"),
+    |                               ---------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+385 |                 create_program: gl_sym!(GlCreateProgram, b"glCreateProgram"),
+    |                                 -------------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+386 |                 attach_shader: gl_sym!(GlAttachShader, b"glAttachShader"),
+    |                                ------------------------------------------ in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+387 |                 link_program: gl_sym!(GlLinkProgram, b"glLinkProgram"),
+    |                               ---------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+388 |                 get_programiv: gl_sym!(GlGetProgramiv, b"glGetProgramiv"),
+    |                                ------------------------------------------ in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+389 |                 use_program: gl_sym!(GlUseProgram, b"glUseProgram"),
+    |                              -------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+390 |                 gen_buffers: gl_sym!(GlGenObj, b"glGenBuffers"),
+    |                              ---------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+391 |                 bind_buffer: gl_sym!(GlBind, b"glBindBuffer"),
+    |                              -------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+392 |                 buffer_data: gl_sym!(GlBufferData, b"glBufferData"),
+    |                              -------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+393 |                 get_attrib_location: gl_sym!(GlGetLoc, b"glGetAttribLocation"),
+    |                                      ----------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+394 |                 get_uniform_location: gl_sym!(GlGetLoc, b"glGetUniformLocation"),
+    |                                       ------------------------------------------ in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+395 |                 enable_vertex_attrib_array: gl_sym!(GlEnableVAA, b"glEnableVertexAttribArray"),
+    |                                             -------------------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+396 |                 vertex_attrib_pointer: gl_sym!(GlVertexAttribPointer, b"glVertexAttribPointer"),
+    |                                        -------------------------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+397 |                 uniform1i: gl_sym!(GlUniform1i, b"glUniform1i"),
+    |                            ------------------------------------ in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+398 |                 active_texture: gl_sym!(GlActiveTexture, b"glActiveTexture"),
+    |                                 -------------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+399 |                 draw_arrays: gl_sym!(GlDrawArrays, b"glDrawArrays"),
+    |                              -------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:364:46
+    |
+364 |                     let s: libloading::Symbol<$t> = libgles.get($n).ok()?;
+    |                            ------------------^--- expected lifetime parameter
+...
+400 |                 read_pixels: gl_sym!(GlReadPixels, b"glReadPixels"),
+    |                              -------------------------------------- in this macro invocation
+    |
+    = note: this warning originates in the macro `gl_sym` (in Nightly builds, run with -Z macro-backtrace for more info)
+help: indicate the anonymous lifetime
+    |
+364 |                     let s: libloading::Symbol<'_, $t> = libgles.get($n).ok()?;
+    |                                               +++
+
+warning: unnecessary qualification
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:639:13
+    |
+639 |             std::mem::size_of_val(&verts) as isize,
+    |             ^^^^^^^^^^^^^^^^^^^^^
+    |
+help: remove the unnecessary path segments
+    |
+639 -             std::mem::size_of_val(&verts) as isize,
+639 +             size_of_val(&verts) as isize,
+    |
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/linux.rs:249:41
+    |
+249 |     let mut opts: HashMap<&'static str, Value> = HashMap::new();
+    |                                         ^^^^^ expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+249 |     let mut opts: HashMap<&'static str, Value<'_>> = HashMap::new();
+    |                                              ++++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/linux.rs:255:56
+    |
+255 |         .and_then(|v| v.downcast_ref::<zbus::zvariant::Str>().ok())
+    |                                        ----------------^^^
+    |                                        |
+    |                                        expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+255 |         .and_then(|v| v.downcast_ref::<zbus::zvariant::Str<'_>>().ok())
+    |                                                           ++++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/linux.rs:262:41
+    |
+262 |     let mut opts: HashMap<&'static str, Value> = HashMap::new();
+    |                                         ^^^^^ expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+262 |     let mut opts: HashMap<&'static str, Value<'_>> = HashMap::new();
+    |                                              ++++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/linux.rs:277:41
+    |
+277 |     let mut opts: HashMap<&'static str, Value> = HashMap::new();
+    |                                         ^^^^^ expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+277 |     let mut opts: HashMap<&'static str, Value<'_>> = HashMap::new();
+    |                                              ++++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/screencap/linux.rs:302:30
+    |
+302 |     let empty: HashMap<&str, Value> = HashMap::new();
+    |                              ^^^^^ expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+302 |     let empty: HashMap<&str, Value<'_>> = HashMap::new();
+    |                                   ++++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/video_codec/provision.rs:257:48
+    |
+257 |         let create_instance: libloading::Symbol<PfnCreateInstance> =
+    |                              ------------------^------------------ expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+257 |         let create_instance: libloading::Symbol<'_, PfnCreateInstance> =
+    |                                                 +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/video_codec/provision.rs:259:45
+    |
+259 |         let enum_devices: libloading::Symbol<PfnEnumeratePhysicalDevices> =
+    |                           ------------------^---------------------------- expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+259 |         let enum_devices: libloading::Symbol<'_, PfnEnumeratePhysicalDevices> =
+    |                                              +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/video_codec/provision.rs:261:45
+    |
+261 |         let enum_dev_ext: libloading::Symbol<PfnEnumerateDeviceExtensionProperties> =
+    |                           ------------------^-------------------------------------- expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
+    |
+261 |         let enum_dev_ext: libloading::Symbol<'_, PfnEnumerateDeviceExtensionProperties> =
+    |                                              +++
+
+warning: hidden lifetime parameters in types are deprecated
+   --> dll/src/desktop/extra/video_codec/provision.rs:263:49
+    |
+263 |         let destroy_instance: libloading::Symbol<PfnDestroyInstance> =
+    |                               ------------------^------------------- expected lifetime parameter
+    |
+help: indicate the anonymous lifetime
     |
 263 |         let destroy_instance: libloading::Symbol<'_, PfnDestroyInstance> =
     |                                                  +++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/logging.rs:122:30
-    |
-122 |     fn panic_fn(panic_info: &PanicInfo, unattended: bool) {
-    |                              ^^^^^^^^^ expected lifetime parameter
-    |
-help: indicate the anonymous lifetime
-    |
-122 |     fn panic_fn(panic_info: &PanicInfo<'_>, unattended: bool) {
-    |                                       ++++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/logging.rs:420:39
-    |
-420 |     fn enabled(&self, metadata: &log::Metadata) -> bool {
-    |                                  -----^^^^^^^^
-    |                                  |
-    |                                  expected lifetime parameter
-    |
-help: indicate the anonymous lifetime
-    |
-420 |     fn enabled(&self, metadata: &log::Metadata<'_>) -> bool {
-    |                                               ++++
-
-warning: hidden lifetime parameters in types are deprecated
-   --> dll/src/desktop/logging.rs:424:33
-    |
-424 |     fn log(&self, record: &log::Record) {
-    |                            -----^^^^^^
-    |                            |
-    |                            expected lifetime parameter
-    |
-help: indicate the anonymous lifetime
-    |
-424 |     fn log(&self, record: &log::Record<'_>) {
-    |                                       ++++
 
 warning: unnecessary qualification
     --> dll/src/desktop/shell2/common/event.rs:4779:17
@@ -8954,7 +9428,7 @@ warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_erro
     |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-12f39023ad604927.long-type-54442264847521588.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eef17d0b2573b40d.long-type-18402511917765207017.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_error_handler}` as `unsafe extern "C" fn(*mut libc::c_void, *mut desktop::global_hotkey::x11::XErrorEvent) -> i32`
@@ -8964,7 +9438,7 @@ warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_erro
     |                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-12f39023ad604927.long-type-54442264847521588.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eef17d0b2573b40d.long-type-18402511917765207017.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `&desktop::global_hotkey::x11::XEvent` as `*const desktop::global_hotkey::x11::XEvent`
@@ -8982,7 +9456,7 @@ warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {pump_timer_marker_cal
     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-12f39023ad604927.long-type-5502949595498413353.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eef17d0b2573b40d.long-type-3305802600099487275.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {one_shot_pass_marker_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
@@ -8992,7 +9466,7 @@ warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {one_shot_pass_marker_
     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-12f39023ad604927.long-type-4384793542340534019.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eef17d0b2573b40d.long-type-15224884855774765917.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `&LayoutWindow` as `*const LayoutWindow`
@@ -9010,7 +9484,7 @@ warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {auto_scroll_timer_cal
       |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
       |
       = help: cast can be replaced by coercion; this might require a temporary variable
-      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-12f39023ad604927.long-type-9978592476916934386.txt'
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-eef17d0b2573b40d.long-type-5952975802162198161.txt'
       = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `&DocumentEditEventProvider` as `&dyn EventProvider`
@@ -19031,580 +19505,4 @@ error[E0512]: cannot transmute between types of different sizes, or dependently-
        |
        = note: source type: `Ribbon` (28864 bits)
        = note: target type: `AzRibbon` (28288 bits)
-
-error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
-      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:380706:94
-       |
-380706 | ...abContent) -> AzTabContent { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>((*(instance  as *const AzTab...
-       |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-       |
-       = note: source type: `TabContent` (4160 bits)
-       = note: target type: `AzTabContent` (3072 bits)
-
-error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
-      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:380714:73
-       |
-380714 | ...eDefault() -> AzTabContent { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>(azul_layout::widgets::tabs::...
-       |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-       |
-       = note: source type: `TabContent` (4160 bits)
-       = note: target type: `AzTabContent` (3072 bits)
-
-error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
-      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:417836:115
-       |
-417836 | ... -> AzOptionWindowFlags { core::mem::transmute::<azul_core::window::OptionWindowFlags, AzOptionWindowFlags>((*(instance  as *const AzO...
-       |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-       |
-       = note: source type: `OptionWindowFlags` (480 bits)
-       = note: target type: `AzOptionWindowFlags` (320 bits)
-
-error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
-      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:422550:127
-       |
-422550 | ...FullWindowState { core::mem::transmute::<azul_layout::window_state::OptionFullWindowState, AzOptionFullWindowState>((*(instance  as *c...
-       |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-       |
-       = note: source type: `OptionFullWindowState` (12736 bits)
-       = note: target type: `AzOptionFullWindowState` (12544 bits)
-
-Some errors have detailed explanations: E0061, E0133, E0433, E0512, E0599.
-For more information about an error, try `rustc --explain E0061`.
-warning: `azul-dll` (lib) generated 1688 warnings
-error: could not compile `azul-dll` (lib) due to 156 previous errors; 1688 warnings emitted
-=== STEP fm_log: exit 101 ===
-=== STEP fm_static: cargo check -p azul-dll --no-default-features --features link-static
-warning: extern crate `icu_provider_blob` is unused in crate `azul_layout`
-   |
-   = help: remove the dependency or add `use icu_provider_blob as _;` to the crate root
-note: the lint level is defined here
-  --> layout/src/lib.rs:41:5
-   |
-41 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: extern crate `intl_memoizer` is unused in crate `azul_layout`
-  |
-  = help: remove the dependency or add `use intl_memoizer as _;` to the crate root
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1166:9
-     |
-1166 |         azul_css::corety::AzString::from(locale),
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-note: the lint level is defined here
-    --> layout/src/lib.rs:37:5
-     |
-  37 |     unused_qualifications,
-     |     ^^^^^^^^^^^^^^^^^^^^^
-help: remove the unnecessary path segments
-     |
-1166 -         azul_css::corety::AzString::from(locale),
-1166 +         AzString::from(locale),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1167:9
-     |
-1167 |         azul_css::corety::AzString::from(key.as_str()),
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1167 -         azul_css::corety::AzString::from(key.as_str()),
-1167 +         AzString::from(key.as_str()),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1179:36
-     |
-1179 |     node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-     |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1179 -     node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-1179 +     node.set_localization_key(Some(AzString::from(key)));
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1228:17
-     |
-1228 |                 azul_css::corety::AzString::from(locale),
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1228 -                 azul_css::corety::AzString::from(locale),
-1228 +                 AzString::from(locale),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1229:17
-     |
-1229 |                 azul_css::corety::AzString::from(key.as_str()),
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1229 -                 azul_css::corety::AzString::from(key.as_str()),
-1229 +                 AzString::from(key.as_str()),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1240:40
-     |
-1240 |         node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-     |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1240 -         node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-1240 +         node.set_localization_key(Some(AzString::from(key)));
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1252:6
-     |
-1252 | ) -> crate::fmt::FmtArgVec {
-     |      ^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1252 - ) -> crate::fmt::FmtArgVec {
-1252 + ) -> FmtArgVec {
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1254:16
-     |
-1254 |         return crate::fmt::FmtArgVec::new();
-     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1254 -         return crate::fmt::FmtArgVec::new();
-1254 +         return FmtArgVec::new();
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1261:53
-     |
-1261 |             azul_core::dom::FluentArg::String(s) => crate::fmt::FmtValue::Str(s.clone()),
-     |                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1261 -             azul_core::dom::FluentArg::String(s) => crate::fmt::FmtValue::Str(s.clone()),
-1261 +             azul_core::dom::FluentArg::String(s) => FmtValue::Str(s.clone()),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1262:50
-     |
-1262 |             azul_core::dom::FluentArg::I32(i) => crate::fmt::FmtValue::Sint(*i),
-     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1262 -             azul_core::dom::FluentArg::I32(i) => crate::fmt::FmtValue::Sint(*i),
-1262 +             azul_core::dom::FluentArg::I32(i) => FmtValue::Sint(*i),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1263:50
-     |
-1263 |             azul_core::dom::FluentArg::F32(f) => crate::fmt::FmtValue::Float(*f),
-     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1263 -             azul_core::dom::FluentArg::F32(f) => crate::fmt::FmtValue::Float(*f),
-1263 +             azul_core::dom::FluentArg::F32(f) => FmtValue::Float(*f),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1272:5
-     |
-1272 |     crate::fmt::FmtArgVec::from_vec(fmt_args_vec)
-     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1272 -     crate::fmt::FmtArgVec::from_vec(fmt_args_vec)
-1272 +     FmtArgVec::from_vec(fmt_args_vec)
-     |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:32720:15
-      |
-32720 |         _now: azul_core::task::Instant,
-      |               ^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-32720 -         _now: azul_core::task::Instant,
-32720 +         _now: Instant,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:32721:35
-      |
-32721 |     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
-      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-32721 -     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
-32721 +     ) -> BTreeMap<DomNodeId, (Vec<EventFilter>, bool)> {
-      |
-
-warning: type could implement `Copy`; consider adding `impl Copy`
-    --> layout/src/managers/a11y.rs:3119:1
-     |
-3119 | / pub struct A11yManager {
-3120 | |     _private: (),
-3121 | | }
-     | |_^
-     |
-note: the lint level is defined here
-    --> layout/src/lib.rs:35:5
-     |
-  35 |     missing_copy_implementations,
-     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
-    --> layout/src/icu.rs:1236:1
-     |
-1236 | / pub struct IcuLocalizerInner {
-1237 | |     cache: Mutex<BTreeMap<String, IcuLocalizer>>,
-1238 | |     /// Default locale to use when none is specified
-1239 | |     default_locale: Mutex<AzString>,
-1240 | |     /// Stored data blob for creating new localizers with custom data
-1241 | |     data_blob: Mutex<Option<Vec<u8>>>,
-1242 | | }
-     | |_^
-     |
-note: the lint level is defined here
-    --> layout/src/lib.rs:34:5
-     |
-  34 |     missing_debug_implementations,
-     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: non-binding let on a type that has a destructor
-    --> layout/src/icu.rs:1295:17
-     |
-1295 |                 let _ = Box::from_raw(self.ptr.cast_mut());
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-note: the lint level is defined here
-    --> layout/src/lib.rs:50:5
-     |
-  50 |     let_underscore_drop,
-     |     ^^^^^^^^^^^^^^^^^^^
-help: consider binding to an unused variable to avoid immediately dropping the value
-     |
-1295 |                 let _unused = Box::from_raw(self.ptr.cast_mut());
-     |                      ++++++
-help: consider immediately dropping the value
-     |
-1295 -                 let _ = Box::from_raw(self.ptr.cast_mut());
-1295 +                 drop(Box::from_raw(self.ptr.cast_mut()));
-     |
-
-warning: non-binding let on a type that has a destructor
-    --> layout/src/icu.rs:1296:17
-     |
-1296 |                 let _ = Box::from_raw(self.copies.cast_mut());
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: consider binding to an unused variable to avoid immediately dropping the value
-     |
-1296 |                 let _unused = Box::from_raw(self.copies.cast_mut());
-     |                      ++++++
-help: consider immediately dropping the value
-     |
-1296 -                 let _ = Box::from_raw(self.copies.cast_mut());
-1296 +                 drop(Box::from_raw(self.copies.cast_mut()));
-     |
-
-warning: enum variant is more than three times larger (55 bytes) than the next largest
-   --> layout/src/fluent.rs:129:5
-    |
-129 |     Errors(StringVec),
-    |     ^^^^^^^^^^^^^^^^^
-    |
-note: the lint level is defined here
-   --> layout/src/lib.rs:47:5
-    |
- 47 |     variant_size_differences,
-    |     ^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
-   --> layout/src/fluent.rs:359:1
-    |
-359 | / pub struct FluentLocalizerInner {
-360 | |     /// Bundles for each locale
-361 | |     bundles: Mutex<BTreeMap<String, FluentLocaleBundle>>,
-362 | |     /// Default locale
-...   |
-367 | |     pub known_languages: Vec<azul_css::system::SystemLanguage>,
-368 | | }
-    | |_^
-
-warning: non-binding let on a type that has a destructor
-   --> layout/src/fluent.rs:409:17
-    |
-409 |                 let _ = Box::from_raw(self.ptr.cast_mut());
-    |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-409 |                 let _unused = Box::from_raw(self.ptr.cast_mut());
-    |                      ++++++
-help: consider immediately dropping the value
-    |
-409 -                 let _ = Box::from_raw(self.ptr.cast_mut());
-409 +                 drop(Box::from_raw(self.ptr.cast_mut()));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> layout/src/fluent.rs:410:17
-    |
-410 |                 let _ = Box::from_raw(self.copies.cast_mut());
-    |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-410 |                 let _unused = Box::from_raw(self.copies.cast_mut());
-    |                      ++++++
-help: consider immediately dropping the value
-    |
-410 -                 let _ = Box::from_raw(self.copies.cast_mut());
-410 +                 drop(Box::from_raw(self.copies.cast_mut()));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> layout/src/auth_session.rs:785:13
-    |
-785 |             let _ = stream.set_nonblocking(false);
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-785 |             let _unused = stream.set_nonblocking(false);
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-785 -             let _ = stream.set_nonblocking(false);
-785 +             drop(stream.set_nonblocking(false));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> layout/src/auth_session.rs:786:13
-    |
-786 |             let _ = stream.set_read_timeout(Some(idle));
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-786 |             let _unused = stream.set_read_timeout(Some(idle));
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-786 -             let _ = stream.set_read_timeout(Some(idle));
-786 +             drop(stream.set_read_timeout(Some(idle)));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> layout/src/auth_session.rs:787:13
-    |
-787 |             let _ = stream.set_write_timeout(Some(idle));
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-787 |             let _unused = stream.set_write_timeout(Some(idle));
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-787 -             let _ = stream.set_write_timeout(Some(idle));
-787 +             drop(stream.set_write_timeout(Some(idle)));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> layout/src/auth_session.rs:853:9
-    |
-853 |         let _ = stream.write_all(answer.as_bytes());
-    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-853 |         let _unused = stream.write_all(answer.as_bytes());
-    |              ++++++
-help: consider immediately dropping the value
-    |
-853 -         let _ = stream.write_all(answer.as_bytes());
-853 +         drop(stream.write_all(answer.as_bytes()));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> layout/src/auth_session.rs:854:9
-    |
-854 |         let _ = stream.flush();
-    |         ^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-854 |         let _unused = stream.flush();
-    |              ++++++
-help: consider immediately dropping the value
-    |
-854 -         let _ = stream.flush();
-854 +         drop(stream.flush());
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> layout/src/auth_session.rs:855:9
-    |
-855 |         let _ = stream.shutdown(Shutdown::Write);
-    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-855 |         let _unused = stream.shutdown(Shutdown::Write);
-    |              ++++++
-help: consider immediately dropping the value
-    |
-855 -         let _ = stream.shutdown(Shutdown::Write);
-855 +         drop(stream.shutdown(Shutdown::Write));
-    |
-
-warning: type could implement `Copy`; consider adding `impl Copy`
-  --> layout/src/text3/cache/line_layout.rs:40:1
-   |
-40 | pub struct Standard;
-   | ^^^^^^^^^^^^^^^^^^^^
-
-warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
-  --> layout/src/text3/cache/line_layout.rs:40:1
-   |
-40 | pub struct Standard;
-   | ^^^^^^^^^^^^^^^^^^^^
-
-warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
-  --> layout/src/text3/cache/line_layout.rs:52:1
-   |
-52 | / pub struct StubHyphenationBreaks {
-53 | |     pub breaks: Vec<usize>,
-54 | | }
-   | |_^
-
-warning: `azul-layout` (lib) generated 33 warnings (run `cargo fix --lib -p azul-layout` to apply 24 suggestions)
-   Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot1/src/dll)
-warning: function `check_tool` is never used
-   --> dll/build.rs:859:4
-    |
-859 | fn check_tool(name: &str, args: &[&str], install_hint: &str) {
-    |    ^^^^^^^^^^
-    |
-    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
-
-warning: `azul-dll` (build script) generated 1 warning
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75719:96
-      |
-75719 |         unsafe { core::fmt::Debug::fmt(&*(self as *const AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent), f) }
-      |                                                                                                ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75725:88
-      |
-75725 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent), &*(other as *const AzLifecycleEvent as *const azul_core::lifecycl...
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75725:173
-      |
-75725 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)) }
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75733:98
-      |
-75733 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent), &*(other as *const AzLifecycleEvent as *const azul_core::lifecycl...
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75733:183
-      |
-75733 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)) }
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75739:83
-      |
-75739 | ...   unsafe { Ord::cmp(&*(self as *const AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent), &*(other as *const AzLifecycl...
-      |                                                                                 ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75739:168
-      |
-75739 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)) }
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75745:97
-      |
-75745 |         unsafe { core::hash::Hash::hash(&*(self as *const AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent), state) }
-      |                                                                                                 ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90716:102
-      |
-90716 |         unsafe { core::fmt::Debug::fmt(&*(self as *const AzOptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent), f) }
-      |                                                                                                      ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90722:94
-      |
-90722 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent), &*(other as *const AzOptionLifecycleEvent as *const azul_co...
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90722:191
-      |
-90722 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)) }
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90730:104
-      |
-90730 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent), &*(other as *const AzOptionLifecycleEvent as *const azul_co...
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90730:201
-      |
-90730 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)) }
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90736:89
-      |
-90736 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent), &*(other as *const AzOptionLifecycleEvent as *const azul_co...
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90736:186
-      |
-90736 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)) }
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
-
-error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
-     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90742:103
-      |
-90742 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent), state) }
-      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
 
