@@ -4,60 +4,7 @@ command: MOBILE_APPS_ONLY=dll_check,apps_check,dll_default_tests,srcgate,clippy,
 codegen first: yes
 started: 2026-11-28T03:30:49+0100
 
-... (16957669 bytes of the start of the output left out)
-test lex::tests::test_items_are_left_out_and_any_test_is_not ... ok
-test lex::tests::code_blanks_test_items_and_comments_and_keeps_every_line ... ok
-test tree::tests::a_module_without_a_file_is_a_problem_not_a_panic ... ok
-test lex::tests::the_lexer_reads_strings_and_skips_comments_chars_and_lifetimes ... ok
-test tree::tests::the_tree_follows_modules_beside_and_below_their_parent_and_path_attributes ... ok
-test gate::tests::a_rule_that_misses_its_planted_case_fails - should panic ... ok
-test gate::tests::a_rule_without_its_cases_fails - should panic ... ok
-test gate::tests::a_rule_that_finds_its_clean_case_fails - should panic ... ok
-
-test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
-
-     Running tests/alloc_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/alloc_gate-e1ac114d248a68ef)
-
-running 3 tests
-test every_allowance_names_a_parser_file ... ok
-test the_rule_reads_the_size_of_each_form ... ok
-test a_size_reserved_in_a_parser_is_bounded_by_something_the_reader_holds ... ok
-
-test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
-
-     Running tests/azlin_handle_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/azlin_handle_gate-ade60ef3719e1365)
-
-running 5 tests
-test a_planted_job_that_names_the_bytes_and_a_second_opener_are_caught ... ok
-test x_delta_struct3_12_every_spelling_of_the_opener_and_a_new_kit_function_that_makes_the_bytes_are_caught ... ok
-test x_delta_struct4_1_every_place_that_makes_the_encryptions_gate_is_a_counted_line_whatever_its_spelling ... ok
-test x_delta_struct4_6_every_place_that_opens_the_plain_bytes_of_a_drive_is_a_counted_line ... ok
-test the_bytes_of_an_azlin_drive_are_named_in_the_kit_only_and_one_place_opens_a_drive ... ok
-
-test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.80s
-
-     Running tests/chose_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/chose_gate-af055a30690c6815)
-
-running 3 tests
-test a_row_of_the_list_that_no_module_uses_is_a_finding ... ok
-test a_planted_chose_in_a_module_that_is_not_listed_is_caught_and_the_listed_job_is_not ... ok
-test only_the_listed_modules_name_a_chose ... ok
-
-test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.98s
-
-     Running tests/ci_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/ci_gate-5a2d7180d1bba375)
-
-running 2 tests
-test the_step_finder_reads_steps_by_their_name_line ... ok
-test a_ci_step_runs_the_source_gates_and_fails_a_run_in_which_no_test_ran ... ok
-
-test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
-
-     Running tests/ci_storage_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/ci_storage_gate-67006a5a7287eb5d)
-
-running 4 tests
-test the_step_finder_reads_the_scripts_of_steps_and_not_their_comments ... ok
-test a_step_runs_clippy_over_the_crates_that_deny_the_panic_family ... ok
+... (16960596 bytes of the start of the output left out)
 test a_step_of_the_preflight_checks_the_panic_surface_against_its_list ... ok
 test every_cargo_fuzz_project_is_built_by_a_ci_step ... ok
 
@@ -19877,3 +19824,79 @@ warning: `azul-layout` (lib) generated 2 warnings (run `cargo fix --lib -p azul-
 [ok] api.json layout matches source (field order + types in sync)
 [ok] double-drop invariant: no aggregate carries a mirror `impl Drop`
 [ok] all FFI-exposed structs are #[repr(C)]
+[FAIL] dll/src/desktop/extra/info_plist.rs:153: prompt_reason_or_default — `prompt_reason_or_default` is public and nothing in the workspace or api.json calls it — either wire it up or delete it (`pub` silences the compiler's dead-code check, so this is the only place it can be caught)
+[ok] examples reference no removed/renamed API symbols
+[ok] every guide link, anchor and documented path resolves
+[ok] every type api.json references is a type api.json defines
+
+azul-doc check: PASSED
+=== STEP doc_check: exit 0 ===
+=== STEP lifecycle_tests: cargo test -p azul-layout --lib --features azul-layout/e2e-server -- managers::lifecycle e2e::tooling_tests ===
+   Compiling syn v2.0.119
+   Compiling syn v3.0.4
+   Compiling crypto-common v0.1.7
+   Compiling libc v0.2.189
+   Compiling digest v0.10.7
+   Compiling euclid v0.22.14
+   Compiling lyon_geom v1.0.19
+   Compiling sha2 v0.10.9
+   Compiling inout v0.1.4
+   Compiling dirs-sys v0.5.0
+   Compiling cipher v0.4.4
+   Compiling lyon_path v1.0.19
+   Compiling getrandom v0.4.3
+   Compiling hmac v0.12.1
+   Compiling once_cell v1.21.4
+   Compiling proc-macro2-diagnostics v0.10.1
+   Compiling rustls v0.23.46
+   Compiling serde_derive v1.0.229
+   Compiling thiserror-impl v2.0.20
+   Compiling pbkdf2 v0.12.2
+   Compiling curve25519-dalek-derive v0.1.1
+   Compiling enumflags2_derive v0.7.12
+   Compiling zerocopy-derive v0.8.56
+   Compiling curve25519-dalek v5.0.0
+   Compiling ouroboros_macro v0.18.5
+   Compiling zerocopy v0.8.56
+   Compiling serde v1.0.229
+   Compiling bincode v1.3.3
+   Compiling hyphenation_commons v0.8.4
+   Compiling ouroboros v0.18.5
+   Compiling enumflags2 v0.7.12
+   Compiling allsorts-azul v0.17.4
+   Compiling hyphenation v0.8.4
+   Compiling x25519-dalek v3.0.0
+   Compiling ed25519-dalek v3.0.0
+   Compiling curve25519-dalek v4.1.3
+   Compiling salsa20 v0.10.2
+   Compiling dirs v6.0.0
+   Compiling mmapio v0.9.1
+   Compiling rtoolbox v0.0.6
+   Compiling uuid v1.26.0
+   Compiling lyon_tessellation v1.0.20
+   Compiling accesskit v0.24.1
+   Compiling rpassword v7.5.4
+   Compiling serde_json v1.0.151
+   Compiling half v2.7.1
+   Compiling azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+   Compiling tiff v0.11.3
+   Compiling png v0.18.1
+   Compiling rustls-rustcrypto-azul v0.1.0
+   Compiling ed25519-dalek v2.2.0
+   Compiling scrypt v0.11.0
+   Compiling thiserror v2.0.20
+   Compiling displaydoc v0.2.7
+   Compiling lyon_algorithms v1.0.20
+   Compiling ct-codecs v1.1.7
+   Compiling image v0.25.10
+   Compiling minisign v0.9.1
+   Compiling pulldown-cmark v0.9.6
+   Compiling lyon v1.0.19
+   Compiling zip v2.4.2
+   Compiling rust-fontconfig v5.2.0
+   Compiling accesskit_consumer v0.38.0
+   Compiling brotli v8.0.4
+   Compiling azul-fonts-calmet v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-fonts-calmet)
+   Compiling smallvec v1.15.2
+   Compiling azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
