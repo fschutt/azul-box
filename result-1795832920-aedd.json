@@ -1,0 +1,13 @@
+{
+ "id": "1795832920-aedd",
+ "exit": 0,
+ "started": "2026-11-28T03:28:54+0100",
+ "finished": "2026-11-28T03:29:24+0100",
+ "seconds": 30,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "b51ec1caf779e1e8169ed2d58fc223ff831d2785",
+ "ref": "origin/master",
+ "slot": 1,
+ "artifacts": [],
+ "artifacts_skipped": []
+}
