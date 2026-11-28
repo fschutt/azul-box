@@ -75,3 +75,23 @@ error: could not compile `azul-layout` (lib) due to 1 previous error
 warning: build failed, waiting for other jobs to finish...
 === STEP clippy_features exit 101
 === STEP tests: bash -c AZ_REQUIRE_TEST_FONTS=1 cargo test -p azul-css -p azul-core -p azul-layout -p webrender --lib --tests --features azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater --no-fail-fast > tests.log 2>&1; rc=$?; echo "TOTAL: $(grep "^test result" tests.log | awk "{p+=\$4; f+=\$6} END {print \"passed\", p, \"failed\", f}")"; echo "--- failures"; awk "/^failures:\$/{p=1} p" tests.log | grep -E "^---- |panicked|^    [a-z_:0-9]+\$" | head -60; ./scripts/zero_test_guard.sh tests.log; g=$?; echo "zero_test_guard exit $g"; [ $rc -eq 0 ] && [ $g -eq 0 ]
+TOTAL: passed 22507 failed 4
+--- failures
+---- a_growing_ribbon_lays_out_only_the_boxes_it_resizes::every_frame_of_an_opening_with_a_wrapping_group_lays_out_as_a_fresh_window stdout ----
+thread 'a_growing_ribbon_lays_out_only_the_boxes_it_resizes::every_frame_of_an_opening_with_a_wrapping_group_lays_out_as_a_fresh_window' (140001) panicked at layout/tests/a_growing_ribbon_lays_out_only_the_boxes_it_resizes.rs:460:5:
+---- an_edit_in_a_vertical_paragraph_lays_out_as_a_fresh_layout_does::an_edit_in_a_mixed_vertical_paragraph_lays_out_as_a_fresh_layout_does stdout ----
+thread 'an_edit_in_a_vertical_paragraph_lays_out_as_a_fresh_layout_does::an_edit_in_a_mixed_vertical_paragraph_lays_out_as_a_fresh_layout_does' (141032) panicked at layout/tests/an_edit_in_a_vertical_paragraph_lays_out_as_a_fresh_layout_does.rs:69:5:
+---- an_edit_in_a_vertical_paragraph_lays_out_as_a_fresh_layout_does::an_edit_in_an_upright_vertical_paragraph_lays_out_as_a_fresh_layout_does stdout ----
+thread 'an_edit_in_a_vertical_paragraph_lays_out_as_a_fresh_layout_does::an_edit_in_an_upright_vertical_paragraph_lays_out_as_a_fresh_layout_does' (141033) panicked at layout/tests/an_edit_in_a_vertical_paragraph_lays_out_as_a_fresh_layout_does.rs:69:5:
+---- the_layout_of_a_broad_corpus_matches_its_golden_dumps::the_web_platform_css_fixtures_lay_out_as_their_golden_dump stdout ----
+thread 'the_layout_of_a_broad_corpus_matches_its_golden_dumps::the_web_platform_css_fixtures_lay_out_as_their_golden_dump' (143153) panicked at layout/tests/the_layout_of_a_broad_corpus_matches_its_golden_dumps.rs:497:5:
+    a_growing_ribbon_lays_out_only_the_boxes_it_resizes::every_frame_of_an_opening_with_a_wrapping_group_lays_out_as_a_fresh_window
+    an_edit_in_a_vertical_paragraph_lays_out_as_a_fresh_layout_does::an_edit_in_a_mixed_vertical_paragraph_lays_out_as_a_fresh_layout_does
+    an_edit_in_a_vertical_paragraph_lays_out_as_a_fresh_layout_does::an_edit_in_an_upright_vertical_paragraph_lays_out_as_a_fresh_layout_does
+    the_layout_of_a_broad_corpus_matches_its_golden_dumps::the_web_platform_css_fixtures_lay_out_as_their_golden_dump
+zero-test-guard: allowlisted empty target — Running tests/icu_parity.rs (/home/fs/azul-box/slot2/target/debug/deps/icu_parity-3fe8278301480abf)
+zero-test-guard: allowlisted empty target — Running tests/test_hint_vs_freetype.rs (/home/fs/azul-box/slot2/target/debug/deps/test_hint_vs_freetype-35d234889e25d702)
+zero-test-guard: OK — the only empty binaries are allowlisted.
+zero_test_guard exit 0
+=== STEP tests exit 1
+=== STEP e2e_json: bash -c cargo test -p azul-layout --test e2e_json --features e2e-server 2>&1 | tee e2e-json.txt | grep -E "test result|FAILED|^error" | tail -5; ./scripts/zero_test_guard.sh --strict e2e-json.txt
