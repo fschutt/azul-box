@@ -1,0 +1,62 @@
+diff --git a/api.json b/api.json
+index db9e1d727..b8cce1206 100644
+--- a/api.json
++++ b/api.json
+@@ -26112,28 +26112,6 @@
+                             "returns": null
+                         },
+                         "repr": "C"
+-                    },
+-                    "LifecycleEvent": {
+-                        "external": "azul_core::lifecycle::LifecycleEvent",
+-                        "derive": [
+-                            "Debug",
+-                            "Copy",
+-                            "Clone",
+-                            "PartialEq",
+-                            "Eq",
+-                            "PartialOrd",
+-                            "Ord",
+-                            "Hash"
+-                        ],
+-                        "enum_fields": [
+-                            {
+-                                "Paused": {},
+-                                "Resumed": {},
+-                                "LowMemory": {},
+-                                "WillTerminate": {}
+-                            }
+-                        ],
+-                        "repr": "C"
+                     }
+                 }
+             },
+@@ -40079,6 +40057,28 @@
+                             }
+                         },
+                         "repr": "C"
++                    },
++                    "LifecycleEvent": {
++                        "external": "azul_core::lifecycle::LifecycleEvent",
++                        "derive": [
++                            "Debug",
++                            "Copy",
++                            "Clone",
++                            "PartialEq",
++                            "Eq",
++                            "PartialOrd",
++                            "Ord",
++                            "Hash"
++                        ],
++                        "enum_fields": [
++                            {
++                                "Paused": {},
++                                "Resumed": {},
++                                "LowMemory": {},
++                                "WillTerminate": {}
++                            }
++                        ],
++                        "repr": "C"
+                     }
+                 }
+             },

@@ -4,1097 +4,7 @@ command: MOBILE_APPS_ONLY=dll_check,apps_check,dll_default_tests,srcgate,clippy,
 codegen first: yes
 started: 2026-11-28T03:30:49+0100
 
-... (17052196 bytes of the start of the output left out)
-    FILE: api.json - widgets.ButtonOnClick.data
-
-  [ INFO ] FileInputStateWrapper
-    → field 'accept' is a reserved keyword in: ada, cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_accept', 'accept_').
-    FILE: api.json - widgets.FileInputStateWrapper.accept
-
-  [ INFO ] FileInputOnPathChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.FileInputOnPathChange.data
-
-  [ INFO ] CheckBoxOnToggle
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.CheckBoxOnToggle.data
-
-  [ INFO ] CheckBoxState
-    → field 'checked' is a reserved keyword in: csharp
-    NOTE: Language bindings will use alternative naming (e.g., 'new_checked', 'checked_').
-    FILE: api.json - widgets.CheckBoxState.checked
-
-  [ INFO ] DropDownOnChoiceChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.DropDownOnChoiceChange.data
-
-  [ INFO ] ColorInputOnValueChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ColorInputOnValueChange.data
-
-  [ INFO ] TextInput
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - widgets.TextInput.name
-
-  [ INFO ] TextInputState
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.TextInputState.kind
-
-  [ INFO ] TextInputOnTextInput
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TextInputOnTextInput.data
-
-  [ INFO ] TextInputOnFocusLost
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TextInputOnFocusLost.data
-
-  [ INFO ] NumberInputOnValueChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.NumberInputOnValueChange.data
-
-  [ INFO ] NumberInputOnFocusLost
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.NumberInputOnFocusLost.data
-
-  [ INFO ] TabOnClick
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TabOnClick.data
-
-  [ INFO ] Frame
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - widgets.Frame.content
-
-  [ INFO ] ListViewOnLazyLoadScroll
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ListViewOnLazyLoadScroll.data
-
-  [ INFO ] ListViewOnColumnClick
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ListViewOnColumnClick.data
-
-  [ INFO ] ListViewOnRowClick
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ListViewOnRowClick.data
-
-  [ INFO ] ListViewRowVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.ListViewRowVecSlice.len
-
-  [ INFO ] RibbonTab
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.RibbonTab.label
-
-  [ INFO ] RibbonOnTabClick
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.RibbonOnTabClick.data
-
-  [ INFO ] TreeViewNode
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.TreeViewNode.label
-
-  [ INFO ] TreeViewOnNodeClick
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TreeViewOnNodeClick.data
-
-  [ INFO ] RibbonTabVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.RibbonTabVecSlice.len
-
-  [ INFO ] TreeViewNodeVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.TreeViewNodeVecSlice.len
-
-  [ INFO ] OnVideoFrame
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnVideoFrame.data
-
-  [ INFO ] MapViewportChanged
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.MapViewportChanged.data
-
-  [ INFO ] OnAudioFrame
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnAudioFrame.data
-
-  [ INFO ] Switch
-    → type 'Switch' is a reserved keyword in: c, cpp, csharp, go, java, javascript, php, powershell, zig
-    NOTE: Language bindings will use alternative naming (e.g., 'new_Switch', 'Switch_').
-    FILE: api.json - widgets.Switch
-
-  [ INFO ] SwitchState
-    → field 'checked' is a reserved keyword in: csharp
-    NOTE: Language bindings will use alternative naming (e.g., 'new_checked', 'checked_').
-    FILE: api.json - widgets.SwitchState.checked
-
-  [ INFO ] SwitchOnToggle
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.SwitchOnToggle.data
-
-  [ INFO ] Card
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - widgets.Card.content
-
-  [ INFO ] Badge
-    → field 'string' is a reserved keyword in: csharp, go, pascal, php, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_string', 'string_').
-    FILE: api.json - widgets.Badge.string
-
-  [ INFO ] Badge
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.Badge.kind
-
-  [ INFO ] SliderOnValueChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.SliderOnValueChange.data
-
-  [ INFO ] SliderState
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - widgets.SliderState.value
-
-  [ INFO ] SegmentedOnChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.SegmentedOnChange.data
-
-  [ INFO ] RadioGroupOnChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.RadioGroupOnChange.data
-
-  [ INFO ] TextAreaOnTextInput
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TextAreaOnTextInput.data
-
-  [ INFO ] TextAreaOnFocusLost
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TextAreaOnFocusLost.data
-
-  [ INFO ] AlertOnDismiss
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.AlertOnDismiss.data
-
-  [ INFO ] Alert
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.Alert.kind
-
-  [ INFO ] AccordionSection
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - widgets.AccordionSection.content
-
-  [ INFO ] AccordionSection
-    → field 'count' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_count', 'count_').
-    FILE: api.json - widgets.AccordionSection.count
-
-  [ INFO ] Accordion
-    → field 'variant' is a reserved keyword in: vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_variant', 'variant_').
-    FILE: api.json - widgets.Accordion.variant
-
-  [ INFO ] AccordionOnToggle
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.AccordionOnToggle.data
-
-  [ INFO ] Chip
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.Chip.label
-
-  [ INFO ] Chip
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.Chip.kind
-
-  [ INFO ] ChipOnRemove
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ChipOnRemove.data
-
-  [ INFO ] Popover
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - widgets.Popover.content
-
-  [ INFO ] PopoverOnToggle
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.PopoverOnToggle.data
-
-  [ INFO ] PopoverState
-    → field 'open' is a reserved keyword in: fortran, ocaml
-    NOTE: Language bindings will use alternative naming (e.g., 'new_open', 'open_').
-    FILE: api.json - widgets.PopoverState.open
-
-  [ INFO ] ComboBoxState
-    → field 'open' is a reserved keyword in: fortran, ocaml
-    NOTE: Language bindings will use alternative naming (e.g., 'new_open', 'open_').
-    FILE: api.json - widgets.ComboBoxState.open
-
-  [ INFO ] ComboBoxOnSelect
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ComboBoxOnSelect.data
-
-  [ INFO ] Modal
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - widgets.Modal.content
-
-  [ INFO ] ModalOnClose
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ModalOnClose.data
-
-  [ INFO ] ModalState
-    → field 'open' is a reserved keyword in: fortran, ocaml
-    NOTE: Language bindings will use alternative naming (e.g., 'new_open', 'open_').
-    FILE: api.json - widgets.ModalState.open
-
-  [ INFO ] ToastOnDismiss
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ToastOnDismiss.data
-
-  [ INFO ] Toast
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.Toast.kind
-
-  [ INFO ] BreadcrumbOnNavigate
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.BreadcrumbOnNavigate.data
-
-  [ INFO ] PaginationOnChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.PaginationOnChange.data
-
-  [ INFO ] StepperOnStepChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.StepperOnStepChange.data
-
-  [ INFO ] SplitPaneOnResize
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.SplitPaneOnResize.data
-
-  [ INFO ] SplitPaneState
-    → field 'fixed' is a reserved keyword in: csharp
-    NOTE: Language bindings will use alternative naming (e.g., 'new_fixed', 'fixed_').
-    FILE: api.json - widgets.SplitPaneState.fixed
-
-  [ INFO ] DatePicker
-    → field 'state' is a reserved keyword in: perl
-    NOTE: Language bindings will use alternative naming (e.g., 'new_state', 'state_').
-    FILE: api.json - widgets.DatePicker.state
-
-  [ INFO ] DatePicker
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - widgets.DatePicker.name
-
-  [ INFO ] DatePicker
-    → field 'inline' is a reserved keyword in: c, cpp, pascal, zig
-    NOTE: Language bindings will use alternative naming (e.g., 'new_inline', 'inline_').
-    FILE: api.json - widgets.DatePicker.inline
-
-  [ INFO ] DatePickerState
-    → field 'day' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_day', 'day_').
-    FILE: api.json - widgets.DatePickerState.day
-
-  [ INFO ] DatePickerOnChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.DatePickerOnChange.data
-
-  [ INFO ] TimePicker
-    → field 'state' is a reserved keyword in: perl
-    NOTE: Language bindings will use alternative naming (e.g., 'new_state', 'state_').
-    FILE: api.json - widgets.TimePicker.state
-
-  [ INFO ] TimePickerOnChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TimePickerOnChange.data
-
-  [ INFO ] AccordionSectionVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.AccordionSectionVecSlice.len
-
-  [ INFO ] ChipOnClick
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ChipOnClick.data
-
-  [ INFO ] CardOnClick
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.CardOnClick.data
-
-  [ INFO ] RibbonGalleryOnSelect
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.RibbonGalleryOnSelect.data
-
-  [ INFO ] RibbonGalleryCell
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.RibbonGalleryCell.label
-
-  [ INFO ] RibbonGroup
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.RibbonGroup.label
-
-  [ INFO ] RibbonButton
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.RibbonButton.label
-
-  [ INFO ] RibbonAppButton
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.RibbonAppButton.label
-
-  [ INFO ] RibbonItemVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.RibbonItemVecSlice.len
-
-  [ INFO ] RibbonGalleryCellVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.RibbonGalleryCellVecSlice.len
-
-  [ INFO ] RibbonGroupVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.RibbonGroupVecSlice.len
-
-  [ INFO ] RibbonTheme
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.RibbonTheme.label
-
-  [ INFO ] OnConsumerFrame
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnConsumerFrame.data
-
-  [ INFO ] FrameConsumer
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - widgets.FrameConsumer.id
-
-  [ INFO ] FrameConsumerVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.FrameConsumerVecSlice.len
-
-  [ INFO ] StatusBar
-    → field 'sync' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_sync', 'sync_').
-    FILE: api.json - widgets.StatusBar.sync
-
-  [ INFO ] StatusBarSegment
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.StatusBarSegment.label
-
-  [ INFO ] StatusBarOnViewSelect
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.StatusBarOnViewSelect.data
-
-  [ INFO ] BackstageOnNavSelect
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.BackstageOnNavSelect.data
-
-  [ INFO ] Backstage
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - widgets.Backstage.content
-
-  [ INFO ] BackstageNavItem
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.BackstageNavItem.label
-
-  [ INFO ] StatusBarViewVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.StatusBarViewVecSlice.len
-
-  [ INFO ] StatusBarSegmentVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.StatusBarSegmentVecSlice.len
-
-  [ INFO ] QuickAccessActionVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.QuickAccessActionVecSlice.len
-
-  [ INFO ] MapMount
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.MapMount.data
-
-  [ INFO ] VideoMount
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.VideoMount.data
-
-  [ INFO ] TreeViewOnNodeToggle
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TreeViewOnNodeToggle.data
-
-  [ INFO ] OnNodeFieldEdited
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnNodeFieldEdited.data
-
-  [ INFO ] OnNodeInputDisconnected
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnNodeInputDisconnected.data
-
-  [ INFO ] OnNodeDragged
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnNodeDragged.data
-
-  [ INFO ] OnNodeGraphDragged
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnNodeGraphDragged.data
-
-  [ INFO ] OnNodeOutputDisconnected
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnNodeOutputDisconnected.data
-
-  [ INFO ] OnNodeConnected
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnNodeConnected.data
-
-  [ INFO ] OnNodeRemoved
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnNodeRemoved.data
-
-  [ INFO ] OnNodeAdded
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnNodeAdded.data
-
-  [ INFO ] NodeTypeField
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - widgets.NodeTypeField.value
-
-  [ INFO ] OutputConnectionVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.OutputConnectionVecSlice.len
-
-  [ INFO ] DialogOnCancel
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.DialogOnCancel.data
-
-  [ INFO ] Dialog
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - widgets.Dialog.content
-
-  [ INFO ] DialogState
-    → field 'open' is a reserved keyword in: fortran, ocaml
-    NOTE: Language bindings will use alternative naming (e.g., 'new_open', 'open_').
-    FILE: api.json - widgets.DialogState.open
-
-  [ INFO ] DialogOnClose
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.DialogOnClose.data
-
-  [ INFO ] DropDownOptGroup
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.DropDownOptGroup.label
-
-  [ INFO ] DropDownOptGroup
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.DropDownOptGroup.len
-
-  [ INFO ] DropDownOptGroupVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.DropDownOptGroupVecSlice.len
-
-  [ INFO ] DateTimeLocalPickerState
-    → field 'date' is a reserved keyword in: cobol, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_date', 'date_').
-    FILE: api.json - widgets.DateTimeLocalPickerState.date
-
-  [ INFO ] DateTimeLocalPicker
-    → field 'state' is a reserved keyword in: perl
-    NOTE: Language bindings will use alternative naming (e.g., 'new_state', 'state_').
-    FILE: api.json - widgets.DateTimeLocalPicker.state
-
-  [ INFO ] DateTimeLocalPicker
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - widgets.DateTimeLocalPicker.name
-
-  [ INFO ] DateTimeLocalPickerOnChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.DateTimeLocalPickerOnChange.data
-
-  [ INFO ] Form
-    → field 'state' is a reserved keyword in: perl
-    NOTE: Language bindings will use alternative naming (e.g., 'new_state', 'state_').
-    FILE: api.json - widgets.Form.state
-
-  [ INFO ] FormData
-    → function 'get' is a reserved keyword in: kotlin, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_get', 'get_').
-    FILE: api.json - widgets.FormData::get
-
-  [ INFO ] FormOnSubmit
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.FormOnSubmit.data
-
-  [ INFO ] FormEntry
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - widgets.FormEntry.name
-
-  [ INFO ] FormEntry
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - widgets.FormEntry.value
-
-  [ INFO ] FormOnReset
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.FormOnReset.data
-
-  [ INFO ] HiddenInput
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - widgets.HiddenInput.name
-
-  [ INFO ] HiddenInput
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - widgets.HiddenInput.value
-
-  [ INFO ] FormEntryVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.FormEntryVecSlice.len
-
-  [ INFO ] ComboBoxOnTextInput
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ComboBoxOnTextInput.data
-
-  [ INFO ] Tile
-    → field 'detail' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_detail', 'detail_').
-    FILE: api.json - widgets.Tile.detail
-
-  [ INFO ] TileOnClick
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TileOnClick.data
-
-  [ INFO ] TileCapacity
-    → function 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.TileCapacity::label
-
-  [ INFO ] AddressBarOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.AddressBarOnEvent.data
-
-  [ INFO ] AddressBarEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.AddressBarEvent.kind
-
-  [ INFO ] BackstageNavItemVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.BackstageNavItemVecSlice.len
-
-  [ INFO ] MapPinTap
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.MapPinTap.data
-
-  [ INFO ] OnVideoStatus
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.OnVideoStatus.data
-
-  [ INFO ] TextInputOnVirtualKeyDown
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TextInputOnVirtualKeyDown.data
-
-  [ INFO ] TextAreaOnVirtualKeyDown
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TextAreaOnVirtualKeyDown.data
-
-  [ INFO ] StatusBarSync
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.StatusBarSync.label
-
-  [ INFO ] StatusBarSync
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.StatusBarSync.kind
-
-  [ INFO ] ToDoTask
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - widgets.ToDoTask.id
-
-  [ INFO ] ToDoTask
-    → field 'done' is a reserved keyword in: ocaml
-    NOTE: Language bindings will use alternative naming (e.g., 'new_done', 'done_').
-    FILE: api.json - widgets.ToDoTask.done
-
-  [ INFO ] InfoBar
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.InfoBar.kind
-
-  [ INFO ] WizardOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.WizardOnEvent.data
-
-  [ INFO ] ToDoBarOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ToDoBarOnEvent.data
-
-  [ INFO ] SummaryListOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.SummaryListOnEvent.data
-
-  [ INFO ] ReadingPane
-    → field 'date' is a reserved keyword in: cobol, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_date', 'date_').
-    FILE: api.json - widgets.ReadingPane.date
-
-  [ INFO ] ReadingPane
-    → field 'body' is a reserved keyword in: ada
-    NOTE: Language bindings will use alternative naming (e.g., 'new_body', 'body_').
-    FILE: api.json - widgets.ReadingPane.body
-
-  [ INFO ] SummaryRow
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - widgets.SummaryRow.id
-
-  [ INFO ] SummaryRow
-    → field 'from' is a reserved keyword in: powershell, python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_from', 'from_').
-    FILE: api.json - widgets.SummaryRow.from
-
-  [ INFO ] SummaryRow
-    → field 'date' is a reserved keyword in: cobol, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_date', 'date_').
-    FILE: api.json - widgets.SummaryRow.date
-
-  [ INFO ] SummaryRow
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.SummaryRow.kind
-
-  [ INFO ] ReadingPaneOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ReadingPaneOnEvent.data
-
-  [ INFO ] WizardEvent
-    → field 'step' is a reserved keyword in: vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_step', 'step_').
-    FILE: api.json - widgets.WizardEvent.step
-
-  [ INFO ] WizardEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.WizardEvent.kind
-
-  [ INFO ] ReadingPaneEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.ReadingPaneEvent.kind
-
-  [ INFO ] ToDoBarEvent
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - widgets.ToDoBarEvent.id
-
-  [ INFO ] ToDoBarEvent
-    → field 'date' is a reserved keyword in: cobol, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_date', 'date_').
-    FILE: api.json - widgets.ToDoBarEvent.date
-
-  [ INFO ] ToDoBarEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.ToDoBarEvent.kind
-
-  [ INFO ] SummaryListEvent
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - widgets.SummaryListEvent.id
-
-  [ INFO ] SummaryListEvent
-    → field 'end' is a reserved keyword in: ada, elixir, erlang, fortran, lua, ocaml, pascal, perl, powershell, ruby, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_end', 'end_').
-    FILE: api.json - widgets.SummaryListEvent.end
-
-  [ INFO ] SummaryListEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.SummaryListEvent.kind
-
-  [ INFO ] SummaryRowVecSlice
-    → field 'len' is a reserved keyword in: fortran, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_len', 'len_').
-    FILE: api.json - widgets.SummaryRowVecSlice.len
-
-  [ INFO ] TreeViewOnNodeDrop
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TreeViewOnNodeDrop.data
-
-  [ INFO ] WizardPageOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.WizardPageOnEvent.data
-
-  [ INFO ] LoginDialog
-    → field 'error' is a reserved keyword in: fortran, go, vb, zig
-    NOTE: Language bindings will use alternative naming (e.g., 'new_error', 'error_').
-    FILE: api.json - widgets.LoginDialog.error
-
-  [ INFO ] CellGridCellRef
-    → field 'column' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_column', 'column_').
-    FILE: api.json - widgets.CellGridCellRef.column
-
-  [ INFO ] ThumbnailItem
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - widgets.ThumbnailItem.content
-
-  [ INFO ] ThumbnailItem
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.ThumbnailItem.label
-
-  [ INFO ] ThumbnailItem
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - widgets.ThumbnailItem.name
-
-  [ INFO ] ThumbnailItem
-    → field 'hidden' is a reserved keyword in: powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_hidden', 'hidden_').
-    FILE: api.json - widgets.ThumbnailItem.hidden
-
-  [ INFO ] AboutDialog
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - widgets.AboutDialog.name
-
-  [ INFO ] TimelineOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.TimelineOnEvent.data
-
-  [ INFO ] CellGridOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.CellGridOnEvent.data
-
-  [ INFO ] WizardOption
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.WizardOption.label
-
-  [ INFO ] WizardOption
-    → field 'checked' is a reserved keyword in: csharp
-    NOTE: Language bindings will use alternative naming (e.g., 'new_checked', 'checked_').
-    FILE: api.json - widgets.WizardOption.checked
-
-  [ INFO ] SelectionAdorner
-    → field 'content' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_content', 'content_').
-    FILE: api.json - widgets.SelectionAdorner.content
-
-  [ INFO ] TimelineClip
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - widgets.TimelineClip.id
-
-  [ INFO ] TimelineClip
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.TimelineClip.label
-
-  [ INFO ] TimelineClip
-    → field 'detail' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_detail', 'detail_').
-    FILE: api.json - widgets.TimelineClip.detail
-
-  [ INFO ] TimelineClip
-    → function 'end' is a reserved keyword in: ada, elixir, erlang, fortran, lua, ocaml, pascal, perl, powershell, ruby, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_end', 'end_').
-    FILE: api.json - widgets.TimelineClip::end
-
-  [ INFO ] StandardDialogOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.StandardDialogOnEvent.data
-
-  [ INFO ] CellGridRange
-    → field 'last' is a reserved keyword in: perl
-    NOTE: Language bindings will use alternative naming (e.g., 'new_last', 'last_').
-    FILE: api.json - widgets.CellGridRange.last
-
-  [ INFO ] CellGridRange
-    → function 'contains' is a reserved keyword in: cobol, fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_contains', 'contains_').
-    FILE: api.json - widgets.CellGridRange::contains
-
-  [ INFO ] AdornerGuide
-    → field 'end' is a reserved keyword in: ada, elixir, erlang, fortran, lua, ocaml, pascal, perl, powershell, ruby, vb
-    NOTE: Language bindings will use alternative naming (e.g., 'new_end', 'end_').
-    FILE: api.json - widgets.AdornerGuide.end
-
-  [ INFO ] AdornerFrame
-    → function 'contains' is a reserved keyword in: cobol, fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_contains', 'contains_').
-    FILE: api.json - widgets.AdornerFrame::contains
-
-  [ INFO ] PathInputOnChange
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.PathInputOnChange.data
-
-  [ INFO ] CellGridCellStyle
-    → field 'align' is a reserved keyword in: zig
-    NOTE: Language bindings will use alternative naming (e.g., 'new_align', 'align_').
-    FILE: api.json - widgets.CellGridCellStyle.align
-
-  [ INFO ] CellGrid
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - widgets.CellGrid.id
-
-  [ INFO ] ThumbnailStripOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ThumbnailStripOnEvent.data
-
-  [ INFO ] MessageBox
-    → field 'detail' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_detail', 'detail_').
-    FILE: api.json - widgets.MessageBox.detail
-
-  [ INFO ] MessageBox
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.MessageBox.kind
-
-  [ INFO ] CellGridDrag
-    → field 'target' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_target', 'target_').
-    FILE: api.json - widgets.CellGridDrag.target
-
-  [ INFO ] CellGridDrag
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.CellGridDrag.kind
-
-  [ INFO ] ShortcutRecorderOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.ShortcutRecorderOnEvent.data
-
-  [ INFO ] ProgressDialog
-    → field 'detail' is a reserved keyword in: cobol
-    NOTE: Language bindings will use alternative naming (e.g., 'new_detail', 'detail_').
-    FILE: api.json - widgets.ProgressDialog.detail
-
-  [ INFO ] TimelineTrack
-    → field 'id' is a reserved keyword in: python
-    NOTE: Language bindings will use alternative naming (e.g., 'new_id', 'id_').
-    FILE: api.json - widgets.TimelineTrack.id
-
-  [ INFO ] TimelineTrack
-    → field 'name' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_name', 'name_').
-    FILE: api.json - widgets.TimelineTrack.name
-
-  [ INFO ] TimelineTrack
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.TimelineTrack.kind
-
-  [ INFO ] WizardComponent
-    → field 'label' is a reserved keyword in: pascal
-    NOTE: Language bindings will use alternative naming (e.g., 'new_label', 'label_').
-    FILE: api.json - widgets.WizardComponent.label
-
-  [ INFO ] WizardComponent
-    → field 'checked' is a reserved keyword in: csharp
-    NOTE: Language bindings will use alternative naming (e.g., 'new_checked', 'checked_').
-    FILE: api.json - widgets.WizardComponent.checked
-
-  [ INFO ] CellGridStyleSource
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.CellGridStyleSource.data
-
-  [ INFO ] SelectionAdornerOnEvent
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.SelectionAdornerOnEvent.data
-
-  [ INFO ] CellGridCell
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.CellGridCell.kind
-
-  [ INFO ] CellGridCell
-    → constructor 'empty' is a reserved keyword in: php
-    NOTE: Language bindings will use alternative naming (e.g., 'new_empty', 'empty_').
-    FILE: api.json - widgets.CellGridCell::empty
-
-  [ INFO ] ShortcutRecorderEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.ShortcutRecorderEvent.kind
-
-  [ INFO ] CellGridDataSource
-    → field 'data' is a reserved keyword in: cobol, fortran, haskell, powershell
-    NOTE: Language bindings will use alternative naming (e.g., 'new_data', 'data_').
-    FILE: api.json - widgets.CellGridDataSource.data
-
-  [ INFO ] StandardDialogEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.StandardDialogEvent.kind
-
-  [ INFO ] StandardDialogEvent
-    → field 'checked' is a reserved keyword in: csharp
-    NOTE: Language bindings will use alternative naming (e.g., 'new_checked', 'checked_').
-    FILE: api.json - widgets.StandardDialogEvent.checked
-
-  [ INFO ] WizardPageEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.WizardPageEvent.kind
-
-  [ INFO ] WizardPageEvent
-    → field 'checked' is a reserved keyword in: csharp
-    NOTE: Language bindings will use alternative naming (e.g., 'new_checked', 'checked_').
-    FILE: api.json - widgets.WizardPageEvent.checked
-
-  [ INFO ] TimelineEvent
-    → field 'value' is a reserved keyword in: fortran, kotlin
-    NOTE: Language bindings will use alternative naming (e.g., 'new_value', 'value_').
-    FILE: api.json - widgets.TimelineEvent.value
-
-  [ INFO ] TimelineEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.TimelineEvent.kind
-
-  [ INFO ] CellGridEvent
-    → field 'range' is a reserved keyword in: ada, go
-    NOTE: Language bindings will use alternative naming (e.g., 'new_range', 'range_').
-    FILE: api.json - widgets.CellGridEvent.range
-
-  [ INFO ] CellGridEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.CellGridEvent.kind
-
-  [ INFO ] ThumbnailStripEvent
-    → field 'target' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_target', 'target_').
-    FILE: api.json - widgets.ThumbnailStripEvent.target
-
-  [ INFO ] ThumbnailStripEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
-    FILE: api.json - widgets.ThumbnailStripEvent.kind
-
-  [ INFO ] SelectionAdornerEvent
-    → field 'kind' is a reserved keyword in: fortran
-    NOTE: Language bindings will use alternative naming (e.g., 'new_kind', 'kind_').
+... (17102469 bytes of the start of the output left out)
     FILE: api.json - widgets.SelectionAdornerEvent.kind
 
   [ INFO ] ThumbnailItemVecSlice
@@ -19148,3 +18058,698 @@ test codegen::v2::thread_safe_test::the_generated_apis_declare_the_speech_handle
 test codegen::v2::thread_safe_test::each_type_gets_the_traits_the_engine_declares_for_it_and_no_more ... ok
 test lint_orphans::tests::the_general_lint_stays_small_enough_to_read has been running for over 60 seconds
 test autofix::diff::api_json_declared_derives::every_declared_derive_is_emitted ... ok
+test lint_orphans::tests::the_general_lint_stays_small_enough_to_read ... FAILED
+
+failures:
+
+---- codegen::v2::bug_classes::bindings_only_reference_symbols_libazul_exports stdout ----
+
+thread 'codegen::v2::bug_classes::bindings_only_reference_symbols_libazul_exports' (145318) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::exported_functions
+   4: azul_doc::codegen::v2::bug_classes::bindings_only_reference_symbols_libazul_exports
+   5: core::ops::function::FnOnce::call_once
+   6: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::copies_of_owning_values_are_never_freed_twice stdout ----
+
+thread 'codegen::v2::bug_classes::copies_of_owning_values_are_never_freed_twice' (145323) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::shipped_outputs::{{closure}}
+   4: azul_doc::codegen::v2::bug_classes::shipped_outputs
+   5: azul_doc::codegen::v2::bug_classes::copies_of_owning_values_are_never_freed_twice
+   6: core::ops::function::FnOnce::call_once
+   7: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::equality_is_always_paired_with_a_consistent_hash stdout ----
+
+thread 'codegen::v2::bug_classes::equality_is_always_paired_with_a_consistent_hash' (145327) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::shipped_outputs::{{closure}}
+   4: azul_doc::codegen::v2::bug_classes::shipped_outputs
+   5: azul_doc::codegen::v2::bug_classes::equality_is_always_paired_with_a_consistent_hash
+   6: core::ops::function::FnOnce::call_once
+   7: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::every_api_function_is_declared_by_every_binding stdout ----
+
+thread 'codegen::v2::bug_classes::every_api_function_is_declared_by_every_binding' (145328) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::shipped_outputs::{{closure}}
+   4: azul_doc::codegen::v2::bug_classes::shipped_outputs
+   5: azul_doc::codegen::v2::bug_classes::every_api_function_is_declared_by_every_binding
+   6: core::ops::function::FnOnce::call_once
+   7: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::every_api_function_is_reachable_from_the_idiomatic_api stdout ----
+
+thread 'codegen::v2::bug_classes::every_api_function_is_reachable_from_the_idiomatic_api' (145329) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::shipped_outputs::{{closure}}
+   4: azul_doc::codegen::v2::bug_classes::shipped_outputs
+   5: azul_doc::codegen::v2::bug_classes::every_api_function_is_reachable_from_the_idiomatic_api
+   6: core::ops::function::FnOnce::call_once
+   7: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::every_callback_argument_has_the_ctx_shadow_api stdout ----
+
+thread 'codegen::v2::bug_classes::every_callback_argument_has_the_ctx_shadow_api' (145331) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::exported_functions
+   4: azul_doc::codegen::v2::bug_classes::every_callback_argument_has_the_ctx_shadow_api
+   5: core::ops::function::FnOnce::call_once
+   6: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::every_binding_pads_a_union_variant_payload_like_azul_h stdout ----
+
+thread 'codegen::v2::bug_classes::every_binding_pads_a_union_variant_payload_like_azul_h' (145330) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/go/azul_unix.go is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: <core::iter::adapters::map::Map<I,F> as core::iter::traits::iterator::Iterator>::next
+   4: <alloc::vec::Vec<T> as alloc::vec::spec_from_iter::SpecFromIter<T,I>>::from_iter
+   5: azul_doc::codegen::v2::bug_classes::generated_tree
+   6: core::ops::function::FnOnce::call_once
+   7: azul_doc::codegen::v2::bug_classes::every_binding_pads_a_union_variant_payload_like_azul_h
+   8: core::ops::function::FnOnce::call_once
+   9: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::every_constant_reaches_every_binding stdout ----
+
+thread 'codegen::v2::bug_classes::every_constant_reaches_every_binding' (145333) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::shipped_outputs::{{closure}}
+   4: azul_doc::codegen::v2::bug_classes::shipped_outputs
+   5: azul_doc::codegen::v2::bug_classes::every_constant_reaches_every_binding
+   6: core::ops::function::FnOnce::call_once
+   7: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::every_rust_binding_vec_has_from_vec stdout ----
+
+thread 'codegen::v2::bug_classes::every_rust_binding_vec_has_from_vec' (145335) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::shipped_outputs::{{closure}}
+   4: azul_doc::codegen::v2::bug_classes::shipped_outputs
+   5: azul_doc::codegen::v2::bug_classes::every_rust_binding_vec_has_from_vec
+   6: core::ops::function::FnOnce::call_once
+   7: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::every_wrapped_vec_field_has_a_python_accessor stdout ----
+
+thread 'codegen::v2::bug_classes::every_wrapped_vec_field_has_a_python_accessor' (145337) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/python_api.rs is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::every_wrapped_vec_field_has_a_python_accessor
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::generated_code_has_no_skipped_placeholders stdout ----
+
+thread 'codegen::v2::bug_classes::generated_code_has_no_skipped_placeholders' (145339) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::shipped_outputs::{{closure}}
+   4: azul_doc::codegen::v2::bug_classes::shipped_outputs
+   5: azul_doc::codegen::v2::bug_classes::generated_code_has_no_skipped_placeholders
+   6: core::ops::function::FnOnce::call_once
+   7: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::generated_rust_has_no_colliding_inherent_methods stdout ----
+
+thread 'codegen::v2::bug_classes::generated_rust_has_no_colliding_inherent_methods' (145340) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/dll_api_internal.rs is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::generated_rust_has_no_colliding_inherent_methods
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::package_versions_are_the_api_version stdout ----
+
+thread 'codegen::v2::bug_classes::package_versions_are_the_api_version' (145343) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/Azul.csproj is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::package_versions_are_the_api_version
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::python_exposes_every_method_of_every_class stdout ----
+
+thread 'codegen::v2::bug_classes::python_exposes_every_method_of_every_class' (145344) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/python_api.rs is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::python_exposes_every_method_of_every_class
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::bug_classes::the_rust_bindings_string_has_a_const_constructor_for_static_names stdout ----
+
+thread 'codegen::v2::bug_classes::the_rust_bindings_string_has_a_const_constructor_for_static_names' (145346) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::bug_classes::shipped_outputs::{{closure}}
+   4: azul_doc::codegen::v2::bug_classes::shipped_outputs
+   5: azul_doc::codegen::v2::bug_classes::the_rust_bindings_string_has_a_const_constructor_for_static_names
+   6: core::ops::function::FnOnce::call_once
+   7: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::examples_test::every_example_names_only_what_azul_h_declares stdout ----
+
+thread 'codegen::v2::examples_test::every_example_names_only_what_azul_h_declares' (145359) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::examples_test::every_example_names_only_what_azul_h_declares
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::c_binds_a_payload_or_ends_the_block stdout ----
+
+thread 'codegen::v2::native_optionals::c_binds_a_payload_or_ends_the_block' (146489) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.h is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::c_binds_a_payload_or_ends_the_block
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::crystal_takes_and_gives_nil_and_raises_errors stdout ----
+
+thread 'codegen::v2::native_optionals::crystal_takes_and_gives_nil_and_raises_errors' (146491) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.cr is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::crystal_takes_and_gives_nil_and_raises_errors
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::cpp_option_parameters_take_nullopt_an_optional_or_the_value stdout ----
+
+thread 'codegen::v2::native_optionals::cpp_option_parameters_take_nullopt_an_optional_or_the_value' (146490) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul17.hpp is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::cpp_option_parameters_take_nullopt_an_optional_or_the_value
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::a_rust_callback_uses_question_mark_on_stable_and_nightly stdout ----
+
+thread 'codegen::v2::native_optionals::a_rust_callback_uses_question_mark_on_stable_and_nightly' (146488) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/dll_api_external.rs is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::a_rust_callback_uses_question_mark_on_stable_and_nightly
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::csharp_takes_and_gives_nullables_and_registers_a_typed_resume_callback stdout ----
+
+thread 'codegen::v2::native_optionals::csharp_takes_and_gives_nullables_and_registers_a_typed_resume_callback' (146492) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/Azul.cs is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::csharp_takes_and_gives_nullables_and_registers_a_typed_resume_callback
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::go_takes_nil_and_gives_ok_pairs_and_errors stdout ----
+
+thread 'codegen::v2::native_optionals::go_takes_nil_and_gives_ok_pairs_and_errors' (146495) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/go/wrappers.go is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::go_takes_nil_and_gives_ok_pairs_and_errors
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::haskell_takes_and_gives_maybe_and_either_and_guards_a_handler stdout ----
+
+thread 'codegen::v2::native_optionals::haskell_takes_and_gives_maybe_and_either_and_guards_a_handler' (146496) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/haskell/src/Azul/Internal/Api/Dialog.hs is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::haskell_takes_and_gives_maybe_and_either_and_guards_a_handler
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::d_takes_and_gives_nullables_throws_errors_and_downcasts_the_engines_refany stdout ----
+
+thread 'codegen::v2::native_optionals::d_takes_and_gives_nullables_throws_errors_and_downcasts_the_engines_refany' (146493) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.d is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::d_takes_and_gives_nullables_throws_errors_and_downcasts_the_engines_refany
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::fortran_reads_options_and_results_with_try_get stdout ----
+
+thread 'codegen::v2::native_optionals::fortran_reads_options_and_results_with_try_get' (146494) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/fortran/azul_api.f90 is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::fortran_reads_options_and_results_with_try_get
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::lua_takes_and_gives_nil stdout ----
+
+thread 'codegen::v2::native_optionals::lua_takes_and_gives_nil' (146499) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.lua is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::lua_takes_and_gives_nil
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::java_takes_the_value_or_null_and_gives_optionals_and_types_the_resume_callback stdout ----
+
+thread 'codegen::v2::native_optionals::java_takes_the_value_or_null_and_gives_optionals_and_types_the_resume_callback' (146497) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/java/FileDialog.java is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::java_takes_the_value_or_null_and_gives_optionals_and_types_the_resume_callback::{{closure}}
+   4: azul_doc::codegen::v2::native_optionals::java_takes_the_value_or_null_and_gives_optionals_and_types_the_resume_callback
+   5: core::ops::function::FnOnce::call_once
+   6: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::node_takes_and_gives_null_and_passes_the_resume_result_to_downcast stdout ----
+
+thread 'codegen::v2::native_optionals::node_takes_and_gives_null_and_passes_the_resume_result_to_downcast' (146500) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/node/azul.js is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::node_takes_and_gives_null_and_passes_the_resume_result_to_downcast
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::python_takes_and_gives_none_raises_errors_and_downcasts_the_resume_result stdout ----
+
+thread 'codegen::v2::native_optionals::python_takes_and_gives_none_raises_errors_and_downcasts_the_resume_result' (146503) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/python_api.rs is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::python_takes_and_gives_none_raises_errors_and_downcasts_the_resume_result
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::kotlin_takes_and_gives_nullables_and_types_the_resume_callback stdout ----
+
+thread 'codegen::v2::native_optionals::kotlin_takes_and_gives_nullables_and_types_the_resume_callback' (146498) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/kotlin/Azul.kt is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::kotlin_takes_and_gives_nullables_and_types_the_resume_callback
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::pascal_reads_options_and_results_with_try_get stdout ----
+
+thread 'codegen::v2::native_optionals::pascal_reads_options_and_results_with_try_get' (146502) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.pas is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::pascal_reads_options_and_results_with_try_get
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::ruby_takes_and_gives_nil_and_passes_the_resume_result_to_downcast stdout ----
+
+thread 'codegen::v2::native_optionals::ruby_takes_and_gives_nil_and_passes_the_resume_result_to_downcast' (146504) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.rb is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::ruby_takes_and_gives_nil_and_passes_the_resume_result_to_downcast
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::ocaml_takes_and_gives_options_and_results stdout ----
+
+thread 'codegen::v2::native_optionals::ocaml_takes_and_gives_options_and_results' (146501) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/ocaml/azul_api_dialog.mli is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::ocaml_takes_and_gives_options_and_results
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::swift_takes_and_gives_optionals_throws_errors_and_lets_a_callback_throw stdout ----
+
+thread 'codegen::v2::native_optionals::swift_takes_and_gives_optionals_throws_errors_and_lets_a_callback_throw' (146506) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.swift is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::swift_takes_and_gives_optionals_throws_errors_and_lets_a_callback_throw
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::rust_options_and_results_convert_to_std_in_both_directions stdout ----
+
+thread 'codegen::v2::native_optionals::rust_options_and_results_convert_to_std_in_both_directions' (146505) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/dll_api_external.rs is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::rust_options_and_results_convert_to_std_in_both_directions
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- codegen::v2::native_optionals::zig_gives_optionals_and_error_unions stdout ----
+
+thread 'codegen::v2::native_optionals::zig_gives_optionals_and_error_unions' (146507) panicked at doc/src/codegen/v2/bug_classes.rs:1716:9:
+/home/fs/azul-box/slot1/src/doc/../target/codegen/azul.zig is older than the codegen sources or api.json: run `cargo run -r -p azul-doc -- codegen all` first (a verdict on a stale output is about a different program)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::codegen::v2::bug_classes::generated
+   3: azul_doc::codegen::v2::native_optionals::zig_gives_optionals_and_error_unions
+   4: core::ops::function::FnOnce::call_once
+   5: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- dllgen::demo_apps::tests::every_az_package_of_the_workspace_is_an_app_and_every_app_a_package stdout ----
+35 Az packages in the workspace, 34 apps in the manifest
+
+thread 'dllgen::demo_apps::tests::every_az_package_of_the_workspace_is_an_app_and_every_app_a_package' (146536) panicked at doc/src/dllgen/demo_apps_test.rs:1364:5:
+
+AzSelfTest is a package of the workspace (examples/azul-selftest) but not in scripts/demo_apps.toml: add it with its platforms (an app that does not belong on the page says why in `known_failing`)
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::dllgen::demo_apps::tests::every_az_package_of_the_workspace_is_an_app_and_every_app_a_package
+   3: core::ops::function::FnOnce::call_once
+   4: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- lint_orphans::tests::the_general_lint_stays_small_enough_to_read stdout ----
+  UNREFERENCED dll/src/desktop/extra/info_plist.rs:153 prompt_reason_or_default
+
+thread 'lint_orphans::tests::the_general_lint_stays_small_enough_to_read' (146762) panicked at doc/src/lint_orphans.rs:264:9:
+1 unreferenced public fn(s) not in doc/orphan_allowlist.txt. Wire them up, delete them, or add them to the allowlist WITH a reason.
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/std/src/panicking.rs:698:5
+   1: core::panicking::panic_fmt
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/panicking.rs:75:14
+   2: azul_doc::lint_orphans::tests::the_general_lint_stays_small_enough_to_read
+   3: core::ops::function::FnOnce::call_once
+   4: core::ops::function::FnOnce::call_once
+             at /rustc/f8297e351a40c1439a467bbbb6879088047f50b3/library/core/src/ops/function.rs:250:5
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+
+failures:
+    codegen::v2::bug_classes::bindings_only_reference_symbols_libazul_exports
+    codegen::v2::bug_classes::copies_of_owning_values_are_never_freed_twice
+    codegen::v2::bug_classes::equality_is_always_paired_with_a_consistent_hash
+    codegen::v2::bug_classes::every_api_function_is_declared_by_every_binding
+    codegen::v2::bug_classes::every_api_function_is_reachable_from_the_idiomatic_api
+    codegen::v2::bug_classes::every_binding_pads_a_union_variant_payload_like_azul_h
+    codegen::v2::bug_classes::every_callback_argument_has_the_ctx_shadow_api
+    codegen::v2::bug_classes::every_constant_reaches_every_binding
+    codegen::v2::bug_classes::every_rust_binding_vec_has_from_vec
+    codegen::v2::bug_classes::every_wrapped_vec_field_has_a_python_accessor
+    codegen::v2::bug_classes::generated_code_has_no_skipped_placeholders
+    codegen::v2::bug_classes::generated_rust_has_no_colliding_inherent_methods
+    codegen::v2::bug_classes::package_versions_are_the_api_version
+    codegen::v2::bug_classes::python_exposes_every_method_of_every_class
+    codegen::v2::bug_classes::the_rust_bindings_string_has_a_const_constructor_for_static_names
+    codegen::v2::examples_test::every_example_names_only_what_azul_h_declares
+    codegen::v2::native_optionals::a_rust_callback_uses_question_mark_on_stable_and_nightly
+    codegen::v2::native_optionals::c_binds_a_payload_or_ends_the_block
+    codegen::v2::native_optionals::cpp_option_parameters_take_nullopt_an_optional_or_the_value
+    codegen::v2::native_optionals::crystal_takes_and_gives_nil_and_raises_errors
+    codegen::v2::native_optionals::csharp_takes_and_gives_nullables_and_registers_a_typed_resume_callback
+    codegen::v2::native_optionals::d_takes_and_gives_nullables_throws_errors_and_downcasts_the_engines_refany
+    codegen::v2::native_optionals::fortran_reads_options_and_results_with_try_get
+    codegen::v2::native_optionals::go_takes_nil_and_gives_ok_pairs_and_errors
+    codegen::v2::native_optionals::haskell_takes_and_gives_maybe_and_either_and_guards_a_handler
+    codegen::v2::native_optionals::java_takes_the_value_or_null_and_gives_optionals_and_types_the_resume_callback
+    codegen::v2::native_optionals::kotlin_takes_and_gives_nullables_and_types_the_resume_callback
+    codegen::v2::native_optionals::lua_takes_and_gives_nil
+    codegen::v2::native_optionals::node_takes_and_gives_null_and_passes_the_resume_result_to_downcast
+    codegen::v2::native_optionals::ocaml_takes_and_gives_options_and_results
+    codegen::v2::native_optionals::pascal_reads_options_and_results_with_try_get
+    codegen::v2::native_optionals::python_takes_and_gives_none_raises_errors_and_downcasts_the_resume_result
+    codegen::v2::native_optionals::ruby_takes_and_gives_nil_and_passes_the_resume_result_to_downcast
+    codegen::v2::native_optionals::rust_options_and_results_convert_to_std_in_both_directions
+    codegen::v2::native_optionals::swift_takes_and_gives_optionals_throws_errors_and_lets_a_callback_throw
+    codegen::v2::native_optionals::zig_gives_optionals_and_error_unions
+    dllgen::demo_apps::tests::every_az_package_of_the_workspace_is_an_app_and_every_app_a_package
+    lint_orphans::tests::the_general_lint_stays_small_enough_to_read
+
+test result: FAILED. 807 passed; 38 failed; 0 ignored; 0 measured; 0 filtered out; finished in 836.74s
+
+error: test failed, to rerun pass `-p azul-doc --bin azul-doc`
+error: 1 target failed:
+    `-p azul-doc --bin azul-doc`
+=== STEP doc_tests: exit 101 ===
+
+STEP dll_check 0
+STEP apps_check 0
+STEP dll_default_tests 0
+STEP srcgate 0
+STEP clippy 101
+STEP autofix 1
+STEP doc_check 0
+STEP lifecycle_tests 0
+STEP doc_tests 101
+=== box: finished with exit 1 ===
+=== box: 2 artifact file(s) in artifacts/1795833028-448a/ ===

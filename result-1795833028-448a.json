@@ -1,0 +1,22 @@
+{
+ "id": "1795833028-448a",
+ "exit": 1,
+ "started": "2026-11-28T03:30:49+0100",
+ "finished": "2026-11-28T05:02:41+0100",
+ "seconds": 5512,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "fe9cbfa526444171b5a4fcdfbe1ee4095d7c0b7e",
+ "ref": "ci-wip/mobileapps-lifecycle",
+ "slot": 1,
+ "artifacts": [
+  {
+   "path": "artifacts/1795833028-448a/autofix.diff",
+   "bytes": 2227
+  },
+  {
+   "path": "artifacts/1795833028-448a/autofix2.diff",
+   "bytes": 2227
+  }
+ ],
+ "artifacts_skipped": []
+}
