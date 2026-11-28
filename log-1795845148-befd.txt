@@ -1,0 +1,21 @@
+box job 1795845148-befd on fs-To-be-filled-by-O-E-M (slot 2)
+ref: ci-wip/sidebar = 53c8db92a4d22a5a4ed1a385bd5f44caa9699f3c
+command: SIDEBAR_ONLY=autofix bash scripts/ci/sidebar_gate.sh
+started: 2026-11-28T06:52:41+0100
+
+=== box: checkout ===
+$ git fetch -q origin 53c8db92a4d22a5a4ed1a385bd5f44caa9699f3c
+$ git checkout -q -f --detach 53c8db92a4d22a5a4ed1a385bd5f44caa9699f3c
+$ git clean -fdxq
+=== box: begins ===
+=== STEP autofix: autofix
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot2/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
