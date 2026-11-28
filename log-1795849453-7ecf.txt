@@ -4,35 +4,7 @@ command: bash scripts/ci/azcode_phone_check.sh
 codegen first: yes
 started: 2026-11-28T08:25:00+0100
 
-... (926291 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentError.java (3822 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLineHeightParseError_Tag.java (549 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLineHeightParseErrorVariant_Percentage.java (979 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLineHeightParseError.java (2371 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbError_Tag.java (523 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbErrorVariant_Ok.java (871 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbErrorVariant_Err.java (881 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbError.java (3448 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyError_Tag.java (583 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyErrorVariant_Ok.java (1029 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyErrorVariant_Err.java (991 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyError.java (3798 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatus_Tag.java (577 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_NotRegistered.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_Pending.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_Active.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_Failed.java (921 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatus.java (4210 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsg_Tag.java (536 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsgVariant_WriteBack.java (927 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsgVariant_Update.java (943 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsg.java (3790 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldType_Tag.java (820 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_String.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_Bool.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_I32.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_I64.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_U32.java (855 bytes)
+... (929429 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_U64.java (855 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_Usize.java (865 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_F32.java (855 bytes)
@@ -8481,3 +8453,68 @@ warning: azul-dll@0.0.8: Searched: /home/fs/azul-box/slot1/src/target/azul-lib, 
 warning: azul-dll@0.0.8: 'xcode-select' not found — Run 'xcode-select --install'
 warning: azul-dll@0.0.8: 'ios-deploy' not found — Run 'brew install ios-deploy' to deploy to a physical iPhone. Simulator deploys via 'xcrun simctl' do not need it.
 === aarch64-apple-ios
+    |    ^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `azul-dll` (build script) generated 1 warning
+    Checking base64 v0.22.1
+    Checking const-oid v0.10.2
+    Checking itoa v1.0.18
+    Checking tinyvec_macros v0.1.1
+   Compiling crossbeam-epoch v0.9.20
+    Checking tinyvec v1.12.0
+   Compiling parking_lot_core v0.9.12
+   Compiling thiserror v2.0.20
+   Compiling serde_json v1.0.151
+   Compiling blake3 v1.8.7
+   Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot1/src/dll)
+error: failed to run custom build command for `blake3 v1.8.7`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `/home/fs/azul-box/slot1/target/debug/build/blake3-a6029ab6f7a77649/build-script-build` (exit status: 1)
+  --- stdout
+  cargo::rustc-check-cfg=cfg(blake3_sse2_ffi, values(none()))
+  cargo::rustc-check-cfg=cfg(blake3_sse2_rust, values(none()))
+  cargo::rustc-check-cfg=cfg(blake3_sse41_ffi, values(none()))
+  cargo::rustc-check-cfg=cfg(blake3_sse41_rust, values(none()))
+  cargo::rustc-check-cfg=cfg(blake3_avx2_ffi, values(none()))
+  cargo::rustc-check-cfg=cfg(blake3_avx2_rust, values(none()))
+  cargo::rustc-check-cfg=cfg(blake3_avx512_ffi, values(none()))
+  cargo::rustc-check-cfg=cfg(blake3_neon, values(none()))
+  cargo::rustc-check-cfg=cfg(blake3_wasm32_simd, values(none()))
+  cargo::rerun-if-env-changed=CARGO_FEATURE_PURE
+  cargo::rerun-if-env-changed=CARGO_FEATURE_NO_NEON
+  cargo::rerun-if-env-changed=CARGO_FEATURE_NEON
+  cargo::rerun-if-env-changed=CARGO_FEATURE_NEON
+  cargo::rerun-if-env-changed=CARGO_FEATURE_NO_NEON
+  cargo::rerun-if-env-changed=CARGO_FEATURE_PURE
+  cargo::rustc-cfg=blake3_neon
+  CC_FORCE_DISABLE = None
+  CC_aarch64-apple-ios = None
+  CC_aarch64_apple_ios = Some(/bin/true)
+  cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+  CRATE_CC_NO_DEFAULTS = None
+  IPHONEOS_DEPLOYMENT_TARGET = None
+  Detecting "ios" SDK path for iphoneos
+  SDKROOT = None
+
+  --- stderr
+
+
+  error occurred in cc-rs: failed to find tool "xcrun": No such file or directory (os error 2)
+
+
+warning: build failed, waiting for other jobs to finish...
+warning: azul-dll@0.0.8: link-dynamic on iOS: consider link-static for production
+warning: azul-dll@0.0.8: Could not find libazul (tried libazul.dylib, libazul.a)
+warning: azul-dll@0.0.8: Set AZ_LINK_PATH to the library file or the directory containing it
+warning: azul-dll@0.0.8: Searched: /home/fs/azul-box/slot1/src/target/azul-lib, /home/fs/azul-box/slot1/target/azul-lib, /home/fs/azul-box/slot1/src/target/release, /home/fs/azul-box/slot1/src/target/debug, /opt/homebrew/lib, /usr/local/lib
+warning: azul-dll@0.0.8: 'xcode-select' not found — Run 'xcode-select --install'
+warning: azul-dll@0.0.8: 'ios-deploy' not found — Run 'brew install ios-deploy' to deploy to a physical iPhone. Simulator deploys via 'xcrun simctl' do not need it.
+
+TARGET x86_64-linux-android 0
+TARGET aarch64-apple-ios-sim 1
+TARGET aarch64-apple-ios 1
+=== box: finished with exit 1 ===
