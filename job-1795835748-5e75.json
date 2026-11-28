@@ -1,0 +1,10 @@
+{
+ "id": "1795835748-5e75",
+ "ref": "ci-wip/ioiroh",
+ "sha": "f9d33bc71c47a7feb80a6cfc5bfd8a1806678e1b",
+ "cmd": "d=$(mktemp -d); F=\"std,logging,link-static,a11y,map-tiles,pdf,debug-server,e2e-scripting,test-hooks\"; scripts/ci/ios_cross_check.sh \"$F\"; ios=$?; echo \"IOS_CHECK_EXIT=$ios\"; AZ_IOS_CHECK_TARGET=aarch64-apple-darwin scripts/ci/ios_cross_check.sh \"$F\"; mac=$?; echo \"MAC_CHECK_EXIT=$mac\"; cargo test -p azul-dll --lib -- ios_system_configuration ios_shell_invariants ios_display ios_logic > $d/dll.txt 2>&1; dll=$?; echo \"DLL_FILTER_EXIT=$dll\"; grep -E \"^test result|^failures:|FAILED|panicked at|^error\" $d/dll.txt | head -30; exit $((ios + mac + dll))",
+ "codegen": true,
+ "artifacts": [],
+ "by": "ios",
+ "created": "2026-11-28T04:15:48+0100"
+}
