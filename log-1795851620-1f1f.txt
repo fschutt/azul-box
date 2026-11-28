@@ -1,0 +1,10 @@
+box job 1795851620-1f1f on fs-To-be-filled-by-O-E-M (slot 1)
+ref: ci-wip/sidebar = 285f25aff5f7b3d77ae153b12bf4cea295d284a4
+command: SIDEBAR_ONLY=workspace bash scripts/ci/sidebar_gate.sh 2>&1 | grep -E "^test result|FAILED|panicked|^error|STEP|zero_test" | head -60
+started: 2026-11-28T09:01:17+0100
+
+=== box: checkout ===
+$ git fetch -q origin 285f25aff5f7b3d77ae153b12bf4cea295d284a4
+$ git checkout -q -f --detach 285f25aff5f7b3d77ae153b12bf4cea295d284a4
+$ git clean -fdxq
+=== box: begins ===
