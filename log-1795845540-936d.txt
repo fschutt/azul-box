@@ -2495,3 +2495,9 @@ azul-layout builds with all 11 feature sets.
     Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
     Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
     Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+    Finished `dev` profile [unoptimized] target(s) in 2m 51s
+=== STEP clippy_a: exit 0 ===
+=== STEP clippy_features: bash -c cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets --features azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater -- -D warnings
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
