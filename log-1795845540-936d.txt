@@ -2303,3 +2303,195 @@ warning: `azul-layout` (lib) generated 5 warnings (run `cargo fix --lib -p azul-
 ::group::azul-layout --no-default-features --features "std,text_layout,text_layout_hyphenation,font_loading,xml,pdf,font_loading_multithreaded"
     Checking rust-fontconfig v5.2.0
     Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: unnecessary qualification
+    --> layout/src/window.rs:4898:23
+     |
+4898 |     ) -> Result<Self, crate::solver3::LayoutError> {
+     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:37:5
+     |
+  37 |     unused_qualifications,
+     |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+     |
+4898 -     ) -> Result<Self, crate::solver3::LayoutError> {
+4898 +     ) -> Result<Self, solver3::LayoutError> {
+     |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32720:15
+      |
+32720 |         _now: azul_core::task::Instant,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32720 -         _now: azul_core::task::Instant,
+32720 +         _now: Instant,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32721:35
+      |
+32721 |     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32721 -     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+32721 +     ) -> BTreeMap<DomNodeId, (Vec<EventFilter>, bool)> {
+      |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> layout/src/managers/a11y.rs:3119:1
+     |
+3119 | / pub struct A11yManager {
+3120 | |     _private: (),
+3121 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:35:5
+     |
+  35 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/solver3/svg_masks.rs:60:1
+   |
+60 | / pub struct SvgMaskMemo {
+61 | |     #[cfg(feature = "cpurender")]
+62 | |     memo: ImageMemo<Key, ImageRef>,
+63 | | }
+   | |_^
+
+warning: `azul-layout` (lib) generated 5 warnings (run `cargo fix --lib -p azul-layout` to apply 3 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 28.87s
+::endgroup::
+::group::azul-layout --no-default-features --features "std,text_layout,text_layout_hyphenation,font_loading,xml,pdf,svg,cpurender"
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: unnecessary qualification
+    --> layout/src/window.rs:4898:23
+     |
+4898 |     ) -> Result<Self, crate::solver3::LayoutError> {
+     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:37:5
+     |
+  37 |     unused_qualifications,
+     |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+     |
+4898 -     ) -> Result<Self, crate::solver3::LayoutError> {
+4898 +     ) -> Result<Self, solver3::LayoutError> {
+     |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32720:15
+      |
+32720 |         _now: azul_core::task::Instant,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32720 -         _now: azul_core::task::Instant,
+32720 +         _now: Instant,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32721:35
+      |
+32721 |     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32721 -     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+32721 +     ) -> BTreeMap<DomNodeId, (Vec<EventFilter>, bool)> {
+      |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> layout/src/managers/a11y.rs:3119:1
+     |
+3119 | / pub struct A11yManager {
+3120 | |     _private: (),
+3121 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:35:5
+     |
+  35 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 4 warnings (run `cargo fix --lib -p azul-layout` to apply 3 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 19.26s
+::endgroup::
+::group::azul-layout --no-default-features --features "std,text_layout,text_layout_hyphenation_all,font_loading"
+   Compiling hyphenation v0.8.4
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: unnecessary qualification
+     --> layout/src/window.rs:32720:15
+      |
+32720 |         _now: azul_core::task::Instant,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+note: the lint level is defined here
+     --> layout/src/lib.rs:37:5
+      |
+   37 |     unused_qualifications,
+      |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+      |
+32720 -         _now: azul_core::task::Instant,
+32720 +         _now: Instant,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32721:35
+      |
+32721 |     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32721 -     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+32721 +     ) -> BTreeMap<DomNodeId, (Vec<EventFilter>, bool)> {
+      |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> layout/src/managers/a11y.rs:3119:1
+     |
+3119 | / pub struct A11yManager {
+3120 | |     _private: (),
+3121 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:35:5
+     |
+  35 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/solver3/svg_masks.rs:60:1
+   |
+60 | / pub struct SvgMaskMemo {
+61 | |     #[cfg(feature = "cpurender")]
+62 | |     memo: ImageMemo<Key, ImageRef>,
+63 | | }
+   | |_^
+
+warning: `azul-layout` (lib) generated 4 warnings (run `cargo fix --lib -p azul-layout` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 16.40s
+::endgroup::
+azul-layout builds with all 11 feature sets.
+=== STEP layout_features: exit 0 ===
+=== STEP clippy_a: bash -c cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets -- -D warnings
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
