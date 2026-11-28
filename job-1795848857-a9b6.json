@@ -1,0 +1,14 @@
+{
+ "id": "1795848857-a9b6",
+ "ref": "ci-wip/sidebar",
+ "sha": "33fe5ae09346590186923f0effe3dd80d6729338",
+ "cmd": "SIDEBAR_ONLY=autofix bash scripts/ci/sidebar_gate.sh",
+ "codegen": false,
+ "artifacts": [
+  "api.json",
+  "api.diff",
+  "api.round1.json"
+ ],
+ "by": "sidebar",
+ "created": "2026-11-28T07:54:17+0100"
+}
