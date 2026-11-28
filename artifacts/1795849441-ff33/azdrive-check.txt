@@ -1,0 +1,298 @@
+   Compiling serde_core v1.0.229
+   Compiling syn v3.0.4
+    Checking stable_deref_trait v1.2.1
+    Checking getrandom v0.4.3
+    Checking zeroize v1.9.0
+    Checking subtle v2.6.1
+    Checking getrandom v0.2.17
+    Checking const-oid v0.9.6
+    Checking aho-corasick v1.1.5
+    Checking digest v0.10.7
+    Checking jiff-core v0.1.1
+    Checking regex-automata v0.4.18
+   Compiling num-traits v0.2.19
+    Checking block-padding v0.3.3
+    Checking jiff v0.2.37
+    Checking inout v0.1.4
+    Checking rand_core v0.6.4
+    Checking cipher v0.4.4
+    Checking futures-channel v0.3.34
+    Checking bitflags v2.13.1
+    Checking sha2 v0.10.9
+   Compiling serde_json v1.0.151
+    Checking zerofrom v0.1.8
+    Checking hmac v0.12.1
+   Compiling zerocopy v0.8.56
+    Checking yoke v0.8.3
+    Checking bstr v1.13.1
+    Checking pem-rfc7468 v0.7.0
+    Checking der v0.7.10
+    Checking pbkdf2 v0.12.2
+    Checking salsa20 v0.10.2
+    Checking aes v0.8.4
+    Checking num-integer v0.1.47
+    Checking hybrid-array v0.4.14
+    Checking spki v0.7.3
+    Checking scrypt v0.11.0
+    Checking cbc v0.1.2
+    Checking ctutils v0.4.6
+    Checking pkcs5 v0.7.1
+   Compiling serde_derive v1.0.229
+   Compiling futures-macro v0.3.34
+   Compiling displaydoc v0.2.7
+   Compiling zerovec-derive v0.11.6
+    Checking futures-util v0.3.34
+    Checking zerovec v0.11.8
+    Checking ppv-lite86 v0.2.21
+    Checking crypto-common v0.2.2
+    Checking rand_chacha v0.3.1
+    Checking rand v0.8.8
+    Checking block-buffer v0.12.1
+    Checking serde v1.0.229
+   Compiling tokio-macros v2.7.2
+    Checking signature v2.2.0
+    Checking socket2 v0.6.5
+    Checking mio v1.2.2
+   Compiling num-bigint-dig v0.8.6
+    Checking smallvec v1.15.2
+    Checking digest v0.11.3
+    Checking tinystr v0.8.4
+    Checking pkcs8 v0.10.2
+    Checking tokio v1.53.3
+    Checking parking_lot_core v0.9.12
+    Checking num-iter v0.1.46
+    Checking lazy_static v1.5.0
+    Checking form_urlencoded v1.2.3
+    Checking icu_locale_core v2.3.0
+    Checking parking_lot v0.12.5
+    Checking pkcs1 v0.7.5
+    Checking futures-executor v0.3.34
+    Checking potential_utf v0.1.6
+    Checking zerotrie v0.2.5
+    Checking icu_collections v2.3.0
+    Checking icu_provider v2.3.1
+    Checking rsa v0.9.10
+    Checking tinyvec v1.12.0
+    Checking gix-error v0.5.0
+    Checking base64 v0.23.1
+    Checking icu_properties v2.3.0
+    Checking unicode-normalization v0.1.25
+    Checking icu_normalizer v2.3.0
+    Checking futures v0.3.34
+    Checking sha1 v0.11.0
+    Checking hmac v0.13.0
+    Checking sha2 v0.11.0
+    Checking anyhow v1.0.104
+    Checking mea v0.6.7
+    Checking idna_adapter v1.2.2
+   Compiling rustix v1.1.4
+    Checking idna v1.1.0
+    Checking reqsign-core v3.3.1
+    Checking uuid v1.26.0
+    Checking url v2.5.9
+    Checking quick-xml v0.41.0
+    Checking prodash v31.0.1
+    Checking gix-utils v0.5.0
+    Checking hashbrown v0.14.5
+    Checking md-5 v0.11.0
+    Checking asyncband v0.7.2
+    Checking gix-trace v0.3.0
+    Checking gix-validate v0.13.0
+    Checking same-file v1.0.6
+    Checking walkdir v2.5.0
+   Compiling heapless v0.8.0
+    Checking gix-path v0.14.0
+    Checking hash32 v0.3.1
+    Checking opendal-core v0.59.3
+   Compiling faster-hex v0.10.1
+    Checking gix-parallel v0.50.0
+   Compiling crunchy v0.2.4
+    Checking gix-fs v0.24.0
+    Checking sha1dc v0.1.5
+    Checking gix-quote v0.10.0
+    Checking dashmap v6.2.1
+    Checking memmap2 v0.9.11
+    Checking gix-hash v0.28.0
+   Compiling ring v0.17.14
+    Checking rustls-pki-types v1.15.1
+    Checking tempfile v3.27.0
+    Checking gix-command v0.12.0
+    Checking gix-tempfile v26.0.0
+    Checking gix-date v0.18.0
+   Compiling async-trait v0.1.92
+    Checking gix-actor v0.44.0
+    Checking gix-hashtable v0.18.0
+   Compiling tiny-keccak v2.0.2
+    Checking gix-object v0.66.0
+   Compiling thiserror-impl v2.0.20
+   Compiling once_cell v1.21.4
+   Compiling const-random-macro v0.1.16
+   Compiling zvariant_utils v4.2.0
+    Checking either v1.18.0
+    Checking foldhash v0.1.5
+    Checking hashbrown v0.15.5
+    Checking thiserror v2.0.20
+    Checking tracing v0.1.44
+    Checking const-random v0.1.18
+    Checking dlv-list v0.5.2
+    Checking polling v3.11.0
+   Compiling zvariant_derive v5.15.0
+    Checking deranged v0.5.8
+    Checking ordered-multimap v0.7.3
+   Compiling enumflags2 v0.7.12
+   Compiling zcheapstr v1.1.0
+    Checking gix-lock v26.0.0
+    Checking reqsign-file-read-tokio v3.0.6
+    Checking gix-chunk v0.10.0
+    Checking nonempty v0.12.0
+   Compiling zvariant v5.15.0
+    Checking rust-ini v0.21.3
+    Checking async-io v2.6.0
+    Checking serde_urlencoded v0.7.1
+   Compiling rustls v0.23.46
+    Checking gix-glob v0.29.0
+    Checking unicode-bom v2.0.3
+    Checking simd-adler32 v0.3.10
+   Compiling zbus_names v4.3.4
+    Checking async-signal v0.2.14
+    Checking rustls-webpki v0.103.16
+    Checking webpki-roots v1.0.10
+    Checking regex v1.13.1
+    Checking crc-catalog v2.5.0
+    Checking crc v3.4.0
+    Checking webpki-roots v0.26.11
+   Compiling zstd-sys v2.1.2+zstd.1.5.7
+    Checking async-process v2.5.0
+warning: function `check_tool` is never used
+   --> dll/build.rs:859:4
+    |
+859 | fn check_tool(name: &str, args: &[&str], install_hint: &str) {
+    |    ^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `azul-dll` (build script) generated 1 warning
+   Compiling zbus_macros v5.19.0
+    Checking miniz_oxide v0.9.1
+    Checking gix-commitgraph v0.41.0
+    Checking hashlink v0.10.0
+    Checking tokio-stream v0.1.19
+    Checking tokio-rustls v0.26.4
+    Checking pem v4.0.0
+    Checking futures-intrusive v0.5.0
+   Compiling serde_repr v0.1.21
+    Checking crossbeam-queue v0.3.14
+    Checking universal-hash v0.5.1
+    Checking arrayvec v0.7.8
+   Compiling crc16 v0.4.0
+   Compiling vcpkg v0.2.15
+   Compiling itertools v0.14.0
+    Checking zbus v5.19.0
+   Compiling libsqlite3-sys v0.30.1
+    Checking rustls-native-certs v0.8.4
+    Checking sqlx-core v0.8.6
+    Checking reqsign-azure-storage v3.2.1
+    Checking gix-revwalk v0.37.0
+    Checking flate2 v1.1.10
+   Compiling default-boxed-derive v0.2.0
+   Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot2/src/dll)
+   Compiling lazy-regex-proc_macros v3.6.1
+   Compiling curve25519-dalek v4.1.3
+    Checking gix-attributes v0.37.0
+    Checking reqsign-aws-core v3.1.1
+    Checking opendal-service-azure-common v0.59.3
+    Checking tokio-util v0.7.19
+    Checking chacha20 v0.10.2
+    Checking gix-sec v0.16.0
+    Checking atoi v2.0.0
+    Checking unicode-properties v0.1.4
+    Checking home v0.5.12
+   Compiling zstd-safe v8.2.0
+    Checking unicode-bidi v0.3.18
+    Checking bytemuck v1.25.2
+    Checking safe_arch v0.9.3
+    Checking stringprep v0.1.5
+    Checking chrono v0.4.45
+    Checking combine v4.6.8
+    Checking rand v0.10.3
+   Compiling prost-derive v0.14.4
+    Checking reqsign-aws-v4 v3.3.0
+    Checking lazy-regex v3.6.1
+    Checking default-boxed v0.2.0
+    Checking brotli-decompressor v5.0.3
+warning: azul-dll@0.0.8: Linking against /home/fs/azul-box/slot2/src/target/debug/libazul.so [local (debug)]
+warning: azul-dll@0.0.8: Note: linking against debug build of libazul — consider building with: cargo build --release -p azul-dll --features build-dll
+error: failed to run custom build command for `azul-dll v0.0.8 (/home/fs/azul-box/slot2/src/dll)`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `/home/fs/azul-box/slot2/target/debug/build/azul-dll-b3b8daee0ef895bf/build-script-build` (exit status: 101)
+  --- stdout
+  cargo:rustc-check-cfg=cfg(az_gpu_video)
+  cargo:rustc-check-cfg=cfg(az_iroh_engine)
+  cargo:rustc-check-cfg=cfg(az_iroh_mdns)
+  cargo:rustc-check-cfg=cfg(az_iroh_bonjour)
+  cargo:rustc-check-cfg=cfg(az_desktop)
+  cargo:rustc-check-cfg=cfg(az_engine_stubs)
+  cargo:rustc-check-cfg=cfg(az_db_engine)
+  cargo:rustc-check-cfg=cfg(az_x11)
+  cargo:rustc-cfg=az_x11
+  cargo:rerun-if-changed=../.git/HEAD
+  cargo:rerun-if-env-changed=AZUL_LIFT_BUILD_ID
+  cargo:rustc-env=AZUL_LIFT_BUILD_ID=806fc39743b5-dirty
+  cargo:rerun-if-env-changed=AZ_CODEGEN_DIR
+  cargo:rustc-env=AZ_CODEGEN_DIR_RESOLVED=/home/fs/azul-box/slot2/target/codegen
+  cargo:rerun-if-changed=/home/fs/azul-box/slot2/src/dll/../target/codegen/dll_api_external.rs
+  cargo:rerun-if-changed=/home/fs/azul-box/slot2/src/dll/../target/codegen/reexports.rs
+  cargo:rerun-if-changed=/home/fs/azul-box/slot2/src/dll/src/desktop/shell2/common/debugger/debugger-project.js
+  cargo:rerun-if-changed=/home/fs/azul-box/slot2/src/dll/src/desktop/shell2/common/debugger/debugger.css
+  cargo:rerun-if-changed=/home/fs/azul-box/slot2/src/dll/src/desktop/shell2/common/debugger/debugger.js
+  cargo:rerun-if-changed=/home/fs/azul-box/slot2/src/dll/src/desktop/shell2/common/debugger/debugger-dnd.js
+  cargo:rerun-if-changed=/home/fs/azul-box/slot2/src/dll/src/desktop/shell2/common/debugger/debugger-export.js
+  cargo:rerun-if-changed=/home/fs/azul-box/slot2/src/dll/src/desktop/shell2/common/debugger/debugger.html
+  cargo:rerun-if-env-changed=AZ_LINK_PATH
+  cargo:warning=Linking against /home/fs/azul-box/slot2/src/target/debug/libazul.so [local (debug)]
+  cargo:warning=Note: linking against debug build of libazul — consider building with: cargo build --release -p azul-dll --features build-dll
+
+  --- stderr
+
+  thread 'main' (214964) panicked at dll/build_link.rs:450:5:
+
+
+  ================================================================================
+  FATAL: Refusing to build azul-dll for 'link-dynamic' into /home/fs/azul-box/slot2/src/target/debug
+  ================================================================================
+
+  Cargo is about to overwrite your pre-compiled libazul.so with an empty stub!
+
+  Because `azul-dll` is configured as a `cdylib`, Cargo will output a new 
+  libazul.so to /home/fs/azul-box/slot2/src/target/debug whenever you build a crate that depends on it. 
+  Since the `build-dll` feature is not set, Cargo will write an empty stub, 
+  permanently destroying your real library.
+
+  To bypass this locally, you have two options:
+
+  Option 1: Use a different target directory (Recommended)
+  Tell Cargo to put the build artifacts in a different folder so it doesn't 
+  overwrite the DLL. It will automatically find and link the real DLL:
+
+      CARGO_TARGET_DIR=target/demo cargo build ...
+
+  Option 2: Switch to Static Linking
+  Change `features = ["link-dynamic"]` to `features = ["link-static"]` in your 
+  consumer's Cargo.toml. This statically links the engine, avoiding the issue.
+
+  (Note: `cargo check` is refused too, as a build script cannot distinguish it 
+  from a build).
+
+
+  stack backtrace:
+     0: __rustc::rust_begin_unwind
+     1: core::panicking::panic_fmt
+     2: build_script_build::refuse_to_overwrite_the_linked_library
+     3: build_script_build::link_shared
+     4: build_script_build::configure_dynamic_linking
+     5: build_script_build::main
+     6: core::ops::function::FnOnce::call_once
+  note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+warning: build failed, waiting for other jobs to finish...

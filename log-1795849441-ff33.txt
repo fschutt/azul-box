@@ -88,3 +88,14 @@ autofix round 2 changed nothing
 === STEP autofix: exit 0
 
 STEP autofix 0
+[OK] All outputs generated successfully!
+
+All language bindings generated successfully.
+AZDRIVE check exit 101
+4
+error: failed to run custom build command for `azul-dll v0.0.8 (/home/fs/azul-box/slot2/src/dll)`
+     6: core::ops::function::FnOnce::call_once
+  note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+warning: build failed, waiting for other jobs to finish...
+=== box: finished with exit 0 ===
+=== box: 3 artifact file(s) in artifacts/1795849441-ff33/ ===
