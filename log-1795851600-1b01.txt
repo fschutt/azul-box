@@ -3,7 +3,59 @@ ref: ci-wip/sidebar = 285f25aff5f7b3d77ae153b12bf4cea295d284a4
 command: SIDEBAR_ONLY=dll_check,widgets_check,doc_check bash scripts/ci/sidebar_gate.sh
 started: 2026-11-28T08:44:52+0100
 
-... (957696 bytes of the start of the output left out)
+... (2800900 bytes of the start of the output left out)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzMarginBoxContentVariant_PageCounter.java (885 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzMarginBoxContentVariant_PagesCounter.java (890 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzMarginBoxContentVariant_PageCounterFormatted.java (1013 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzMarginBoxContentVariant_Combined.java (923 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzMarginBoxContentVariant_Text.java (890 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzMarginBoxContentVariant_Custom.java (909 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzMarginBoxContent.java (3589 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzVideoSource_Tag.java (527 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzVideoSourceVariant_Url.java (857 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzVideoSourceVariant_File.java (865 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzVideoSourceVariant_Bytes.java (869 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzVideoSource.java (3238 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValue_Tag.java (637 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Toggle.java (949 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Choice.java (917 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Number.java (917 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Text.java (895 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Path.java (895 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Color.java (948 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Shortcut.java (977 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Slider.java (917 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Radio.java (912 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValue.java (4592 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlNodeChild_Tag.java (520 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlNodeChildVariant_Text.java (870 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlNodeChildVariant_Element.java (886 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlNodeChild.java (3680 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShapeOutside_Tag.java (518 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShapeOutsideVariant_None.java (830 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShapeOutsideVariant_Shape.java (877 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShapeOutside.java (3974 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShapeInside_Tag.java (515 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShapeInsideVariant_None.java (825 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShapeInsideVariant_Shape.java (872 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShapeInside.java (3946 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzClipPath_Tag.java (506 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzClipPathVariant_None.java (810 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzClipPathVariant_Shape.java (857 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzClipPath.java (3865 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMarginParseErrorOwned_Tag.java (608 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMarginParseErrorOwnedVariant_PixelValueParseError.java (1047 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMarginParseErrorOwnedVariant_TooManyValues.java (950 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMarginParseErrorOwnedVariant_TooFewValues.java (945 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMarginParseErrorOwned.java (3388 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleTabSizeParseErrorOwned_Tag.java (555 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleTabSizeParseErrorOwnedVariant_PixelValue.java (997 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleTabSizeParseErrorOwned.java (3173 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStylePerspectiveOriginParseErrorOwned_Tag.java (636 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStylePerspectiveOriginParseErrorOwnedVariant_WrongNumberOfComponents.java (1123 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStylePerspectiveOriginParseErrorOwnedVariant_PixelValueParseError.java (1112 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStylePerspectiveOriginParseErrorOwned.java (3548 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleTextIndentParseErrorOwned_Tag.java (564 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleTextIndentParseErrorOwnedVariant_PixelValue.java (1012 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleTextIndentParseErrorOwned.java (3221 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleLetterSpacingParseErrorOwned_Tag.java (573 bytes)
@@ -8372,114 +8424,3 @@ started: 2026-11-28T08:44:52+0100
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/vb6/CssParseErrorOwned.cls (2611 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/vb6/Azul.vbp (50208 bytes)
 [35/35] Generating Node bindings...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/node/azul.js (22993758 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/node/package.json (781 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/node/package.json (781 bytes)
-[conformance] Generating conformance programs...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/conformance/c/conformance.c (3304530 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/api.json.br (345134 bytes, 31x compression from 10605251 bytes raw)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/material_icons.ttf.br (156050 bytes, 2x compression from 356840 bytes raw)
-
-[OK] All outputs generated successfully!
-
-All language bindings generated successfully.
-warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
-   |
-   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
-note: the lint level is defined here
-  --> layout/src/lib.rs:41:5
-   |
-41 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: `azul-layout` (lib) generated 1 warning
-    Finished `release` profile [optimized + debuginfo] target(s) in 2.08s
-     Running `/home/fs/azul-box/slot2/target/release/azul-doc check`
-[ok] api.json layout matches source (field order + types in sync)
-[ok] double-drop invariant: no aggregate carries a mirror `impl Drop`
-[ok] all FFI-exposed structs are #[repr(C)]
-[ok] no orphaned wiring functions or unreferenced glue
-[ok] examples reference no removed/renamed API symbols
-[ok] every guide link, anchor and documented path resolves
-[ok] every type api.json references is a type api.json defines
-
-azul-doc check: PASSED
-warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
-   |
-   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
-note: the lint level is defined here
-  --> layout/src/lib.rs:41:5
-   |
-41 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: `azul-layout` (lib) generated 1 warning
-    Finished `release` profile [optimized + debuginfo] target(s) in 0.95s
-     Running `/home/fs/azul-box/slot2/target/release/azul-doc check layout`
-[ok] api.json layout matches source (field order + types in sync)
-[ok] double-drop invariant: no aggregate carries a mirror `impl Drop`
-[ok] all FFI-exposed structs are #[repr(C)]
-[ok] no orphaned wiring functions or unreferenced glue
-[ok] examples reference no removed/renamed API symbols
-[ok] every type api.json references is a type api.json defines
-
-azul-doc check: PASSED
-=== STEP doc_check: exit 0
-=== STEP dll_check: dll_check
-warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
-   |
-   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
-note: the lint level is defined here
-  --> layout/src/lib.rs:41:5
-   |
-41 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: `azul-layout` (lib) generated 1 warning
-    Finished `release` profile [optimized + debuginfo] target(s) in 0.61s
-     Running `/home/fs/azul-box/slot2/target/release/azul-doc codegen all`
-[CODEGEN] Generating all language bindings using v2...
-
-Building IR from api.json...
-IR built: 1753 structs, 1411 enums, 28579 functions
-[1/35] Generating DLL internal API...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/dll_api_internal.rs (26343195 bytes)
-[2/35] Generating DLL external API...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/dll_api_external.rs (10707565 bytes)
-[3/35] Generating re-exports...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/reexports.rs (403652 bytes)
-[4/35] Generating C header...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.h (11558369 bytes)
-[5-10/35] Generating C++ headers for all versions...
-  Generating azul03.hpp...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul03.hpp (10985066 bytes)
-  Generating azul11.hpp...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul11.hpp (10526013 bytes)
-  Generating azul14.hpp...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul14.hpp (10526262 bytes)
-  Generating azul17.hpp...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul17.hpp (10671350 bytes)
-  Generating azul20.hpp...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul20.hpp (10526090 bytes)
-  Generating azul23.hpp...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul23.hpp (11005356 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.cppm (1209393 bytes)
-[11/35] Generating public Rust API...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.rs (10436073 bytes)
-[12/35] Generating Python extension...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/python_api.rs (18612046 bytes)
-[12b/35] Generating PHP extension...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/php_api.rs (199268 bytes)
-[13/35] Generating memtest...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/memtest.rs (28429028 bytes)
-[14/35] Generating C# bindings...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/Azul.cs (31289654 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/Azul.csproj (3456 bytes)
-[15/35] Generating Ruby bindings...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.rb (14466251 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.gemspec (934 bytes)
-[16/35] Generating Lua bindings...
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul_cffi.lua (14838911 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.lua (14838911 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul-0.2.0-1.rockspec (2044 bytes)
-[17/35] Generating Pascal bindings...
