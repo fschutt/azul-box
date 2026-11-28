@@ -1,0 +1,12 @@
+{
+ "id": "1795854189-0442",
+ "ref": "355149848b3010f582d35fc39a6b5b92449e7a5f",
+ "sha": "355149848b3010f582d35fc39a6b5b92449e7a5f",
+ "cmd": "SHEET_ONLY=apps_clippy SHEET_CLIPPY_APPS=AzMaps bash scripts/ci/sheet_gate.sh",
+ "codegen": true,
+ "artifacts": [
+  "apps-clippy.txt"
+ ],
+ "by": "wp-e2",
+ "created": "2026-11-28T09:23:09+0100"
+}
