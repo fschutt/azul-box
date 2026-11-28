@@ -37,3 +37,13 @@ $ git clean -fdxq
     Finished `dev` profile [unoptimized] target(s) in 2m 39s
 === STEP check_layout exit 0
 === STEP matrix_tests: bash -c cargo test -p azul-layout --lib --features azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater -- matrix_scenarios_tests 2>&1 | grep -E "^test |test result|panicked|scenario|step [0-9]+|^error" | cut -c1-400; exit ${PIPESTATUS[0]}
+test e2e::matrix_scenarios_tests::a_frame_takes_its_focus_within_style_and_its_relayout_while_a_field_inside_has_the_focus ... ok
+test e2e::matrix_scenarios_tests::the_items_of_an_inline_list_are_one_line ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 11391 filtered out; finished in 0.26s
+=== STEP matrix_tests exit 0
+=== STEP new_test: bash -c cargo test -p azul-layout --test all -- inline_list_items_stay 2>&1 | grep -E "^test |test result|panicked|^error" | cut -c1-300; exit ${PIPESTATUS[0]}
+test inline_list_items_stay_in_the_line_of_their_list::the_items_of_a_list_are_one_line_and_the_two_lists_are_two ... ok
+test inline_list_items_stay_in_the_line_of_their_list::the_margin_and_the_marker_position_do_not_stack_the_items ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 3337 filtered out; finished in 0.12s
+=== STEP new_test exit 0
+=== STEP clippy: bash -c cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets -- -D warnings 2>&1 | grep -v "^    Checking\|^   Compiling\|^  Downloaded\|^ Downloading" | tail -80; exit ${PIPESTATUS[0]}
