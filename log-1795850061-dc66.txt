@@ -4,460 +4,7 @@ command: SHEET_ONLY=tests,clippy,autofix bash scripts/ci/sheet_gate.sh
 codegen first: yes
 started: 2026-11-28T08:40:25+0100
 
-... (923505 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecFileError.java (3536 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFileMetadataFileError_Tag.java (559 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFileMetadataFileErrorVariant_Ok.java (941 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFileMetadataFileErrorVariant_Err.java (943 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFileMetadataFileError.java (3662 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultStringFileError_Tag.java (541 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultStringFileErrorVariant_Ok.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultStringFileErrorVariant_Err.java (913 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultStringFileError.java (3554 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDirEntryVecFileError_Tag.java (556 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDirEntryVecFileErrorVariant_Ok.java (935 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDirEntryVecFileErrorVariant_Err.java (938 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDirEntryVecFileError.java (3644 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFilePathFileError_Tag.java (547 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFilePathFileErrorVariant_Ok.java (917 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFilePathFileErrorVariant_Err.java (923 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFilePathFileError.java (3590 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultUrlUrlParseError_Tag.java (544 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultUrlUrlParseErrorVariant_Ok.java (907 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultUrlUrlParseErrorVariant_Err.java (922 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultUrlUrlParseError.java (3568 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentError_Tag.java (554 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentErrorVariant_UselessFunctionArgument.java (997 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentErrorVariant_UnknownComponent.java (940 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentError.java (3822 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLineHeightParseError_Tag.java (549 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLineHeightParseErrorVariant_Percentage.java (979 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLineHeightParseError.java (2371 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbError_Tag.java (523 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbErrorVariant_Ok.java (871 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbErrorVariant_Err.java (881 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbError.java (3448 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyError_Tag.java (583 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyErrorVariant_Ok.java (1029 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyErrorVariant_Err.java (991 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyError.java (3798 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatus_Tag.java (577 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_NotRegistered.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_Pending.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_Active.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_Failed.java (921 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatus.java (4210 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsg_Tag.java (536 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsgVariant_WriteBack.java (927 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsgVariant_Update.java (943 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsg.java (3790 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldType_Tag.java (820 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_String.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_Bool.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_I32.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_I64.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_U32.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_U64.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_Usize.java (865 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_F32.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_F64.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_ColorU.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_CssProperty.java (895 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_ImageRef.java (880 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_FontRef.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_StyledDom.java (885 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_Callback.java (940 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_RefAny.java (910 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_OptionType.java (945 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_VecType.java (930 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_StructRef.java (925 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_EnumRef.java (915 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldType.java (5012 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValue_Tag.java (729 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_None.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_String.java (925 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_Bool.java (959 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_I32.java (953 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_I64.java (906 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_U32.java (953 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_U64.java (906 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_Usize.java (916 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_F32.java (955 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_F64.java (908 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_ColorU.java (973 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_ComponentInstance.java (998 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_CallbackFnPointer.java (980 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValueVariant_Json.java (915 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentDefaultValue.java (3951 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentCodegen_Tag.java (555 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentCodegenVariant_RenderFunction.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentCodegenVariant_Element.java (865 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentCodegenVariant_Call.java (904 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentCodegen.java (3894 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContent_Tag.java (674 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContentVariant_None.java (850 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContentVariant_RunningElement.java (940 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContentVariant_NamedString.java (925 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContentVariant_PageCounter.java (885 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContentVariant_PagesCounter.java (890 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContentVariant_PageCounterFormatted.java (1013 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContentVariant_Combined.java (923 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContentVariant_Text.java (890 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContentVariant_Custom.java (909 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMarginBoxContent.java (3589 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzVideoSource_Tag.java (527 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzVideoSourceVariant_Url.java (857 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzVideoSourceVariant_File.java (865 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzVideoSourceVariant_Bytes.java (869 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzVideoSource.java (3238 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValue_Tag.java (637 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValueVariant_Toggle.java (949 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValueVariant_Choice.java (917 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValueVariant_Number.java (917 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValueVariant_Text.java (895 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValueVariant_Path.java (895 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValueVariant_Color.java (948 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValueVariant_Shortcut.java (977 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValueVariant_Slider.java (917 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValueVariant_Radio.java (912 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShellSettingValue.java (4592 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlNodeChild_Tag.java (520 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlNodeChildVariant_Text.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlNodeChildVariant_Element.java (886 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlNodeChild.java (3680 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeOutside_Tag.java (518 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeOutsideVariant_None.java (830 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeOutsideVariant_Shape.java (877 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeOutside.java (3974 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeInside_Tag.java (515 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeInsideVariant_None.java (825 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeInsideVariant_Shape.java (872 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeInside.java (3946 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzClipPath_Tag.java (506 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzClipPathVariant_None.java (810 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzClipPathVariant_Shape.java (857 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzClipPath.java (3865 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMarginParseErrorOwned_Tag.java (608 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMarginParseErrorOwnedVariant_PixelValueParseError.java (1047 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMarginParseErrorOwnedVariant_TooManyValues.java (950 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMarginParseErrorOwnedVariant_TooFewValues.java (945 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMarginParseErrorOwned.java (3388 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleTabSizeParseErrorOwned_Tag.java (555 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleTabSizeParseErrorOwnedVariant_PixelValue.java (997 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleTabSizeParseErrorOwned.java (3173 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStylePerspectiveOriginParseErrorOwned_Tag.java (636 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStylePerspectiveOriginParseErrorOwnedVariant_WrongNumberOfComponents.java (1123 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStylePerspectiveOriginParseErrorOwnedVariant_PixelValueParseError.java (1112 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStylePerspectiveOriginParseErrorOwned.java (3548 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleTextIndentParseErrorOwned_Tag.java (564 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleTextIndentParseErrorOwnedVariant_PixelValue.java (1012 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleTextIndentParseErrorOwned.java (3221 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLetterSpacingParseErrorOwned_Tag.java (573 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLetterSpacingParseErrorOwnedVariant_PixelValue.java (1027 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLetterSpacingParseErrorOwned.java (3269 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOpacityParseErrorOwned_Tag.java (564 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOpacityParseErrorOwnedVariant_ParsePercentage.java (998 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOpacityParseErrorOwnedVariant_OutOfRange.java (950 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOpacityParseErrorOwned.java (3188 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformParseErrorOwned_Tag.java (752 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformParseErrorOwnedVariant_InvalidTransform.java (1030 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformParseErrorOwnedVariant_InvalidParenthesis.java (1060 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformParseErrorOwnedVariant_WrongNumberOfComponents.java (1083 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformParseErrorOwnedVariant_NumberParseError.java (1073 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformParseErrorOwnedVariant_PixelValueParseError.java (1072 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformParseErrorOwnedVariant_AngleValueParseError.java (1072 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformParseErrorOwnedVariant_PercentageValueParseError.java (1089 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformParseErrorOwned.java (3997 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFontSizeParseErrorOwned_Tag.java (567 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFontSizeParseErrorOwnedVariant_PixelValue.java (1017 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFontSizeParseErrorOwned.java (3237 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFilterOffsetParseErrorOwned_Tag.java (606 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFilterOffsetParseErrorOwnedVariant_Pixel.java (1012 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFilterOffsetParseErrorOwnedVariant_WrongNumberOfComponents.java (1098 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFilterOffsetParseErrorOwned.java (3418 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzColumnWidthParseErrorOwned_Tag.java (573 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzColumnWidthParseErrorOwnedVariant_InvalidValue.java (980 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzColumnWidthParseErrorOwnedVariant_PixelValue.java (992 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzColumnWidthParseErrorOwned.java (3247 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzColumnRuleWidthParseErrorOwned_Tag.java (559 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzColumnRuleWidthParseErrorOwnedVariant_Pixel.java (987 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzColumnRuleWidthParseErrorOwned.java (3206 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleWordSpacingParseErrorOwned_Tag.java (567 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleWordSpacingParseErrorOwnedVariant_PixelValue.java (1017 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleWordSpacingParseErrorOwned.java (3237 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutHeightParseErrorOwned_Tag.java (578 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutHeightParseErrorOwnedVariant_PixelValue.java (997 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutHeightParseErrorOwnedVariant_InvalidKeyword.java (995 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutHeightParseErrorOwned.java (3270 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwned_Tag.java (633 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_Error.java (950 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_InvalidArguments.java (1005 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_ParseFloat.java (1018 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_CornerError.java (1007 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_AngleError.java (997 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwned.java (3519 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutPaddingParseErrorOwned_Tag.java (611 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutPaddingParseErrorOwnedVariant_PixelValueParseError.java (1052 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutPaddingParseErrorOwnedVariant_TooManyValues.java (955 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutPaddingParseErrorOwnedVariant_TooFewValues.java (950 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutPaddingParseErrorOwned.java (3406 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleBlurParseErrorOwned_Tag.java (576 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleBlurParseErrorOwnedVariant_Pixel.java (972 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleBlurParseErrorOwnedVariant_TooManyComponents.java (1010 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleBlurParseErrorOwned.java (3264 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutWidthParseErrorOwned_Tag.java (575 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutWidthParseErrorOwnedVariant_PixelValue.java (992 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutWidthParseErrorOwnedVariant_InvalidKeyword.java (990 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutWidthParseErrorOwned.java (3253 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderRadiusParseErrorOwned_Tag.java (586 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderRadiusParseErrorOwnedVariant_TooManyValues.java (1005 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderRadiusParseErrorOwnedVariant_PixelValue.java (1012 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderRadiusParseErrorOwned.java (3318 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwned_Tag.java (630 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwnedVariant_WrongNumberOfComponents.java (1113 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwnedVariant_PixelValueParseError.java (1102 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwned.java (3514 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwned_Tag.java (665 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_NoPosition.java (1020 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_TooManyComponents.java (1055 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_FirstComponentWrong.java (1087 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_SecondComponentWrong.java (1092 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwned.java (3677 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomRightRadiusParseErrorOwned_Tag.java (603 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomRightRadiusParseErrorOwnedVariant_PixelValue.java (1077 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomRightRadiusParseErrorOwned.java (3429 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomLeftRadiusParseErrorOwned_Tag.java (600 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomLeftRadiusParseErrorOwnedVariant_PixelValue.java (1072 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomLeftRadiusParseErrorOwned.java (3413 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxWidthParseErrorOwned_Tag.java (561 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxWidthParseErrorOwnedVariant_PixelValue.java (1007 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxWidthParseErrorOwned.java (3205 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopLeftRadiusParseErrorOwned_Tag.java (591 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopLeftRadiusParseErrorOwnedVariant_PixelValue.java (1057 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopLeftRadiusParseErrorOwned.java (3365 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinHeightParseErrorOwned_Tag.java (564 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinHeightParseErrorOwnedVariant_PixelValue.java (1012 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinHeightParseErrorOwned.java (3221 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinWidthParseErrorOwned_Tag.java (561 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinWidthParseErrorOwnedVariant_PixelValue.java (1007 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinWidthParseErrorOwned.java (3205 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxHeightParseErrorOwned_Tag.java (564 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxHeightParseErrorOwnedVariant_PixelValue.java (1012 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxHeightParseErrorOwned.java (3221 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopRightRadiusParseErrorOwned_Tag.java (594 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopRightRadiusParseErrorOwnedVariant_PixelValue.java (1062 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopRightRadiusParseErrorOwned.java (3381 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutLeftParseErrorOwned_Tag.java (549 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutLeftParseErrorOwnedVariant_PixelValue.java (987 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutLeftParseErrorOwned.java (3141 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutTopParseErrorOwned_Tag.java (546 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutTopParseErrorOwnedVariant_PixelValue.java (982 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutTopParseErrorOwned.java (3125 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutInsetBottomParseErrorOwned_Tag.java (570 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutInsetBottomParseErrorOwnedVariant_PixelValue.java (1022 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutInsetBottomParseErrorOwned.java (3253 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutRightParseErrorOwned_Tag.java (552 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutRightParseErrorOwnedVariant_PixelValue.java (992 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutRightParseErrorOwned.java (3157 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommand_Tag.java (863 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_ToggleFormat.java (968 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_ToggleKind.java (922 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_ToggleQuote.java (880 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Indent.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Outdent.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_SetAlign.java (948 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_InsertRule.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_InsertPageBreak.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_InsertImage.java (923 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_InsertTable.java (927 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_SetLink.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_RemoveLink.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_ToggleCheck.java (880 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Undo.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Redo.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_SetFontFamily.java (936 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_SetFontSize.java (965 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Cut.java (840 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Copy.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Paste.java (850 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommand.java (4303 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelector_Tag.java (695 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Global.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Root.java (892 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Type.java (928 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Class.java (890 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Id.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_PseudoSelector.java (950 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Attribute.java (924 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_DirectChildren.java (895 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Children.java (865 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_AdjacentSibling.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_GeneralSibling.java (895 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelector.java (4627 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwned_Tag.java (652 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_EmptyNthChild.java (975 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_UnknownSelector.java (1039 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_InvalidNthChildPattern.java (1060 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_InvalidNthChild.java (1068 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwned.java (3598 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzZoomParseErrorOwned_Tag.java (553 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzZoomParseErrorOwnedVariant_ParsePercentage.java (983 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzZoomParseErrorOwnedVariant_Negative.java (925 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzZoomParseErrorOwned.java (3131 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionTimer_Tag.java (514 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionTimerVariant_None.java (825 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionTimerVariant_Some.java (864 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionTimer.java (2820 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDragState_Tag.java (526 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDragStateVariant_None.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDragStateVariant_Some.java (888 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDragState.java (3548 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionClipboardContent_Tag.java (547 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionClipboardContentVariant_None.java (880 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionClipboardContentVariant_Some.java (930 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionClipboardContent.java (3688 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJson_Tag.java (511 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJsonVariant_None.java (820 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJsonVariant_Some.java (858 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJson.java (3448 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFmtArg_Tag.java (517 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFmtArgVariant_None.java (830 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFmtArgVariant_Some.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFmtArg.java (4387 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMonitor_Tag.java (520 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMonitorVariant_None.java (835 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMonitorVariant_Some.java (876 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMonitor.java (4411 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyleBackgroundContent_Tag.java (565 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyleBackgroundContentVariant_None.java (910 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyleBackgroundContentVariant_Some.java (966 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyleBackgroundContent.java (4614 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyledTextRun_Tag.java (538 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyledTextRunVariant_None.java (865 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyledTextRunVariant_Some.java (912 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyledTextRun.java (3628 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDynamicSelector_Tag.java (544 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDynamicSelectorVariant_None.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDynamicSelectorVariant_Some.java (924 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDynamicSelector.java (3668 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionAttributeType_Tag.java (538 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionAttributeTypeVariant_None.java (865 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionAttributeTypeVariant_Some.java (912 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionAttributeType.java (4380 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssMockEnvironment_Tag.java (553 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssMockEnvironmentVariant_None.java (890 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssMockEnvironmentVariant_Some.java (942 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssMockEnvironment.java (3015 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefaultValue_Tag.java (562 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefaultValueVariant_None.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefaultValueVariant_Some.java (960 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefaultValue.java (3788 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentFieldOverride_Tag.java (565 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentFieldOverrideVariant_None.java (910 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentFieldOverrideVariant_Some.java (966 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentFieldOverride.java (3808 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHidReport_Tag.java (526 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHidReportVariant_None.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHidReportVariant_Some.java (888 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHidReport.java (3548 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMarginBoxContent_Tag.java (547 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMarginBoxContentVariant_None.java (880 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMarginBoxContentVariant_Some.java (930 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMarginBoxContent.java (3688 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpReachableResult_Tag.java (556 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpReachableResultVariant_None.java (895 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpReachableResultVariant_Some.java (948 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpReachableResult.java (3748 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionVideoDecodeResult_Tag.java (550 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionVideoDecodeResultVariant_None.java (885 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionVideoDecodeResultVariant_Some.java (936 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionVideoDecodeResult.java (3000 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionScreenRecordingResult_Tag.java (562 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionScreenRecordingResultVariant_None.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionScreenRecordingResultVariant_Some.java (960 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionScreenRecordingResult.java (3788 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatus_Tag.java (535 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatusVariant_None.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatusVariant_Some.java (906 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatus.java (3608 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbRowsResult_Tag.java (535 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbRowsResultVariant_None.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbRowsResultVariant_Some.java (906 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbRowsResult.java (3608 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInputOutputTypeIdInfoMap_Tag.java (571 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInputOutputTypeIdInfoMapVariant_None.java (920 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInputOutputTypeIdInfoMapVariant_Some.java (978 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInputOutputTypeIdInfoMap.java (3105 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeIdInfoMap_Tag.java (550 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeIdInfoMapVariant_None.java (885 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeIdInfoMapVariant_Some.java (936 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeIdInfoMap.java (3000 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFluentArgKV_Tag.java (532 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFluentArgKVVariant_None.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFluentArgKVVariant_Some.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFluentArgKV.java (3588 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellNavigationGroup_Tag.java (559 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellNavigationGroupVariant_None.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellNavigationGroupVariant_Some.java (954 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellNavigationGroup.java (3768 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSettingValue_Tag.java (550 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSettingValueVariant_None.java (885 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSettingValueVariant_Some.java (936 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSettingValue.java (3708 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionWebViewEvent_Tag.java (535 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionWebViewEventVariant_None.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionWebViewEventVariant_Some.java (906 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionWebViewEvent.java (4354 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToastAction_Tag.java (532 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToastActionVariant_None.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToastActionVariant_Some.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToastAction.java (3588 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSpeechEvent_Tag.java (532 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSpeechEventVariant_None.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSpeechEventVariant_Some.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSpeechEvent.java (3588 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultHttpResponseHttpError_Tag.java (559 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultHttpResponseHttpErrorVariant_Ok.java (941 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultHttpResponseHttpErrorVariant_Err.java (943 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultHttpResponseHttpError.java (3662 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecHttpError_Tag.java (538 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecHttpErrorVariant_Ok.java (899 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecHttpErrorVariant_Err.java (908 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecHttpError.java (3536 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultJsonJsonParseError_Tag.java (550 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultJsonJsonParseErrorVariant_Ok.java (918 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultJsonJsonParseErrorVariant_Err.java (933 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultJsonJsonParseError.java (3603 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMenuItem_Tag.java (530 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMenuItemVariant_String.java (868 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMenuItemVariant_Separator.java (835 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMenuItemVariant_BreakLine.java (835 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMenuItem.java (3843 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperation_Tag.java (697 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_InsertText.java (915 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_DeleteText.java (915 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_ReplaceText.java (921 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_SetSelection.java (975 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_ExtendSelection.java (993 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_ClearSelection.java (987 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_MoveCursor.java (963 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_Copy.java (879 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_Cut.java (873 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_Paste.java (885 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_SelectAll.java (957 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperation.java (2983 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwned_Tag.java (864 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_InvalidColor.java (965 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_InvalidFunctionName.java (1000 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_InvalidColorComponent.java (1054 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_IntValueParseErr.java (1028 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_FloatValueParseErr.java (1038 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_FloatValueOutOfRange.java (1050 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_MissingColorComponent.java (1053 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_ExtraArguments.java (975 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_UnclosedColor.java (970 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_EmptyInput.java (915 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_DirectionParseError.java (1021 bytes)
+... (976005 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_UnsupportedDirection.java (1005 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_InvalidPercentage.java (1004 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwned.java (4351 bytes)
@@ -8423,3 +7970,1273 @@ test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 11546 filtered out;
 === STEP clippy: clippy
     Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
     Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+    Finished `dev` profile [unoptimized] target(s) in 3m 08s
+=== STEP clippy: exit 0
+=== STEP autofix: autofix
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.84s
+     Running `/home/fs/azul-box/slot1/target/release/azul-doc autofix add BottomSheet.create BottomSheet.set_label BottomSheet.with_label BottomSheet.set_grip_label BottomSheet.with_grip_label BottomSheet.set_detent BottomSheet.with_detent BottomSheet.set_lowest BottomSheet.with_lowest BottomSheet.set_highest BottomSheet.with_highest BottomSheet.set_container_height BottomSheet.with_container_height BottomSheet.set_peek_height BottomSheet.with_peek_height BottomSheet.set_collapsed_height BottomSheet.with_collapsed_height BottomSheet.set_top_margin BottomSheet.with_top_margin BottomSheet.set_bottom_inset BottomSheet.with_bottom_inset BottomSheet.set_safe_bottom BottomSheet.with_safe_bottom BottomSheet.set_grab_height BottomSheet.with_grab_height BottomSheet.set_on_event BottomSheet.with_on_event BottomSheet.height_of BottomSheet.dom BottomSheet.swap_with_default SheetDetent.higher SheetDetent.lower`
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + create
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_create.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_label
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_label.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_label
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_label.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_grip_label
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_grip_label.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_grip_label
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_grip_label.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_detent
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_detent.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_detent
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_detent.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_lowest
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_lowest.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_lowest
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_lowest.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_highest
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_highest.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_highest
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_highest.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_container_height
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_container_height.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_container_height
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_container_height.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_peek_height
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_peek_height.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_peek_height
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_peek_height.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_collapsed_height
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_collapsed_height.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_collapsed_height
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_collapsed_height.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_top_margin
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_top_margin.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_top_margin
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_top_margin.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_bottom_inset
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_bottom_inset.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_bottom_inset
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_bottom_inset.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_safe_bottom
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_safe_bottom.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_safe_bottom
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_safe_bottom.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_grab_height
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_grab_height.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_grab_height
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_grab_height.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + set_on_event
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_set_on_event.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + with_on_event
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_with_on_event.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + height_of
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_height_of.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + dom
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_dom.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'BottomSheet' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + BottomSheet (-> widgets module)
+  + OptionBottomSheetOnEvent (-> option module)
+  + BottomSheetOnEvent (-> widgets module)
+  + BottomSheetOnEventCallback (-> dom module)
+  + BottomSheetOnEventCallbackType (-> callbacks module)
+  + SheetDetent (-> widgets module)
+
+Types already in api.json (skipped):
+  - OptionRefAny
+  - RefAny
+  - Dom
+
+Methods to add to BottomSheet:
+  + swap_with_default
+  [FILE] add_bottomsheet.type.bottomsheet.patch.json
+  [FILE] add_bottomsheet.type.optionbottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetonevent.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallback.patch.json
+  [FILE] add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json
+  [FILE] add_bottomsheet.type.sheetdetent.patch.json
+  [FILE] add_bottomsheet_swap_with_default.patch.json
+
+[OK] 7 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'SheetDetent' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + SheetDetent (-> widgets module)
+
+Methods to add to SheetDetent:
+  + higher
+  [FILE] add_sheetdetent.type.sheetdetent.patch.json
+  [FILE] add_sheetdetent_higher.patch.json
+
+[OK] 2 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+[ADD] Type 'SheetDetent' not found in api.json, adding with transitive dependencies...
+
+Types to add:
+  + SheetDetent (-> widgets module)
+
+Methods to add to SheetDetent:
+  + lower
+  [FILE] add_sheetdetent.type.sheetdetent.patch.json
+  [FILE] add_sheetdetent_lower.patch.json
+
+[OK] 2 patches written to: /home/fs/azul-box/slot1/src/target/autofix/patches
+
+[1;33mIMPORTANT[0m: Apply patches immediately or they may become stale:
+  cargo run --bin azul-doc -- autofix apply /home/fs/azul-box/slot1/src/target/autofix/patches
+
+To preview changes without applying:
+  cargo run --bin azul-doc -- autofix explain
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.58s
+     Running `/home/fs/azul-box/slot1/target/release/azul-doc autofix apply`
+[FIX] Applying patches from /home/fs/azul-box/slot1/src/target/autofix/patches...
+
+[FIX] Applying 39 patch files...
+
+  Applying add_bottomsheet.type.bottomsheet.patch.json...   [ADD] Adding new class widgets.BottomSheet from patch
+[OK] (1 changes)
+  Applying add_bottomsheet.type.bottomsheetonevent.patch.json...   [ADD] Adding new class widgets.BottomSheetOnEvent from patch
+[OK] (1 changes)
+  Applying add_bottomsheet.type.bottomsheetoneventcallback.patch.json...   [ADD] Adding new class dom.BottomSheetOnEventCallback from patch
+[OK] (1 changes)
+  Applying add_bottomsheet.type.bottomsheetoneventcallbacktype.patch.json...   [ADD] Adding new class callbacks.BottomSheetOnEventCallbackType from patch
+[OK] (1 changes)
+  Applying add_bottomsheet.type.optionbottomsheetonevent.patch.json...   [ADD] Adding new class option.OptionBottomSheetOnEvent from patch
+[OK] (1 changes)
+  Applying add_bottomsheet.type.sheetdetent.patch.json...   [ADD] Adding new class widgets.SheetDetent from patch
+[OK] (1 changes)
+  Applying add_bottomsheet_create.patch.json...   [NOTE] Patching widgets.BottomSheet: constructors (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_dom.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_height_of.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_bottom_inset.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_collapsed_height.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_container_height.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_detent.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_grab_height.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_grip_label.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_highest.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_label.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_lowest.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_on_event.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_peek_height.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_safe_bottom.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_set_top_margin.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_swap_with_default.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_bottom_inset.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_collapsed_height.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_container_height.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_detent.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_grab_height.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_grip_label.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_highest.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_label.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_lowest.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_on_event.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_peek_height.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_safe_bottom.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_bottomsheet_with_top_margin.patch.json...   [NOTE] Patching widgets.BottomSheet: functions (merge)
+[OK] (1 changes)
+  Applying add_sheetdetent.type.sheetdetent.patch.json...   [NOTE] Patching widgets.SheetDetent: external path
+     Old: Some("azul_layout::widgets::bottom_sheet::SheetDetent")
+     New: azul_layout::widgets::bottom_sheet::SheetDetent
+  [NOTE] Patching widgets.SheetDetent: derive attributes
+     Old: Some(["Debug", "Copy", "Clone", "PartialEq", "Eq", "PartialOrd", "Ord", "Hash", "Default"])
+     New: ["Debug", "Copy", "Clone", "PartialEq", "Eq", "PartialOrd", "Ord", "Hash", "Default"]
+  [NOTE] Patching widgets.SheetDetent: repr
+     Old: Some("C")
+     New: C
+  [NOTE] Patching widgets.SheetDetent: enum_fields (replace)
+[OK] (4 changes)
+  Applying add_sheetdetent_higher.patch.json...   [NOTE] Patching widgets.SheetDetent: functions (merge)
+[OK] (1 changes)
+  Applying add_sheetdetent_lower.patch.json...   [NOTE] Patching widgets.SheetDetent: functions (merge)
+[OK] (1 changes)
+
+Patch Summary
+
+Statistics:
+  Total patch files: 39
+  Successfully applied: 39
+  Failed: 0
+  Total changes made: 42
+
+All patches applied successfully.
+
+[SAVE] Saved updated api.json
+[Diff] Generated 0 path fixes, 2 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 2
+  - Type modifications: 22
+  + BottomSheetEvent (struct) @ azul_layout::widgets::bottom_sheet::BottomSheetEvent
+  + BottomSheetEventKind (enum) @ azul_layout::widgets::bottom_sheet::BottomSheetEventKind
+Generated 6 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.60s
+     Running `/home/fs/azul-box/slot1/target/release/azul-doc patch safe target/autofix/patches`
+[FIX] Applying safe (path-only) patches to api.json...
+
+[INFO]  No path-only patches found in /home/fs/azul-box/slot1/src/target/autofix/patches
+   All 6 patches contain structural changes
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.61s
+     Running `/home/fs/azul-box/slot1/target/release/azul-doc patch target/autofix/patches`
+[FIX] Applying patches to api.json...
+
+[FIX] Applying 6 patch files...
+
+  Applying 0000_modify_BottomSheet.patch.json...   [NOTE] Patching widgets.BottomSheet: custom_impls (merge)
+     Old: None
+     Adding: ["Default"]
+     Result: ["Default"]
+[OK] (1 changes)
+  Applying 0001_modify_BottomSheetOnEvent.patch.json...   [NOTE] Patching widgets.BottomSheetOnEvent: custom_impls (merge)
+     Old: None
+     Adding: ["Clone", "Debug", "Eq", "Hash", "Ord", "PartialEq", "PartialOrd"]
+     Result: ["Clone", "Debug", "Eq", "Hash", "Ord", "PartialEq", "PartialOrd"]
+[OK] (1 changes)
+  Applying 0002_modify_BottomSheetOnEventCallback.patch.json...   [NOTE] Patching dom.BottomSheetOnEventCallback: custom_impls (merge)
+     Old: None
+     Adding: ["Clone", "Debug", "Eq", "Hash", "Ord", "PartialEq", "PartialOrd"]
+     Result: ["Clone", "Debug", "Eq", "Hash", "Ord", "PartialEq", "PartialOrd"]
+[OK] (1 changes)
+  Applying 0003_modify_OptionBottomSheetOnEvent.patch.json...   [NOTE] Patching option.OptionBottomSheetOnEvent: custom_impls (merge)
+     Old: None
+     Adding: ["Clone", "Debug", "Eq", "Hash", "Ord", "PartialEq", "PartialOrd"]
+     Result: ["Clone", "Debug", "Eq", "Hash", "Ord", "PartialEq", "PartialOrd"]
+[OK] (1 changes)
+  Applying 0004_add_BottomSheetEvent.patch.json...   [ADD] Adding new class widgets.BottomSheetEvent from patch
+[OK] (1 changes)
+  Applying 0005_add_BottomSheetEventKind.patch.json...   [ADD] Adding new class widgets.BottomSheetEventKind from patch
+[OK] (1 changes)
+
+Patch Summary
+
+Statistics:
+  Total patch files: 6
+  Successfully applied: 6
+  Failed: 0
+  Total changes made: 6
+
+All patches applied successfully.
+
+[SAVE] Saved updated api.json
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.57s
+     Running `/home/fs/azul-box/slot1/target/release/azul-doc normalize`
+[NORMALIZE] Normalizing api.json...
+
+[OK] api.json already normalized, no changes needed
+
+api.json:  1 file changed, 736 insertions(+)
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot1/src/target/autofix/patches
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.58s
+     Running `/home/fs/azul-box/slot1/target/release/azul-doc normalize`
+[NORMALIZE] Normalizing api.json...
+
+[OK] api.json already normalized, no changes needed
+
+autofix round 2 changed nothing
+=== STEP autofix: exit 0
+
+STEP tests 0
+STEP clippy 0
+STEP autofix 0
+=== box: finished with exit 0 ===
+=== box: 4 artifact file(s) in artifacts/1795850061-dc66/ ===

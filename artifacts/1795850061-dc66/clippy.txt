@@ -1,0 +1,3 @@
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+    Finished `dev` profile [unoptimized] target(s) in 3m 08s

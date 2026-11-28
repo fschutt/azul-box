@@ -1,0 +1,30 @@
+{
+ "id": "1795850061-dc66",
+ "exit": 0,
+ "started": "2026-11-28T08:40:25+0100",
+ "finished": "2026-11-28T09:00:57+0100",
+ "seconds": 1233,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "280a5d0d1fb28632ca6f24767c31cd8016b5ef70",
+ "ref": "280a5d0d1fb28632ca6f24767c31cd8016b5ef70",
+ "slot": 1,
+ "artifacts": [
+  {
+   "path": "artifacts/1795850061-dc66/api.json",
+   "bytes": 10330200
+  },
+  {
+   "path": "artifacts/1795850061-dc66/api.diff",
+   "bytes": 34789
+  },
+  {
+   "path": "artifacts/1795850061-dc66/sheet-tests.txt",
+   "bytes": 3431
+  },
+  {
+   "path": "artifacts/1795850061-dc66/clippy.txt",
+   "bytes": 197
+  }
+ ],
+ "artifacts_skipped": []
+}
