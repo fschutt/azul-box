@@ -35,3 +35,6 @@ test result: ok. 75 passed; 0 failed; 0 ignored; 0 measured; 10876 filtered out;
 
     Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
     Finished `dev` profile [unoptimized] target(s) in 2m 35s
+OK: 24 std-Instant call site(s) checked, all gated away from wasm.
+RESULT test=0 clippy=0 wasm=0
+=== box: finished with exit 0 ===
