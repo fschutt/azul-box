@@ -1,0 +1,13 @@
+{
+ "id": "1795833044-f0b6",
+ "ref": "ci-wip/sounds2",
+ "sha": "525697c185620432e715df2347914a318ca57e49",
+ "cmd": "bash scripts/ci/sounds_gate.sh",
+ "codegen": true,
+ "artifacts": [
+  "autofix.diff",
+  "autofix2.diff"
+ ],
+ "by": "sounds",
+ "created": "2026-11-28T03:30:44+0100"
+}
