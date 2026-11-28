@@ -489,3 +489,2289 @@ warning: `azul-core` (lib) generated 30 warnings (run `cargo fix --lib -p azul-c
     Checking rust-fontconfig v5.2.0
    Compiling serde_derive v1.0.229
     Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> core/src/diff.rs:1816:1
+     |
+1816 | / pub struct ImageChurn {
+1817 | |     /// By node index: `(count, window_start, warned)`. The clock is `std::time::Instant`, which
+1818 | |     /// panics where there is no system clock (wasm32), so the detector is absent there.
+1819 | |     #[cfg(all(feature = "std", not(target_arch = "wasm32")))]
+1820 | |     nodes: BTreeMap<usize, (u32, std::time::Instant, bool)>,
+1821 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:31:5
+     |
+  31 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-core` (lib) generated 1 warning
+    Finished `dev` profile [unoptimized] target(s) in 23.80s
+=== STEP wasm_core: exit 0 ===
+=== STEP wasm_layout: cargo check --target wasm32-unknown-unknown -p azul-layout --no-default-features --features text_layout,svg,xml
+   Compiling libm v0.2.16
+    Checking simd-adler32 v0.3.10
+   Compiling num-traits v0.2.19
+    Checking adler2 v2.0.1
+    Checking cfg-if v1.0.4
+   Compiling crc32fast v1.5.1
+    Checking arrayvec v0.7.8
+   Compiling pathfinder_simd v0.5.6
+    Checking miniz_oxide v0.9.1
+    Checking tinyvec_macros v0.1.1
+    Checking alloc-no-stdlib v2.0.4
+   Compiling unicode-canonical-combining-class v1.0.0
+    Checking alloc-stdlib v0.2.4
+    Checking tinyvec v1.12.0
+    Checking flate2 v1.1.10
+   Compiling unicode-joining-type v1.0.0
+   Compiling unicode-general-category v1.1.0
+    Checking aliasable v0.1.3
+    Checking log v0.4.34
+    Checking static_assertions v1.1.0
+    Checking bitflags v2.13.1
+    Checking pathfinder_geometry v0.5.1
+    Checking ouroboros v0.18.5
+    Checking enumflags2 v0.7.12
+    Checking euclid v0.22.14
+    Checking brotli-decompressor v5.0.3
+    Checking encoding_rs v0.8.35
+    Checking rustc-hash v2.1.3
+    Checking glyph-names v0.2.0
+    Checking ucd-trie v0.1.7
+    Checking lyon_geom v1.0.19
+   Compiling slotmap v1.1.1
+    Checking float_next_after v1.0.0
+    Checking xmlparser v0.13.6
+   Compiling thiserror v2.0.20
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+    Checking lyon_path v1.0.19
+    Checking allsorts-azul v0.17.4
+    Checking lyon_algorithms v1.0.20
+    Checking lyon_tessellation v1.0.20
+    Checking fdeflate v0.3.7
+    Checking miniz_oxide v0.8.9
+    Checking memchr v2.8.3
+    Checking grid v1.0.1
+    Checking roxmltree v0.21.1
+    Checking taffy v0.10.1
+    Checking png v0.18.1
+    Checking lyon v1.0.19
+    Checking serde v1.0.229
+    Checking unicode-normalization v0.1.25
+    Checking regex-lite v0.1.9
+    Checking agg-rust-azul v1.1.5
+    Checking xmlwriter v0.1.0
+    Checking lru v0.18.3
+    Checking unicode-bidi v0.3.18
+    Checking base64 v0.22.1
+    Checking unicode-segmentation v1.13.3
+    Checking smallvec v1.15.2
+    Checking rust-fontconfig v5.2.0
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> core/src/diff.rs:1816:1
+     |
+1816 | / pub struct ImageChurn {
+1817 | |     /// By node index: `(count, window_start, warned)`. The clock is `std::time::Instant`, which
+1818 | |     /// panics where there is no system clock (wasm32), so the detector is absent there.
+1819 | |     #[cfg(all(feature = "std", not(target_arch = "wasm32")))]
+1820 | |     nodes: BTreeMap<usize, (u32, std::time::Instant, bool)>,
+1821 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:31:5
+     |
+  31 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-core` (lib) generated 1 warning
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `png` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use png as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32720:15
+      |
+32720 |         _now: azul_core::task::Instant,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+note: the lint level is defined here
+     --> layout/src/lib.rs:37:5
+      |
+   37 |     unused_qualifications,
+      |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+      |
+32720 -         _now: azul_core::task::Instant,
+32720 +         _now: Instant,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32721:35
+      |
+32721 |     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32721 -     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+32721 +     ) -> BTreeMap<DomNodeId, (Vec<EventFilter>, bool)> {
+      |
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> layout/src/managers/a11y.rs:3119:1
+     |
+3119 | / pub struct A11yManager {
+3120 | |     _private: (),
+3121 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:35:5
+     |
+  35 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/solver3/display_list.rs:640:1
+    |
+640 | / pub struct ScrollbarDrawInfo {
+641 | |     /// Overall bounds of the entire scrollbar (including track and buttons)
+642 | |     pub bounds: WindowLogicalRect,
+643 | |     /// Scrollbar orientation (horizontal or vertical)
+...   |
+687 | |     pub visibility: azul_css::props::style::scrollbar::ScrollbarVisibilityMode,
+688 | | }
+    | |_^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/solver3/svg_masks.rs:60:1
+   |
+60 | / pub struct SvgMaskMemo {
+61 | |     #[cfg(feature = "cpurender")]
+62 | |     memo: ImageMemo<Key, ImageRef>,
+63 | | }
+   | |_^
+
+warning: enum variant is more than three times larger (51 bytes) than the next largest
+   --> layout/src/text3/cache/constraints.rs:175:5
+    |
+175 |     FontNotFound(FontSelector),
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+note: the lint level is defined here
+   --> layout/src/lib.rs:47:5
+    |
+ 47 |     variant_size_differences,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/text3/cache/line_layout.rs:40:1
+   |
+40 | pub struct Standard;
+   | ^^^^^^^^^^^^^^^^^^^^
+
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> layout/src/text3/cache/line_layout.rs:40:1
+   |
+40 | pub struct Standard;
+   | ^^^^^^^^^^^^^^^^^^^^
+   |
+note: the lint level is defined here
+  --> layout/src/lib.rs:34:5
+   |
+34 |     missing_debug_implementations,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> layout/src/text3/cache/line_layout.rs:52:1
+   |
+52 | / pub struct StubHyphenationBreaks {
+53 | |     pub breaks: Vec<usize>,
+54 | | }
+   | |_^
+
+warning: `azul-layout` (lib) generated 10 warnings (run `cargo fix --lib -p azul-layout` to apply 2 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 39.59s
+=== STEP wasm_layout: exit 0 ===
+=== STEP wasm_dll: cargo check --target wasm32-unknown-unknown -p azul-dll --no-default-features --features link-static,logging
+   Compiling serde_core v1.0.229
+   Compiling serde v1.0.229
+    Checking stable_deref_trait v1.2.1
+    Checking zerofrom v0.1.8
+   Compiling thiserror v2.0.20
+    Checking either v1.18.0
+    Checking yoke v0.8.3
+    Checking cobs v0.3.0
+    Checking writeable v0.6.4
+    Checking smallvec v1.15.2
+   Compiling num-traits v0.2.19
+    Checking utf8_iter v1.0.4
+   Compiling icu_locale_fallback_data v2.3.0
+    Checking memchr v2.8.3
+   Compiling icu_properties_data v2.3.0
+   Compiling icu_normalizer_data v2.3.0
+    Checking utf16_iter v1.0.5
+    Checking rclip-core v0.1.0
+    Checking write16 v1.0.0
+   Compiling crossbeam-utils v0.8.22
+    Checking core_maths v0.1.1
+   Compiling icu_calendar_data v2.3.0
+   Compiling generic-array v0.14.7
+   Compiling wasm-bindgen-shared v0.2.127
+    Checking typenum v1.20.1
+    Checking option-ext v0.2.0
+   Compiling icu_decimal_data v2.3.0
+    Checking dirs-sys v0.5.0
+    Checking ouroboros v0.18.5
+   Compiling icu_time_data v2.3.0
+   Compiling icu_plurals_data v2.3.0
+   Compiling wasm-bindgen-macro-support v0.2.127
+    Checking enumflags2 v0.7.12
+    Checking calendrical_calculations v0.2.4
+    Checking fixed_decimal v0.7.2
+    Checking ixdtf v0.6.6
+    Checking litemap v0.8.3
+    Checking bitflags v2.13.1
+    Checking unicode-ident v1.0.24
+    Checking percent-encoding v2.3.2
+   Compiling icu_collator_data v2.3.0
+   Compiling icu_locale_data v2.3.0
+    Checking form_urlencoded v1.2.3
+   Compiling crossbeam-epoch v0.9.20
+    Checking allsorts-azul v0.17.4
+   Compiling icu_casemap_data v2.3.0
+   Compiling icu_list_data v2.3.0
+    Checking zerovec v0.11.8
+    Checking postcard v1.1.3
+    Checking euclid v0.22.14
+    Checking tinystr v0.8.4
+    Checking zerotrie v0.2.5
+    Checking icu_locale_core v2.3.0
+    Checking potential_utf v0.1.6
+    Checking icu_collections v2.3.0
+    Checking unic-langid-impl v0.9.6
+    Checking icu_provider v2.3.1
+    Checking unic-langid v0.9.6
+    Checking lyon_geom v1.0.19
+    Checking icu_locale_fallback v2.3.0
+    Checking icu_properties v2.3.0
+    Checking icu_normalizer v2.3.0
+   Compiling wasm-bindgen-macro v0.2.127
+    Checking lyon_path v1.0.19
+    Checking icu_calendar v2.3.0
+    Checking bincode v1.3.3
+   Compiling icu_segmenter_data v2.3.0
+   Compiling icu_datetime_data v2.3.0
+   Compiling wasm-bindgen v0.2.127
+    Checking dirs v6.0.0
+    Checking idna_adapter v1.2.2
+    Checking type-map v0.5.1
+    Checking idna v1.1.0
+    Checking once_cell v1.21.4
+    Checking pin-project-lite v0.2.17
+    Checking slab v0.4.12
+    Checking futures-core v0.3.34
+    Checking futures-task v0.3.34
+    Checking serde_json v1.0.151
+    Checking futures-util v0.3.34
+    Checking icu_time v2.3.0
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+    Checking url v2.5.9
+    Checking rust-fontconfig v5.2.0
+   Compiling libc v0.2.189
+   Compiling crossbeam-deque v0.8.7
+    Checking intl-memoizer v0.5.3
+    Checking icu_decimal v2.3.0
+    Checking icu_plurals v2.3.0
+    Checking fluent-langneg v0.13.1
+    Checking intl_pluralrules v7.0.2
+    Checking icu_pattern v0.5.0
+    Checking block-buffer v0.10.4
+    Checking crypto-common v0.1.7
+    Checking fluent-syntax v0.12.0
+    Checking bumpalo v3.20.3
+    Checking pxfm v0.1.30
+    Checking self_cell v1.3.0
+    Checking regex-automata v0.4.18
+    Checking fluent-bundle v0.16.0
+   Compiling rayon-core v1.13.0
+   Compiling zip v2.4.2
+    Checking zopfli v0.8.3
+    Checking lyon_tessellation v1.0.20
+    Checking icu_list v2.3.0
+   Compiling pulldown-cmark v0.9.6
+    Checking icu_locale v2.3.1
+    Checking digest v0.10.7
+    Checking icu_collator v2.3.1
+    Checking icu_datetime v2.3.0
+    Checking moxcms v0.8.1
+    Checking icu_casemap v2.3.0
+    Checking icu_segmenter v2.3.0
+    Checking js-sys v0.3.104
+    Checking lyon_algorithms v1.0.20
+    Checking bytemuck v1.25.2
+    Checking byteorder-lite v0.1.0
+    Checking time-core v0.1.9
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking byteorder v1.5.0
+    Checking powerfmt v0.2.0
+    Checking num-conv v0.2.2
+    Checking unicase v2.9.0
+    Checking deranged v0.5.8
+    Checking time v0.3.55
+    Checking icu v2.3.1
+    Checking image v0.25.10
+    Checking png v0.18.1
+    Checking lyon v1.0.19
+    Checking sha2 v0.10.9
+    Checking fluent v0.17.0
+    Checking icu_provider_blob v2.3.0
+    Checking app_units v0.7.8
+    Checking serde_bytes v0.11.19
+    Checking crossbeam-channel v0.5.16
+    Checking chrono v0.4.45
+    Checking roxmltree v0.21.1
+    Checking material-icons v0.3.0
+    Checking minisign-verify v0.2.5
+    Checking tfd v0.1.2
+    Checking strfmt v0.2.5
+    Checking lazy_static v1.5.0
+   Compiling object v0.37.3
+    Checking rayon v1.12.0
+    Checking fxhash v0.2.1
+    Checking uuid v1.26.0
+    Checking svg_fmt v0.4.5
+    Checking gimli v0.32.3
+    Checking tracy-rs v0.1.2
+    Checking unty v0.0.4
+   Compiling gilrs-azul v0.11.3
+    Checking bincode v2.0.1
+    Checking addr2line v0.25.1
+    Checking etagere v0.2.15
+    Checking derive_more v2.1.1
+   Compiling webrender v0.62.0 (/home/fs/azul-box/slot1/src/webrender/core)
+    Checking web-sys v0.3.104
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> core/src/diff.rs:1816:1
+     |
+1816 | / pub struct ImageChurn {
+1817 | |     /// By node index: `(count, window_start, warned)`. The clock is `std::time::Instant`, which
+1818 | |     /// panics where there is no system clock (wasm32), so the detector is absent there.
+1819 | |     #[cfg(all(feature = "std", not(target_arch = "wasm32")))]
+1820 | |     nodes: BTreeMap<usize, (u32, std::time::Instant, bool)>,
+1821 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> core/src/lib.rs:31:5
+     |
+  31 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+    Checking webrender_build v0.0.2 (/home/fs/azul-box/slot1/src/webrender/build)
+   Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot1/src/dll)
+warning: `azul-core` (lib) generated 1 warning
+    Checking webrender_api v0.62.0 (/home/fs/azul-box/slot1/src/webrender/api)
+warning: function `check_tool` is never used
+   --> dll/build.rs:859:4
+    |
+859 | fn check_tool(name: &str, args: &[&str], install_hint: &str) {
+    |    ^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+    Checking gilrs-core-azul v0.6.9
+    Checking plane-split v0.18.0
+warning: `azul-dll` (build script) generated 1 warning
+    Checking rclip-html v0.1.0
+    Checking rclip-webloc v0.1.0
+    Checking rclip-bookmark v0.1.0
+    Checking rclip-dib v0.1.0
+    Checking rclip-desktop-entry v0.1.0
+    Checking rclip-url-file v0.1.0
+    Checking rclip-dropfiles v0.1.0
+    Checking rclip-cf-html v0.1.0
+    Checking rclip-rtf v0.1.0
+    Checking rclip-uri-list v0.1.0
+    Checking vec_map v0.8.2
+    Checking topological-sort v0.2.2
+    Checking allocator-api2 v0.3.1
+    Checking fnv v1.0.7
+    Checking rustc-demangle v0.1.28
+    Checking backtrace v0.3.76
+    Checking rich-clipboard v0.1.0
+warning: extern crate `icu_provider_blob` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use icu_provider_blob as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: extern crate `intl_memoizer` is unused in crate `azul_layout`
+  |
+  = help: remove the dependency or add `use intl_memoizer as _;` to the crate root
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1166:9
+     |
+1166 |         azul_css::corety::AzString::from(locale),
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:37:5
+     |
+  37 |     unused_qualifications,
+     |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+     |
+1166 -         azul_css::corety::AzString::from(locale),
+1166 +         AzString::from(locale),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1167:9
+     |
+1167 |         azul_css::corety::AzString::from(key.as_str()),
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1167 -         azul_css::corety::AzString::from(key.as_str()),
+1167 +         AzString::from(key.as_str()),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1179:36
+     |
+1179 |     node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
+     |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1179 -     node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
+1179 +     node.set_localization_key(Some(AzString::from(key)));
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1228:17
+     |
+1228 |                 azul_css::corety::AzString::from(locale),
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1228 -                 azul_css::corety::AzString::from(locale),
+1228 +                 AzString::from(locale),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1229:17
+     |
+1229 |                 azul_css::corety::AzString::from(key.as_str()),
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1229 -                 azul_css::corety::AzString::from(key.as_str()),
+1229 +                 AzString::from(key.as_str()),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1240:40
+     |
+1240 |         node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
+     |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1240 -         node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
+1240 +         node.set_localization_key(Some(AzString::from(key)));
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1252:6
+     |
+1252 | ) -> crate::fmt::FmtArgVec {
+     |      ^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1252 - ) -> crate::fmt::FmtArgVec {
+1252 + ) -> FmtArgVec {
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1254:16
+     |
+1254 |         return crate::fmt::FmtArgVec::new();
+     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1254 -         return crate::fmt::FmtArgVec::new();
+1254 +         return FmtArgVec::new();
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1261:53
+     |
+1261 |             azul_core::dom::FluentArg::String(s) => crate::fmt::FmtValue::Str(s.clone()),
+     |                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1261 -             azul_core::dom::FluentArg::String(s) => crate::fmt::FmtValue::Str(s.clone()),
+1261 +             azul_core::dom::FluentArg::String(s) => FmtValue::Str(s.clone()),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1262:50
+     |
+1262 |             azul_core::dom::FluentArg::I32(i) => crate::fmt::FmtValue::Sint(*i),
+     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1262 -             azul_core::dom::FluentArg::I32(i) => crate::fmt::FmtValue::Sint(*i),
+1262 +             azul_core::dom::FluentArg::I32(i) => FmtValue::Sint(*i),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1263:50
+     |
+1263 |             azul_core::dom::FluentArg::F32(f) => crate::fmt::FmtValue::Float(*f),
+     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1263 -             azul_core::dom::FluentArg::F32(f) => crate::fmt::FmtValue::Float(*f),
+1263 +             azul_core::dom::FluentArg::F32(f) => FmtValue::Float(*f),
+     |
+
+warning: unnecessary qualification
+    --> layout/src/fluent.rs:1272:5
+     |
+1272 |     crate::fmt::FmtArgVec::from_vec(fmt_args_vec)
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+1272 -     crate::fmt::FmtArgVec::from_vec(fmt_args_vec)
+1272 +     FmtArgVec::from_vec(fmt_args_vec)
+     |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32720:15
+      |
+32720 |         _now: azul_core::task::Instant,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32720 -         _now: azul_core::task::Instant,
+32720 +         _now: Instant,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:32721:35
+      |
+32721 |     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+32721 -     ) -> BTreeMap<DomNodeId, (Vec<azul_core::events::EventFilter>, bool)> {
+32721 +     ) -> BTreeMap<DomNodeId, (Vec<EventFilter>, bool)> {
+      |
+
+    Checking getrandom v0.2.17
+    Checking spmc v0.3.0
+    Checking strum v0.28.0
+warning: type could implement `Copy`; consider adding `impl Copy`
+    --> layout/src/managers/a11y.rs:3119:1
+     |
+3119 | / pub struct A11yManager {
+3120 | |     _private: (),
+3121 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:35:5
+     |
+  35 |     missing_copy_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+   --> layout/src/solver3/display_list.rs:640:1
+    |
+640 | / pub struct ScrollbarDrawInfo {
+641 | |     /// Overall bounds of the entire scrollbar (including track and buttons)
+642 | |     pub bounds: WindowLogicalRect,
+643 | |     /// Scrollbar orientation (horizontal or vertical)
+...   |
+687 | |     pub visibility: azul_css::props::style::scrollbar::ScrollbarVisibilityMode,
+688 | | }
+    | |_^
+
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+    --> layout/src/icu.rs:1236:1
+     |
+1236 | / pub struct IcuLocalizerInner {
+1237 | |     cache: Mutex<BTreeMap<String, IcuLocalizer>>,
+1238 | |     /// Default locale to use when none is specified
+1239 | |     default_locale: Mutex<AzString>,
+1240 | |     /// Stored data blob for creating new localizers with custom data
+1241 | |     data_blob: Mutex<Option<Vec<u8>>>,
+1242 | | }
+     | |_^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:34:5
+     |
+  34 |     missing_debug_implementations,
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: non-binding let on a type that has a destructor
+    --> layout/src/icu.rs:1295:17
+     |
+1295 |                 let _ = Box::from_raw(self.ptr.cast_mut());
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:50:5
+     |
+  50 |     let_underscore_drop,
+     |     ^^^^^^^^^^^^^^^^^^^
+help: consider binding to an unused variable to avoid immediately dropping the value
+     |
+1295 |                 let _unused = Box::from_raw(self.ptr.cast_mut());
+     |                      ++++++
+help: consider immediately dropping the value
+     |
+1295 -                 let _ = Box::from_raw(self.ptr.cast_mut());
+1295 +                 drop(Box::from_raw(self.ptr.cast_mut()));
+     |
+
+warning: non-binding let on a type that has a destructor
+    --> layout/src/icu.rs:1296:17
+     |
+1296 |                 let _ = Box::from_raw(self.copies.cast_mut());
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: consider binding to an unused variable to avoid immediately dropping the value
+     |
+1296 |                 let _unused = Box::from_raw(self.copies.cast_mut());
+     |                      ++++++
+help: consider immediately dropping the value
+     |
+1296 -                 let _ = Box::from_raw(self.copies.cast_mut());
+1296 +                 drop(Box::from_raw(self.copies.cast_mut()));
+     |
+
+warning: enum variant is more than three times larger (27 bytes) than the next largest
+   --> layout/src/fluent.rs:129:5
+    |
+129 |     Errors(StringVec),
+    |     ^^^^^^^^^^^^^^^^^
+    |
+note: the lint level is defined here
+   --> layout/src/lib.rs:47:5
+    |
+ 47 |     variant_size_differences,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> layout/src/fluent.rs:359:1
+    |
+359 | / pub struct FluentLocalizerInner {
+360 | |     /// Bundles for each locale
+361 | |     bundles: Mutex<BTreeMap<String, FluentLocaleBundle>>,
+362 | |     /// Default locale
+...   |
+367 | |     pub known_languages: Vec<azul_css::system::SystemLanguage>,
+368 | | }
+    | |_^
+
+warning: non-binding let on a type that has a destructor
+   --> layout/src/fluent.rs:409:17
+    |
+409 |                 let _ = Box::from_raw(self.ptr.cast_mut());
+    |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+409 |                 let _unused = Box::from_raw(self.ptr.cast_mut());
+    |                      ++++++
+help: consider immediately dropping the value
+    |
+409 -                 let _ = Box::from_raw(self.ptr.cast_mut());
+409 +                 drop(Box::from_raw(self.ptr.cast_mut()));
+    |
+
+warning: non-binding let on a type that has a destructor
+   --> layout/src/fluent.rs:410:17
+    |
+410 |                 let _ = Box::from_raw(self.copies.cast_mut());
+    |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+410 |                 let _unused = Box::from_raw(self.copies.cast_mut());
+    |                      ++++++
+help: consider immediately dropping the value
+    |
+410 -                 let _ = Box::from_raw(self.copies.cast_mut());
+410 +                 drop(Box::from_raw(self.copies.cast_mut()));
+    |
+
+warning: enum variant is more than three times larger (51 bytes) than the next largest
+   --> layout/src/text3/cache/constraints.rs:175:5
+    |
+175 |     FontNotFound(FontSelector),
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: type could implement `Copy`; consider adding `impl Copy`
+  --> layout/src/text3/cache/line_layout.rs:40:1
+   |
+40 | pub struct Standard;
+   | ^^^^^^^^^^^^^^^^^^^^
+
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> layout/src/text3/cache/line_layout.rs:40:1
+   |
+40 | pub struct Standard;
+   | ^^^^^^^^^^^^^^^^^^^^
+
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> layout/src/text3/cache/line_layout.rs:52:1
+   |
+52 | / pub struct StubHyphenationBreaks {
+53 | |     pub breaks: Vec<usize>,
+54 | | }
+   | |_^
+
+warning: `azul-layout` (lib) generated 29 warnings (run `cargo fix --lib -p azul-layout` to apply 18 suggestions)
+    Checking wr_azul_glyph_rasterizer v0.1.0 (/home/fs/azul-box/slot1/src/webrender/glyph)
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75719:96
+      |
+75719 |         unsafe { core::fmt::Debug::fmt(&*(self as *const AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent), f) }
+      |                                                                                                ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75725:88
+      |
+75725 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent), &*(other as *const AzLifecycleEvent as *const azul_core::lifecycl...
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75725:173
+      |
+75725 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)) }
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75733:98
+      |
+75733 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent), &*(other as *const AzLifecycleEvent as *const azul_core::lifecycl...
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75733:183
+      |
+75733 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)) }
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75739:83
+      |
+75739 | ...   unsafe { Ord::cmp(&*(self as *const AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent), &*(other as *const AzLifecycl...
+      |                                                                                 ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75739:168
+      |
+75739 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)) }
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:75745:97
+      |
+75745 |         unsafe { core::hash::Hash::hash(&*(self as *const AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent), state) }
+      |                                                                                                 ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90716:102
+      |
+90716 |         unsafe { core::fmt::Debug::fmt(&*(self as *const AzOptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent), f) }
+      |                                                                                                      ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90722:94
+      |
+90722 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent), &*(other as *const AzOptionLifecycleEvent as *const azul_co...
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90722:191
+      |
+90722 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)) }
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90730:104
+      |
+90730 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent), &*(other as *const AzOptionLifecycleEvent as *const azul_co...
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90730:201
+      |
+90730 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)) }
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90736:89
+      |
+90736 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent), &*(other as *const AzOptionLifecycleEvent as *const azul_co...
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90736:186
+      |
+90736 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)) }
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:90742:103
+      |
+90742 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent), state) }
+      |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:204943:30
+       |
+204943 |     let __result: azul_core::lifecycle::OptionLifecycleEvent = callback_info.get_lifecycle_event().into();
+       |                              ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:204944:48
+       |
+204944 |     unsafe { core::mem::transmute::<azul_core::lifecycle::OptionLifecycleEvent, AzOptionLifecycleEvent>(__result) }
+       |                                                ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:296987:30
+       |
+296987 |     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::Paused;
+       |                              ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:296988:48
+       |
+296988 |     unsafe { core::mem::transmute::<azul_core::lifecycle::LifecycleEvent, AzLifecycleEvent>(__result) }
+       |                                                ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:296993:30
+       |
+296993 |     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::Resumed;
+       |                              ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:296994:48
+       |
+296994 |     unsafe { core::mem::transmute::<azul_core::lifecycle::LifecycleEvent, AzLifecycleEvent>(__result) }
+       |                                                ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:296999:30
+       |
+296999 |     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::LowMemory;
+       |                              ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:297000:48
+       |
+297000 |     unsafe { core::mem::transmute::<azul_core::lifecycle::LifecycleEvent, AzLifecycleEvent>(__result) }
+       |                                                ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:297005:30
+       |
+297005 |     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::WillTerminate;
+       |                              ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:297006:48
+       |
+297006 |     unsafe { core::mem::transmute::<azul_core::lifecycle::LifecycleEvent, AzLifecycleEvent>(__result) }
+       |                                                ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:340890:30
+       |
+340890 |     let __result: azul_core::lifecycle::OptionLifecycleEvent = azul_core::lifecycle::OptionLifecycleEvent::None;
+       |                              ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:340891:48
+       |
+340891 |     unsafe { core::mem::transmute::<azul_core::lifecycle::OptionLifecycleEvent, AzOptionLifecycleEvent>(__result) }
+       |                                                ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:340901:29
+       |
+340901 |     let payload: azul_core::lifecycle::LifecycleEvent = core::mem::transmute(payload);
+       |                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:340902:30
+       |
+340902 |     let __result: azul_core::lifecycle::OptionLifecycleEvent = azul_core::lifecycle::OptionLifecycleEvent::Some(payload);
+       |                              ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:340903:48
+       |
+340903 |     unsafe { core::mem::transmute::<azul_core::lifecycle::OptionLifecycleEvent, AzOptionLifecycleEvent>(__result) }
+       |                                                ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:398450:172
+       |
+398450 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)) == (*(b as *const AzLifecycleEvent as *const azul_core::lifecycle...
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:398450:256
+       |
+398450 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)) }
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:398456:69
+       |
+398456 |         (*(instance as *const AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)).hash(&mut hasher);
+       |                                                                     ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:398461:177
+       |
+398461 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)).partial_cmp(&*(b as *const AzLifecycleEvent as *const azul_core::...
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:398461:270
+       |
+398461 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)) {
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:398469:170
+       |
+398469 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)).cmp(&*(b as *const AzLifecycleEvent as *const azul_core::lifecycl...
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:398469:255
+       |
+398469 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)) {
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:398476:188
+       |
+398476 | ...st AzLifecycleEvent as *const azul_core::lifecycle::LifecycleEvent)); AzString::from(s.as_str()) }
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:430296:196
+       |
+430296 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)) == (*(b as *const AzOptionLifecycleEvent as *const azul_cor...
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:430296:292
+       |
+430296 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)) }
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:430302:75
+       |
+430302 |         (*(instance as *const AzOptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)).hash(&mut hasher);
+       |                                                                           ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:430307:201
+       |
+430307 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)).partial_cmp(&*(b as *const AzOptionLifecycleEvent as *const...
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:430307:306
+       |
+430307 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)) {
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:430315:194
+       |
+430315 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)).cmp(&*(b as *const AzOptionLifecycleEvent as *const azul_co...
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:430315:291
+       |
+430315 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)) {
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:430322:206
+       |
+430322 | ...ptionLifecycleEvent as *const azul_core::lifecycle::OptionLifecycleEvent)); AzString::from(s.as_str()) }
+       |                                             ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:296987:69
+       |
+296987 |     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::Paused;
+       |                                                                     ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+       |
+help: consider importing this enum through its public re-export
+       |
+    19 +         use crate::callbacks::LifecycleEvent;
+       |
+help: if you import `LifecycleEvent`, refer to it directly
+       |
+296987 -     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::Paused;
+296987 +     let __result: azul_core::lifecycle::LifecycleEvent = LifecycleEvent::Paused;
+       |
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:296993:69
+       |
+296993 |     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::Resumed;
+       |                                                                     ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+       |
+help: consider importing this enum through its public re-export
+       |
+    19 +         use crate::callbacks::LifecycleEvent;
+       |
+help: if you import `LifecycleEvent`, refer to it directly
+       |
+296993 -     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::Resumed;
+296993 +     let __result: azul_core::lifecycle::LifecycleEvent = LifecycleEvent::Resumed;
+       |
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:296999:69
+       |
+296999 |     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::LowMemory;
+       |                                                                     ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+       |
+help: consider importing this enum through its public re-export
+       |
+    19 +         use crate::callbacks::LifecycleEvent;
+       |
+help: if you import `LifecycleEvent`, refer to it directly
+       |
+296999 -     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::LowMemory;
+296999 +     let __result: azul_core::lifecycle::LifecycleEvent = LifecycleEvent::LowMemory;
+       |
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:297005:69
+       |
+297005 |     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::WillTerminate;
+       |                                                                     ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+       |
+help: consider importing this enum through its public re-export
+       |
+    19 +         use crate::callbacks::LifecycleEvent;
+       |
+help: if you import `LifecycleEvent`, refer to it directly
+       |
+297005 -     let __result: azul_core::lifecycle::LifecycleEvent = azul_core::lifecycle::LifecycleEvent::WillTerminate;
+297005 +     let __result: azul_core::lifecycle::LifecycleEvent = LifecycleEvent::WillTerminate;
+       |
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:340890:75
+       |
+340890 |     let __result: azul_core::lifecycle::OptionLifecycleEvent = azul_core::lifecycle::OptionLifecycleEvent::None;
+       |                                                                           ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+       |
+help: consider importing this enum through its public re-export
+       |
+    19 +         use crate::option::OptionLifecycleEvent;
+       |
+help: if you import `OptionLifecycleEvent`, refer to it directly
+       |
+340890 -     let __result: azul_core::lifecycle::OptionLifecycleEvent = azul_core::lifecycle::OptionLifecycleEvent::None;
+340890 +     let __result: azul_core::lifecycle::OptionLifecycleEvent = OptionLifecycleEvent::None;
+       |
+
+error[E0433]: failed to resolve: could not find `lifecycle` in `azul_core`
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:340902:75
+       |
+340902 |     let __result: azul_core::lifecycle::OptionLifecycleEvent = azul_core::lifecycle::OptionLifecycleEvent::Some(payload);
+       |                                                                           ^^^^^^^^^ could not find `lifecycle` in `azul_core`
+       |
+help: consider importing this enum through its public re-export
+       |
+    19 +         use crate::option::OptionLifecycleEvent;
+       |
+help: if you import `OptionLifecycleEvent`, refer to it directly
+       |
+340902 -     let __result: azul_core::lifecycle::OptionLifecycleEvent = azul_core::lifecycle::OptionLifecycleEvent::Some(payload);
+340902 +     let __result: azul_core::lifecycle::OptionLifecycleEvent = OptionLifecycleEvent::Some(payload);
+       |
+
+warning: extern crate `backtrace` is unused in crate `azul`
+   |
+   = help: remove the dependency or add `use backtrace as _;` to the crate root
+note: the lint level is defined here
+  --> dll/src/lib.rs:50:5
+   |
+50 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: extern crate `bitflags` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use bitflags as _;` to the crate root
+
+warning: extern crate `brotli_decompressor` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use brotli_decompressor as _;` to the crate root
+
+warning: extern crate `cfg_if` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use cfg_if as _;` to the crate root
+
+warning: extern crate `gilrs` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use gilrs as _;` to the crate root
+
+warning: extern crate `gl_context_loader` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+
+warning: extern crate `libm` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use libm as _;` to the crate root
+
+warning: extern crate `log` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use log as _;` to the crate root
+
+warning: extern crate `once_cell` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use once_cell as _;` to the crate root
+
+warning: extern crate `png` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use png as _;` to the crate root
+
+warning: extern crate `rclip_core` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use rclip_core as _;` to the crate root
+
+warning: extern crate `rich_clipboard` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use rich_clipboard as _;` to the crate root
+
+warning: extern crate `rust_fontconfig` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use rust_fontconfig as _;` to the crate root
+
+warning: extern crate `spmc` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use spmc as _;` to the crate root
+
+warning: extern crate `strum` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use strum as _;` to the crate root
+
+warning: extern crate `tfd` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use tfd as _;` to the crate root
+
+warning: extern crate `webrender` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use webrender as _;` to the crate root
+
+error[E0599]: no method named `get_lifecycle_event` found for reference `&CallbackInfo` in the current scope
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:204943:78
+       |
+204943 |     let __result: azul_core::lifecycle::OptionLifecycleEvent = callback_info.get_lifecycle_event().into();
+       |                                                                              ^^^^^^^^^^^^^^^^^^^
+       |
+help: there is a method `get_tray_event` with a similar name
+       |
+204943 -     let __result: azul_core::lifecycle::OptionLifecycleEvent = callback_info.get_lifecycle_event().into();
+204943 +     let __result: azul_core::lifecycle::OptionLifecycleEvent = callback_info.get_tray_event().into();
+       |
+
+error[E0599]: no method named `set_lifecycle_handler` found for reference `&CallbackInfo` in the current scope
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:204960:31
+       |
+204960 |     let _: () = callback_info.set_lifecycle_handler(data, azul_layout::callbacks::Callback::create(callback).to_core());
+       |                               ^^^^^^^^^^^^^^^^^^^^^ method not found in `&CallbackInfo`
+
+error[E0599]: no method named `set_lifecycle_handler` found for reference `&CallbackInfo` in the current scope
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:204973:31
+       |
+204973 |     let _: () = callback_info.set_lifecycle_handler(data, azul_layout::callbacks::Callback::create(callback).to_core());
+       |                               ^^^^^^^^^^^^^^^^^^^^^ method not found in `&CallbackInfo`
+
+error[E0599]: no method named `set_lifecycle_handler` found for reference `&CallbackInfo` in the current scope
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:204986:31
+       |
+204986 |     let _: () = callback_info.set_lifecycle_handler(data, azul_layout::callbacks::Callback::create(callback).to_core());
+       |                               ^^^^^^^^^^^^^^^^^^^^^ method not found in `&CallbackInfo`
+
+error[E0061]: this method takes 3 arguments but 4 arguments were supplied
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:205501:31
+       |
+205501 |     let _: () = callback_info.keyring_store_in(namespace, key, secret, require_biometry);
+       |                               ^^^^^^^^^^^^^^^^                         ---------------- unexpected argument #4 of type `bool`
+       |
+note: method defined here
+      --> /home/fs/azul-box/slot1/src/layout/src/callbacks.rs:6095:12
+       |
+  6095 |     pub fn keyring_store_in(
+       |            ^^^^^^^^^^^^^^^^
+help: remove the extra argument
+       |
+205501 -     let _: () = callback_info.keyring_store_in(namespace, key, secret, require_biometry);
+205501 +     let _: () = callback_info.keyring_store_in(namespace, key, secret);
+       |
+
+error[E0061]: this method takes 2 arguments but 3 arguments were supplied
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:205539:31
+       |
+205539 |     let _: () = callback_info.keyring_store(key, secret, require_biometry);
+       |                               ^^^^^^^^^^^^^              ---------------- unexpected argument #3 of type `bool`
+       |
+note: method defined here
+      --> /home/fs/azul-box/slot1/src/layout/src/callbacks.rs:6089:12
+       |
+  6089 |     pub fn keyring_store(&mut self, key: AzString, secret: AzString) {
+       |            ^^^^^^^^^^^^^
+help: remove the extra argument
+       |
+205539 -     let _: () = callback_info.keyring_store(key, secret, require_biometry);
+205539 +     let _: () = callback_info.keyring_store(key, secret);
+       |
+
+error[E0061]: this function takes 3 arguments but 4 arguments were supplied
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:283373:55
+       |
+283373 | ...:KeyringResult = crate::unified::keyring::Keyring::store_blocking_in(namespace, key, secret, require_biometry);
+       |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^                         ---------------- unexpected argument #4 of type `bool`
+       |
+note: associated function defined here
+      --> dll/src/unified/keyring.rs:48:12
+       |
+    48 |     pub fn store_blocking_in(
+       |            ^^^^^^^^^^^^^^^^^
+help: remove the extra argument
+       |
+283373 -     let __result: azul_core::keyring::KeyringResult = crate::unified::keyring::Keyring::store_blocking_in(namespace, key, secret, require_biometry);
+283373 +     let __result: azul_core::keyring::KeyringResult = crate::unified::keyring::Keyring::store_blocking_in(namespace, key, secret);
+       |
+
+error[E0061]: this function takes 2 arguments but 3 arguments were supplied
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:283411:55
+       |
+283411 |     let __result: azul_core::keyring::KeyringResult = crate::unified::keyring::Keyring::store_blocking(key, secret, require_biometry);
+       |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^              ---------------- unexpected argument #3 of type `bool`
+       |
+note: associated function defined here
+      --> dll/src/unified/keyring.rs:36:12
+       |
+    36 |     pub fn store_blocking(_key: AzString, _secret: AzString) -> KeyringResult {
+       |            ^^^^^^^^^^^^^^
+help: remove the extra argument
+       |
+283411 -     let __result: azul_core::keyring::KeyringResult = crate::unified::keyring::Keyring::store_blocking(key, secret, require_biometry);
+283411 +     let __result: azul_core::keyring::KeyringResult = crate::unified::keyring::Keyring::store_blocking(key, secret);
+       |
+
+error[E0061]: this function takes 3 arguments but 4 arguments were supplied
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:283452:55
+       |
+283452 | ...:KeyringResult = crate::unified::keyring::Keyring::store_quietly_in(namespace, key, secret, require_biometry);
+       |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^                         ---------------- unexpected argument #4 of type `bool`
+       |
+note: associated function defined here
+      --> dll/src/unified/keyring.rs:64:12
+       |
+    64 |     pub fn store_quietly_in(
+       |            ^^^^^^^^^^^^^^^^
+help: remove the extra argument
+       |
+283452 -     let __result: azul_core::keyring::KeyringResult = crate::unified::keyring::Keyring::store_quietly_in(namespace, key, secret, require_biometry);
+283452 +     let __result: azul_core::keyring::KeyringResult = crate::unified::keyring::Keyring::store_quietly_in(namespace, key, secret);
+       |
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:39030:18
+      |
+39030 | ...   unsafe { core::mem::transmute::<azul_core::window::WindowFlags, AzWindowFlags>(<azul_core::window::WindowFlags as Default>::default...
+      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: source type: `WindowFlags` (448 bits)
+      = note: target type: `AzWindowFlags` (288 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:70731:18
+      |
+70731 | ...   unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(<azul_layout::widgets::tabs::TabHeader as Defau...
+      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: source type: `TabHeader` (1344 bits)
+      = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:73599:18
+      |
+73599 | ...   unsafe { core::mem::transmute::<azul_layout::window_state::FullWindowState, AzFullWindowState>(<azul_layout::window_state::FullWind...
+      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: source type: `FullWindowState` (8384 bits)
+      = note: target type: `AzFullWindowState` (8192 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:73985:18
+      |
+73985 | ...   unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>(<azul_layout::widgets::tabs::TabContent as De...
+      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: source type: `TabContent` (2624 bits)
+      = note: target type: `AzTabContent` (1920 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+     --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:74123:18
+      |
+74123 | ...   unsafe { core::mem::transmute::<azul_layout::window_state::WindowCreateOptions, AzWindowCreateOptions>(<azul_layout::window_state::...
+      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = note: source type: `WindowCreateOptions` (9152 bits)
+      = note: target type: `AzWindowCreateOptions` (8960 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:198431:14
+       |
+198431 |     unsafe { core::mem::transmute::<azul_layout::window_state::WindowCreateOptions, AzWindowCreateOptions>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `WindowCreateOptions` (9152 bits)
+       = note: target type: `AzWindowCreateOptions` (8960 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:198443:14
+       |
+198443 |     unsafe { core::mem::transmute::<azul_layout::window_state::WindowCreateOptions, AzWindowCreateOptions>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `WindowCreateOptions` (9152 bits)
+       = note: target type: `AzWindowCreateOptions` (8960 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:198455:14
+       |
+198455 |     unsafe { core::mem::transmute::<azul_layout::window_state::WindowCreateOptions, AzWindowCreateOptions>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `WindowCreateOptions` (9152 bits)
+       = note: target type: `AzWindowCreateOptions` (8960 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:200692:67
+       |
+200692 |     let options: azul_layout::window_state::WindowCreateOptions = core::mem::transmute(options);
+       |                                                                   ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzWindowCreateOptions` (8960 bits)
+       = note: target type: `WindowCreateOptions` (9152 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:200710:61
+       |
+200710 |     let state: azul_layout::window_state::FullWindowState = core::mem::transmute(state);
+       |                                                             ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzFullWindowState` (8192 bits)
+       = note: target type: `FullWindowState` (8384 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:200829:14
+       |
+200829 |     unsafe { core::mem::transmute::<azul_core::window::WindowFlags, AzWindowFlags>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `WindowFlags` (448 bits)
+       = note: target type: `AzWindowFlags` (288 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:201664:14
+       |
+201664 |     unsafe { core::mem::transmute::<azul_layout::window_state::FullWindowState, AzFullWindowState>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `FullWindowState` (8384 bits)
+       = note: target type: `AzFullWindowState` (8192 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:201676:14
+       |
+201676 |     unsafe { core::mem::transmute::<azul_core::window::OptionWindowFlags, AzOptionWindowFlags>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionWindowFlags` (480 bits)
+       = note: target type: `AzOptionWindowFlags` (320 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:203268:14
+       |
+203268 |     unsafe { core::mem::transmute::<azul_layout::window_state::OptionFullWindowState, AzOptionFullWindowState>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionFullWindowState` (8448 bits)
+       = note: target type: `AzOptionFullWindowState` (8256 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219222:14
+       |
+219222 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219239:61
+       |
+219239 |     let tab_header: azul_layout::widgets::tabs::TabHeader = core::mem::transmute(tab_header);
+       |                                                             ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabHeader` (1024 bits)
+       = note: target type: `TabHeader` (1344 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219242:14
+       |
+219242 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219307:61
+       |
+219307 |     let tab_header: azul_layout::widgets::tabs::TabHeader = core::mem::transmute(tab_header);
+       |                                                             ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabHeader` (1024 bits)
+       = note: target type: `TabHeader` (1344 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219311:14
+       |
+219311 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219321:61
+       |
+219321 |     let tab_header: azul_layout::widgets::tabs::TabHeader = core::mem::transmute(tab_header);
+       |                                                             ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabHeader` (1024 bits)
+       = note: target type: `TabHeader` (1344 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219325:14
+       |
+219325 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219335:61
+       |
+219335 |     let tab_header: azul_layout::widgets::tabs::TabHeader = core::mem::transmute(tab_header);
+       |                                                             ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabHeader` (1024 bits)
+       = note: target type: `TabHeader` (1344 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219339:14
+       |
+219339 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219359:61
+       |
+219359 |     let tab_header: azul_layout::widgets::tabs::TabHeader = core::mem::transmute(tab_header);
+       |                                                             ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabHeader` (1024 bits)
+       = note: target type: `TabHeader` (1344 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219373:14
+       |
+219373 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219390:61
+       |
+219390 |     let tab_header: azul_layout::widgets::tabs::TabHeader = core::mem::transmute(tab_header);
+       |                                                             ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabHeader` (1024 bits)
+       = note: target type: `TabHeader` (1344 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219393:14
+       |
+219393 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219410:61
+       |
+219410 |     let tab_header: azul_layout::widgets::tabs::TabHeader = core::mem::transmute(tab_header);
+       |                                                             ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabHeader` (1024 bits)
+       = note: target type: `TabHeader` (1344 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219413:14
+       |
+219413 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219435:61
+       |
+219435 |     let tab_header: azul_layout::widgets::tabs::TabHeader = core::mem::transmute(tab_header);
+       |                                                             ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabHeader` (1024 bits)
+       = note: target type: `TabHeader` (1344 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:219438:14
+       |
+219438 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220166:14
+       |
+220166 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220238:56
+       |
+220238 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220242:14
+       |
+220242 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220252:56
+       |
+220252 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220256:14
+       |
+220256 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220266:56
+       |
+220266 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220270:14
+       |
+220270 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220290:56
+       |
+220290 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220314:56
+       |
+220314 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220317:14
+       |
+220317 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220339:56
+       |
+220339 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220342:14
+       |
+220342 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220352:56
+       |
+220352 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220355:14
+       |
+220355 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220377:56
+       |
+220377 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220380:14
+       |
+220380 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220390:56
+       |
+220390 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220402:56
+       |
+220402 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220421:56
+       |
+220421 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220424:14
+       |
+220424 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220446:56
+       |
+220446 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220449:14
+       |
+220449 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220466:56
+       |
+220466 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220469:14
+       |
+220469 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220510:56
+       |
+220510 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220513:14
+       |
+220513 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220523:56
+       |
+220523 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220526:14
+       |
+220526 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220536:56
+       |
+220536 |     let ribbon: azul_layout::widgets::ribbon::Ribbon = core::mem::transmute(ribbon);
+       |                                                        ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzRibbon` (15552 bits)
+       = note: target type: `Ribbon` (15872 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:220539:14
+       |
+220539 |     unsafe { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252682:14
+       |
+252682 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabContent` (2624 bits)
+       = note: target type: `AzTabContent` (1920 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252700:63
+       |
+252700 |     let tab_content: azul_layout::widgets::tabs::TabContent = core::mem::transmute(tab_content);
+       |                                                               ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabContent` (1920 bits)
+       = note: target type: `TabContent` (2624 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252704:14
+       |
+252704 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabContent` (2624 bits)
+       = note: target type: `AzTabContent` (1920 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252714:63
+       |
+252714 |     let tab_content: azul_layout::widgets::tabs::TabContent = core::mem::transmute(tab_content);
+       |                                                               ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabContent` (1920 bits)
+       = note: target type: `TabContent` (2624 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252726:63
+       |
+252726 |     let tab_content: azul_layout::widgets::tabs::TabContent = core::mem::transmute(tab_content);
+       |                                                               ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabContent` (1920 bits)
+       = note: target type: `TabContent` (2624 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252729:14
+       |
+252729 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabContent` (2624 bits)
+       = note: target type: `AzTabContent` (1920 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252753:63
+       |
+252753 |     let tab_content: azul_layout::widgets::tabs::TabContent = core::mem::transmute(tab_content);
+       |                                                               ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabContent` (1920 bits)
+       = note: target type: `TabContent` (2624 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252756:14
+       |
+252756 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabContent` (2624 bits)
+       = note: target type: `AzTabContent` (1920 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252768:14
+       |
+252768 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabContent` (2624 bits)
+       = note: target type: `AzTabContent` (1920 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252790:63
+       |
+252790 |     let tab_content: azul_layout::widgets::tabs::TabContent = core::mem::transmute(tab_content);
+       |                                                               ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzTabContent` (1920 bits)
+       = note: target type: `TabContent` (2624 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:252793:14
+       |
+252793 |     unsafe { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabContent` (2624 bits)
+       = note: target type: `AzTabContent` (1920 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:269808:14
+       |
+269808 |     unsafe { core::mem::transmute::<azul_layout::window_state::OptionFullWindowState, AzOptionFullWindowState>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionFullWindowState` (8448 bits)
+       = note: target type: `AzOptionFullWindowState` (8256 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:269818:60
+       |
+269818 |     let item: azul_layout::window_state::FullWindowState = core::mem::transmute(item);
+       |                                                            ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzFullWindowState` (8192 bits)
+       = note: target type: `FullWindowState` (8384 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:281692:74
+       |
+281692 |     let create_options: azul_layout::window_state::WindowCreateOptions = core::mem::transmute(create_options);
+       |                                                                          ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzWindowCreateOptions` (8960 bits)
+       = note: target type: `WindowCreateOptions` (9152 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:281716:71
+       |
+281716 |     let root_window: azul_layout::window_state::WindowCreateOptions = core::mem::transmute(root_window);
+       |                                                                       ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzWindowCreateOptions` (8960 bits)
+       = note: target type: `WindowCreateOptions` (9152 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:331484:14
+       |
+331484 |     unsafe { core::mem::transmute::<azul_core::window::OptionWindowFlags, AzOptionWindowFlags>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionWindowFlags` (480 bits)
+       = note: target type: `AzOptionWindowFlags` (320 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:331494:51
+       |
+331494 |     let payload: azul_core::window::WindowFlags = core::mem::transmute(payload);
+       |                                                   ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzWindowFlags` (288 bits)
+       = note: target type: `WindowFlags` (448 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:331496:14
+       |
+331496 |     unsafe { core::mem::transmute::<azul_core::window::OptionWindowFlags, AzOptionWindowFlags>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionWindowFlags` (480 bits)
+       = note: target type: `AzOptionWindowFlags` (320 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:334819:14
+       |
+334819 |     unsafe { core::mem::transmute::<azul_layout::window_state::OptionFullWindowState, AzOptionFullWindowState>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionFullWindowState` (8448 bits)
+       = note: target type: `AzOptionFullWindowState` (8256 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:334829:63
+       |
+334829 |     let payload: azul_layout::window_state::FullWindowState = core::mem::transmute(payload);
+       |                                                               ^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `AzFullWindowState` (8192 bits)
+       = note: target type: `FullWindowState` (8384 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:334831:14
+       |
+334831 |     unsafe { core::mem::transmute::<azul_layout::window_state::OptionFullWindowState, AzOptionFullWindowState>(__result) }
+       |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionFullWindowState` (8448 bits)
+       = note: target type: `AzOptionFullWindowState` (8256 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:348777:75
+       |
+348777 | ...ateDefault() -> AzWindowFlags { core::mem::transmute::<azul_core::window::WindowFlags, AzWindowFlags>(azul_core::window::WindowFlags::...
+       |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `WindowFlags` (448 bits)
+       = note: target type: `AzWindowFlags` (288 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:349173:121
+       |
+349173 | ...ndowCreateOptions { core::mem::transmute::<azul_layout::window_state::WindowCreateOptions, AzWindowCreateOptions>((*(instance  as *con...
+       |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `WindowCreateOptions` (9152 bits)
+       = note: target type: `AzWindowCreateOptions` (8960 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:349184:91
+       |
+349184 | ...ndowCreateOptions { core::mem::transmute::<azul_layout::window_state::WindowCreateOptions, AzWindowCreateOptions>(azul_layout::window_...
+       |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `WindowCreateOptions` (9152 bits)
+       = note: target type: `AzWindowCreateOptions` (8960 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:349203:109
+       |
+349203 | ... -> AzFullWindowState { core::mem::transmute::<azul_layout::window_state::FullWindowState, AzFullWindowState>((*(instance  as *const A...
+       |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `FullWindowState` (8384 bits)
+       = note: target type: `AzFullWindowState` (8192 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:349214:83
+       |
+349214 | ... -> AzFullWindowState { core::mem::transmute::<azul_layout::window_state::FullWindowState, AzFullWindowState>(azul_layout::window_stat...
+       |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `FullWindowState` (8384 bits)
+       = note: target type: `AzFullWindowState` (8192 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:368299:91
+       |
+368299 | ...AzTabHeader) -> AzTabHeader { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>((*(instance  as *const AzTabH...
+       |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:368307:71
+       |
+368307 | ...ateDefault() -> AzTabHeader { core::mem::transmute::<azul_layout::widgets::tabs::TabHeader, AzTabHeader>(azul_layout::widgets::tabs::T...
+       |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabHeader` (1344 bits)
+       = note: target type: `AzTabHeader` (1024 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:368628:82
+       |
+368628 | ... *const AzRibbon) -> AzRibbon { core::mem::transmute::<azul_layout::widgets::ribbon::Ribbon, AzRibbon>((*(instance  as *const AzRibbon...
+       |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `Ribbon` (15872 bits)
+       = note: target type: `AzRibbon` (15552 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:380706:94
+       |
+380706 | ...abContent) -> AzTabContent { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>((*(instance  as *const AzTab...
+       |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabContent` (2624 bits)
+       = note: target type: `AzTabContent` (1920 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:380714:73
+       |
+380714 | ...eDefault() -> AzTabContent { core::mem::transmute::<azul_layout::widgets::tabs::TabContent, AzTabContent>(azul_layout::widgets::tabs::...
+       |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `TabContent` (2624 bits)
+       = note: target type: `AzTabContent` (1920 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:417836:115
+       |
+417836 | ... -> AzOptionWindowFlags { core::mem::transmute::<azul_core::window::OptionWindowFlags, AzOptionWindowFlags>((*(instance  as *const AzO...
+       |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionWindowFlags` (480 bits)
+       = note: target type: `AzOptionWindowFlags` (320 bits)
+
+error[E0512]: cannot transmute between types of different sizes, or dependently-sized types
+      --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:422550:127
+       |
+422550 | ...FullWindowState { core::mem::transmute::<azul_layout::window_state::OptionFullWindowState, AzOptionFullWindowState>((*(instance  as *c...
+       |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+       |
+       = note: source type: `OptionFullWindowState` (8448 bits)
+       = note: target type: `AzOptionFullWindowState` (8256 bits)
+
+Some errors have detailed explanations: E0061, E0433, E0512, E0599.
+For more information about an error, try `rustc --explain E0061`.
+warning: `azul-dll` (lib) generated 17 warnings
+error: could not compile `azul-dll` (lib) due to 156 previous errors; 17 warnings emitted
+=== STEP wasm_dll: exit 101 ===
+=== STEP fm_a11y: cargo check -p azul-dll --no-default-features --features link-static,logging,a11y
+    Checking writeable v0.6.4
+    Checking postcard v1.1.3
+    Checking smallvec v1.15.2
+    Checking rustix v1.1.4
+    Checking uuid v1.26.0
+    Checking icu_locale_core v2.3.0
+    Checking potential_utf v0.1.6
+    Checking icu_collections v2.3.0
+    Checking euclid v0.22.14
+    Checking fixed_decimal v0.7.2
+    Checking allsorts-azul v0.17.4
+    Checking icu_provider v2.3.1
+    Checking icu_locale_fallback v2.3.0
+    Checking icu_properties v2.3.0
+    Checking icu_normalizer v2.3.0
+    Checking lyon_geom v1.0.19
+    Checking lyon_path v1.0.19
+    Checking icu_calendar v2.3.0
+    Checking idna_adapter v1.2.2
+    Checking idna v1.1.0
+    Checking curve25519-dalek v5.0.0
+    Checking polling v3.11.0
+    Checking async-io v2.6.0
+    Checking tracing v0.1.44
+    Checking accesskit v0.24.1
+    Checking icu_time v2.3.0
+    Checking async-signal v0.2.14
+    Checking async-process v2.5.0
+    Checking url v2.5.9
+    Checking icu_decimal v2.3.0
+    Checking zbus v5.19.0
+    Checking icu_plurals v2.3.0
+    Checking serde_json v1.0.151
+    Checking rustls v0.23.46
+    Checking icu_pattern v0.5.0
+    Checking regex-automata v0.4.18
+    Checking rust-fontconfig v5.2.0
+    Checking lyon_tessellation v1.0.20
+    Checking fluent-bundle v0.16.0
+    Checking icu_list v2.3.0
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking icu_datetime v2.3.0
+    Checking ed25519-dalek v3.0.0
+    Checking digest v0.10.7
+    Checking icu_casemap v2.3.0
+    Checking icu_segmenter v2.3.0
+    Checking icu_locale v2.3.1
+    Checking atspi-common v0.13.0
+    Checking icu_collator v2.3.1
+    Checking getrandom v0.4.3
+    Checking x25519-dalek v3.0.0
+    Checking lyon_algorithms v1.0.20
+    Checking time v0.3.55
+    Checking ureq v3.4.0
+    Checking sha2 v0.10.9
+    Checking image v0.25.10
+    Checking chrono v0.4.45
+    Checking lyon v1.0.19
+    Checking rustls-rustcrypto-azul v0.1.0
+    Checking icu v2.3.1
+    Checking zip v2.4.2
+    Checking fluent v0.17.0
+    Checking icu_provider_blob v2.3.0
+    Checking app_units v0.7.8
+    Checking atspi-proxies v0.13.0
+    Checking accesskit_consumer v0.36.0
+    Checking gethostname v1.1.0
+    Checking x11rb v0.13.2
+    Checking accesskit_atspi_common v0.18.1
+    Checking etagere v0.2.15
+    Checking futures-util v0.3.34
+    Checking gilrs-core-azul v0.6.9
+    Checking derive_more v2.1.1
+   Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot1/src/dll)
+warning: function `check_tool` is never used
+   --> dll/build.rs:859:4
+    |
+859 | fn check_tool(name: &str, args: &[&str], install_hint: &str) {
+    |    ^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+    Checking atspi v0.29.0
+    Checking plane-split v0.18.0
+    Checking gilrs-azul v0.11.3
+    Checking x11-clipboard v0.9.3
+    Checking accesskit_unix v0.21.1
+    Checking getrandom v0.2.17
+    Checking strum v0.28.0
+warning: `azul-dll` (build script) generated 1 warning
+    Checking webrender_api v0.62.0 (/home/fs/azul-box/slot1/src/webrender/api)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
