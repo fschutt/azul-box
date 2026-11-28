@@ -1,0 +1,10 @@
+{
+ "id": "1795833955-55db",
+ "ref": "9c9497ed98b7f59e30c7a19625f186e939edb1e2",
+ "sha": "9c9497ed98b7f59e30c7a19625f186e939edb1e2",
+ "cmd": "set -u\nfail=0\nmkdir -p demo-out\n# 2. api.json: the autofix flow twice with no drift, then the guide checks\ncargo build -r -p azul-doc || fail=1\nD=target/release/azul-doc\nfor round in 1 2; do\n  $D autofix > demo-out/autofix-$round.txt 2>&1; echo \"azul-doc autofix round $round: exit $?\"\n  $D autofix explain >> demo-out/autofix-$round.txt 2>&1\n  $D patch safe target/autofix/patches >> demo-out/autofix-$round.txt 2>&1\n  $D patch target/autofix/patches >> demo-out/autofix-$round.txt 2>&1\n  $D normalize >> demo-out/autofix-$round.txt 2>&1; echo \"azul-doc normalize round $round: exit $?\"\n  if ! git diff --quiet; then\n    echo \"DRIFT after round $round:\"; git diff --stat | tail -n 8; git diff | head -n 60; fail=1; break\n  else\n    echo \"round $round: no drift\"\n  fi\ndone\n$D check > demo-out/check-doc.txt 2>&1; s=$?; tail -n 6 demo-out/check-doc.txt; echo \"azul-doc check: exit $s\"; [ $s -eq 0 ] || fail=1\n$D check layout > demo-out/check-layout.txt 2>&1; s=$?; tail -n 6 demo-out/check-layout.txt; echo \"azul-doc check layout: exit $s\"; [ $s -eq 0 ] || fail=1\nif [ $fail -eq 0 ]; then echo \"API GATE VERDICT: PASS\"; else echo \"API GATE VERDICT: FAIL\"; fi\nexit $fail",
+ "codegen": true,
+ "artifacts": [],
+ "by": "demos",
+ "created": "2026-11-28T03:45:55+0100"
+}
