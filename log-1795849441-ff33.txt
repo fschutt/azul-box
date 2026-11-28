@@ -1,0 +1,10 @@
+box job 1795849441-ff33 on fs-To-be-filled-by-O-E-M (slot 2)
+ref: ci-wip/sidebar-drive = 806fc39743b5cff36c8fe4f3f44f9897c19ba156
+command: SIDEBAR_ONLY=autofix bash scripts/ci/sidebar_gate.sh 2>&1 | tail -80; cargo run -r -p azul-doc -- codegen all 2>&1 | tail -3; cargo check -p AzDrive --lib --tests --message-format short > azdrive-check.txt 2>&1; echo "AZDRIVE check exit $?"; grep -c "error" azdrive-check.txt; grep -E "error(\[|:)" azdrive-check.txt | sort | uniq | head -300; tail -3 azdrive-check.txt
+started: 2026-11-28T08:24:09+0100
+
+=== box: checkout ===
+$ git fetch -q origin 806fc39743b5cff36c8fe4f3f44f9897c19ba156
+$ git checkout -q -f --detach 806fc39743b5cff36c8fe4f3f44f9897c19ba156
+$ git clean -fdxq
+=== box: begins ===
