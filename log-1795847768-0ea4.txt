@@ -4,97 +4,7 @@ command: cargo test -p AzClock -p AzCalculator -p AzReader --lib --no-fail-fast 
 codegen first: yes
 started: 2026-11-28T07:36:24+0100
 
-... (919951 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidCommentEnd.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlStreamErrorVariant_InvalidCharacterData.java (920 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlStreamError.java (4944 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultRawImageDecodeImageError_Tag.java (568 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultRawImageDecodeImageErrorVariant_Ok.java (952 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultRawImageDecodeImageErrorVariant_Err.java (998 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultRawImageDecodeImageError.java (3709 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzIcuResult_Tag.java (505 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzIcuResultVariant_Ok.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzIcuResultVariant_Err.java (852 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzIcuResult.java (3987 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpError_Tag.java (651 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpErrorVariant_InvalidUrl.java (885 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpErrorVariant_ConnectionFailed.java (915 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpErrorVariant_Timeout.java (830 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpErrorVariant_TlsError.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpErrorVariant_HttpStatus.java (894 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpErrorVariant_IoError.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpErrorVariant_ResponseTooLarge.java (934 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpErrorVariant_Other.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpErrorVariant_DnsFailed.java (880 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzHttpError.java (4686 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultEmptyStructFileError_Tag.java (556 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultEmptyStructFileErrorVariant_Ok.java (983 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultEmptyStructFileErrorVariant_Err.java (938 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultEmptyStructFileError.java (3644 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultu64FileError_Tag.java (532 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultu64FileErrorVariant_Ok.java (886 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultu64FileErrorVariant_Err.java (898 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultu64FileError.java (3499 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecFileError_Tag.java (538 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecFileErrorVariant_Ok.java (899 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecFileErrorVariant_Err.java (908 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecFileError.java (3536 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFileMetadataFileError_Tag.java (559 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFileMetadataFileErrorVariant_Ok.java (941 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFileMetadataFileErrorVariant_Err.java (943 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFileMetadataFileError.java (3662 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultStringFileError_Tag.java (541 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultStringFileErrorVariant_Ok.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultStringFileErrorVariant_Err.java (913 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultStringFileError.java (3554 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDirEntryVecFileError_Tag.java (556 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDirEntryVecFileErrorVariant_Ok.java (935 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDirEntryVecFileErrorVariant_Err.java (938 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDirEntryVecFileError.java (3644 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFilePathFileError_Tag.java (547 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFilePathFileErrorVariant_Ok.java (917 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFilePathFileErrorVariant_Err.java (923 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultFilePathFileError.java (3590 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultUrlUrlParseError_Tag.java (544 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultUrlUrlParseErrorVariant_Ok.java (907 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultUrlUrlParseErrorVariant_Err.java (922 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultUrlUrlParseError.java (3568 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentError_Tag.java (554 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentErrorVariant_UselessFunctionArgument.java (997 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentErrorVariant_UnknownComponent.java (940 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentError.java (3822 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLineHeightParseError_Tag.java (549 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLineHeightParseErrorVariant_Percentage.java (979 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleLineHeightParseError.java (2371 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbError_Tag.java (523 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbErrorVariant_Ok.java (871 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbErrorVariant_Err.java (881 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultDbDbError.java (3448 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyError_Tag.java (583 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyErrorVariant_Ok.java (1029 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyErrorVariant_Err.java (991 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultGlobalHotkeyGlobalHotkeyError.java (3798 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatus_Tag.java (577 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_NotRegistered.java (905 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_Pending.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_Active.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatusVariant_Failed.java (921 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzGlobalHotkeyStatus.java (4210 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsg_Tag.java (536 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsgVariant_WriteBack.java (927 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsgVariant_Update.java (943 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzThreadReceiveMsg.java (3790 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldType_Tag.java (820 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_String.java (870 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_Bool.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_I32.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_I64.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_U32.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_U64.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_Usize.java (865 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_F32.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_F64.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_ColorU.java (870 bytes)
+... (929994 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_CssProperty.java (895 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_ImageRef.java (880 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzComponentFieldTypeVariant_FontRef.java (875 bytes)
@@ -8415,3 +8325,64 @@ started: 2026-11-28T07:36:24+0100
 
 All language bindings generated successfully.
 === box: begins ===
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: rust-lld: error: undefined symbol: AzPdf_computePaginationWithPolicy
+          >>> referenced by azreader.2a9d708c09afd991-cgu.05
+          >>>               /home/fs/azul-box/slot1/target/debug/deps/azreader-2ea110d1db24f97b.azreader.2a9d708c09afd991-cgu.05.rcgu.o:(azul::__ffi_external::__dll_api_inner::dll::AzPdf::compute_pagination_with_policy::hc9aa5600884e9fd0)
+          
+          rust-lld: error: undefined symbol: AzXml_encodeText
+          >>> referenced by azreader.2a9d708c09afd991-cgu.05
+          >>>               /home/fs/azul-box/slot1/target/debug/deps/azreader-2ea110d1db24f97b.azreader.2a9d708c09afd991-cgu.05.rcgu.o:(azul::__ffi_external::__dll_api_inner::dll::AzXml::encode_text::h44e118776d991d31)
+          
+          rust-lld: error: undefined symbol: AzXml_createFromHtml
+          >>> referenced by azreader.2a9d708c09afd991-cgu.05
+          >>>               /home/fs/azul-box/slot1/target/debug/deps/azreader-2ea110d1db24f97b.azreader.2a9d708c09afd991-cgu.05.rcgu.o:(azul::__ffi_external::__dll_api_inner::dll::AzXml::create_from_html::ha7e96c87a255664f)
+          
+          rust-lld: error: undefined symbol: AzFluentLocalizerHandle_createDefault
+          >>> referenced by azul.a01686c282d7c1db-cgu.0
+          >>>               azul.azul.a01686c282d7c1db-cgu.0.rcgu.o:(_$LT$azul..__ffi_external..__dll_api_inner..dll..AzFluentLocalizerHandle$u20$as$u20$core..default..Default$GT$::default::h5c508ee2585f0d88) in archive /home/fs/azul-box/slot1/target/debug/deps/libazul.rlib
+          
+          rust-lld: error: undefined symbol: AzRawImage_thumbnail
+          >>> referenced by azul.a01686c282d7c1db-cgu.0
+          >>>               azul.azul.a01686c282d7c1db-cgu.0.rcgu.o:(azul::__ffi_external::__dll_api_inner::dll::AzRawImage::thumbnail::hf1540aab879af9ec) in archive /home/fs/azul-box/slot1/target/debug/deps/libazul.rlib
+          
+          rust-lld: error: undefined symbol: AzAbi_getHash
+          >>> referenced by azul.a01686c282d7c1db-cgu.0
+          >>>               azul.azul.a01686c282d7c1db-cgu.0.rcgu.o:(azul::__ffi_external::__dll_api_inner::dll::az_abi_check_slow::h8bd8010675af90bb) in archive /home/fs/azul-box/slot1/target/debug/deps/libazul.rlib
+          collect2: error: ld returned 1 exit status
+          
+
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "-m64" "/tmp/rustczTd52J/symbols.o" "<17 object files omitted>" "-Wl,--as-needed" "-Wl,-Bstatic" "<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/lib/{libtest-*,libgetopts-*,librustc_std_workspace_std-*}.rlib" "/home/fs/azul-box/slot1/target/debug/deps/{libchrono_tz-2b31422010e6133e,libphf-1797d228667823e0,libphf_shared-4849d098432d03d2,libsiphasher-96af7a962a805b1c,libazul_appkit-b92d58d27a1da22e,libcsv-7ac0768143e2b905,libryu-896acbe612ef18c4,libcsv_core-a53563ded6a61d9b,libminisign_verify-fc83bbc53342e8d1,libazul_icons_haiku-727c6ec5e12fd8b4,libfluent_syntax-4f6adb1005b35a4f,libthiserror-dc97da394a2437f9,libazul,libgetrandom-3b1b48b64da4f564,libazul_pim-30b2db645fb1a05f,libazul_storage-dd2254d79c392cf4,libblake3-cf547557a17e4f84,libconstant_time_eq-037339f61ff1e25b,libcpufeatures-497971764f61c624,libarrayvec-32a81caff2ca8d4f,liblibc-aac4d80a1e94f37c,libroxmltree-759f2848f4ab8724,libmd5-fdcdce76f0111908,libdigest-e74143530a91ca79,libconst_oid-1482373313ef14b5,libcrypto_common-4680904538f3d784,libblock_buffer-a75539b16d1e4dde,libhybrid_array-896ef873be9f8030,libunicode_normalization-2c27613cfbcb0178,libtinyvec-ff3436f40d65432d,libtinyvec_macros-9dee1bfbfaa64126,libhmac-e4a98048ac2ef8c8,libsha2-6d3de0c702ee9777,libcpufeatures-d6e7fca4961384d3,libcfg_if-4656dff064cb7c4e,libdigest-6f88778701ecedb3,libsubtle-a82f29968eb37b99,libblock_buffer-b454659b9d2b7356,libcrypto_common-e96f2a180d495849,libgeneric_array-faca389dd83eb8b5,libtypenum-6f6d9f635b863ef9,libazlin_contract-bd1f8cdb143ca1f4,libserde_json-06cd969236f2e36b,libmemchr-395157341afdd29b,libitoa-8cb07ff91a44205e,libzmij-c0c544c88504527c,libbase64-b0dfb19cfde36d21,libserde-2dd0d02c11346033,libserde_core-86f49c80bd7363d7,libchrono-e859a36e22fd7f7a,libiana_time_zone-5b071a783616488a,libnum_traits-3ac71ab701eee7a5}.rlib" "<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-Wl,-Bdynamic" "-lazul" "-lgcc_s" "-lutil" "-lrt" "-lpthread" "-lm" "-ldl" "-lc" "-L" "/tmp/rustczTd52J/raw-dylibs" "-B<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/bin/gcc-ld" "-fuse-ld=lld" "-Wl,--eh-frame-hdr" "-Wl,-z,noexecstack" "-L" "/home/fs/azul-box/slot1/target/debug/build/blake3-d056945b3eb8bbf4/out" "-L" "/usr/lib" "-L" "<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/lib" "-o" "/home/fs/azul-box/slot1/target/debug/deps/azclock-f8811b7a8fafa0e8" "-Wl,--gc-sections" "-pie" "-Wl,-z,relro,-z,now" "-Wl,--strip-debug" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: rust-lld: error: undefined symbol: AzFluentLocalizerHandle_createDefault
+          >>> referenced by azul.a01686c282d7c1db-cgu.0
+          >>>               azul.azul.a01686c282d7c1db-cgu.0.rcgu.o:(_$LT$azul..__ffi_external..__dll_api_inner..dll..AzFluentLocalizerHandle$u20$as$u20$core..default..Default$GT$::default::h5c508ee2585f0d88) in archive /home/fs/azul-box/slot1/target/debug/deps/libazul.rlib
+          
+          rust-lld: error: undefined symbol: AzAbi_getHash
+          >>> referenced by azul.a01686c282d7c1db-cgu.0
+          >>>               azul.azul.a01686c282d7c1db-cgu.0.rcgu.o:(azul::__ffi_external::__dll_api_inner::dll::az_abi_check_slow::h8bd8010675af90bb) in archive /home/fs/azul-box/slot1/target/debug/deps/libazul.rlib
+          collect2: error: ld returned 1 exit status
+          
+
+error: linking with `cc` failed: exit status: 1
+  |
+  = note:  "cc" "-m64" "/tmp/rustcfD1vPd/symbols.o" "<17 object files omitted>" "-Wl,--as-needed" "-Wl,-Bstatic" "<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/lib/{libtest-*,libgetopts-*,librustc_std_workspace_std-*}.rlib" "/home/fs/azul-box/slot1/target/debug/deps/{libbigdecimal-162d794d8e693188,liblibm-5bf5112237c54fd1,libnum_bigint-814e9f2548d7ef76,libnum_integer-272be845d0e5ee70,libazul_appkit-b92d58d27a1da22e,libcsv-7ac0768143e2b905,libryu-896acbe612ef18c4,libcsv_core-a53563ded6a61d9b,libminisign_verify-fc83bbc53342e8d1,libazul_icons_haiku-727c6ec5e12fd8b4,libfluent_syntax-4f6adb1005b35a4f,libthiserror-dc97da394a2437f9,libazul_pim-30b2db645fb1a05f,libchrono-e859a36e22fd7f7a,libiana_time_zone-5b071a783616488a,libnum_traits-3ac71ab701eee7a5,libazul,libgetrandom-3b1b48b64da4f564,libazul_storage-dd2254d79c392cf4,libblake3-cf547557a17e4f84,libconstant_time_eq-037339f61ff1e25b,libcpufeatures-497971764f61c624,libarrayvec-32a81caff2ca8d4f,liblibc-aac4d80a1e94f37c,libroxmltree-759f2848f4ab8724,libmd5-fdcdce76f0111908,libdigest-e74143530a91ca79,libconst_oid-1482373313ef14b5,libcrypto_common-4680904538f3d784,libblock_buffer-a75539b16d1e4dde,libhybrid_array-896ef873be9f8030,libunicode_normalization-2c27613cfbcb0178,libtinyvec-ff3436f40d65432d,libtinyvec_macros-9dee1bfbfaa64126,libhmac-e4a98048ac2ef8c8,libsha2-6d3de0c702ee9777,libcpufeatures-d6e7fca4961384d3,libcfg_if-4656dff064cb7c4e,libdigest-6f88778701ecedb3,libsubtle-a82f29968eb37b99,libblock_buffer-b454659b9d2b7356,libcrypto_common-e96f2a180d495849,libgeneric_array-faca389dd83eb8b5,libtypenum-6f6d9f635b863ef9,libazlin_contract-bd1f8cdb143ca1f4,libserde_json-06cd969236f2e36b,libmemchr-395157341afdd29b,libitoa-8cb07ff91a44205e,libzmij-c0c544c88504527c,libserde-2dd0d02c11346033,libserde_core-86f49c80bd7363d7,libbase64-b0dfb19cfde36d21}.rlib" "<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/lib/{libstd-*,libpanic_unwind-*,libobject-*,libmemchr-*,libaddr2line-*,libgimli-*,libcfg_if-*,librustc_demangle-*,libstd_detect-*,libhashbrown-*,librustc_std_workspace_alloc-*,libminiz_oxide-*,libadler2-*,libunwind-*,liblibc-*,librustc_std_workspace_core-*,liballoc-*,libcore-*,libcompiler_builtins-*}.rlib" "-Wl,-Bdynamic" "-lazul" "-lgcc_s" "-lutil" "-lrt" "-lpthread" "-lm" "-ldl" "-lc" "-L" "/tmp/rustcfD1vPd/raw-dylibs" "-B<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/bin/gcc-ld" "-fuse-ld=lld" "-Wl,--eh-frame-hdr" "-Wl,-z,noexecstack" "-L" "/home/fs/azul-box/slot1/target/debug/build/blake3-d056945b3eb8bbf4/out" "-L" "/usr/lib" "-L" "<sysroot>/lib/rustlib/x86_64-unknown-linux-gnu/lib" "-o" "/home/fs/azul-box/slot1/target/debug/deps/azcalculator-a22d26cb59bc29c9" "-Wl,--gc-sections" "-pie" "-Wl,-z,relro,-z,now" "-Wl,--strip-debug" "-nodefaultlibs"
+  = note: some arguments are omitted. use `--verbose` to show all linker arguments
+  = note: rust-lld: error: undefined symbol: AzFluentLocalizerHandle_createDefault
+          >>> referenced by azul.a01686c282d7c1db-cgu.0
+          >>>               azul.azul.a01686c282d7c1db-cgu.0.rcgu.o:(_$LT$azul..__ffi_external..__dll_api_inner..dll..AzFluentLocalizerHandle$u20$as$u20$core..default..Default$GT$::default::h5c508ee2585f0d88) in archive /home/fs/azul-box/slot1/target/debug/deps/libazul.rlib
+          
+          rust-lld: error: undefined symbol: AzAbi_getHash
+          >>> referenced by azul.a01686c282d7c1db-cgu.0
+          >>>               azul.azul.a01686c282d7c1db-cgu.0.rcgu.o:(azul::__ffi_external::__dll_api_inner::dll::az_abi_check_slow::h8bd8010675af90bb) in archive /home/fs/azul-box/slot1/target/debug/deps/libazul.rlib
+          collect2: error: ld returned 1 exit status
+          
+
+warning: `AzReader` (lib test) generated 1 warning
+error: could not compile `AzReader` (lib test) due to 1 previous error; 1 warning emitted
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `AzClock` (lib test) due to 1 previous error
+error: could not compile `AzCalculator` (lib test) due to 1 previous error
+=== box: finished with exit 0 ===
