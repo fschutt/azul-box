@@ -1,0 +1,10 @@
+{
+ "id": "1795848776-79e7",
+ "ref": "6f91b5a78a973595921a8dc7bf15e8b0e41e39f7",
+ "sha": "6f91b5a78a973595921a8dc7bf15e8b0e41e39f7",
+ "cmd": "set -o pipefail; cargo build -p azul-dll --features build-dll 2>&1 | tail -2; D=$(mktemp -d); cp target/debug/libazul.so $D/ && export AZ_LINK_PATH=$D; cargo test -p AzClock --lib --no-fail-fast 2>&1 | grep -E \"^(error|warning: unused)|^test result|FAILED|panicked|^  --> |^error\\[\" | head -60",
+ "codegen": true,
+ "artifacts": [],
+ "by": "wp-e1",
+ "created": "2026-11-28T07:52:56+0100"
+}
