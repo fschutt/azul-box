@@ -1,0 +1,10 @@
+box job 1795849104-b9f7 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: ci-wip/sidebar = e8c32f6dae3dfe16b2d33e523c6dfd2f10044f61
+command: cargo test -p azul-layout --lib --features "azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater" --no-fail-fast -- widgets:: dom_lint 2>&1 | grep -E "^test result|FAILED|panicked|failures:|^    widgets|^error" | head -80
+started: 2026-11-28T08:20:13+0100
+
+=== box: checkout ===
+$ git fetch -q origin e8c32f6dae3dfe16b2d33e523c6dfd2f10044f61
+$ git checkout -q -f --detach e8c32f6dae3dfe16b2d33e523c6dfd2f10044f61
+$ git clean -fdxq
+=== box: begins ===
