@@ -3,15 +3,7 @@ ref: ci-wip/sidebar = 285f25aff5f7b3d77ae153b12bf4cea295d284a4
 command: SIDEBAR_ONLY=dll_check,widgets_check,doc_check bash scripts/ci/sidebar_gate.sh
 started: 2026-11-28T08:44:52+0100
 
-... (953298 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Toggle.java (949 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Choice.java (917 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Number.java (917 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Text.java (895 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Path.java (895 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Color.java (948 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Shortcut.java (977 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Slider.java (917 bytes)
+... (954207 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValueVariant_Radio.java (912 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzShellSettingValue.java (4592 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzXmlNodeChild_Tag.java (520 bytes)
@@ -8434,6 +8426,27 @@ note: the lint level is defined here
 warning: `azul-layout` (lib) generated 1 warning
     Finished `release` profile [optimized + debuginfo] target(s) in 2.08s
      Running `/home/fs/azul-box/slot2/target/release/azul-doc check`
+[ok] api.json layout matches source (field order + types in sync)
+[ok] double-drop invariant: no aggregate carries a mirror `impl Drop`
+[ok] all FFI-exposed structs are #[repr(C)]
+[ok] no orphaned wiring functions or unreferenced glue
+[ok] examples reference no removed/renamed API symbols
+[ok] every guide link, anchor and documented path resolves
+[ok] every type api.json references is a type api.json defines
+
+azul-doc check: PASSED
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.95s
+     Running `/home/fs/azul-box/slot2/target/release/azul-doc check layout`
 [ok] api.json layout matches source (field order + types in sync)
 [ok] double-drop invariant: no aggregate carries a mirror `impl Drop`
 [ok] all FFI-exposed structs are #[repr(C)]
