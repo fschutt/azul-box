@@ -4,7 +4,364 @@ command: MOBILE_APPS_ONLY=dll_check,apps_check,dll_default_tests,srcgate,clippy,
 codegen first: yes
 started: 2026-11-28T03:30:49+0100
 
-... (2236862 bytes of the start of the output left out)
+... (10029726 bytes of the start of the output left out)
+    |                                             ^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut v4l2_format` as `*mut v4l2_format`
+   --> dll/src/desktop/extra/camera/v4l2.rs:385:42
+    |
+385 |         if (f.ioctl)(fd, vidioc_s_fmt(), &mut fmt as *mut _ as *mut c_void) < 0 {
+    |                                          ^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut v4l2_streamparm` as `*mut v4l2_streamparm`
+   --> dll/src/desktop/extra/camera/v4l2.rs:415:47
+    |
+415 |             if (f.ioctl)(fd, vidioc_s_parm(), &mut parm as *mut _ as *mut c_void) < 0 {
+    |                                               ^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut v4l2_requestbuffers` as `*mut v4l2_requestbuffers`
+   --> dll/src/desktop/extra/camera/v4l2.rs:436:44
+    |
+436 |         if (f.ioctl)(fd, vidioc_reqbufs(), &mut req as *mut _ as *mut c_void) < 0 || req.count == 0
+    |                                            ^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
+   --> dll/src/desktop/extra/camera/v4l2.rs:448:49
+    |
+448 |             if (f.ioctl)(fd, vidioc_querybuf(), &mut buf as *mut _ as *mut c_void) < 0 {
+    |                                                 ^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
+   --> dll/src/desktop/extra/camera/v4l2.rs:469:45
+    |
+469 |             if (f.ioctl)(fd, vidioc_qbuf(), &mut buf as *mut _ as *mut c_void) < 0 {
+    |                                             ^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut i32` as `*mut i32`
+   --> dll/src/desktop/extra/camera/v4l2.rs:477:45
+    |
+477 |         if (f.ioctl)(fd, vidioc_streamon(), &mut ty as *mut _ as *mut c_void) < 0 {
+    |                                             ^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
+   --> dll/src/desktop/extra/camera/v4l2.rs:515:50
+    |
+515 |             if (f.ioctl)(cam.fd, vidioc_dqbuf(), &mut buf as *mut _ as *mut c_void) >= 0 {
+    |                                                  ^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
+   --> dll/src/desktop/extra/camera/v4l2.rs:542:50
+    |
+542 |         let _ = (f.ioctl)(cam.fd, vidioc_qbuf(), &mut buf as *mut _ as *mut c_void);
+    |                                                  ^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut i32` as `*mut i32`
+   --> dll/src/desktop/extra/camera/v4l2.rs:569:55
+    |
+569 |         let _ = (f.ioctl)(cam.fd, vidioc_streamoff(), &mut ty as *mut _ as *mut c_void);
+    |                                                       ^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&unsafe extern "C" fn()` as `*const unsafe extern "C" fn()`
+   --> dll/src/desktop/extra/screencap/dmabuf.rs:234:12
+    |
+234 |     Some(*(&p as *const PFN as *const T))
+    |            ^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `fn(f32) -> f32 {kpa_to_hpa}` as `fn(f32) -> f32`
+   --> dll/src/desktop/extra/sensors/linux.rs:122:22
+    |
+122 |                 Some(units::kpa_to_hpa as fn(f32) -> f32),
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `fn(f32) -> f32 {m_to_cm}` as `fn(f32) -> f32`
+   --> dll/src/desktop/extra/sensors/linux.rs:127:22
+    |
+127 |                 Some(units::m_to_cm as fn(f32) -> f32),
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `fn(f32) -> f32 {rad_to_deg}` as `fn(f32) -> f32`
+   --> dll/src/desktop/extra/sensors/linux.rs:133:22
+    |
+133 |                 Some(units::rad_to_deg as fn(f32) -> f32),
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial numeric cast: `u64` as `u64`
+   --> dll/src/desktop/extra/window_activation.rs:175:25
+    |
+175 |                 window: window as _,
+    |                         ^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_error_handler}` as `unsafe extern "C" fn(*mut libc::c_void, *mut desktop::global_hotkey::x11::XErrorEvent) -> i32`
+   --> dll/src/desktop/global_hotkey/x11.rs:417:55
+    |
+417 |             let previous = (x.set_error_handler)(Some(grab_error_handler as XErrorHandler));
+    |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul.long-type-513458890001637163.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_error_handler}` as `unsafe extern "C" fn(*mut libc::c_void, *mut desktop::global_hotkey::x11::XErrorEvent) -> i32`
+   --> dll/src/desktop/global_hotkey/x11.rs:436:59
+    |
+436 |                 let previous = (x.set_error_handler)(Some(grab_error_handler as XErrorHandler));
+    |                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul.long-type-513458890001637163.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `&desktop::global_hotkey::x11::XEvent` as `*const desktop::global_hotkey::x11::XEvent`
+   --> dll/src/desktop/global_hotkey/x11.rs:503:29
+    |
+503 |                 let key = &*(&event as *const XEvent).cast::<XKeyEvent>();
+    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {pump_timer_marker_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+   --> dll/src/desktop/shell2/common/capability_pump.rs:271:9
+    |
+271 |         pump_timer_marker_callback as TimerCallbackType,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul.long-type-5950007258242606953.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {one_shot_pass_marker_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+   --> dll/src/desktop/shell2/common/capability_pump.rs:322:9
+    |
+322 |         one_shot_pass_marker_callback as TimerCallbackType,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul.long-type-7853404293924749111.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `&LayoutWindow` as `*const LayoutWindow`
+    --> dll/src/desktop/shell2/common/event.rs:4292:25
+     |
+4292 |             Some(lw) => lw as *const LayoutWindow,
+     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {auto_scroll_timer_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+     --> dll/src/desktop/shell2/common/event.rs:10037:29
+      |
+10037 | ...                   auto_scroll_timer_callback as TimerCallbackType,
+      |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul.long-type-1633550627728162275.txt'
+      = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `&DocumentEditEventProvider` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12400:34
+      |
+12400 |             event_providers.push(p as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&TextInputManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12405:34
+      |
+12405 |             event_providers.push(tm as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&SensorManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12406:34
+      |
+12406 |             event_providers.push(sm as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&GamepadManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12407:34
+      |
+12407 |             event_providers.push(gm as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&GeolocationManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12408:34
+      |
+12408 |             event_providers.push(geo as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&PermissionManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12409:34
+      |
+12409 |             event_providers.push(pm as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&BiometricManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12410:34
+      |
+12410 |             event_providers.push(bm as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&KeyringManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12411:34
+      |
+12411 |             event_providers.push(km as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&EyedropperManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12412:34
+      |
+12412 |             event_providers.push(ed as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&ScrollManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12413:34
+      |
+12413 |             event_providers.push(scroll as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&TextEditManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12414:34
+      |
+12414 |             event_providers.push(te as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&DeviceEventManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12415:34
+      |
+12415 |             event_providers.push(dev as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&GestureAndDragManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12416:34
+      |
+12416 |             event_providers.push(dial as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&MediaSessionManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12417:34
+      |
+12417 |             event_providers.push(media as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&MediaPlayerManager` as `&dyn EventProvider`
+     --> dll/src/desktop/shell2/common/event.rs:12418:34
+      |
+12418 |             event_providers.push(player as &dyn azul_core::events::EventProvider);
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&InputInterpreterInfo<'_>` as `*const InputInterpreterInfo<'_>`
+     --> dll/src/desktop/shell2/common/event.rs:13182:17
+      |
+13182 |                 &info as *const InputInterpreterInfo as *const InputInterpreterInfo<'static>;
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `extern "C" fn(i32) {on_quit_signal}` as `extern "C" fn(i32)`
+  --> dll/src/desktop/shell2/common/session_end.rs:48:39
+   |
+48 |                 action.sa_sigaction = on_quit_signal as extern "C" fn(libc::c_int) as usize;
+   |                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial numeric cast: `i8` as `i8`
+   --> dll/src/desktop/shell2/linux/common/compose.rs:254:26
+    |
+254 |         let mut stack = [0 as c_char; COMPOSED_STACK_BYTES];
+    |                          ^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial numeric cast: `i8` as `i8`
+   --> dll/src/desktop/shell2/linux/common/compose.rs:265:29
+    |
+265 |         let mut heap = vec![0 as c_char; needed + 1];
+    |                             ^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&DBusObjectPathVTable` as `*const DBusObjectPathVTable`
+  --> dll/src/desktop/shell2/linux/gnome_menu/protocol_impl.rs:69:13
+   |
+69 |             &vtable as *const _,
+   |             ^^^^^^^^^^^^^^^^^^^
+   |
+   = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&DBusObjectPathVTable` as `*const DBusObjectPathVTable`
+   --> dll/src/desktop/shell2/linux/gnome_menu/protocol_impl.rs:120:13
+    |
+120 |             &vtable as *const _,
+    |             ^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut u32` as `*mut u32`
+   --> dll/src/desktop/shell2/linux/gnome_menu/protocol_impl.rs:218:17
+    |
+218 |                 &mut value as *mut u32 as *mut c_void,
+    |                 ^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
 
 warning: trivial cast: `&*const i8` as `*const *const i8`
    --> dll/src/desktop/shell2/linux/gnome_menu/protocol_impl.rs:387:13
@@ -1342,6 +1699,128 @@ warning: trivial numeric cast: `u64` as `u64`
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
 
+warning: trivial cast: `std::sync::Arc<HttpFetch>` as `std::sync::Arc<dyn byte_source::RangeFetch>`
+   --> dll/src/desktop/extra/byte_source.rs:377:13
+    |
+377 |             Arc::new(HttpFetch::new(url, &client)) as Arc<dyn RangeFetch>
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `std::sync::Arc<FakeServer>` as `std::sync::Arc<dyn byte_source::RangeFetch>`
+    --> dll/src/desktop/extra/byte_source.rs:1036:17
+     |
+1036 |                 server as Arc<dyn RangeFetch>
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `fn(f32) -> f32 {extra::sensors::units::kpa_to_hpa}` as `fn(f32) -> f32`
+   --> dll/src/desktop/extra/sensors/linux.rs:122:22
+    |
+122 |                 Some(units::kpa_to_hpa as fn(f32) -> f32),
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `fn(f32) -> f32 {extra::sensors::units::m_to_cm}` as `fn(f32) -> f32`
+   --> dll/src/desktop/extra/sensors/linux.rs:127:22
+    |
+127 |                 Some(units::m_to_cm as fn(f32) -> f32),
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `fn(f32) -> f32 {extra::sensors::units::rad_to_deg}` as `fn(f32) -> f32`
+   --> dll/src/desktop/extra/sensors/linux.rs:133:22
+    |
+133 |                 Some(units::rad_to_deg as fn(f32) -> f32),
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `std::sync::Arc<Fake>` as `std::sync::Arc<dyn ModelFetch>`
+   --> dll/src/desktop/extra/speech/builtin/model_test.rs:138:34
+    |
+138 |     ModelStore::new(&TEST_MODEL, Arc::clone(fake) as Arc<dyn ModelFetch>, Some(dir.to_path_buf()))
+    |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `std::sync::Arc<Fake>` as `std::sync::Arc<dyn ModelFetch>`
+   --> dll/src/desktop/extra/speech/builtin/model_test.rs:383:46
+    |
+383 |     let store = ModelStore::new(&TEST_MODEL, Arc::clone(&fake) as Arc<dyn ModelFetch>, None);
+    |                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `std::sync::Arc<Fake>` as `std::sync::Arc<dyn ModelFetch>`
+   --> dll/src/desktop/extra/speech/builtin/model_test.rs:401:47
+    |
+401 |     let store = ModelStore::new(&PLAIN_MODEL, Arc::clone(&fake) as Arc<dyn ModelFetch>, Some(dir.clone()));
+    |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_error_handler}` as `unsafe extern "C" fn(*mut libc::c_void, *mut desktop::global_hotkey::x11::XErrorEvent) -> i32`
+   --> dll/src/desktop/global_hotkey/x11.rs:417:55
+    |
+417 |             let previous = (x.set_error_handler)(Some(grab_error_handler as XErrorHandler));
+    |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-16291857041102889507.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_error_handler}` as `unsafe extern "C" fn(*mut libc::c_void, *mut desktop::global_hotkey::x11::XErrorEvent) -> i32`
+   --> dll/src/desktop/global_hotkey/x11.rs:436:59
+    |
+436 |                 let previous = (x.set_error_handler)(Some(grab_error_handler as XErrorHandler));
+    |                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-16291857041102889507.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {pump_timer_marker_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+   --> dll/src/desktop/shell2/common/capability_pump.rs:271:9
+    |
+271 |         pump_timer_marker_callback as TimerCallbackType,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-14237614177255571215.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {one_shot_pass_marker_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+   --> dll/src/desktop/shell2/common/capability_pump.rs:322:9
+    |
+322 |         one_shot_pass_marker_callback as TimerCallbackType,
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-11295515982868047804.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `&azul_layout::LayoutWindow` as `*const azul_layout::LayoutWindow`
+    --> dll/src/desktop/shell2/common/event.rs:4292:25
+     |
+4292 |             Some(lw) => lw as *const LayoutWindow,
+     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {auto_scroll_timer_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+     --> dll/src/desktop/shell2/common/event.rs:10037:29
+      |
+10037 | ...                   auto_scroll_timer_callback as TimerCallbackType,
+      |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-13453930068459416998.txt'
+      = note: consider using `--verbose` to print the full type name to the console
+
 warning[E0133]: call to unsafe function is unsafe and requires unsafe block
    --> dll/src/desktop/extra/keyring/linux.rs:198:18
     |
@@ -1564,6 +2043,62 @@ warning[E0133]: call to unsafe function is unsafe and requires unsafe block
     |
     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
     = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning: trivial cast: `&mut FakeTable` as `*mut FakeTable`
+   --> dll/src/desktop/shell2/linux/common/compose.rs:472:19
+    |
+472 |         let ptr = (&mut *table) as *mut FakeTable as *mut xkb_compose_state;
+    |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut FakeTable` as `*mut FakeTable`
+   --> dll/src/desktop/shell2/linux/common/compose.rs:593:23
+    |
+593 |             let ptr = (&mut *backing) as *mut FakeTable as *mut xkb_compose_state;
+    |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut FakeTable` as `*mut FakeTable`
+   --> dll/src/desktop/shell2/linux/common/compose.rs:629:19
+    |
+629 |         let ptr = (&mut *backing) as *mut FakeTable as *mut xkb_compose_state;
+    |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut shell2::linux::wayland::defines::wl_array` as `*mut shell2::linux::wayland::defines::wl_array`
+    --> dll/src/desktop/shell2/linux/wayland/events.rs:4985:50
+     |
+4985 |             unsafe { held_keycodes_from_wl_array(&mut array as *mut wl_array as *mut c_void) };
+     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut shell2::linux::wayland::defines::wl_array` as `*mut shell2::linux::wayland::defines::wl_array`
+    --> dll/src/desktop/shell2/linux/wayland/events.rs:5003:50
+     |
+5003 |             unsafe { held_keycodes_from_wl_array(&mut array as *mut wl_array as *mut c_void) };
+     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&mut shell2::linux::wayland::defines::wl_array` as `*mut shell2::linux::wayland::defines::wl_array`
+    --> dll/src/desktop/shell2/linux/wayland/events.rs:5019:50
+     |
+5019 |             unsafe { held_keycodes_from_wl_array(&mut empty as *mut wl_array as *mut c_void) }
+     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `&shell2::linux::LinuxWindow` as `*const shell2::linux::LinuxWindow`
+   --> dll/src/desktop/shell2/linux/mod.rs:121:45
+    |
+121 |         if core::ptr::eq(heir.cast_const(), &*closing as *const LinuxWindow) {
+    |                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
 
 warning[E0133]: call to unsafe function `desktop::shell2::linux::system_style::getuid` is unsafe and requires unsafe block
    --> dll/src/desktop/shell2/linux/system_style.rs:596:5
@@ -2621,6 +3156,46 @@ warning[E0133]: call to unsafe function is unsafe and requires unsafe block
     |
     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
     = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {shift_left_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+    --> dll/src/desktop/shell2/headless/mod.rs:8358:17
+     |
+8358 |                 shift_left_timer as azul_layout::timer::TimerCallbackType,
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-18345130077600003389.txt'
+     = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, CallbackInfo, ...) -> ... {keep_query}` as `extern "C" fn(azul_core::refany::RefAny, CallbackInfo, TextInputState) -> OnTextInputReturn`
+    --> dll/src/desktop/shell2/headless/mod.rs:8402:51
+     |
+8402 |                 .with_on_text_input(data.clone(), keep_query as TextInputOnTextInputCallbackType)
+     |                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-15000540212768843136.txt'
+     = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {shift_left_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+    --> dll/src/desktop/shell2/headless/mod.rs:8444:17
+     |
+8444 |                 shift_left_timer as azul_layout::timer::TimerCallbackType,
+     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-18345130077600003389.txt'
+     = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, CallbackInfo, usize) -> Update {on_ribbon_tab}` as `extern "C" fn(azul_core::refany::RefAny, CallbackInfo, usize) -> azul_core::callbacks::Update`
+    --> dll/src/desktop/shell2/headless/mod.rs:9677:13
+     |
+9677 |             on_ribbon_tab as azul_layout::widgets::ribbon::RibbonOnTabClickCallbackType,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-12669760405978079678.txt'
+     = note: consider using `--verbose` to print the full type name to the console
 
 warning[E0133]: call to unsafe function `std::intrinsics::transmute` is unsafe and requires unsafe block
    --> dll/src/desktop/shell2/linux/wayland/dlopen.rs:759:26
@@ -4297,6 +4872,16 @@ warning[E0133]: call to unsafe function `desktop::shell2::linux::wayland::dlopen
      = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
      = note: consult the function's documentation for information on how to avoid undefined behavior
 
+warning: trivial cast: `extern "C" fn(RefAny, CallbackInfo, ...) -> ... {keep_editor_state}` as `extern "C" fn(RefAny, CallbackInfo, RichTextEditorState) -> Update`
+     --> dll/src/desktop/shell2/headless/mod.rs:10402:47
+      |
+10402 |                 .with_on_change(data.clone(), keep_editor_state as RichTextEditorOnChangeCallbackType)
+      |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-594476403359970637.txt'
+      = note: consider using `--verbose` to print the full type name to the console
+
 warning[E0133]: call to unsafe function `std::intrinsics::transmute` is unsafe and requires unsafe block
     --> dll/src/desktop/shell2/linux/wayland/dlopen.rs:1420:55
      |
@@ -4596,6 +5181,16 @@ warning[E0133]: call to unsafe function is unsafe and requires unsafe block
      |
      = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
      = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {test_timer_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+     --> dll/src/desktop/shell2/headless/mod.rs:13306:13
+      |
+13306 |             test_timer_callback as azul_layout::timer::TimerCallbackType,
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-14400406781082941768.txt'
+      = note: consider using `--verbose` to print the full type name to the console
 
 warning[E0133]: call to unsafe function is unsafe and requires unsafe block
     --> dll/src/desktop/shell2/linux/wayland/events.rs:2121:15
@@ -5120,6 +5715,16 @@ note: an unsafe function restricts its caller, but its body is safe by default
 2992 | | ) {
      | |_^
 
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {debug_click_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+   --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:722:13
+    |
+722 |             debug_click_timer as azul_layout::timer::TimerCallbackType,
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-8036201465112971934.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
 warning[E0133]: call to unsafe function is unsafe and requires unsafe block
     --> dll/src/desktop/shell2/linux/wayland/events.rs:2997:5
      |
@@ -5128,6 +5733,64 @@ warning[E0133]: call to unsafe function is unsafe and requires unsafe block
      |
      = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
      = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning: trivial cast: `extern "C" fn(RefAny, RefAny, CallbackInfo) -> ... {work_written_back}` as `extern "C" fn(RefAny, RefAny, CallbackInfo) -> Update`
+   --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:781:13
+    |
+781 |             work_written_back as azul_layout::thread::WriteBackCallbackType,
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-12190461912588424408.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(azul_core::refany::RefAny, ThreadSender, ThreadReceiver) {work_on_a_thread}` as `extern "C" fn(azul_core::refany::RefAny, ThreadSender, ThreadReceiver)`
+   --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:810:13
+    |
+810 |             work_on_a_thread as azul_layout::thread::ThreadCallbackType,
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+
+warning: trivial cast: `extern "C" fn(RefAny, RefAny, ...) -> ... {menu_work_written_back}` as `extern "C" fn(RefAny, RefAny, CallbackInfo) -> Update`
+   --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:865:13
+    |
+865 |             menu_work_written_back as azul_layout::thread::WriteBackCallbackType,
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-10926705194712087318.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, ThreadSender, ...) {menu_work_on_a_thread}` as `extern "C" fn(azul_core::refany::RefAny, ThreadSender, ThreadReceiver)`
+   --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:892:13
+    |
+892 |             menu_work_on_a_thread as azul_layout::thread::ThreadCallbackType,
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-3072928956090806421.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {saved_search_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+    --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:1022:13
+     |
+1022 |             saved_search_timer as azul_layout::timer::TimerCallbackType,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-8239639857098420386.txt'
+     = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {debug_drag_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+    --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:1370:13
+     |
+1370 |             debug_drag_timer as azul_layout::timer::TimerCallbackType,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-7749040209202100199.txt'
+     = note: consider using `--verbose` to print the full type name to the console
 
 warning[E0133]: call to unsafe function is unsafe and requires unsafe block
     --> dll/src/desktop/shell2/linux/wayland/events.rs:5170:13
@@ -5170,6 +5833,16 @@ warning[E0133]: call to unsafe function is unsafe and requires unsafe block
      |
      = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
      = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {debug_drag_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+    --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:1410:13
+     |
+1410 |             debug_drag_timer as azul_layout::timer::TimerCallbackType,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-7749040209202100199.txt'
+     = note: consider using `--verbose` to print the full type name to the console
 
 warning[E0133]: call to unsafe function is unsafe and requires unsafe block
     --> dll/src/desktop/shell2/linux/wayland/events.rs:5203:5
@@ -5226,6 +5899,16 @@ warning[E0133]: call to unsafe function is unsafe and requires unsafe block
      |
      = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
      = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {debug_drag_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+    --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:1447:13
+     |
+1447 |             debug_drag_timer as azul_layout::timer::TimerCallbackType,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-7749040209202100199.txt'
+     = note: consider using `--verbose` to print the full type name to the console
 
 warning[E0133]: call to unsafe function is unsafe and requires unsafe block
     --> dll/src/desktop/shell2/linux/wayland/events.rs:5468:17
@@ -5297,6 +5980,36 @@ warning[E0133]: call to unsafe function is unsafe and requires unsafe block
      |
      = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
      = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {debug_double_click_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+    --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:1541:13
+     |
+1541 |             debug_double_click_timer as azul_layout::timer::TimerCallbackType,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-4066739484122477623.txt'
+     = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {debug_double_click_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+    --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:1653:13
+     |
+1653 |             debug_double_click_timer as azul_layout::timer::TimerCallbackType,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-4066739484122477623.txt'
+     = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {debug_click_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+    --> dll/src/desktop/shell2/headless/tests/e2e_host.rs:1741:13
+     |
+1741 |             debug_click_timer as azul_layout::timer::TimerCallbackType,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: cast can be replaced by coercion; this might require a temporary variable
+     = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-8036201465112971934.txt'
+     = note: consider using `--verbose` to print the full type name to the console
 
 warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
    --> dll/src/desktop/shell2/linux/wayland/screencopy.rs:520:10
@@ -5487,6 +6200,16 @@ warning[E0133]: call to unsafe function `desktop::shell2::linux::wayland::screen
     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
     = note: consult the function's documentation for information on how to avoid undefined behavior
 
+warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {press_like_a_screen_reader}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+   --> dll/src/desktop/shell2/headless/tests/request_resumes.rs:202:13
+    |
+202 |             press_like_a_screen_reader as azul_layout::timer::TimerCallbackType,
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: cast can be replaced by coercion; this might require a temporary variable
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-248413226889919832.txt'
+    = note: consider using `--verbose` to print the full type name to the console
+
 warning[E0133]: call to unsafe function `desktop::shell2::linux::wayland::screencopy::state` is unsafe and requires unsafe block
    --> dll/src/desktop/shell2/linux/wayland/screencopy.rs:626:14
     |
@@ -5571,6 +6294,16 @@ note: an unsafe function restricts its caller, but its body is safe by default
 670 | unsafe extern "C" fn on_frame_failed(data: *mut c_void, _: *mut c_void, reason: u32) {
     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+warning: trivial cast: `extern "C" fn(RefAny, RefAny, ...) -> ... {record_final_write_back}` as `extern "C" fn(RefAny, RefAny, CallbackInfo) -> Update`
+  --> dll/src/desktop/shell2/headless/tests/thread_stop.rs:85:9
+   |
+85 |         record_final_write_back as WriteBackCallbackType,
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: cast can be replaced by coercion; this might require a temporary variable
+   = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-1484544396484115186.txt'
+   = note: consider using `--verbose` to print the full type name to the console
+
 warning: value assigned to `hung_up` is never read
     --> dll/src/desktop/shell2/linux/wayland/mod.rs:1248:17
      |
@@ -5578,6 +6311,16 @@ warning: value assigned to `hung_up` is never read
      |                 ^^^^^^^
      |
      = help: maybe it is overwritten before being read?
+
+warning: trivial cast: `extern "C" fn(RefAny, RefAny) -> RefAny {keep_held}` as `extern "C" fn(RefAny, RefAny) -> RefAny`
+  --> dll/src/desktop/shell2/headless/tests/dataset_merge_repoint.rs:73:34
+   |
+73 |             .with_merge_callback(keep_held as DatasetMergeCallbackType)
+   |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: cast can be replaced by coercion; this might require a temporary variable
+   = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-16332888745329203384.txt'
+   = note: consider using `--verbose` to print the full type name to the console
 
 warning[E0133]: call to unsafe function `std::intrinsics::transmute` is unsafe and requires unsafe block
     --> dll/src/desktop/shell2/linux/wayland/mod.rs:9267:30
@@ -5672,6 +6415,46 @@ warning[E0133]: call to unsafe function is unsafe and requires unsafe block
      |
      = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
      = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {child_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+     --> dll/src/desktop/shell2/headless/mod.rs:16999:33
+      |
+16999 |             Timer::create(data, child_timer as azul_layout::timer::TimerCallbackType, get_time),
+      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-4341414095524255203.txt'
+      = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, CallbackInfo) -> Update {child_created}` as `extern "C" fn(azul_core::refany::RefAny, CallbackInfo) -> azul_core::callbacks::Update`
+     --> dll/src/desktop/shell2/headless/mod.rs:17038:35
+      |
+17038 |             Some(Callback::create(child_created as azul_layout::callbacks::CallbackType)).into();
+      |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-1299766870916396652.txt'
+      = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, TimerCallbackInfo) -> ... {refresh_all_timer}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
+     --> dll/src/desktop/shell2/headless/mod.rs:17120:17
+      |
+17120 |                 refresh_all_timer as azul_layout::timer::TimerCallbackType,
+      |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-314790160338727301.txt'
+      = note: consider using `--verbose` to print the full type name to the console
+
+warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {child_refreshing_everything}` as `extern "C" fn(azul_core::refany::RefAny, CallbackInfo) -> azul_core::callbacks::Update`
+     --> dll/src/desktop/shell2/headless/mod.rs:17142:13
+      |
+17142 |             child_refreshing_everything as azul_layout::callbacks::CallbackType,
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+      = help: cast can be replaced by coercion; this might require a temporary variable
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot1/target/debug/deps/azul-fc8ea9c0c34d70c7.long-type-2001483125495633723.txt'
+      = note: consider using `--verbose` to print the full type name to the console
 
 warning[E0133]: call to unsafe function `libc::dlsym` is unsafe and requires unsafe block
   --> dll/src/desktop/shell2/linux/x11/dlopen.rs:61:19
@@ -9336,6 +10119,22 @@ warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(De
 474 | | }
     | |_^
 
+warning: non-binding let on a type that has a destructor
+  --> dll/src/desktop/extra/audio/decode.rs:88:13
+   |
+88 |             let _ = (bytes, extension);
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider binding to an unused variable to avoid immediately dropping the value
+   |
+88 |             let _unused = (bytes, extension);
+   |                  ++++++
+help: consider immediately dropping the value
+   |
+88 -             let _ = (bytes, extension);
+88 +             drop((bytes, extension));
+   |
+
 warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
    --> dll/src/desktop/extra/audio/decode.rs:592:1
     |
@@ -9582,111 +10381,53 @@ help: consider immediately dropping the value
 248 +         drop(client.call("Stop", &()));
     |
 
-warning: unreachable `pub` item
-  --> dll/src/desktop/extra/map/mvt.rs:26:1
-   |
-26 | pub struct Extent {
-   | ---^^^^^^^^^^^^^^
-   | |
-   | help: consider restricting its visibility: `pub(super)`
-   |
-   = help: or consider exporting it for use by other crates
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/extra/iroh/mod.rs:138:13
+    |
+138 |             let _ = config;
+    |             ^^^^^^^^^^^^^^^
+    |
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+138 |             let _unused = config;
+    |                  ++++++
+help: consider immediately dropping the value
+    |
+138 -             let _ = config;
+138 +             drop(config);
+    |
 
-warning: unreachable `pub` item
-  --> dll/src/desktop/extra/map/mvt.rs:58:1
-   |
-58 |   pub fn calculate_extent(
-   |   ^--
-   |   |
-   |  _help: consider restricting its visibility: `pub(super)`
-   | |
-59 | |     longitude: f64,
-60 | |     latitude: f64,
-61 | |     scale: u32,
-...  |
-64 | |     projection: &str,
-65 | | ) -> Result<Extent, String> {
-   | |___________________________^
-   |
-   = help: or consider exporting it for use by other crates
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/extra/iroh/mod.rs:197:13
+    |
+197 |             let _ = ticket;
+    |             ^^^^^^^^^^^^^^^
+    |
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+197 |             let _unused = ticket;
+    |                  ++++++
+help: consider immediately dropping the value
+    |
+197 -             let _ = ticket;
+197 +             drop(ticket);
+    |
 
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/map/mvt.rs:132:1
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/extra/iroh/mod.rs:240:13
     |
-132 | pub fn calculate_zoom_level(scale: u32) -> u32 {
-    | ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    | |
-    | help: consider restricting its visibility: `pub(super)`
+240 |             let _ = (endpoint_id, addresses, relay_url, half_close, timeout_secs);
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/map/mvt.rs:162:1
+help: consider binding to an unused variable to avoid immediately dropping the value
     |
-162 |   pub fn get_tile_coordinates_for_extent(
-    |   ^--
-    |   |
-    |  _help: consider restricting its visibility: `pub(super)`
-    | |
-163 | |     extent: &Extent,
-164 | |     zoom: u32,
-165 | | ) -> Result<Vec<TileCoord>, String> {
-    | |___________________________________^
+240 |             let _unused = (endpoint_id, addresses, relay_url, half_close, timeout_secs);
+    |                  ++++++
+help: consider immediately dropping the value
     |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/map/mvt.rs:197:1
+240 -             let _ = (endpoint_id, addresses, relay_url, half_close, timeout_secs);
+240 +             drop((endpoint_id, addresses, relay_url, half_close, timeout_secs));
     |
-197 |   pub fn tile_coords_to_urls(
-    |   ^--
-    |   |
-    |  _help: consider restricting its visibility: `pub(super)`
-    | |
-198 | |     base_url: &str,
-199 | |     tile_coords: &[TileCoord],
-200 | | ) -> BTreeMap<TileCoord, String> {
-    | |________________________________^
-    |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/map/mvt.rs:313:1
-    |
-313 | pub fn stitch_features_to_collection(features: Vec<Feature>) -> FeatureCollection {
-    | ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    | |
-    | help: consider restricting its visibility: `pub(super)`
-    |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/map/mvt.rs:357:1
-    |
-357 | pub fn lat_lng_to_tile(lat: f64, lng: f64, zoom: u32) -> TileCoord {
-    | ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    | |
-    | help: consider restricting its visibility: `pub(super)`
-    |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/map/mvt.rs:552:1
-    |
-552 |   pub fn tile_pixel_to_lat_lng(
-    |   ^--
-    |   |
-    |  _help: consider restricting its visibility: `pub(super)`
-    | |
-553 | |     tile_x_pixel: f32,
-554 | |     tile_y_pixel: f32,
-555 | |     z: u32,
-556 | |     tile_global_x: u32,
-557 | |     tile_global_y: u32,
-558 | | ) -> (f64, f64) {
-    | |_______________^
-    |
-    = help: or consider exporting it for use by other crates
 
 warning: non-binding let on a type that has a destructor
    --> dll/src/desktop/extra/media_keys/linux.rs:482:21
@@ -9704,89 +10445,103 @@ help: consider immediately dropping the value
 482 +                     drop(CONN.set(conn));
     |
 
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/pdf/mod.rs:439:5
-    |
-439 |     pub fn write_json(json: &Json) -> U8Vec {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
-    |
-    = help: or consider exporting it for use by other crates
+warning: non-binding let on a type that has a destructor
+  --> dll/src/desktop/extra/pdf/mod.rs:92:9
+   |
+92 |         let _ = (dom, page_width_px, page_height_px);
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider binding to an unused variable to avoid immediately dropping the value
+   |
+92 |         let _unused = (dom, page_width_px, page_height_px);
+   |              ++++++
+help: consider immediately dropping the value
+   |
+92 -         let _ = (dom, page_width_px, page_height_px);
+92 +         drop((dom, page_width_px, page_height_px));
+   |
 
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/pdf/mod.rs:450:5
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/extra/pdf/mod.rs:171:13
     |
-450 |     pub fn read_json(bytes: &[u8]) -> Json {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
+171 |             let _ = (callback_info, dom, page_width_px, page_height_px);
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
-    = help: or consider exporting it for use by other crates
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+171 |             let _unused = (callback_info, dom, page_width_px, page_height_px);
+    |                  ++++++
+help: consider immediately dropping the value
+    |
+171 -             let _ = (callback_info, dom, page_width_px, page_height_px);
+171 +             drop((callback_info, dom, page_width_px, page_height_px));
+    |
 
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/pdf/mod.rs:668:5
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/extra/pdf/mod.rs:220:13
     |
-668 |     pub fn dom_to_bytes(dom: Dom, page_w_px: f32, page_h_px: f32) -> Vec<u8> {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
+220 | /             let _ = (
+221 | |                 styled_dom,
+222 | |                 page_width_px,
+223 | |                 page_height_px,
+224 | |                 font_cache,
+225 | |                 image_cache,
+226 | |             );
+    | |______________^
     |
-    = help: or consider exporting it for use by other crates
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+220 |             let _unused = (
+    |                  ++++++
+help: consider immediately dropping the value
+    |
+220 ~             drop((
+221 |                 styled_dom,
+...
+225 |                 image_cache,
+226 ~             ));
+    |
 
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/pdf/mod.rs:695:5
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/extra/pdf/mod.rs:304:13
     |
-695 |       pub fn dom_to_bytes_with(
-    |       ^--
-    |       |
-    |  _____help: consider restricting its visibility: `pub(super)`
-    | |
-696 | |         dom: Dom,
-697 | |         page_w_px: f32,
-698 | |         page_h_px: f32,
-699 | |         font_manager: &mut azul_layout::font_traits::FontManager<azul_css::props::basic::FontRef>,
-700 | |         image_cache: &azul_core::resources::ImageCache,
-701 | |     ) -> Vec<u8> {
-    | |________________^
-    |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/pdf/mod.rs:719:5
-    |
-719 |       pub fn styled_dom_pagination_with_policy(
-    |       ^--
-    |       |
-    |  _____help: consider restricting its visibility: `pub(super)`
-    | |
-720 | |         styled_dom: &azul_core::styled_dom::StyledDom,
-721 | |         page_w_px: f32,
-722 | |         page_h_px: f32,
+304 | /             let _ = (
+305 | |                 styled_dom,
+306 | |                 page_width_px,
+307 | |                 page_height_px,
 ...   |
-725 | |         policy: azul_layout::solver3::page_breaks::BreakPolicy,
-726 | |     ) -> Option<azul_layout::resource_handles::PaginationAnalysis> {
-    | |__________________________________________________________________^
+310 | |                 policy,
+311 | |             );
+    | |______________^
     |
-    = help: or consider exporting it for use by other crates
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+304 |             let _unused = (
+    |                  ++++++
+help: consider immediately dropping the value
+    |
+304 ~             drop((
+305 |                 styled_dom,
+...
+310 |                 policy,
+311 ~             ));
+    |
 
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/pdf/mod.rs:793:5
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/extra/pdf/parsed.rs:305:13
     |
-793 |       pub fn styled_dom_to_bytes_with(
-    |       ^--
-    |       |
-    |  _____help: consider restricting its visibility: `pub(super)`
-    | |
-794 | |         styled_dom: azul_core::styled_dom::StyledDom,
-795 | |         page_w_px: f32,
-796 | |         page_h_px: f32,
-797 | |         font_manager: &mut azul_layout::font_traits::FontManager<azul_css::props::basic::FontRef>,
-798 | |         image_cache: &azul_core::resources::ImageCache,
-799 | |     ) -> Vec<u8> {
-    | |________________^
+305 |             let _ = (values, stamps, flatten);
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
-    = help: or consider exporting it for use by other crates
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+305 |             let _unused = (values, stamps, flatten);
+    |                  ++++++
+help: consider immediately dropping the value
+    |
+305 -             let _ = (values, stamps, flatten);
+305 +             drop((values, stamps, flatten));
+    |
 
 warning: non-binding let on a type that has a destructor
    --> dll/src/desktop/extra/permission/linux.rs:156:13
@@ -10048,329 +10803,21 @@ help: consider immediately dropping the value
 384 +     drop(std::fs::create_dir_all(&dir));
     |
 
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/sqlite/mod.rs:904:5
-    |
-904 |     pub struct Handle {
-    |     ---^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
-    |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/sqlite/mod.rs:913:5
-    |
-913 |     pub fn block_on<F: Future>(mut fut: F) -> F::Output {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
-    |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/sqlite/mod.rs:935:5
-    |
-935 |     pub fn open(path: &str) -> Option<Handle> {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
-    |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/sqlite/mod.rs:982:5
-    |
-982 |     pub fn db_to_value(v: &DbValue) -> Value {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
-    |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/sqlite/mod.rs:992:5
-    |
-992 |     pub fn value_to_db(v: Value) -> DbValue {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
-    |
-    = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1011:5
-     |
-1011 |     pub fn ensure_meta_tables(state: &mut DbState) -> Result<(), DbError> {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1026:5
-     |
-1026 |     pub fn meta_get(state: &DbState, key: &str) -> Option<String> {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1040:5
-     |
-1040 |     pub fn meta_get_u64(state: &DbState, key: &str) -> u64 {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1046:5
-     |
-1046 |     pub fn meta_set(state: &DbState, key: &str, value: &str) -> Result<(), DbError> {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1064:5
-     |
-1064 |     pub fn ensure_store(state: &mut DbState, store: &str) -> Result<(), DbError> {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1149:5
-     |
-1149 |       pub fn put(
-     |       ^--
-     |       |
-     |  _____help: consider restricting its visibility: `pub(super)`
-     | |
-1150 | |         state: &mut DbState,
-1151 | |         store: &str,
-1152 | |         key: &DbValue,
-1153 | |         value: Option<&DbValue>,
-1154 | |         modified: u64,
-1155 | |     ) -> Result<(), DbError> {
-     | |____________________________^
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1176:5
-     |
-1176 |       pub fn write_row(
-     |       ^--
-     |       |
-     |  _____help: consider restricting its visibility: `pub(super)`
-     | |
-1177 | |         state: &DbState,
-1178 | |         store: &str,
-1179 | |         key: &DbValue,
-...    |
-1182 | |         dirty: bool,
-1183 | |     ) -> Result<(), DbError> {
-     | |____________________________^
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1202:5
-     |
-1202 |       pub fn read_row(
-     |       ^--
-     |       |
-     |  _____help: consider restricting its visibility: `pub(super)`
-     | |
-1203 | |         state: &DbState,
-1204 | |         store: &str,
-1205 | |         key: &DbValue,
-1206 | |     ) -> Result<Option<(Option<DbValue>, u64, bool)>, DbError> {
-     | |______________________________________________________________^
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1238:5
-     |
-1238 |     pub fn get(state: &DbState, store: &str, key: &DbValue) -> Result<Option<DbValue>, DbError> {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1289:5
-     |
-1289 |       pub fn iterate(
-     |       ^--
-     |       |
-     |  _____help: consider restricting its visibility: `pub(super)`
-     | |
-1290 | |         state: &DbState,
-1291 | |         store: &str,
-1292 | |         range: &DbKeyRange,
-1293 | |         limit: u32,
-1294 | |     ) -> Result<DbRows, DbError> {
-     | |________________________________^
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1310:5
-     |
-1310 |       pub fn query_index(
-     |       ^--
-     |       |
-     |  _____help: consider restricting its visibility: `pub(super)`
-     | |
-1311 | |         state: &DbState,
-1312 | |         store: &str,
-1313 | |         index: &str,
-1314 | |         range: &DbKeyRange,
-1315 | |         limit: u32,
-1316 | |     ) -> Result<DbRows, DbError> {
-     | |________________________________^
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1340:5
-     |
-1340 |     pub fn pending_push_ops(state: &DbState) -> u64 {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1353:5
-     |
-1353 |     pub fn user_stores(state: &DbState) -> Vec<String> {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1369:5
-     |
-1369 |     pub fn local_bytes_used(state: &DbState) -> u64 {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1385:5
-     |
-1385 |     pub fn enforce_budget(state: &mut DbState) {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1410:5
-     |
-1410 |       pub fn unpushed_ops(
-     |       ^--
-     |       |
-     |  _____help: consider restricting its visibility: `pub(super)`
-     | |
-1411 | |         state: &DbState,
-1412 | |     ) -> Result<Vec<(u64, String, DbValue, Option<DbValue>, u64)>, DbError> {
-     | |___________________________________________________________________________^
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1442:5
-     |
-1442 |       pub fn mark_pushed(
-     |       ^--
-     |       |
-     |  _____help: consider restricting its visibility: `pub(super)`
-     | |
-1443 | |         state: &DbState,
-1444 | |         upto_seq: u64,
-1445 | |         pushed: &[(u64, String, DbValue, Option<DbValue>, u64)],
-1446 | |     ) -> Result<(), DbError> {
-     | |____________________________^
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1466:5
-     |
-1466 |     pub fn in_scope(scope: Option<&DbScope>, store: &str, key: &DbValue) -> bool {
-     |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |     |
-     |     help: consider restricting its visibility: `pub(super)`
-     |
-     = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-    --> dll/src/desktop/extra/sqlite/mod.rs:1678:5
-     |
-1678 |       pub fn run(
-     |       ^--
-     |       |
-     |  _____help: consider restricting its visibility: `pub(super)`
-     | |
-1679 | |         state: &mut DbState,
-1680 | |         scope: Option<&DbScope>,
-1681 | |     ) -> Vec<(AzString, DbValue, Option<DbValue>)> {
-     | |__________________________________________________^
-     |
-     = help: or consider exporting it for use by other crates
-
 warning: non-binding let on a type that has a destructor
-    --> dll/src/desktop/extra/sqlite/mod.rs:1812:17
-     |
-1812 |                 let _ = engine::meta_set(state, "pull_cursor", &text);
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
+   --> dll/src/desktop/extra/sqlite/mod.rs:427:13
+    |
+427 |             let _ = config;
+    |             ^^^^^^^^^^^^^^^
+    |
 help: consider binding to an unused variable to avoid immediately dropping the value
-     |
-1812 |                 let _unused = engine::meta_set(state, "pull_cursor", &text);
-     |                      ++++++
+    |
+427 |             let _unused = config;
+    |                  ++++++
 help: consider immediately dropping the value
-     |
-1812 -                 let _ = engine::meta_set(state, "pull_cursor", &text);
-1812 +                 drop(engine::meta_set(state, "pull_cursor", &text));
-     |
-
-warning: non-binding let on a type that has a destructor
-    --> dll/src/desktop/extra/sqlite/mod.rs:1816:9
-     |
-1816 |         let _ = engine::meta_set(state, "last_synced_ms", &state.last_synced_ms.to_string());
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: consider binding to an unused variable to avoid immediately dropping the value
-     |
-1816 |         let _unused = engine::meta_set(state, "last_synced_ms", &state.last_synced_ms.to_string());
-     |              ++++++
-help: consider immediately dropping the value
-     |
-1816 -         let _ = engine::meta_set(state, "last_synced_ms", &state.last_synced_ms.to_string());
-1816 +         drop(engine::meta_set(state, "last_synced_ms", &state.last_synced_ms.to_string()));
-     |
+    |
+427 -             let _ = config;
+427 +             drop(config);
+    |
 
 warning: non-binding let on a type that has a destructor
    --> dll/src/desktop/extra/video_codec/mod.rs:300:25
@@ -10488,6 +10935,22 @@ warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(De
 287 | | }
     | |_^
 
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/extra/video_codec/container.rs:489:13
+    |
+489 |             let _ = sample;
+    |             ^^^^^^^^^^^^^^^
+    |
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+489 |             let _unused = sample;
+    |                  ++++++
+help: consider immediately dropping the value
+    |
+489 -             let _ = sample;
+489 +             drop(sample);
+    |
+
 warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
    --> dll/src/desktop/extra/video_codec/container.rs:576:1
     |
@@ -10497,96 +10960,21 @@ warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(De
 579 | | }
     | |_^
 
-warning: unreachable `pub` item
-  --> dll/src/desktop/extra/video_codec/decode_vulkan.rs:36:1
-   |
-36 | pub struct VulkanVideoDecoder {
-   | ---^^^^^^^^^^^^^^^^^^^^^^^^^^
-   | |
-   | help: consider restricting its visibility: `pub(super)`
-   |
-   = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-  --> dll/src/desktop/extra/video_codec/decode_vulkan.rs:50:5
-   |
-50 |     pub fn open_h264() -> Option<Self> {
-   |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-   |     |
-   |     help: consider restricting its visibility: `pub(super)`
-
-warning: unreachable `pub` item
-  --> dll/src/desktop/extra/video_codec/decode_vulkan.rs:93:5
-   |
-93 |     pub fn set_output_format(&mut self, format: RawImageFormat) {
-   |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-   |     |
-   |     help: consider restricting its visibility: `pub(super)`
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/video_codec/decode_vulkan.rs:100:5
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/extra/video_codec/stream.rs:105:9
     |
-100 |     pub fn decode(&mut self, annexb: &[u8]) -> Vec<VideoFrame> {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/video_codec/decode_vulkan.rs:120:5
+105 |         let _ = (init, recv);
+    |         ^^^^^^^^^^^^^^^^^^^^^
     |
-120 |     pub fn flush(&mut self) -> Vec<VideoFrame> {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
-
-warning: unreachable `pub` item
-  --> dll/src/desktop/extra/video_codec/encode_vulkan.rs:57:1
-   |
-57 | pub struct VulkanVideoEncoder {
-   | ---^^^^^^^^^^^^^^^^^^^^^^^^^^
-   | |
-   | help: consider restricting its visibility: `pub(super)`
-   |
-   = help: or consider exporting it for use by other crates
-
-warning: unreachable `pub` item
-  --> dll/src/desktop/extra/video_codec/encode_vulkan.rs:71:5
-   |
-71 |     pub fn open(width: u32, height: u32, bitrate_kbps: u32) -> Result<Self, String> {
-   |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-   |     |
-   |     help: consider restricting its visibility: `pub(super)`
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/video_codec/encode_vulkan.rs:143:5
+help: consider binding to an unused variable to avoid immediately dropping the value
     |
-143 |     pub fn bitrate_kbps(&self) -> u32 {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/video_codec/encode_vulkan.rs:150:5
+105 |         let _unused = (init, recv);
+    |              ++++++
+help: consider immediately dropping the value
     |
-150 |     pub fn set_bitrate(&mut self, kbps: u32) {
-    |     ---^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |     |
-    |     help: consider restricting its visibility: `pub(super)`
-
-warning: unreachable `pub` item
-   --> dll/src/desktop/extra/video_codec/encode_vulkan.rs:163:5
+105 -         let _ = (init, recv);
+105 +         drop((init, recv));
     |
-163 |       pub fn encode(
-    |       ^--
-    |       |
-    |  _____help: consider restricting its visibility: `pub(super)`
-    | |
-164 | |         &mut self,
-165 | |         frame: &VideoFrame,
-166 | |         force_keyframe: bool,
-167 | |         micros: Option<i64>,
-168 | |     ) -> Vec<u8> {
-    | |________________^
 
 warning: unreachable `pub` item
    --> dll/src/desktop/extra/video_codec/provision.rs:185:5
@@ -11057,198 +11445,6 @@ warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(De
 92 | |     pub text: GpuTextRendering,
 93 | | }
    | |_^
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:203:5
-    |
-203 |     let _ = stream.flush();
-    |     ^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-203 |     let _unused = stream.flush();
-    |          ++++++
-help: consider immediately dropping the value
-    |
-203 -     let _ = stream.flush();
-203 +     drop(stream.flush());
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:204:5
-    |
-204 |     let _ = stream.shutdown(std::net::Shutdown::Write);
-    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-204 |     let _unused = stream.shutdown(std::net::Shutdown::Write);
-    |          ++++++
-help: consider immediately dropping the value
-    |
-204 -     let _ = stream.shutdown(std::net::Shutdown::Write);
-204 +     drop(stream.shutdown(std::net::Shutdown::Write));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:531:13
-    |
-531 |             let _ = stream.write_all(header.as_bytes());
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-531 |             let _unused = stream.write_all(header.as_bytes());
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-531 -             let _ = stream.write_all(header.as_bytes());
-531 +             drop(stream.write_all(header.as_bytes()));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:532:13
-    |
-532 |             let _ = stream.write_all(body.as_bytes());
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-532 |             let _unused = stream.write_all(body.as_bytes());
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-532 -             let _ = stream.write_all(body.as_bytes());
-532 +             drop(stream.write_all(body.as_bytes()));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:533:13
-    |
-533 |             let _ = stream.flush();
-    |             ^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-533 |             let _unused = stream.flush();
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-533 -             let _ = stream.flush();
-533 +             drop(stream.flush());
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:534:13
-    |
-534 |             let _ = stream.shutdown(std::net::Shutdown::Write);
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-534 |             let _unused = stream.shutdown(std::net::Shutdown::Write);
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-534 -             let _ = stream.shutdown(std::net::Shutdown::Write);
-534 +             drop(stream.shutdown(std::net::Shutdown::Write));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:564:13
-    |
-564 |             let _ = stream.write_all(header.as_bytes());
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-564 |             let _unused = stream.write_all(header.as_bytes());
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-564 -             let _ = stream.write_all(header.as_bytes());
-564 +             drop(stream.write_all(header.as_bytes()));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:565:13
-    |
-565 |             let _ = stream.write_all(body.as_bytes());
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-565 |             let _unused = stream.write_all(body.as_bytes());
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-565 -             let _ = stream.write_all(body.as_bytes());
-565 +             drop(stream.write_all(body.as_bytes()));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:566:13
-    |
-566 |             let _ = stream.flush();
-    |             ^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-566 |             let _unused = stream.flush();
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-566 -             let _ = stream.flush();
-566 +             drop(stream.flush());
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:567:13
-    |
-567 |             let _ = stream.shutdown(std::net::Shutdown::Write);
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-567 |             let _unused = stream.shutdown(std::net::Shutdown::Write);
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-567 -             let _ = stream.shutdown(std::net::Shutdown::Write);
-567 +             drop(stream.shutdown(std::net::Shutdown::Write));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:592:5
-    |
-592 |     let _ = stream.flush();
-    |     ^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-592 |     let _unused = stream.flush();
-    |          ++++++
-help: consider immediately dropping the value
-    |
-592 -     let _ = stream.flush();
-592 +     drop(stream.flush());
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/common/debug_server/platform.rs:593:5
-    |
-593 |     let _ = stream.shutdown(std::net::Shutdown::Write);
-    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-593 |     let _unused = stream.shutdown(std::net::Shutdown::Write);
-    |          ++++++
-help: consider immediately dropping the value
-    |
-593 -     let _ = stream.shutdown(std::net::Shutdown::Write);
-593 +     drop(stream.shutdown(std::net::Shutdown::Write));
-    |
 
 warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
     --> dll/src/desktop/shell2/common/event.rs:1664:1
@@ -18581,68 +18777,20 @@ warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(De
     | |_^
 
 warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/run.rs:165:17
+   --> dll/src/desktop/shell2/run.rs:474:9
     |
-165 |                 let _ = tx.send(res);
-    |                 ^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-165 |                 let _unused = tx.send(res);
-    |                      ++++++
-help: consider immediately dropping the value
-    |
-165 -                 let _ = tx.send(res);
-165 +                 drop(tx.send(res));
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/run.rs:179:5
-    |
-179 |     let _ = std::fs::create_dir_all(target_dir);
-    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+474 |         let _ = (config, settings, startup);
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
 help: consider binding to an unused variable to avoid immediately dropping the value
     |
-179 |     let _unused = std::fs::create_dir_all(target_dir);
-    |          ++++++
+474 |         let _unused = (config, settings, startup);
+    |              ++++++
 help: consider immediately dropping the value
     |
-179 -     let _ = std::fs::create_dir_all(target_dir);
-179 +     drop(std::fs::create_dir_all(target_dir));
+474 -         let _ = (config, settings, startup);
+474 +         drop((config, settings, startup));
     |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/shell2/run.rs:238:13
-    |
-238 |             let _ = std::fs::write(&log_path, log_content);
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-238 |             let _unused = std::fs::write(&log_path, log_content);
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-238 -             let _ = std::fs::write(&log_path, log_content);
-238 +             drop(std::fs::write(&log_path, log_content));
-    |
-
-warning: non-binding let on a type that has a destructor
-    --> dll/src/desktop/shell2/run.rs:3174:17
-     |
-3174 |                 let _ = handle.join();
-     |                 ^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: consider binding to an unused variable to avoid immediately dropping the value
-     |
-3174 |                 let _unused = handle.join();
-     |                      ++++++
-help: consider immediately dropping the value
-     |
-3174 -                 let _ = handle.join();
-3174 +                 drop(handle.join());
-     |
 
 warning: non-binding let on a type that has a destructor
    --> dll/src/desktop/notifications/linux.rs:820:17
@@ -18689,6 +18837,22 @@ warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(De
 239 | | }
     | |_^
 
+warning: non-binding let on a type that has a destructor
+  --> dll/src/unified/video_codec.rs:84:9
+   |
+84 |         let _ = bytes;
+   |         ^^^^^^^^^^^^^^
+   |
+help: consider binding to an unused variable to avoid immediately dropping the value
+   |
+84 |         let _unused = bytes;
+   |              ++++++
+help: consider immediately dropping the value
+   |
+84 -         let _ = bytes;
+84 +         drop(bytes);
+   |
+
 warning: unreachable `pub` item
       --> /home/fs/azul-box/slot1/target/codegen/dll_api_internal.rs:440466:9
        |
@@ -18699,943 +18863,151 @@ warning: unreachable `pub` item
        |
        = help: or consider exporting it for use by other crates
 
-For more information about this error, try `rustc --explain E0133`.
-warning: `azul-dll` (lib) generated 2752 warnings (run `cargo fix --lib -p azul-dll` to apply 1407 suggestions)
-    Finished `dev` profile [unoptimized] target(s) in 6m 18s
-=== STEP dll_check: exit 0 ===
-=== STEP apps_check: cargo check -p azul-appkit -p AzPaint -p AzMaps -p AzMeet -p AzWriter -p AzWidgets --lib --profile test --features azul-appkit/azul ===
-   Compiling syn v2.0.119
-   Compiling num-traits v0.2.19
-   Compiling serde_core v1.0.229
-   Compiling libc v0.2.189
-   Compiling serde v1.0.229
-    Checking crypto-common v0.1.7
-    Checking once_cell v1.21.4
-    Checking log v0.4.34
-   Compiling crossbeam-utils v0.8.22
-   Compiling serde_json v1.0.151
-    Checking concurrent-queue v2.5.0
-   Compiling rustix v1.1.4
-    Checking digest v0.10.7
-    Checking linux-raw-sys v0.12.1
-    Checking bitflags v2.13.1
-    Checking errno v0.3.14
-   Compiling either v1.18.0
-    Checking zvariant_utils v4.2.0
-   Compiling itertools v0.14.0
-    Checking signal-hook-registry v1.4.8
-    Checking async-channel v2.5.0
-   Compiling zeroize_derive v1.5.0
-   Compiling enumflags2_derive v0.7.12
-   Compiling enumflags2 v0.7.12
-    Checking zeroize v1.9.0
-    Checking hybrid-array v0.4.14
-    Checking der v0.8.1
-   Compiling zvariant v5.15.0
-    Checking crypto-common v0.2.2
-    Checking block-buffer v0.12.1
-    Checking spki v0.8.0
-    Checking crypto-bigint v0.7.10
-    Checking digest v0.11.3
-    Checking pkcs8 v0.11.0
-    Checking hmac v0.13.0
-    Checking polling v3.11.0
-    Checking async-io v2.6.0
-    Checking inout v0.2.2
-   Compiling curve25519-dalek-derive v0.1.1
-    Checking zcheapstr v1.1.0
-    Checking async-signal v0.2.14
-    Checking signature v3.0.0
-   Compiling zbus_names v4.3.4
-   Compiling prost-derive v0.13.5
-   Compiling tracing-attributes v0.1.31
-    Checking geo-types v0.7.20
-    Checking tracing-core v0.1.36
-    Checking sec1 v0.8.1
-    Checking tracing v0.1.44
-    Checking async-process v2.5.0
-   Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot1/src/dll)
-warning: function `check_tool` is never used
-   --> dll/build.rs:859:4
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+   --> dll/src/desktop/shell2/linux/common/compose.rs:366:22
     |
-859 | fn check_tool(name: &str, args: &[&str], install_hint: &str) {
-    |    ^^^^^^^^^^
+366 |         let t = &mut *(state as *mut FakeTable);
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^ dereference of raw pointer
     |
-    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
-
-    Checking prost v0.13.5
-   Compiling zbus_macros v5.19.0
-    Checking cipher v0.5.2
-    Checking blocking v1.7.0
-    Checking hkdf v0.13.0
-    Checking universal-hash v0.6.1
-    Checking rustls-pki-types v1.15.1
-   Compiling async-recursion v1.1.1
-warning: `azul-dll` (build script) generated 1 warning
-    Checking async-executor v1.14.1
-    Checking sha2 v0.10.9
-    Checking uuid v1.26.0
-   Compiling wasm-bindgen-shared v0.2.127
-    Checking tinyvec v1.12.0
-    Checking primefield v0.14.0
-    Checking elliptic-curve v0.14.1
-    Checking mvt-reader v2.4.0
-    Checking geojson v0.24.2
-    Checking sha2 v0.11.0
-    Checking hmac v0.12.1
-   Compiling curve25519-dalek v5.0.0
-    Checking getrandom v0.2.17
-    Checking simd-adler32 v0.3.10
-    Checking zbus v5.19.0
-    Checking arrayvec v0.7.8
-    Checking chrono v0.4.45
-    Checking blake3 v1.8.7
-    Checking unicode-normalization v0.1.25
-    Checking wnaf v0.14.1
-    Checking rfc6979 v0.6.0
-    Checking md-5 v0.11.0
-    Checking azlin-contract v0.1.0 (/home/fs/azul-box/slot1/src/examples/azlin-contract)
-   Compiling rustls v0.23.46
-    Checking miniz_oxide v0.9.1
-    Checking rustls-webpki v0.103.16
-    Checking ecdsa v0.17.0
-    Checking primeorder v0.14.0
-    Checking azul-storage v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-storage)
-    Checking polyval v0.7.3
-    Checking aead v0.6.1
-   Compiling curve25519-dalek v4.1.3
-    Checking csv-core v0.1.13
-   Compiling getrandom v0.4.3
-    Checking csv v1.4.0
-    Checking ghash v0.6.0
-    Checking flate2 v1.1.10
-    Checking crypto-primes v0.7.2
-    Checking azul-pim v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-pim)
-    Checking poly1305 v0.9.1
-warning: azul-dll@0.0.8: Linking against /usr/lib/libazul.so [system]
-    Checking chacha20 v0.10.2
-    Checking aes v0.9.3
-    Checking ctr v0.10.1
-    Checking ed25519 v3.0.0
-    Checking pkcs1 v0.8.0-rc.4
-    Checking fluent-syntax v0.12.0
-    Checking bumpalo v3.20.3
-   Compiling zip v2.4.2
-   Compiling httparse v1.10.1
-    Checking hashbrown v0.17.1
-   Compiling wasm-bindgen-macro-support v0.2.127
-    Checking zopfli v0.8.3
-    Checking indexmap v2.14.1
-    Checking rsa v0.10.0-rc.18
-    Checking aes-gcm v0.11.1
-    Checking ed25519-dalek v3.0.0
-    Checking chacha20poly1305 v0.11.0
-   Compiling wasm-bindgen v0.2.127
-warning: extern crate `geo_types` is unused in crate `azul`
-   |
-   = help: remove the dependency or add `use geo_types as _;` to the crate root
-note: the lint level is defined here
-  --> dll/src/lib.rs:50:5
-   |
-50 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: extern crate `geojson` is unused in crate `azul`
-  |
-  = help: remove the dependency or add `use geojson as _;` to the crate root
-
-warning: extern crate `libloading` is unused in crate `azul`
-  |
-  = help: remove the dependency or add `use libloading as _;` to the crate root
-
-warning: extern crate `mvt_reader` is unused in crate `azul`
-  |
-  = help: remove the dependency or add `use mvt_reader as _;` to the crate root
-
-warning: extern crate `proj4rs` is unused in crate `azul`
-  |
-  = help: remove the dependency or add `use proj4rs as _;` to the crate root
-
-warning: extern crate `serde_json` is unused in crate `azul`
-  |
-  = help: remove the dependency or add `use serde_json as _;` to the crate root
-
-warning: extern crate `zbus` is unused in crate `azul`
-  |
-  = help: remove the dependency or add `use zbus as _;` to the crate root
-
-warning: lifetime parameter `'a` only used once
-      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:155145:6
-       |
-155145 | impl<'a, T> Drop for AzRef<'a, T> {
-       |      ^^ this lifetime...   -- ...is used only here
-       |
-note: the lint level is defined here
-      --> dll/src/lib.rs:55:5
-       |
-    55 |     single_use_lifetimes,
-       |     ^^^^^^^^^^^^^^^^^^^^
-help: elide the single-use lifetime
-       |
-155145 - impl<'a, T> Drop for AzRef<'a, T> {
-155145 + impl<T> Drop for AzRef<'_, T> {
-       |
-
-warning: lifetime parameter `'a` only used once
-      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:155149:6
-       |
-155149 | impl<'a, T> core::ops::Deref for AzRef<'a, T> {
-       |      ^^ this lifetime...               -- ...is used only here
-       |
-help: elide the single-use lifetime
-       |
-155149 - impl<'a, T> core::ops::Deref for AzRef<'a, T> {
-155149 + impl<T> core::ops::Deref for AzRef<'_, T> {
-       |
-
-warning: lifetime parameter `'a` only used once
-      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:155161:6
-       |
-155161 | impl<'a, T> Drop for AzRefMut<'a, T> {
-       |      ^^ this lifetime...      -- ...is used only here
-       |
-help: elide the single-use lifetime
-       |
-155161 - impl<'a, T> Drop for AzRefMut<'a, T> {
-155161 + impl<T> Drop for AzRefMut<'_, T> {
-       |
-
-warning: lifetime parameter `'a` only used once
-      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:155165:6
-       |
-155165 | impl<'a, T> core::ops::Deref for AzRefMut<'a, T> {
-       |      ^^ this lifetime...                  -- ...is used only here
-       |
-help: elide the single-use lifetime
-       |
-155165 - impl<'a, T> core::ops::Deref for AzRefMut<'a, T> {
-155165 + impl<T> core::ops::Deref for AzRefMut<'_, T> {
-       |
-
-warning: lifetime parameter `'a` only used once
-      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:155170:6
-       |
-155170 | impl<'a, T> core::ops::DerefMut for AzRefMut<'a, T> {
-       |      ^^ this lifetime...                     -- ...is used only here
-       |
-help: elide the single-use lifetime
-       |
-155170 - impl<'a, T> core::ops::DerefMut for AzRefMut<'a, T> {
-155170 + impl<T> core::ops::DerefMut for AzRefMut<'_, T> {
-       |
-
-    Checking x25519-dalek v3.0.0
-    Checking p384 v0.14.0
-    Checking p256 v0.14.0
-    Checking signature v2.2.0
-    Checking ed25519 v2.2.3
-    Checking http v1.5.0
-   Compiling wasm-bindgen-macro v0.2.127
-    Checking base64 v0.23.1
-    Checking cipher v0.4.4
-    Checking ureq-proto v0.6.1
-    Checking rustls-rustcrypto-azul v0.1.0
-    Checking ed25519-dalek v2.2.0
-    Checking webpki-roots v1.0.10
-    Checking mmapio v0.9.1
-    Checking quick-xml v0.41.0
-    Checking universal-hash v0.5.1
-    Checking roxmltree v0.20.0
-    Checking ureq v3.4.0
-    Checking ooxml-common v0.1.0 (https://github.com/yukiyokotani/office-open-xml-viewer?rev=c1983b7174ccefabd2ed80527813ea8c80782af3#c1983b71)
-    Checking console_error_panic_hook v0.1.7
-    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
-    Checking poly1305 v0.8.0
-    Checking rust-fontconfig v5.2.0
-    Checking chacha20 v0.9.1
-    Checking webpki-root-certs v1.0.10
-    Checking aead v0.5.2
-warning: unreachable `pub` item
-      --> /home/fs/azul-box/slot1/target/codegen/dll_api_external.rs:244118:9
-       |
-244118 | pub use __dll_api_inner::dll::*;
-       | ---     ^^^^^^^^^^^^^^^^^^^^
-       | |
-       | help: consider restricting its visibility: `pub(crate)`
-       |
-       = help: or consider exporting it for use by other crates
-note: the lint level is defined here
-      --> dll/src/lib.rs:45:5
-       |
-    45 |     unreachable_pub,
-       |     ^^^^^^^^^^^^^^^
-
-    Checking rand_core v0.6.4
-    Checking x25519-dalek v2.0.1
-    Checking chacha20poly1305 v0.10.1
-    Checking azul-routing v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-routing)
-warning: `azul-dll` (lib) generated 13 warnings (run `cargo fix --lib -p azul-dll` to apply 6 suggestions)
-    Checking azul-icons-haiku v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-icons-haiku)
-    Checking docx-parser v0.1.0 (https://github.com/yukiyokotani/office-open-xml-viewer?rev=c1983b7174ccefabd2ed80527813ea8c80782af3#c1983b71)
-    Checking hkdf v0.12.4
-    Checking AzWidgets v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-widgets)
-    Checking azul-appkit v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-appkit)
-warning: unused imports: `AccordionOnToggleCallback`, `AlertOnDismissCallback`, `BreadcrumbOnNavigateCallback`, `ChipOnRemoveCallback`, `ComboBoxOnSelectCallback`, `DatePickerOnChangeCallback`, `PaginationOnChangeCallback`, `RadioGroupOnChangeCallback`, `SegmentedOnChangeCallback`, `SliderOnValueChangeCallback`, `SplitPaneOnResizeCallback`, `StepperOnStepChangeCallback`, `SwitchOnToggleCallback`, `TextAreaOnFocusLostCallback`, and `TimePickerOnChangeCallback`
- --> examples/azul-widgets/src/lib.rs:3:5
-  |
-3 |     AccordionOnToggleCallback, AlertOnDismissCallback, AttributeNameValue, AttributeType,
-  |     ^^^^^^^^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^^^^^^^^^
-4 |     BreadcrumbOnNavigateCallback, ChipOnRemoveCallback, ComboBoxOnSelectCallback,
-  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^^^^^^^^^^^
-5 |     DatePickerOnChangeCallback, IdOrClass, NodeType, PaginationOnChangeCallback,
-  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
-6 |     RadioGroupOnChangeCallback,
-  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
-7 |     SegmentedOnChangeCallback, SliderOnValueChangeCallback, SplitPaneOnResizeCallback,
-  |     ^^^^^^^^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^^^^^^^^^^^^
-8 |     StepperOnStepChangeCallback, SwitchOnToggleCallback, TextAreaOnFocusLostCallback,
-  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-9 |     TimePickerOnChangeCallback,
-  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  |
-  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
-
-warning: unused import: `captioned`
-  --> examples/azul-widgets/src/hotkeys.rs:32:13
-   |
-32 | use super::{captioned, labelled, section, Showcase};
-   |             ^^^^^^^^^
-
-warning: unused import: `Showcase`
-  --> examples/azul-widgets/src/dialogs.rs:20:39
-   |
-20 | use crate::{captioned, section, strs, Showcase};
-   |                                       ^^^^^^^^
-
-warning: unused import: `Showcase`
-  --> examples/azul-widgets/src/mail.rs:25:39
-   |
-25 | use crate::{captioned, section, strs, Showcase};
-   |                                       ^^^^^^^^
-
-warning: unused import: `dom::OnVideoStatusCallback`
-  --> examples/azul-widgets/src/video.rs:24:5
-   |
-24 |     dom::OnVideoStatusCallback,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: field `drag_over` is never read
-  --> examples/azul-widgets/src/lib.rs:56:5
-   |
-32 | struct Showcase {
-   |        -------- field in this struct
-...
-56 |     drag_over: usize,
-   |     ^^^^^^^^^
-   |
-   = note: `Showcase` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
-   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
-
-warning: `AzWidgets` (lib test) generated 6 warnings (run `cargo fix --lib -p AzWidgets --tests` to apply 5 suggestions)
-    Checking AzMeet v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-meet)
-    Checking AzPaint v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-paint)
-    Checking AzWriter v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-writer)
-warning: unused import: `str::String as AzString`
-  --> examples/azul-paint/src/lib.rs:15:5
-   |
-15 |     str::String as AzString,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^
-   |
-   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
-
-warning: `AzPaint` (lib test) generated 1 warning (run `cargo fix --lib -p AzPaint --tests` to apply 1 suggestion)
-    Checking AzMaps v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-maps)
-    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
-warning: method `ladder_kbps` is never used
-  --> examples/azul-meet/src/rate.rs:94:12
-   |
-76 | impl RateControl {
-   | ---------------- method in this implementation
-...
-94 |     pub fn ladder_kbps(&self) -> u32 {
-   |            ^^^^^^^^^^^
-   |
-   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
-
-warning: `AzMeet` (lib test) generated 1 warning
-warning: unused import: `str::String as AzString`
-  --> examples/azul-maps/src/offline_ui.rs:28:5
-   |
-28 |     str::String as AzString,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^
-   |
-   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
-
-warning: `AzMaps` (lib test) generated 1 warning (run `cargo fix --lib -p AzMaps --tests` to apply 1 suggestion)
-    Finished `test` profile [unoptimized] target(s) in 1m 28s
-=== STEP apps_check: exit 0 ===
-=== STEP dll_default_tests: dll_default_tests ===
- Downloading crates ...
-  Downloaded clipboard-win v5.4.3
-   Compiling serde_core v1.0.229
-   Compiling zeroize v1.9.0
-   Compiling subtle v2.6.1
-   Compiling typenum v1.20.1
-   Compiling rand_core v0.10.1
-   Compiling zerofrom v0.1.8
-   Compiling stable_deref_trait v1.2.1
-   Compiling libm v0.2.16
-   Compiling yoke v0.8.3
-   Compiling cmov v0.5.4
-   Compiling ctutils v0.4.6
-   Compiling libc v0.2.189
-   Compiling hybrid-array v0.4.14
-   Compiling num-traits v0.2.19
-   Compiling either v1.18.0
-   Compiling thiserror v2.0.20
-   Compiling crypto-common v0.2.2
-   Compiling serde v1.0.229
-   Compiling bitflags v2.13.1
-   Compiling writeable v0.6.4
-   Compiling block-buffer v0.12.1
-   Compiling const-oid v0.10.2
-   Compiling litemap v0.8.3
-   Compiling cobs v0.3.0
-   Compiling crossbeam-utils v0.8.22
-   Compiling zerovec v0.11.8
-   Compiling postcard v1.1.3
-   Compiling digest v0.11.3
-   Compiling cpubits v0.1.1
-   Compiling pin-project-lite v0.2.17
-   Compiling base64ct v1.8.3
-   Compiling cpufeatures v0.3.1
-   Compiling smallvec v1.15.2
-   Compiling simd-adler32 v0.3.10
-   Compiling enumflags2 v0.7.12
-   Compiling pem-rfc7468 v1.0.0
-   Compiling parking v2.2.1
-   Compiling crypto-bigint v0.7.10
-   Compiling utf8_iter v1.0.4
-   Compiling der v0.8.1
-   Compiling futures-core v0.3.34
-   Compiling adler2 v2.0.1
-   Compiling once_cell v1.21.4
-   Compiling rustix v1.1.4
-   Compiling tinystr v0.8.4
-   Compiling zerotrie v0.2.5
-   Compiling icu_locale_core v2.3.0
-   Compiling potential_utf v0.1.6
-   Compiling spki v0.8.0
-   Compiling icu_collections v2.3.0
-   Compiling pkcs8 v0.11.0
-   Compiling icu_locale_fallback_data v2.3.0
-   Compiling crc32fast v1.5.1
-   Compiling icu_provider v2.3.1
-   Compiling ff v0.14.0
-   Compiling linux-raw-sys v0.12.1
-   Compiling memchr v2.8.3
-   Compiling icu_locale_fallback v2.3.0
-   Compiling miniz_oxide v0.9.1
-   Compiling hmac v0.13.0
-   Compiling uuid v1.26.0
-   Compiling inout v0.2.2
-   Compiling static_assertions v1.1.0
-   Compiling fastrand v2.5.0
-   Compiling futures-io v0.3.34
-   Compiling flate2 v1.1.10
-   Compiling icu_properties_data v2.3.0
-   Compiling group v0.14.0
-   Compiling event-listener v5.4.2
-   Compiling signature v3.0.0
-   Compiling concurrent-queue v2.5.0
-   Compiling base16ct v1.0.0
-   Compiling event-listener-strategy v0.5.4
-   Compiling sec1 v0.8.1
-   Compiling icu_properties v2.3.0
-   Compiling generic-array v0.14.7
-   Compiling futures-lite v2.6.1
-   Compiling icu_normalizer_data v2.3.0
-   Compiling cipher v0.5.2
-   Compiling hkdf v0.13.0
-   Compiling euclid v0.22.14
-   Compiling universal-hash v0.6.1
-   Compiling rustls-pki-types v1.15.1
-   Compiling syn v3.0.4
-   Compiling rustc-hash v2.1.3
-   Compiling write16 v1.0.0
-   Compiling rclip-core v0.1.0
-   Compiling slab v0.4.12
-   Compiling utf16_iter v1.0.5
-   Compiling icu_normalizer v2.3.0
-   Compiling elliptic-curve v0.14.1
-   Compiling primefield v0.14.0
-   Compiling sha2 v0.11.0
-   Compiling zcheapstr v1.1.0
-   Compiling wnaf v0.14.1
-   Compiling polling v3.11.0
-   Compiling crypto-common v0.1.7
-   Compiling block-buffer v0.10.4
-   Compiling rfc6979 v0.6.0
-   Compiling unic-langid-impl v0.9.6
-   Compiling errno v0.3.14
-   Compiling zvariant_utils v4.2.0
-   Compiling core_maths v0.1.1
-   Compiling arrayvec v0.7.8
-   Compiling itoa v1.0.18
-   Compiling async-task v4.7.1
-   Compiling tinyvec_macros v0.1.1
-   Compiling untrusted v0.9.0
-   Compiling rustls-webpki v0.103.16
-   Compiling tinyvec v1.12.0
-   Compiling zvariant v5.15.0
-   Compiling unic-langid v0.9.6
-   Compiling signal-hook-registry v1.4.8
-   Compiling ecdsa v0.17.0
-   Compiling digest v0.10.7
-   Compiling async-io v2.6.0
-   Compiling primeorder v0.14.0
-   Compiling pathfinder_simd v0.5.6
-   Compiling curve25519-dalek v5.0.0
-   Compiling polyval v0.7.3
-   Compiling async-channel v2.5.0
-   Compiling aead v0.6.1
-   Compiling brotli-decompressor v5.0.3
-   Compiling percent-encoding v2.3.2
-   Compiling aliasable v0.1.3
-   Compiling cpufeatures v0.2.17
-   Compiling option-ext v0.2.0
-   Compiling atomic-waker v1.1.2
-   Compiling piper v0.2.5
-   Compiling zbus_names v4.3.4
-   Compiling dirs-sys v0.5.0
-   Compiling ouroboros v0.18.5
-   Compiling ghash v0.6.0
-   Compiling pathfinder_geometry v0.5.1
-   Compiling async-signal v0.2.14
-   Compiling unicode-joining-type v1.0.0
-   Compiling unicode-canonical-combining-class v1.0.0
-   Compiling rustls v0.23.46
-   Compiling unicode-general-category v1.1.0
-   Compiling icu_calendar_data v2.3.0
-   Compiling lyon_geom v1.0.19
-   Compiling calendrical_calculations v0.2.4
-   Compiling idna_adapter v1.2.2
-   Compiling poly1305 v0.9.1
-   Compiling aes v0.9.3
-   Compiling ctr v0.10.1
-   Compiling chacha20 v0.10.2
-   Compiling async-lock v3.4.2
-   Compiling ed25519 v3.0.0
-   Compiling crypto-primes v0.7.2
-   Compiling pkcs1 v0.8.0-rc.4
-   Compiling tracing-core v0.1.36
-   Compiling fixed_decimal v0.7.2
-   Compiling encoding_rs v0.8.35
-   Compiling crossbeam-epoch v0.9.20
-   Compiling signature v2.2.0
-   Compiling glyph-names v0.2.0
-   Compiling byteorder v1.5.0
-   Compiling ucd-trie v0.1.7
-   Compiling ixdtf v0.6.6
-   Compiling rsa v0.10.0-rc.18
-   Compiling icu_calendar v2.3.0
-   Compiling allsorts-azul v0.17.4
-   Compiling ed25519 v2.2.3
-   Compiling zerocopy v0.8.56
-   Compiling tracing v0.1.44
-   Compiling async-process v2.5.0
-   Compiling ed25519-dalek v3.0.0
-   Compiling aes-gcm v0.11.1
-   Compiling chacha20poly1305 v0.11.0
-   Compiling idna v1.1.0
-   Compiling lyon_path v1.0.19
-   Compiling dirs v6.0.0
-   Compiling zbus_xml v5.2.1
-   Compiling curve25519-dalek v4.1.3
-   Compiling getrandom v0.4.3
-   Compiling icu_time_data v2.3.0
-   Compiling blocking v1.7.0
-   Compiling x25519-dalek v3.0.0
-   Compiling icu_decimal_data v2.3.0
-   Compiling zmij v1.0.23
-   Compiling icu_plurals_data v2.3.0
-   Compiling sha2 v0.10.9
-   Compiling form_urlencoded v1.2.3
-   Compiling p256 v0.14.0
-   Compiling p384 v0.14.0
-   Compiling async-executor v1.14.1
-   Compiling type-map v0.5.1
-   Compiling async-broadcast v0.7.2
-   Compiling accesskit v0.24.1
-   Compiling miniz_oxide v0.8.9
-   Compiling ordered-stream v0.2.0
-   Compiling bincode v1.3.3
-   Compiling mmapio v0.9.1
-   Compiling zune-core v0.5.3
-   Compiling weezl v0.1.12
-   Compiling azul-simplecss v0.2.3
-   Compiling quick-error v2.0.1
-   Compiling bytes v1.12.1
-   Compiling hex v0.4.3
-   Compiling xmlparser v0.13.6
-   Compiling zune-jpeg v0.5.15
-   Compiling http v1.5.0
-   Compiling zbus v5.19.0
-   Compiling azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
-   Compiling rust-fontconfig v5.2.0
-   Compiling rustls-rustcrypto-azul v0.1.0
-   Compiling intl-memoizer v0.5.3
-   Compiling url v2.5.9
-   Compiling ed25519-dalek v2.2.0
-   Compiling serde_json v1.0.151
-   Compiling icu_plurals v2.3.0
-   Compiling icu_decimal v2.3.0
-   Compiling icu_time v2.3.0
-   Compiling half v2.7.1
-   Compiling zbus-lockstep v0.5.2
-   Compiling icu_datetime_data v2.3.0
-   Compiling icu_collator_data v2.3.0
-   Compiling httparse v1.10.1
-   Compiling icu_locale_data v2.3.0
-   Compiling icu_segmenter_data v2.3.0
-   Compiling icu_casemap_data v2.3.0
-   Compiling icu_list_data v2.3.0
-   Compiling intl_pluralrules v7.0.2
-   Compiling fluent-langneg v0.13.1
-   Compiling webpki-root-certs v1.0.10
-   Compiling fluent-syntax v0.12.0
-   Compiling icu_pattern v0.5.0
-   Compiling fdeflate v0.3.7
-   Compiling fax v0.2.7
-   Compiling pxfm v0.1.30
-   Compiling gl-context-loader v0.1.10
-   Compiling color_quant v1.1.0
-   Compiling byteorder-lite v0.1.0
-   Compiling self_cell v1.3.0
-   Compiling float_next_after v1.0.0
-   Compiling regex-automata v0.4.18
-   Compiling base64 v0.23.1
-   Compiling ureq-proto v0.6.1
-   Compiling lyon_tessellation v1.0.20
-   Compiling moxcms v0.8.1
-   Compiling icu_list v2.3.0
-   Compiling fluent-bundle v0.16.0
-   Compiling image-webp v0.2.4
-   Compiling azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
-   Compiling gif v0.14.2
-   Compiling tiff v0.11.3
-   Compiling zopfli v0.8.3
-   Compiling png v0.18.1
-   Compiling icu_datetime v2.3.0
-   Compiling icu_casemap v2.3.0
-   Compiling icu_segmenter v2.3.0
-   Compiling icu_locale v2.3.1
-   Compiling crossbeam-deque v0.8.7
-   Compiling icu_collator v2.3.1
-   Compiling atspi-common v0.13.0
-   Compiling slotmap v1.1.1
-   Compiling lyon_algorithms v1.0.20
-   Compiling socks v0.3.4
-   Compiling webpki-roots v1.0.10
-   Compiling num-conv v0.2.2
-   Compiling unicase v2.9.0
-   Compiling powerfmt v0.2.0
-   Compiling grid v1.0.1
-   Compiling time-core v0.1.9
-   Compiling bytemuck v1.25.2
-   Compiling iana-time-zone v0.1.65
-   Compiling utf8-zero v0.8.1
-   Compiling foldhash v0.2.0
-   Compiling deranged v0.5.8
-   Compiling webrender_build v0.0.2 (/home/fs/azul-box/slot1/src/webrender/build)
-   Compiling hashbrown v0.16.1
-   Compiling ureq v3.4.0
-   Compiling chrono v0.4.45
-   Compiling time v0.3.55
-   Compiling image v0.25.10
-   Compiling taffy v0.10.1
-   Compiling pulldown-cmark v0.9.6
-   Compiling icu v2.3.1
-   Compiling lyon v1.0.19
-   Compiling rayon-core v1.13.0
-   Compiling zip v2.4.2
-   Compiling fluent v0.17.0
-   Compiling inotify-sys v0.1.8
-   Compiling phf_shared v0.13.1
-   Compiling unicode-normalization v0.1.25
-   Compiling roxmltree v0.21.1
-   Compiling icu_provider_blob v2.3.0
-   Compiling crossbeam-channel v0.5.16
-   Compiling app_units v0.7.8
-   Compiling serde_bytes v0.11.19
-   Compiling agg-rust-azul v1.1.5
-   Compiling xmlwriter v0.1.0
-   Compiling tfd v0.1.2
-   Compiling regex-lite v0.1.9
-   Compiling strfmt v0.2.5
-   Compiling material-icons v0.3.0
-   Compiling unicode-bidi v0.3.18
-   Compiling minisign-verify v0.2.5
-   Compiling lru v0.18.3
-   Compiling base64 v0.22.1
-   Compiling libudev-sys-azul v0.1.4
-   Compiling webrender_api v0.62.0 (/home/fs/azul-box/slot1/src/webrender/api)
-   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
-   Compiling phf v0.13.1
-   Compiling inotify v0.11.5
-   Compiling nix v0.31.3
-   Compiling rayon v1.12.0
-   Compiling accesskit_consumer v0.36.0
-   Compiling webrender v0.62.0 (/home/fs/azul-box/slot1/src/webrender/core)
-   Compiling atspi-proxies v0.13.0
-   Compiling fxhash v0.2.1
-   Compiling gethostname v1.1.0
-   Compiling derive_more-impl v2.1.1
-warning: extern crate `icu_provider_blob` is unused in crate `azul_layout`
-   |
-   = help: remove the dependency or add `use icu_provider_blob as _;` to the crate root
-note: the lint level is defined here
-  --> layout/src/lib.rs:41:5
-   |
-41 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: extern crate `intl_memoizer` is unused in crate `azul_layout`
-  |
-  = help: remove the dependency or add `use intl_memoizer as _;` to the crate root
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1166:9
-     |
-1166 |         azul_css::corety::AzString::from(locale),
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-note: the lint level is defined here
-    --> layout/src/lib.rs:37:5
-     |
-  37 |     unused_qualifications,
-     |     ^^^^^^^^^^^^^^^^^^^^^
-help: remove the unnecessary path segments
-     |
-1166 -         azul_css::corety::AzString::from(locale),
-1166 +         AzString::from(locale),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1167:9
-     |
-1167 |         azul_css::corety::AzString::from(key.as_str()),
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1167 -         azul_css::corety::AzString::from(key.as_str()),
-1167 +         AzString::from(key.as_str()),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1179:36
-     |
-1179 |     node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-     |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1179 -     node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-1179 +     node.set_localization_key(Some(AzString::from(key)));
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1228:17
-     |
-1228 |                 azul_css::corety::AzString::from(locale),
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1228 -                 azul_css::corety::AzString::from(locale),
-1228 +                 AzString::from(locale),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1229:17
-     |
-1229 |                 azul_css::corety::AzString::from(key.as_str()),
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1229 -                 azul_css::corety::AzString::from(key.as_str()),
-1229 +                 AzString::from(key.as_str()),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1240:40
-     |
-1240 |         node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-     |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1240 -         node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-1240 +         node.set_localization_key(Some(AzString::from(key)));
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1252:6
-     |
-1252 | ) -> crate::fmt::FmtArgVec {
-     |      ^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1252 - ) -> crate::fmt::FmtArgVec {
-1252 + ) -> FmtArgVec {
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1254:16
-     |
-1254 |         return crate::fmt::FmtArgVec::new();
-     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1254 -         return crate::fmt::FmtArgVec::new();
-1254 +         return FmtArgVec::new();
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1261:53
-     |
-1261 |             azul_core::dom::FluentArg::String(s) => crate::fmt::FmtValue::Str(s.clone()),
-     |                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1261 -             azul_core::dom::FluentArg::String(s) => crate::fmt::FmtValue::Str(s.clone()),
-1261 +             azul_core::dom::FluentArg::String(s) => FmtValue::Str(s.clone()),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1262:50
-     |
-1262 |             azul_core::dom::FluentArg::I32(i) => crate::fmt::FmtValue::Sint(*i),
-     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1262 -             azul_core::dom::FluentArg::I32(i) => crate::fmt::FmtValue::Sint(*i),
-1262 +             azul_core::dom::FluentArg::I32(i) => FmtValue::Sint(*i),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1263:50
-     |
-1263 |             azul_core::dom::FluentArg::F32(f) => crate::fmt::FmtValue::Float(*f),
-     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1263 -             azul_core::dom::FluentArg::F32(f) => crate::fmt::FmtValue::Float(*f),
-1263 +             azul_core::dom::FluentArg::F32(f) => FmtValue::Float(*f),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1272:5
-     |
-1272 |     crate::fmt::FmtArgVec::from_vec(fmt_args_vec)
-     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1272 -     crate::fmt::FmtArgVec::from_vec(fmt_args_vec)
-1272 +     FmtArgVec::from_vec(fmt_args_vec)
-     |
-
-warning: unnecessary qualification
-    --> layout/src/callbacks.rs:6230:42
-     |
-6230 |     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
-     |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-6230 -     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
-6230 +     pub fn set_lifecycle_handler<I: Into<CoreCallback>>(
-     |
-
-warning: unnecessary qualification
-    --> layout/src/window.rs:2251:13
-     |
-2251 |             azul_css::AzString::from(language),
-     |             ^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2251 -             azul_css::AzString::from(language),
-2251 +             AzString::from(language),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/window.rs:2252:13
-     |
-2252 |             azul_css::AzString::from(key),
-     |             ^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2252 -             azul_css::AzString::from(key),
-2252 +             AzString::from(key),
-     |
-
-   Compiling svg_fmt v0.4.5
-   Compiling futures-task v0.3.34
-   Compiling x11rb-protocol v0.13.2
-   Compiling tracy-rs v0.1.2
-   Compiling unty v0.0.4
-   Compiling gimli v0.32.3
-   Compiling vec_map v0.8.2
-   Compiling gilrs-core-azul v0.6.9
-   Compiling bincode v2.0.1
-   Compiling derive_more v2.1.1
-   Compiling futures-util v0.3.34
-   Compiling addr2line v0.25.1
-   Compiling etagere v0.2.15
-   Compiling atspi v0.29.0
-   Compiling x11rb v0.13.2
-   Compiling accesskit_atspi_common v0.18.1
-   Compiling object v0.37.3
-   Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot1/src/dll)
-warning: function `check_tool` is never used
-   --> dll/build.rs:859:4
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+    = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+note: an unsafe function restricts its caller, but its body is safe by default
+   --> dll/src/desktop/shell2/linux/common/compose.rs:365:5
     |
-859 | fn check_tool(name: &str, args: &[&str], install_hint: &str) {
-    |    ^^^^^^^^^^
-    |
-    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+365 |     unsafe extern "C" fn fake_feed(state: *mut xkb_compose_state, keysym: u32) -> i32 {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-warning: `azul-dll` (build script) generated 1 warning
-   Compiling rclip-cf-html v0.1.0
-   Compiling rclip-webloc v0.1.0
-   Compiling rclip-bookmark v0.1.0
-   Compiling rclip-desktop-entry v0.1.0
-   Compiling rclip-dropfiles v0.1.0
-   Compiling rclip-rtf v0.1.0
-   Compiling rclip-url-file v0.1.0
-   Compiling rclip-html v0.1.0
-   Compiling rclip-uri-list v0.1.0
-   Compiling rclip-dib v0.1.0
-   Compiling plane-split v0.18.0
-   Compiling allocator-api2 v0.3.1
-   Compiling fnv v1.0.7
-   Compiling rustc-demangle v0.1.28
-   Compiling topological-sort v0.2.2
-   Compiling backtrace v0.3.76
-   Compiling gilrs-azul v0.11.3
-   Compiling rich-clipboard v0.1.0
-   Compiling accesskit_unix v0.21.1
-   Compiling x11-clipboard v0.9.3
-   Compiling getrandom v0.2.17
-   Compiling spmc v0.3.0
-   Compiling strum v0.28.0
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+   --> dll/src/desktop/shell2/linux/common/compose.rs:382:9
+    |
+382 |         (*(state as *mut FakeTable)).status()
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ dereference of raw pointer
+    |
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+    = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+note: an unsafe function restricts its caller, but its body is safe by default
+   --> dll/src/desktop/shell2/linux/common/compose.rs:381:5
+    |
+381 |     unsafe extern "C" fn fake_status(state: *mut xkb_compose_state) -> i32 {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+   --> dll/src/desktop/shell2/linux/common/compose.rs:386:22
+    |
+386 |         let t = &mut *(state as *mut FakeTable);
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^ dereference of raw pointer
+    |
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+    = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+note: an unsafe function restricts its caller, but its body is safe by default
+   --> dll/src/desktop/shell2/linux/common/compose.rs:385:5
+    |
+385 |     unsafe extern "C" fn fake_reset(state: *mut xkb_compose_state) {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+   --> dll/src/desktop/shell2/linux/common/compose.rs:396:18
+    |
+396 |         let t = &*(state as *mut FakeTable);
+    |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^ dereference of raw pointer
+    |
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+    = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+note: an unsafe function restricts its caller, but its body is safe by default
+   --> dll/src/desktop/shell2/linux/common/compose.rs:391:5
+    |
+391 | /     unsafe extern "C" fn fake_get_utf8(
+392 | |         state: *mut xkb_compose_state,
+393 | |         buf: *mut c_char,
+394 | |         size: usize,
+395 | |     ) -> i32 {
+    | |____________^
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+   --> dll/src/desktop/shell2/linux/common/compose.rs:404:17
+    |
+404 |                 *buf.add(i) = *b as c_char;
+    |                 ^^^^^^^^^^^ dereference of raw pointer
+    |
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+    = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+
+warning[E0133]: call to unsafe function `std::ptr::mut_ptr::<impl *mut T>::add` is unsafe and requires unsafe block
+   --> dll/src/desktop/shell2/linux/common/compose.rs:404:18
+    |
+404 |                 *buf.add(i) = *b as c_char;
+    |                  ^^^^^^^^^^ call to unsafe function
+    |
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+    = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+   --> dll/src/desktop/shell2/linux/common/compose.rs:406:13
+    |
+406 |             *buf.add(copy) = 0;
+    |             ^^^^^^^^^^^^^^ dereference of raw pointer
+    |
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+    = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+
+warning[E0133]: call to unsafe function `std::ptr::mut_ptr::<impl *mut T>::add` is unsafe and requires unsafe block
+   --> dll/src/desktop/shell2/linux/common/compose.rs:406:14
+    |
+406 |             *buf.add(copy) = 0;
+    |              ^^^^^^^^^^^^^ call to unsafe function
+    |
+    = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+    = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning[E0133]: call to unsafe function `std::ffi::CStr::from_ptr` is unsafe and requires unsafe block
+    --> dll/src/desktop/shell2/linux/wayland/events.rs:4568:20
+     |
+4568 |         let name = CStr::from_ptr(i.name).to_string_lossy().into_owned();
+     |                    ^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+     |
+     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+     = note: consult the function's documentation for information on how to avoid undefined behavior
+note: an unsafe function restricts its caller, but its body is safe by default
+    --> dll/src/desktop/shell2/linux/wayland/events.rs:4565:5
+     |
+4565 | /     unsafe fn describe(
+4566 | |         i: &wl_interface,
+4567 | |     ) -> (String, i32, Vec<(String, String)>, Vec<(String, String)>) {
+     | |____________________________________________________________________^
+
+warning[E0133]: dereference of raw pointer is unsafe and requires unsafe block
+    --> dll/src/desktop/shell2/linux/wayland/events.rs:4572:30
+     |
+4572 |                     let m = &*ptr.offset(k as isize);
+     |                              ^^^^^^^^^^^^^^^^^^^^^^^ dereference of raw pointer
+     |
+     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+     = note: raw pointers may be null, dangling or unaligned; they can violate aliasing rules and cause data races: all of these are undefined behavior
+
+warning[E0133]: call to unsafe function `std::ptr::const_ptr::<impl *const T>::offset` is unsafe and requires unsafe block
+    --> dll/src/desktop/shell2/linux/wayland/events.rs:4572:31
+     |
+4572 |                     let m = &*ptr.offset(k as isize);
+     |                               ^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+     |
+     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+     = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning[E0133]: call to unsafe function `std::ffi::CStr::from_ptr` is unsafe and requires unsafe block
+    --> dll/src/desktop/shell2/linux/wayland/events.rs:4574:25
+     |
+4574 |                         CStr::from_ptr(m.name).to_string_lossy().into_owned(),
+     |                         ^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+     |
+     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+     = note: consult the function's documentation for information on how to avoid undefined behavior
+
+warning[E0133]: call to unsafe function `std::ffi::CStr::from_ptr` is unsafe and requires unsafe block
+    --> dll/src/desktop/shell2/linux/wayland/events.rs:4575:25
+     |
+4575 |                         CStr::from_ptr(m.signature).to_string_lossy().into_owned(),
+     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^ call to unsafe function
+     |
+     = note: for more information, see <https://doc.rust-lang.org/edition-guide/rust-2024/unsafe-op-in-unsafe-fn.html>
+     = note: consult the function's documentation for information on how to avoid undefined behavior
+
