@@ -19,7 +19,215 @@ exit 0
 codegen first: yes
 started: 2026-11-28T05:18:59+0100
 
-... (7117490 bytes of the start of the output left out)
+... (8346793 bytes of the start of the output left out)
+8600 +     fn queue_window_create(&mut self, options: WindowCreateOptions) {
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:8609:19
+     |
+8609 |         position: azul_core::geom::LogicalPosition,
+     |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+8609 -         position: azul_core::geom::LogicalPosition,
+8609 +         position: LogicalPosition,
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:8775:19
+     |
+8775 |         position: azul_core::geom::LogicalPosition,
+     |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+8775 -         position: azul_core::geom::LogicalPosition,
+8775 +         position: LogicalPosition,
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9001:25
+     |
+9001 |                         defines::XN_SPOT_LOCATION.as_ptr() as *const c_char,
+     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9001 -                         defines::XN_SPOT_LOCATION.as_ptr() as *const c_char,
+9001 +                         XN_SPOT_LOCATION.as_ptr() as *const c_char,
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9008:29
+     |
+9008 | ...                   defines::XN_PREEDIT_ATTRIBUTES.as_ptr() as *const c_char,
+     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9008 -                             defines::XN_PREEDIT_ATTRIBUTES.as_ptr() as *const c_char,
+9008 +                             XN_PREEDIT_ATTRIBUTES.as_ptr() as *const c_char,
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9054:24
+     |
+9054 |         let mut event: defines::XClientMessageEvent = std::mem::zeroed();
+     |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9054 -         let mut event: defines::XClientMessageEvent = std::mem::zeroed();
+9054 +         let mut event: XClientMessageEvent = std::mem::zeroed();
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9055:23
+     |
+9055 |         event.type_ = defines::ClientMessage;
+     |                       ^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9055 -         event.type_ = defines::ClientMessage;
+9055 +         event.type_ = ClientMessage;
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9069:13
+     |
+9069 |             defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9069 -             defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
+9069 +             SubstructureNotifyMask | defines::SubstructureRedirectMask,
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9069:47
+     |
+9069 |             defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
+     |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9069 -             defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
+9069 +             defines::SubstructureNotifyMask | SubstructureRedirectMask,
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9070:42
+     |
+9070 |             &mut event as *mut _ as *mut defines::XEvent,
+     |                                          ^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9070 -             &mut event as *mut _ as *mut defines::XEvent,
+9070 +             &mut event as *mut _ as *mut XEvent,
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9076:17
+     |
+9076 |         action: std::os::raw::c_long,
+     |                 ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9076 -         action: std::os::raw::c_long,
+9076 +         action: c_long,
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9083:24
+     |
+9083 |         let mut event: defines::XClientMessageEvent = std::mem::zeroed();
+     |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9083 -         let mut event: defines::XClientMessageEvent = std::mem::zeroed();
+9083 +         let mut event: XClientMessageEvent = std::mem::zeroed();
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9084:23
+     |
+9084 |         event.type_ = defines::ClientMessage;
+     |                       ^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9084 -         event.type_ = defines::ClientMessage;
+9084 +         event.type_ = ClientMessage;
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9095:20
+     |
+9095 |                 as std::os::raw::c_long;
+     |                    ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9095 -                 as std::os::raw::c_long;
+9095 +                 as c_long;
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9098:20
+     |
+9098 |                 as std::os::raw::c_long;
+     |                    ^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9098 -                 as std::os::raw::c_long;
+9098 +                 as c_long;
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9106:13
+     |
+9106 |             defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9106 -             defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
+9106 +             SubstructureNotifyMask | defines::SubstructureRedirectMask,
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9106:47
+     |
+9106 |             defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
+     |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9106 -             defines::SubstructureNotifyMask | defines::SubstructureRedirectMask,
+9106 +             defines::SubstructureNotifyMask | SubstructureRedirectMask,
+     |
+
+warning: unnecessary qualification
+    --> dll/src/desktop/shell2/linux/x11/mod.rs:9107:42
+     |
+9107 |             &mut event as *mut _ as *mut defines::XEvent,
+     |                                          ^^^^^^^^^^^^^^^
+     |
+help: remove the unnecessary path segments
+     |
+9107 -             &mut event as *mut _ as *mut defines::XEvent,
+9107 +             &mut event as *mut _ as *mut XEvent,
+     |
+
+warning: unnecessary qualification
     --> dll/src/desktop/shell2/linux/x11/mod.rs:9119:38
      |
 9119 |     fn net_supported(&mut self) -> &[std::os::raw::c_ulong] {
@@ -876,7 +1084,7 @@ warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_erro
     |                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot2/target/debug/deps/azul-eef17d0b2573b40d.long-type-11800401099852133068.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot2/target/debug/deps/azul-eac270c1316fb1c8.long-type-9304866215991554434.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_error_handler}` as `unsafe extern "C" fn(*mut libc::c_void, *mut desktop::global_hotkey::x11::XErrorEvent) -> i32`
@@ -886,7 +1094,7 @@ warning: trivial cast: `unsafe extern "C" fn(*mut c_void, ...) -> i32 {grab_erro
     |                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot2/target/debug/deps/azul-eef17d0b2573b40d.long-type-11800401099852133068.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot2/target/debug/deps/azul-eac270c1316fb1c8.long-type-9304866215991554434.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `&desktop::global_hotkey::x11::XEvent` as `*const desktop::global_hotkey::x11::XEvent`
@@ -904,7 +1112,7 @@ warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {pump_timer_marker_cal
     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot2/target/debug/deps/azul-eef17d0b2573b40d.long-type-14514811991254131055.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot2/target/debug/deps/azul-eac270c1316fb1c8.long-type-10808460656690677265.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {one_shot_pass_marker_callback}` as `extern "C" fn(azul_core::refany::RefAny, TimerCallbackInfo) -> TimerCallbackReturn`
@@ -914,7 +1122,7 @@ warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {one_shot_pass_marker_
     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     |
     = help: cast can be replaced by coercion; this might require a temporary variable
-    = note: the full name for the type has been written to '/home/fs/azul-box/slot2/target/debug/deps/azul-eef17d0b2573b40d.long-type-7258846953515706382.txt'
+    = note: the full name for the type has been written to '/home/fs/azul-box/slot2/target/debug/deps/azul-eac270c1316fb1c8.long-type-5311775079251656142.txt'
     = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `&LayoutWindow` as `*const LayoutWindow`
@@ -932,7 +1140,7 @@ warning: trivial cast: `extern "C" fn(RefAny, ...) -> ... {auto_scroll_timer_cal
       |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
       |
       = help: cast can be replaced by coercion; this might require a temporary variable
-      = note: the full name for the type has been written to '/home/fs/azul-box/slot2/target/debug/deps/azul-eef17d0b2573b40d.long-type-15916670069678328156.txt'
+      = note: the full name for the type has been written to '/home/fs/azul-box/slot2/target/debug/deps/azul-eac270c1316fb1c8.long-type-3960959962015617768.txt'
       = note: consider using `--verbose` to print the full type name to the console
 
 warning: trivial cast: `&DocumentEditEventProvider` as `&dyn EventProvider`
@@ -10704,54 +10912,6 @@ help: consider immediately dropping the value
     |
 
 warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/extra/iroh/mod.rs:138:13
-    |
-138 |             let _ = config;
-    |             ^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-138 |             let _unused = config;
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-138 -             let _ = config;
-138 +             drop(config);
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/extra/iroh/mod.rs:197:13
-    |
-197 |             let _ = ticket;
-    |             ^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-197 |             let _unused = ticket;
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-197 -             let _ = ticket;
-197 +             drop(ticket);
-    |
-
-warning: non-binding let on a type that has a destructor
-   --> dll/src/desktop/extra/iroh/mod.rs:240:13
-    |
-240 |             let _ = (endpoint_id, addresses, relay_url, half_close, timeout_secs);
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: consider binding to an unused variable to avoid immediately dropping the value
-    |
-240 |             let _unused = (endpoint_id, addresses, relay_url, half_close, timeout_secs);
-    |                  ++++++
-help: consider immediately dropping the value
-    |
-240 -             let _ = (endpoint_id, addresses, relay_url, half_close, timeout_secs);
-240 +             drop((endpoint_id, addresses, relay_url, half_close, timeout_secs));
-    |
-
-warning: non-binding let on a type that has a destructor
    --> dll/src/desktop/extra/keyring/linux.rs:352:17
     |
 352 |                 let _ = clear_item(lib, &sch, &meta_key(key.as_str()));
@@ -11609,6 +11769,22 @@ help: consider immediately dropping the value
     |
 222 -             let _: Option<GlTextureStorage> = cache.remove(document_id);
 222 +             drop(cache.remove(document_id));
+    |
+
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/logging.rs:433:9
+    |
+433 |         let _ = std::io::stderr().flush();
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+433 |         let _unused = std::io::stderr().flush();
+    |              ++++++
+help: consider immediately dropping the value
+    |
+433 -         let _ = std::io::stderr().flush();
+433 +         drop(std::io::stderr().flush());
     |
 
 warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
@@ -15629,6 +15805,56 @@ help: consider immediately dropping the value
 8856 +             drop(tooltip.hide());
      |
 
+warning: type does not implement `std::fmt::Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> dll/src/desktop/shell2/linux/x11/accessibility.rs:21:1
+   |
+21 | / pub struct LinuxAccessibilityAdapter {
+22 | |     /// accesskit adapter for Linux
+23 | |     adapter: Arc<Mutex<Option<Adapter>>>,
+24 | |     /// Pending actions from assistive technology
+...  |
+28 | |     feed: Arc<A11yTreeFeed>,
+29 | | }
+   | |_^
+
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/shell2/linux/x11/accessibility.rs:131:13
+    |
+131 | /             let _ = crate::desktop::recoverable_panic::catch(|| {
+132 | |                 adapter.update_window_focus_state(has_focus);
+133 | |             });
+    | |_______________^
+    |
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+131 |             let _unused = crate::desktop::recoverable_panic::catch(|| {
+    |                  ++++++
+help: consider immediately dropping the value
+    |
+131 ~             drop(crate::desktop::recoverable_panic::catch(|| {
+132 |                 adapter.update_window_focus_state(has_focus);
+133 ~             }));
+    |
+
+warning: non-binding let on a type that has a destructor
+   --> dll/src/desktop/shell2/linux/x11/accessibility.rs:156:13
+    |
+156 | /             let _ = crate::desktop::recoverable_panic::catch(|| {
+157 | |                 adapter.set_root_window_bounds(rect, rect);
+158 | |             });
+    | |_______________^
+    |
+help: consider binding to an unused variable to avoid immediately dropping the value
+    |
+156 |             let _unused = crate::desktop::recoverable_panic::catch(|| {
+    |                  ++++++
+help: consider immediately dropping the value
+    |
+156 ~             drop(crate::desktop::recoverable_panic::catch(|| {
+157 |                 adapter.set_root_window_bounds(rect, rect);
+158 ~             }));
+    |
+
 warning: non-binding let on a type that has a destructor
    --> dll/src/desktop/shell2/linux/x11/clipboard.rs:240:9
     |
@@ -19152,394 +19378,23 @@ warning: unreachable `pub` item
        = help: or consider exporting it for use by other crates
 
 For more information about this error, try `rustc --explain E0133`.
-warning: `azul-dll` (lib) generated 2682 warnings (run `cargo fix --lib -p azul-dll` to apply 1340 suggestions)
-    Finished `dev` profile [unoptimized] target(s) in 0.80s
-=== STEP fm_svgxml: exit 0 ===
-=== STEP fm_iroh: cargo check -p azul-dll --no-default-features --features link-static,logging,a11y,iroh
-    Checking zeroize v1.9.0
-    Checking log v0.4.34
-    Checking scopeguard v1.2.0
-    Checking hash32 v0.2.1
-    Checking lock_api v0.4.14
-    Checking hybrid-array v0.4.14
-    Checking portable-atomic v1.15.0
-    Checking critical-section v1.2.0
-    Checking socket2 v0.6.5
-    Checking spin v0.9.9
-    Checking heapless v0.7.17
-    Checking mio v1.2.2
-    Checking once_cell v1.21.4
-    Checking tokio v1.53.3
-    Checking crypto-common v0.2.2
-    Checking block-buffer v0.12.1
-    Checking postcard v1.1.3
-    Checking inout v0.2.2
-    Checking rustls-pki-types v1.15.1
-    Checking icu_provider v2.3.1
-    Checking tracing-core v0.1.36
-    Checking icu_properties v2.3.0
-    Checking tracing v0.1.44
-    Checking digest v0.11.3
-    Checking cipher v0.5.2
-    Checking der v0.8.1
-    Checking icu_normalizer v2.3.0
-    Checking ring v0.17.14
-    Checking futures-sink v0.3.34
-    Checking spki v0.8.0
-    Checking futures-util v0.3.34
-    Checking pkcs8 v0.11.0
-    Checking idna_adapter v1.2.2
-    Checking chacha20 v0.10.2
-    Checking http v1.5.0
-    Checking rustls-webpki v0.103.16
-    Checking rustls v0.23.46
-    Checking idna v1.1.0
-    Checking getrandom v0.4.3
-    Checking form_urlencoded v1.2.3
-    Checking signature v3.0.0
-    Checking url v2.5.9
-    Checking httparse v1.10.1
-    Checking allocator-api2 v0.2.21
-    Checking crypto-bigint v0.7.10
-    Checking sha2 v0.11.0
-    Checking hashbrown v0.17.1
-    Checking icu_locale_fallback v2.3.0
-    Checking derive_more v2.1.1
-    Checking curve25519-dalek v5.0.0
-    Checking tokio-util v0.7.19
-    Checking rand v0.10.3
-    Checking serdect v0.4.3
-    Checking ipnet v2.12.1
-    Checking ed25519 v3.0.0
-    Checking http-body v1.1.0
-    Checking hmac v0.13.0
-    Checking futures-channel v0.3.34
-    Checking n0-error v1.0.1
-    Checking ed25519-dalek v3.0.0
-    Checking sync_wrapper v1.0.2
-    Checking tower-service v0.3.3
-   Compiling syn v1.0.109
-    Checking try-lock v0.2.5
-    Checking hkdf v0.13.0
-    Checking want v0.3.1
-    Checking sec1 v0.8.1
-    Checking universal-hash v0.6.1
-    Checking webpki-roots v1.0.10
-    Checking diatomic-waker v0.2.3
-    Checking data-encoding v2.11.1
-    Checking cordyceps v0.3.5
-    Checking httpdate v1.0.3
-    Checking spin v0.10.1
-    Checking hyper v1.11.1
-    Checking futures-buffered v0.2.13
-    Checking pin-project v1.1.13
-    Checking tokio-rustls v0.26.4
-    Checking lru v0.18.3
-    Checking universal-hash v0.5.1
-    Checking tower-layer v0.3.3
-    Checking openssl-probe v0.2.1
-    Checking elliptic-curve v0.14.1
-    Checking primefield v0.14.0
-    Checking opaque-debug v0.3.1
-    Checking polyval v0.6.2
-    Checking tower v0.5.3
-    Checking wnaf v0.14.1
-   Compiling data-encoding-macro-internal v0.1.19
-    Checking rustls-native-certs v0.8.4
-    Checking rfc6979 v0.6.0
-    Checking hyper-util v0.1.20
-    Checking pathfinder_geometry v0.5.1
-    Checking n0-future v0.3.2
-    Checking indexmap v2.14.1
-   Compiling zerocopy v0.8.56
-    Checking allsorts-azul v0.17.4
-    Checking icu_calendar v2.3.0
-    Checking tower-http v0.6.11
-    Checking data-encoding-macro v0.1.21
-    Checking ecdsa v0.17.0
-    Checking hyper-rustls v0.27.9
-    Checking primeorder v0.14.0
-    Checking rustls-platform-verifier v0.7.0
-    Checking ghash v0.5.1
-    Checking ctr v0.9.2
-    Checking aes v0.8.4
-    Checking polyval v0.7.3
-    Checking http-body-util v0.1.5
-    Checking aead v0.5.2
-    Checking aead v0.6.1
-    Checking zbus v5.19.0
-    Checking aes-gcm v0.10.3
-    Checking reqwest v0.13.4
-    Checking ghash v0.6.0
-    Checking icu_time v2.3.0
-    Checking serde_json v1.0.151
-    Checking icu_plurals v2.3.0
-    Checking icu_decimal v2.3.0
-    Checking iroh-base v1.2.0
-    Checking noq-udp v1.3.0
-    Checking crypto-primes v0.7.2
-    Checking rust-fontconfig v5.2.0
-    Checking poly1305 v0.9.1
-    Checking netlink-packet-core v0.8.2
-    Checking aes v0.9.3
-    Checking pkcs1 v0.8.0-rc.4
-    Checking ctr v0.10.1
-    Checking webpki-root-certs v1.0.10
-    Checking simple-dns v0.12.0
-    Checking rand_pcg v0.10.2
-    Checking sorted-index-buffer v0.2.1
-    Checking netlink-packet-core v0.9.0
-    Checking identity-hash v0.1.0
-    Checking lru-slab v0.1.2
-    Checking ureq-proto v0.6.1
-    Checking noq-proto v1.3.0
-    Checking netlink-packet-route v0.33.0
-    Checking icu_list v2.3.0
-    Checking n0-dns-resolver v0.1.0
-    Checking atspi-common v0.13.0
-    Checking azul-core v0.0.21 (/home/fs/azul-box/slot2/src/core)
-    Checking zopfli v0.8.3
-    Checking rsa v0.10.0-rc.18
-    Checking icu_datetime v2.3.0
-    Checking aes-gcm v0.11.1
-    Checking chacha20poly1305 v0.11.0
-    Checking strum v0.28.0
-    Checking icu_collator v2.3.1
-    Checking icu_segmenter v2.3.0
-    Checking icu_casemap v2.3.0
-    Checking icu_locale v2.3.1
-    Checking parking_lot_core v0.9.12
-    Checking arc-swap v1.9.2
-    Checking p384 v0.14.0
-    Checking p256 v0.14.0
-    Checking x25519-dalek v3.0.0
-    Checking tokio-stream v0.1.19
-    Checking netlink-sys v0.8.8
-    Checking netlink-sys v0.9.0
-    Checking sha1_smol v1.0.1
-    Checking mac-addr v0.3.0
-    Checking ryu v1.0.23
-    Checking simdutf8 v0.1.5
-    Checking constant_time_eq v0.4.2
-    Checking blake3 v1.8.7
-    Checking tokio-websockets v0.13.3
-    Checking icu v2.3.1
-    Checking iroh-metrics v1.0.1
-    Checking netdev v0.46.2
-    Checking ureq v3.4.0
-    Checking num_enum v0.7.6
-    Checking netlink-proto v0.12.2
-    Checking rustls-rustcrypto-azul v0.1.0
-    Checking noq v1.3.0
-    Checking iroh-dns v1.3.0
-    Checking parking_lot v0.12.5
-    Checking zip v2.4.2
-    Checking netlink-packet-route v0.31.0
-    Checking n0-watcher v1.0.0
-    Checking icu_provider_blob v2.3.0
-    Checking seize v0.5.1
-    Checking smol_str v0.1.24
-    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot2/src/layout)
-    Checking acto v0.8.2
-    Checking iroh-relay v1.2.0
-    Checking papaya v0.2.5
-    Checking webrender_api v0.62.0 (/home/fs/azul-box/slot2/src/webrender/api)
-    Checking atspi-proxies v0.13.0
-warning: extern crate `icu_provider_blob` is unused in crate `azul_layout`
-   |
-   = help: remove the dependency or add `use icu_provider_blob as _;` to the crate root
-note: the lint level is defined here
-  --> layout/src/lib.rs:41:5
-   |
-41 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: extern crate `intl_memoizer` is unused in crate `azul_layout`
-  |
-  = help: remove the dependency or add `use intl_memoizer as _;` to the crate root
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1166:9
-     |
-1166 |         azul_css::corety::AzString::from(locale),
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-note: the lint level is defined here
-    --> layout/src/lib.rs:37:5
-     |
-  37 |     unused_qualifications,
-     |     ^^^^^^^^^^^^^^^^^^^^^
-help: remove the unnecessary path segments
-     |
-1166 -         azul_css::corety::AzString::from(locale),
-1166 +         AzString::from(locale),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1167:9
-     |
-1167 |         azul_css::corety::AzString::from(key.as_str()),
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1167 -         azul_css::corety::AzString::from(key.as_str()),
-1167 +         AzString::from(key.as_str()),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1179:36
-     |
-1179 |     node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-     |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1179 -     node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-1179 +     node.set_localization_key(Some(AzString::from(key)));
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1228:17
-     |
-1228 |                 azul_css::corety::AzString::from(locale),
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1228 -                 azul_css::corety::AzString::from(locale),
-1228 +                 AzString::from(locale),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1229:17
-     |
-1229 |                 azul_css::corety::AzString::from(key.as_str()),
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1229 -                 azul_css::corety::AzString::from(key.as_str()),
-1229 +                 AzString::from(key.as_str()),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1240:40
-     |
-1240 |         node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-     |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1240 -         node.set_localization_key(Some(azul_css::corety::AzString::from(key)));
-1240 +         node.set_localization_key(Some(AzString::from(key)));
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1252:6
-     |
-1252 | ) -> crate::fmt::FmtArgVec {
-     |      ^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1252 - ) -> crate::fmt::FmtArgVec {
-1252 + ) -> FmtArgVec {
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1254:16
-     |
-1254 |         return crate::fmt::FmtArgVec::new();
-     |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1254 -         return crate::fmt::FmtArgVec::new();
-1254 +         return FmtArgVec::new();
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1261:53
-     |
-1261 |             azul_core::dom::FluentArg::String(s) => crate::fmt::FmtValue::Str(s.clone()),
-     |                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1261 -             azul_core::dom::FluentArg::String(s) => crate::fmt::FmtValue::Str(s.clone()),
-1261 +             azul_core::dom::FluentArg::String(s) => FmtValue::Str(s.clone()),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1262:50
-     |
-1262 |             azul_core::dom::FluentArg::I32(i) => crate::fmt::FmtValue::Sint(*i),
-     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1262 -             azul_core::dom::FluentArg::I32(i) => crate::fmt::FmtValue::Sint(*i),
-1262 +             azul_core::dom::FluentArg::I32(i) => FmtValue::Sint(*i),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1263:50
-     |
-1263 |             azul_core::dom::FluentArg::F32(f) => crate::fmt::FmtValue::Float(*f),
-     |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1263 -             azul_core::dom::FluentArg::F32(f) => crate::fmt::FmtValue::Float(*f),
-1263 +             azul_core::dom::FluentArg::F32(f) => FmtValue::Float(*f),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/fluent.rs:1272:5
-     |
-1272 |     crate::fmt::FmtArgVec::from_vec(fmt_args_vec)
-     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1272 -     crate::fmt::FmtArgVec::from_vec(fmt_args_vec)
-1272 +     FmtArgVec::from_vec(fmt_args_vec)
-     |
-
-warning: unnecessary qualification
-    --> layout/src/window.rs:2270:13
-     |
-2270 |             azul_css::AzString::from(language),
-     |             ^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2270 -             azul_css::AzString::from(language),
-2270 +             AzString::from(language),
-     |
-
-warning: unnecessary qualification
-    --> layout/src/window.rs:2271:13
-     |
-2271 |             azul_css::AzString::from(key),
-     |             ^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2271 -             azul_css::AzString::from(key),
-2271 +             AzString::from(key),
-     |
-
-    Checking hickory-proto v0.26.3
-    Checking netwatch v0.19.3
-    Checking backon v1.6.0
-    Checking gilrs-core-azul v0.6.9
-    Checking swarm-discovery v0.6.5
-    Checking atspi v0.29.0
-    Checking accesskit_atspi_common v0.18.1
+warning: `azul-dll` (lib) generated 2685 warnings (run `cargo fix --lib -p azul-dll` to apply 1341 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 1m 57s
+=== STEP fm_iroh: exit 0 ===
+=== STEP fm_dyn: cargo check -p azul-dll --no-default-features --features link-dynamic
+   Compiling syn v2.0.119
+   Compiling crossbeam-utils v0.8.22
+   Compiling rustix v1.1.4
+    Checking serde v1.0.229
+    Checking linux-raw-sys v0.12.1
+    Checking concurrent-queue v2.5.0
+    Checking errno v0.3.14
+    Checking zvariant_utils v4.2.0
+    Checking signal-hook-registry v1.4.8
+    Checking async-channel v2.5.0
+    Checking zcheapstr v1.1.0
    Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot2/src/dll)
-    Checking plane-split v0.18.0
+    Checking blocking v1.7.0
 warning: function `check_tool` is never used
    --> dll/build.rs:859:4
     |
@@ -19548,9 +19403,119 @@ warning: function `check_tool` is never used
     |
     = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
 
-    Checking iroh v1.2.0
-    Checking gilrs-azul v0.11.3
-    Checking accesskit_unix v0.21.1
+    Checking async-executor v1.14.1
+    Checking uuid v1.26.0
+    Checking getrandom v0.2.17
 warning: `azul-dll` (build script) generated 1 warning
-    Checking iroh-tickets v1.0.0
-    Checking iroh-mdns-address-lookup v0.6.1
+   Compiling enumflags2_derive v0.7.12
+   Compiling tracing-attributes v0.1.31
+   Compiling enumflags2 v0.7.12
+   Compiling zvariant v5.15.0
+    Checking polling v3.11.0
+    Checking async-io v2.6.0
+    Checking async-signal v0.2.14
+    Checking async-process v2.5.0
+    Checking tracing v0.1.44
+   Compiling async-recursion v1.1.1
+   Compiling zbus_names v4.3.4
+   Compiling zbus_macros v5.19.0
+    Checking zbus v5.19.0
+warning: azul-dll@0.0.8: Linking against /usr/lib/libazul.so [system]
+warning: extern crate `libloading` is unused in crate `azul`
+   |
+   = help: remove the dependency or add `use libloading as _;` to the crate root
+note: the lint level is defined here
+  --> dll/src/lib.rs:50:5
+   |
+50 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: extern crate `zbus` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use zbus as _;` to the crate root
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:156532:6
+       |
+156532 | impl<'a, T> Drop for AzRef<'a, T> {
+       |      ^^ this lifetime...   -- ...is used only here
+       |
+note: the lint level is defined here
+      --> dll/src/lib.rs:55:5
+       |
+    55 |     single_use_lifetimes,
+       |     ^^^^^^^^^^^^^^^^^^^^
+help: elide the single-use lifetime
+       |
+156532 - impl<'a, T> Drop for AzRef<'a, T> {
+156532 + impl<T> Drop for AzRef<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:156536:6
+       |
+156536 | impl<'a, T> core::ops::Deref for AzRef<'a, T> {
+       |      ^^ this lifetime...               -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+156536 - impl<'a, T> core::ops::Deref for AzRef<'a, T> {
+156536 + impl<T> core::ops::Deref for AzRef<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:156548:6
+       |
+156548 | impl<'a, T> Drop for AzRefMut<'a, T> {
+       |      ^^ this lifetime...      -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+156548 - impl<'a, T> Drop for AzRefMut<'a, T> {
+156548 + impl<T> Drop for AzRefMut<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:156552:6
+       |
+156552 | impl<'a, T> core::ops::Deref for AzRefMut<'a, T> {
+       |      ^^ this lifetime...                  -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+156552 - impl<'a, T> core::ops::Deref for AzRefMut<'a, T> {
+156552 + impl<T> core::ops::Deref for AzRefMut<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:156557:6
+       |
+156557 | impl<'a, T> core::ops::DerefMut for AzRefMut<'a, T> {
+       |      ^^ this lifetime...                     -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+156557 - impl<'a, T> core::ops::DerefMut for AzRefMut<'a, T> {
+156557 + impl<T> core::ops::DerefMut for AzRefMut<'_, T> {
+       |
+
+warning: unreachable `pub` item
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:246132:9
+       |
+246132 | pub use __dll_api_inner::dll::*;
+       | ---     ^^^^^^^^^^^^^^^^^^^^
+       | |
+       | help: consider restricting its visibility: `pub(crate)`
+       |
+       = help: or consider exporting it for use by other crates
+note: the lint level is defined here
+      --> dll/src/lib.rs:45:5
+       |
+    45 |     unreachable_pub,
+       |     ^^^^^^^^^^^^^^^
+
+warning: `azul-dll` (lib) generated 8 warnings (run `cargo fix --lib -p azul-dll` to apply 6 suggestions)
+    Finished `dev` profile [unoptimized] target(s) in 28.89s
+=== STEP fm_dyn: exit 0 ===
+SWEEP2: wasm_dll=0 fm_a11y=0 fm_log=0 fm_static=0 fm_img=0 fm_svgxml=0 fm_iroh=0 fm_dyn=0
+=== box: finished with exit 0 ===
