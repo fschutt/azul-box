@@ -1,0 +1,14 @@
+{
+ "id": "1795849441-ff33",
+ "ref": "ci-wip/sidebar-drive",
+ "sha": "806fc39743b5cff36c8fe4f3f44f9897c19ba156",
+ "cmd": "SIDEBAR_ONLY=autofix bash scripts/ci/sidebar_gate.sh 2>&1 | tail -80; cargo run -r -p azul-doc -- codegen all 2>&1 | tail -3; cargo check -p AzDrive --lib --tests --message-format short > azdrive-check.txt 2>&1; echo \"AZDRIVE check exit $?\"; grep -c \"error\" azdrive-check.txt; grep -E \"error(\\[|:)\" azdrive-check.txt | sort | uniq | head -300; tail -3 azdrive-check.txt",
+ "codegen": false,
+ "artifacts": [
+  "api.json",
+  "api.diff",
+  "azdrive-check.txt"
+ ],
+ "by": "sidebar-drive",
+ "created": "2026-11-28T08:04:01+0100"
+}
