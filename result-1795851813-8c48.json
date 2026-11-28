@@ -1,0 +1,22 @@
+{
+ "id": "1795851813-8c48",
+ "exit": 1,
+ "started": "2026-11-28T09:13:59+0100",
+ "finished": "2026-11-28T09:19:24+0100",
+ "seconds": 325,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "e56957f51907ce133770d81681e8df56ea4a62fe",
+ "ref": "e56957f51907ce133770d81681e8df56ea4a62fe",
+ "slot": 1,
+ "artifacts": [
+  {
+   "path": "artifacts/1795851813-8c48/sheet-tests.txt",
+   "bytes": 6796
+  },
+  {
+   "path": "artifacts/1795851813-8c48/clippy.txt",
+   "bytes": 131
+  }
+ ],
+ "artifacts_skipped": []
+}

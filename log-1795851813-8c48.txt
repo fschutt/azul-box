@@ -89,3 +89,10 @@ error: 1 target failed:
 === STEP tests: exit 101
 === STEP clippy: clippy
     Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+    Finished `dev` profile [unoptimized] target(s) in 2m 38s
+=== STEP clippy: exit 0
+
+STEP tests 101
+STEP clippy 0
+=== box: finished with exit 1 ===
+=== box: 2 artifact file(s) in artifacts/1795851813-8c48/ ===
