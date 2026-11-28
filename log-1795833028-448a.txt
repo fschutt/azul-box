@@ -4,40 +4,7 @@ command: MOBILE_APPS_ONLY=dll_check,apps_check,dll_default_tests,srcgate,clippy,
 codegen first: yes
 started: 2026-11-28T03:30:49+0100
 
-... (16080853 bytes of the start of the output left out)
-[    70554886us][Trace][DisplayList]     Item 42: Rect { bounds: WindowLogicalRect(300x20 @ (0, 800)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554892us][Trace][DisplayList]     Item 43: Rect { bounds: WindowLogicalRect(300x20 @ (0, 820)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554898us][Trace][DisplayList]     Item 44: Rect { bounds: WindowLogicalRect(300x20 @ (0, 840)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554904us][Trace][DisplayList]     Item 45: Rect { bounds: WindowLogicalRect(300x20 @ (0, 860)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554910us][Trace][DisplayList]     Item 46: Rect { bounds: WindowLogicalRect(300x20 @ (0, 880)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554916us][Trace][DisplayList]     Item 47: Rect { bounds: WindowLogicalRect(300x20 @ (0, 900)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554922us][Trace][DisplayList]     Item 48: Rect { bounds: WindowLogicalRect(300x20 @ (0, 920)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554928us][Trace][DisplayList]     Item 49: Rect { bounds: WindowLogicalRect(300x20 @ (0, 940)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554934us][Trace][DisplayList]     Item 50: Rect { bounds: WindowLogicalRect(300x20 @ (0, 960)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554940us][Trace][DisplayList]     Item 51: Rect { bounds: WindowLogicalRect(300x20 @ (0, 980)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554947us][Trace][DisplayList]     Item 52: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1000)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554953us][Trace][DisplayList]     Item 53: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1020)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554959us][Trace][DisplayList]     Item 54: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1040)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554965us][Trace][DisplayList]     Item 55: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1060)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554973us][Trace][DisplayList]     Item 56: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1080)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554979us][Trace][DisplayList]     Item 57: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1100)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554985us][Trace][DisplayList]     Item 58: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1120)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554991us][Trace][DisplayList]     Item 59: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1140)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70554997us][Trace][DisplayList]     Item 60: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1160)), color: ColorU { r: 51, g: 102, b: 204, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70555003us][Trace][DisplayList]     Item 61: Rect { bounds: WindowLogicalRect(300x20 @ (0, 1180)), color: ColorU { r: 204, g: 102, b: 51, a: 255 }, border_radius: BorderRadius { top_left: 0.0, top_right: 0.0, bottom_left: 0.0, bottom_right: 0.0 } }
-[    70555007us][Trace][DisplayList]     Item 62: PopStackingContext
-[    70555010us][Trace][DisplayList] 
-[  62305184us] [DEBUG] [azul::render] [submit_display_lists] Adding display list for DOM 1 (pipeline PipelineId(1, 529), epoch Epoch(0)), display_list_size_in_bytes=13600  (stub.rs:131)
-[  62305671us] [DEBUG] [azul::render] [submit_display_lists] 2 DOMs, epoch Epoch(0), force_all=false  (stub.rs:131)
-[  62305687us] [DEBUG] [azul::displaylist] [compositor2::translate_displaylist_to_wr] START - 6 items, viewport=400x300, dpi_factor=1, 0 resources  (stub.rs:131)
-[    70555532us][Trace][DisplayList] [compositor2] Calling builder.begin()
-[    70555540us][Trace][DisplayList] [compositor2] Builder started, translating 6 items
-[    70555560us][Trace][DisplayList] [compositor2] PushStackingContext: z_index=0, bounds=WindowLogicalRect(384x238 @ (8, 8)), dpi=1
-[    70555568us][Trace][DisplayList] [compositor2] >>>>> push_simple_stacking_context RETURNED <<<<<
-[    70555577us][Trace][DisplayList] [CLIP DEBUG] Rect: adjusted=Box2D((8.0, 16.0), (392.0, 46.0)), clip_chain=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial=SpatialId(1, PipelineId(0, 529))
-[    70555584us][Trace][DisplayList] [compositor2] Rect push: rect=Box2D((8.0, 16.0), (392.0, 46.0)), clip_chain_id=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295)), spatial_id=SpatialId(1, PipelineId(0, 529)), clip_stack.len=1, spatial_stack.len=1
-[    70555591us][Trace][DisplayList] [compositor2] push_rect: Box2D((8.0, 16.0), (392.0, 46.0))
-[    70555600us][Trace][DisplayList] [compositor2] PushClip: bounds=WindowLogicalRect(300x200 @ (8, 46)) -> rect=Box2D((8.0, 46.0), (308.0, 246.0)), spatial_stack.len=1, clip_stack.len=1, current_spatial=SpatialId(1, PipelineId(0, 529)), current_clip=ClipChainId(18446744073709551615, PipelineId(4294967295, 4294967295))
+... (16087801 bytes of the start of the output left out)
 [    70555610us][Trace][DisplayList] [compositor2] PushClip (rect): clip_id=ClipId(1, PipelineId(0, 529)), parent=None, new_clip_chain_id=ClipChainId(0, PipelineId(0, 529)), pushing to clip_stack
 [    70555810us][Trace][DisplayList] [compositor2] PushClip DONE: clip_stack.len now = 2
 [    70555840us][Trace][DisplayList] [compositor2] VirtualView: child_dom_id=DomId { inner: 1 }, child_pipeline_id=PipelineId(1, 529), bounds=WindowLogicalRect(300x200 @ (8, 46)), clip_rect=WindowLogicalRect(300x200 @ (8, 46))
@@ -10252,3 +10219,196 @@ test result: ok. 3 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; fini
      Running tests/tree_reads.rs (/home/fs/azul-box/slot1/target/debug/deps/tree_reads-bf3f8fb6a5cff4c6)
 
 running 1 test
+test every_rs_file_of_the_workspace_is_lexed_and_blanked_without_losing_a_byte_or_a_line ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.88s
+
+     Running tests/vault_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/vault_gate-5f05c95c6092d1aa)
+
+running 3 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
+test a_new_plain_store_is_caught_and_a_sealed_one_a_comment_and_a_test_are_not ... ok
+test a_plain_period_store_is_made_only_in_the_listed_files ... ok
+
+test result: ok. 2 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.71s
+
+   Doc-tests azul_srcgate
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+zero-test-guard: OK — every test binary in azul-srcgate-tests.txt ran at least one test.
+=== STEP srcgate: exit 0 ===
+=== STEP clippy: cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets --features azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater -- -D warnings ===
+    Checking zeroize v1.9.0
+   Compiling syn v2.0.119
+   Compiling syn v3.0.4
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+    Checking hybrid-array v0.4.14
+    Checking crypto-common v0.2.2
+    Checking block-buffer v0.12.1
+    Checking num-traits v0.2.19
+    Checking digest v0.11.3
+    Checking der v0.8.1
+    Checking stable_deref_trait v1.2.1
+   Compiling displaydoc v0.2.7
+   Compiling synstructure v0.13.2
+    Checking spki v0.8.0
+   Compiling zerovec-derive v0.11.6
+    Checking crypto-bigint v0.7.10
+   Compiling serde_derive v1.0.229
+   Compiling zerofrom-derive v0.1.7
+    Checking zerofrom v0.1.8
+   Compiling yoke-derive v0.8.2
+    Checking pkcs8 v0.11.0
+    Checking yoke v0.8.3
+    Checking hmac v0.13.0
+    Checking inout v0.2.2
+    Checking zerovec v0.11.8
+    Checking signature v3.0.0
+    Checking litemap v0.8.3
+    Checking writeable v0.6.4
+    Checking sec1 v0.8.1
+    Checking cipher v0.5.2
+    Checking zerotrie v0.2.5
+    Checking tinystr v0.8.4
+    Checking potential_utf v0.1.6
+    Checking icu_locale_core v2.3.0
+    Checking hkdf v0.13.0
+   Compiling curve25519-dalek-derive v0.1.1
+   Compiling zerocopy-derive v0.8.56
+    Checking serde_core v1.0.229
+    Checking universal-hash v0.6.1
+    Checking rustls-pki-types v1.15.1
+    Checking once_cell v1.21.4
+    Checking icu_collections v2.3.0
+    Checking icu_provider v2.3.1
+    Checking zerocopy v0.8.56
+    Checking elliptic-curve v0.14.1
+    Checking primefield v0.14.0
+    Checking sha2 v0.11.0
+   Compiling proc-macro2-diagnostics v0.10.1
+    Checking serde v1.0.229
+    Checking wnaf v0.14.1
+    Checking crossbeam-epoch v0.9.20
+    Checking rfc6979 v0.6.0
+    Checking smallvec v1.15.2
+    Checking rustls-webpki v0.103.16
+    Checking icu_normalizer v2.3.0
+    Checking ecdsa v0.17.0
+   Compiling ouroboros_macro v0.18.5
+    Checking crossbeam-deque v0.8.7
+    Checking icu_properties v2.3.0
+    Checking primeorder v0.14.0
+    Checking curve25519-dalek v5.0.0
+    Checking polyval v0.7.3
+    Checking aead v0.6.1
+   Compiling enumflags2_derive v0.7.12
+    Checking dirs-sys v0.5.0
+    Checking ouroboros v0.18.5
+    Checking ghash v0.6.0
+    Checking pathfinder_geometry v0.5.1
+    Checking idna_adapter v1.2.2
+    Checking enumflags2 v0.7.12
+    Checking rayon-core v1.13.0
+    Checking rustls v0.23.46
+    Checking bincode v1.3.3
+    Checking poly1305 v0.9.1
+    Checking ctr v0.10.1
+    Checking aes v0.9.3
+    Checking chacha20 v0.10.2
+    Checking ed25519 v3.0.0
+    Checking crypto-primes v0.7.2
+    Checking pkcs1 v0.8.0-rc.4
+    Checking either v1.18.0
+    Checking allsorts-azul v0.17.4
+    Checking rsa v0.10.0-rc.18
+    Checking rayon v1.12.0
+    Checking aes-gcm v0.11.1
+    Checking ed25519-dalek v3.0.0
+    Checking chacha20poly1305 v0.11.0
+    Checking x25519-dalek v3.0.0
+    Checking idna v1.1.0
+    Checking curve25519-dalek v4.1.3
+    Checking dirs v6.0.0
+    Checking form_urlencoded v1.2.3
+    Checking p256 v0.14.0
+    Checking p384 v0.14.0
+    Checking url v2.5.9
+    Checking serde_json v1.0.151
+    Checking rust-fontconfig v5.2.0
+    Checking ed25519-dalek v2.2.0
+    Checking webpki-root-certs v1.0.10
+    Checking getrandom v0.3.4
+   Compiling rustix v1.1.4
+    Checking rand_core v0.9.5
+    Checking linux-raw-sys v0.12.1
+    Checking ppv-lite86 v0.2.21
+    Checking wait-timeout v0.2.1
+    Checking bit-vec v0.8.0
+    Checking quick-error v1.2.3
+    Checking bit-set v0.8.0
+    Checking rustls-rustcrypto-azul v0.1.0
+    Checking rand_chacha v0.9.0
+    Checking rand v0.9.5
+    Checking rand_xorshift v0.4.0
+    Checking unarray v0.1.4
+    Checking euclid v0.22.14
+   Compiling hyphenation_commons v0.8.4
+    Checking lyon_geom v1.0.19
+    Checking tempfile v3.27.0
+    Checking rusty-fork v0.3.1
+    Checking proptest v1.11.0
+    Checking lyon_path v1.0.19
+   Compiling hyphenation v0.8.4
+    Checking cipher v0.4.4
+    Checking half v2.7.1
+   Compiling thiserror-impl v2.0.20
+    Checking uuid v1.26.0
+    Checking tiff v0.11.3
+    Checking thiserror v2.0.20
+    Checking lyon_tessellation v1.0.20
+    Checking socks v0.3.4
+    Checking moxcms v0.8.1
+    Checking zopfli v0.8.3
+    Checking accesskit v0.24.1
+    Checking png v0.18.1
+    Checking pbkdf2 v0.12.2
+    Checking salsa20 v0.10.2
+    Checking lyon_algorithms v1.0.20
+    Checking webpki-roots v1.0.10
+    Checking rtoolbox v0.0.6
+    Checking bytemuck v1.25.2
+    Checking rpassword v7.5.4
+    Checking pulldown-cmark v0.9.6
+    Checking ureq v3.4.0
+    Checking lyon v1.0.19
+    Checking scrypt v0.11.0
+    Checking zip v2.4.2
+    Checking unicode-normalization v0.1.25
+    Checking regex-lite v0.1.9
+    Checking lru v0.18.3
+    Checking ct-codecs v1.1.7
+    Checking unicode-bidi v0.3.18
+    Checking minisign v0.9.1
+    Checking accesskit_consumer v0.38.0
+    Checking image v0.25.10
+    Checking azul-fonts-calmet v0.1.0 (/home/fs/azul-box/slot1/src/examples/azul-fonts-calmet)
+    Checking brotli v8.0.4
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+error: unnecessary qualification
+    --> layout/src/callbacks.rs:6230:42
+     |
+6230 |     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
+     |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: `-D unused-qualifications` implied by `-D warnings`
+     = help: to override `-D warnings` add `#[allow(unused_qualifications)]`
+help: remove the unnecessary path segments
+     |
+6230 -     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
+6230 +     pub fn set_lifecycle_handler<I: Into<CoreCallback>>(
+     |
+
