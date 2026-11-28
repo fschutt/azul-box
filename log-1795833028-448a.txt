@@ -4,59 +4,7 @@ command: MOBILE_APPS_ONLY=dll_check,apps_check,dll_default_tests,srcgate,clippy,
 codegen first: yes
 started: 2026-11-28T03:30:49+0100
 
-... (16968600 bytes of the start of the output left out)
-
-     Running tests/memory_keyring_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/memory_keyring_gate-bcf261e9b96b661a)
-
-running 7 tests
-test a_header_is_told_from_a_line_of_an_array ... ok
-test a_planted_resolver_that_is_not_2_or_3_is_caught_and_those_are_not ... ok
-test the_workspace_resolves_features_with_resolver_2 ... ok
-test a_planted_name_outside_a_dev_dependencies_table_is_caught_and_the_dev_ones_are_not ... ok
-test a_definition_that_lists_something_or_stands_in_another_manifest_is_a_finding ... ok
-test the_feature_is_named_in_dev_dependencies_only ... ok
-test the_feature_is_defined_once_as_an_empty_list_and_the_crates_that_reach_the_keyring_name_it ... ok
-
-test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
-
-     Running tests/names_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/names_gate-78e5c3722ef62766)
-
-running 11 tests
-test print_hits ... ignored, X-EDGE-C-1: prints the hits; the list above is written from it
-test every_allowance_names_a_file_that_exists ... ok
-test x_delta_struct3_18_the_dependency_is_found_in_every_spelling_of_a_manifest ... ok
-test x_delta_struct3_18_a_path_call_and_a_purpose_in_a_variable_are_caught_in_a_crate_nobody_listed ... ok
-test the_drives_protocol_keys_urls_and_messages_are_no_bookkeeping_name ... ok
-test a_planted_bookkeeping_literal_and_a_parent_of_call_in_an_unlisted_file_are_caught ... ok
-test x_delta_struct4_7_a_bare_call_an_alias_and_a_function_value_of_the_walks_are_counted_lines ... ok
-test a_planted_walk_local_an_on_disk_key_and_the_two_new_walks_are_caught_and_counted ... ok
-test a_planted_use_of_the_deleted_walks_is_caught_and_the_makers_are_counted ... ok
-test the_bookkeeping_name_is_spelled_in_names_rs_and_parent_of_is_called_from_the_list ... ok
-test x_delta_struct3_18_no_other_crate_that_depends_on_azul_storage_admits_or_makes_a_name ... ok
-
-test result: ok. 10 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.53s
-
-     Running tests/platform_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/platform_gate-11bcee95664811bf)
-
-running 4 tests
-test print_hits ... ignored, X-EDGE-C-1: prints the hits; the list above is written from it
-test every_allowance_names_a_file_that_exists ... ok
-test the_rules_find_what_they_plant_and_leave_the_clean_code_alone ... ok
-test the_system_is_asked_in_one_place_and_a_probe_that_cannot_answer_is_never_endless ... ok
-
-test result: ok. 3 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.17s
-
-     Running tests/read_targets.rs (/home/fs/azul-box/slot1/target/debug/deps/read_targets-987dac2c76958ac9)
-
-running 4 tests
-test a_table_whose_path_names_no_file_is_no_target ... ok
-test without_the_table_the_same_files_are_files_no_build_compiles ... ok
-test a_bin_that_stands_where_its_manifest_says_is_read_with_its_modules ... ok
-test the_tray_binary_of_the_bridge_is_read_by_the_gates_that_read_the_bridge ... ok
-
-test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.01s
-
-     Running tests/retired_delete_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/retired_delete_gate-fb3ac865c8215957)
+... (16971752 bytes of the start of the output left out)
 
 running 4 tests
 test a_deleter_that_does_not_ask_is_found_and_one_that_does_is_not ... ok
@@ -19995,3 +19943,98 @@ test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 11238 filtered out; 
    Compiling pulldown-cmark v0.9.6
    Compiling azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
    Compiling moxcms v0.8.1
+   Compiling image-webp v0.2.4
+   Compiling taffy v0.10.1
+   Compiling rustix v1.1.4
+   Compiling getopts v0.2.24
+   Compiling ureq-proto v0.6.1
+   Compiling accesskit v0.24.1
+   Compiling quote v1.0.47
+   Compiling thiserror v1.0.69
+   Compiling csv v1.4.0
+   Compiling cargo_metadata v0.21.0
+   Compiling rsa v0.10.0-rc.18
+   Compiling ed25519-dalek v3.0.0
+   Compiling is-wsl v0.4.0
+   Compiling chacha20poly1305 v0.11.0
+   Compiling aes-gcm v0.11.1
+   Compiling hyphenation v0.8.4
+   Compiling parking_lot v0.12.5
+   Compiling rand v0.8.8
+   Compiling clap v4.6.6
+   Compiling zip v2.4.2
+   Compiling jetscii v0.5.3
+   Compiling rayon-core v1.13.0
+   Compiling fancy-regex v0.13.0
+   Compiling itertools v0.14.0
+   Compiling sha1 v0.10.7
+   Compiling caseless v0.2.2
+   Compiling globset v0.4.20
+   Compiling p384 v0.14.0
+   Compiling p256 v0.14.0
+   Compiling x25519-dalek v3.0.0
+   Compiling webpki-roots v1.0.10
+   Compiling regex v1.13.1
+   Compiling spdx v0.10.9
+   Compiling roxmltree v0.21.1
+   Compiling byteorder v1.5.0
+   Compiling utf8-zero v0.8.1
+   Compiling xmlwriter v0.1.0
+   Compiling lru v0.18.3
+   Compiling agg-rust-azul v1.1.5
+   Compiling iana-time-zone v0.1.65
+   Compiling data-encoding v2.11.1
+   Compiling unicode-segmentation v1.13.3
+   Compiling base64 v0.22.1
+   Compiling strfmt v0.2.5
+   Compiling utf-8 v0.7.6
+   Compiling unicode_categories v0.1.1
+   Compiling fastrand v2.5.0
+   Compiling spmc v0.3.0
+   Compiling typed-arena v2.0.2
+   Compiling typed-path v0.12.3
+   Compiling rustc-hash v1.1.0
+   Compiling regex-lite v0.1.9
+   Compiling bytemuck v1.25.2
+   Compiling base64 v0.21.7
+   Compiling unicode-bidi v0.3.18
+   Compiling unsafe-libyaml v0.2.11
+   Compiling tiktoken-rs v0.6.0
+   Compiling serde_yaml v0.9.34+deprecated
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+   Compiling image v0.25.10
+   Compiling zip v9.0.5
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unnecessary qualification
+    --> layout/src/callbacks.rs:6230:42
+     |
+6230 |     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
+     |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+note: the lint level is defined here
+    --> layout/src/lib.rs:37:5
+     |
+  37 |     unused_qualifications,
+     |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+     |
+6230 -     pub fn set_lifecycle_handler<I: Into<azul_core::callbacks::CoreCallback>>(
+6230 +     pub fn set_lifecycle_handler<I: Into<CoreCallback>>(
+     |
+
+   Compiling comrak v0.48.0
+   Compiling tempfile v3.27.0
+   Compiling tungstenite v0.24.0
+   Compiling chrono v0.4.45
+   Compiling ureq v3.4.0
+   Compiling cargo-license v0.7.0
+   Compiling rustls-rustcrypto-azul v0.1.0
+   Compiling ignore v0.4.33
