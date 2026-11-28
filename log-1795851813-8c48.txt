@@ -1,0 +1,91 @@
+box job 1795851813-8c48 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: e56957f51907ce133770d81681e8df56ea4a62fe = e56957f51907ce133770d81681e8df56ea4a62fe
+command: SHEET_ONLY=tests,clippy bash scripts/ci/sheet_gate.sh
+started: 2026-11-28T09:13:59+0100
+
+=== box: checkout ===
+$ git fetch -q origin e56957f51907ce133770d81681e8df56ea4a62fe
+$ git checkout -q -f --detach e56957f51907ce133770d81681e8df56ea4a62fe
+$ git clean -fdxq
+=== box: begins ===
+=== STEP tests: tests
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+    Finished `test` profile [unoptimized] target(s) in 2m 37s
+     Running unittests src/lib.rs (/home/fs/azul-box/slot1/target/debug/deps/azul_layout-b2b209229fd2a633)
+
+running 48 tests
+test widgets::bottom_sheet::bottom_sheet_test::a_move_inside_the_slop_is_still_a_press_and_one_past_it_starts_the_drag ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_detent_outside_the_range_has_the_height_of_the_nearest_in_it ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_move_without_a_press_does_nothing ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_press_in_the_band_under_the_grip_is_armed_but_a_release_without_a_drag_belongs_to_what_is_there ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_press_on_the_grip_arms_the_sheet_and_a_tap_on_it_steps_a_detent_up ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_press_outside_the_band_is_not_the_sheets ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_press_takes_the_height_the_layout_gave_the_sheet_when_it_is_a_number ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_rebuild_after_the_pointer_is_up_takes_the_apps_detent ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_rebuild_during_a_drag_keeps_the_drag_and_the_height_the_pointer_made ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_rebuild_in_the_middle_of_a_press_that_is_not_yet_a_drag_keeps_the_press ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_pointer_that_leaves_with_the_button_up_settles_a_drag_and_lets_a_tap_go ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_sheet_taken_out_leaves_an_empty_one ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_sheet_that_names_nothing_has_the_wireframes_numbers ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_slow_drag_settles_on_the_nearest_detent_and_a_fling_carries_on ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_app_is_told_the_detent_the_sheet_is_nearest_to_while_it_is_dragged ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_detent_the_app_ruled_out_is_not_built ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_callback_of_the_fresh_build_is_the_one_that_survives_a_merge ... ok
+test widgets::bottom_sheet::bottom_sheet_test::every_pointer_event_is_wired_on_the_root_and_the_keys_on_the_grip_only ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_app_s_content_is_inside_the_scrolling_part ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_pointer_going_up_grows_the_sheet_only_as_far_as_its_highest_detent_and_down_as_far_as_the_lowest ... ok
+test widgets::bottom_sheet::bottom_sheet_test::one_state_is_shared_by_every_callback_of_the_sheet ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_roots_css_names_its_height_and_how_far_it_lies_above_the_bottom ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_highest_detent_goes_round_to_the_lowest_on_a_tap ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_sheet_rests_at_the_height_of_its_detent ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_sheets_own_numbers_set_the_heights_of_its_detents ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_grip_is_a_named_focusable_splitter_with_the_share_of_the_container_as_its_value ... ok
+test widgets::detents::detents_test::a_bad_number_is_the_default_and_never_an_error ... ok
+test widgets::detents::detents_test::a_container_shorter_than_the_peek_makes_every_detent_the_container ... ok
+test widgets::detents::detents_test::a_fling_carries_the_pane_on_to_the_detent_it_was_heading_for ... ok
+test widgets::detents::detents_test::a_pane_let_go_settles_on_the_nearest_detent_in_range ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_root_keeps_one_identity_whatever_detent_or_height_the_app_builds_it_at ... ok
+test widgets::detents::detents_test::a_tap_on_a_handle_goes_from_the_peek_to_the_half_and_back ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_state_starts_at_the_built_detent_with_the_numbers_of_the_build ... ok
+test widgets::detents::detents_test::a_tap_on_a_handle_with_no_snap_is_exact_and_a_bad_number_is_the_peek ... ok
+test widgets::detents::detents_test::a_top_margin_the_app_names_replaces_the_85_percent ... ok
+test widgets::detents::detents_test::a_tap_or_enter_steps_up_and_from_the_highest_back_to_the_lowest ... ok
+test widgets::detents::detents_test::every_detent_has_a_higher_and_a_lower_one_and_the_ends_stay ... ok
+test widgets::detents::detents_test::the_defaults_are_the_wireframes_30_130_half_and_85_percent ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_sheet_is_a_named_pane ... ok
+test widgets::detents::detents_test::the_keys_stay_inside_the_range ... ok
+test widgets::detents::detents_test::the_pointer_going_up_grows_the_pane_by_the_same_distance_held_to_the_range ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_root_holds_the_grip_then_the_content_and_wears_its_detents_class ... ok
+test widgets::detents::detents_test::the_four_heights_are_in_order_whatever_the_numbers ... ok
+test widgets::detents::detents_test::the_keys_on_the_grip_step_the_detents ... ok
+test widgets::bottom_sheet::bottom_sheet_test::the_highest_detent_stays_when_the_key_goes_up_and_the_app_is_still_told ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_key_the_grip_does_not_know_is_not_taken ... ok
+test widgets::bottom_sheet::bottom_sheet_test::a_key_on_the_grip_settles_the_sheet_writes_its_height_and_hands_the_override_back ... ok
+test widgets::detents::detents_test::a_pane_that_stays_where_it_was_left_snaps_only_within_the_snap_distance ... FAILED
+
+failures:
+
+---- widgets::detents::detents_test::a_pane_that_stays_where_it_was_left_snaps_only_within_the_snap_distance stdout ----
+
+thread 'widgets::detents::detents_test::a_pane_that_stays_where_it_was_left_snaps_only_within_the_snap_distance' (249870) panicked at layout/src/widgets/detents_test.rs:117:5:
+flung up from 250: it lands within 28 px of the half
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: azul_layout::widgets::detents::detents_test::a_pane_that_stays_where_it_was_left_snaps_only_within_the_snap_distance
+   3: azul_layout::widgets::detents::detents_test::a_pane_that_stays_where_it_was_left_snaps_only_within_the_snap_distance::{{closure}}
+   4: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+
+failures:
+    widgets::detents::detents_test::a_pane_that_stays_where_it_was_left_snaps_only_within_the_snap_distance
+
+test result: FAILED. 47 passed; 1 failed; 0 ignored; 0 measured; 11547 filtered out; finished in 0.14s
+
+error: test failed, to rerun pass `-p azul-layout --lib`
+error: 1 target failed:
+    `-p azul-layout --lib`
+=== STEP tests: exit 101
+=== STEP clippy: clippy
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
