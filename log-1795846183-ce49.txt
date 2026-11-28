@@ -8,3 +8,30 @@ $ git fetch -q origin c1bb53f70bcefea1b826bf46037eb122dcec4296
 $ git checkout -q -f --detach c1bb53f70bcefea1b826bf46037eb122dcec4296
 $ git clean -fdxq
 === box: begins ===
+test managers::permission::permission_gate_test::every_capability_is_in_the_list_of_all_of_them ... ok
+test managers::permission::permission_gate_test::one_capability_is_asked_per_gesture ... ok
+test managers::permission::permission_gate_test::one_gesture_starts_a_probe_through_both_of_its_managers ... ok
+test managers::permission::permission_gate_test::the_gesture_that_admitted_a_capability_admits_it_again_and_no_other ... ok
+test managers::permission::permission_gate_test::the_gesture_window_ends_exactly_one_window_after_the_gesture ... ok
+test managers::permission::permission_gate_test::the_platforms_quiet_read_is_adopted_but_never_a_step_back ... ok
+test managers::permission::permission_gate_test::the_quiet_read_is_due_at_the_start_and_then_not_for_a_while ... ok
+test managers::permission::permission_gate_test::the_pump_reads_the_platform_state_of_what_was_asked_or_is_subscribed_only ... ok
+test managers::permission::permission_gate_test::the_settings_target_is_one_page_per_platform_and_none_on_linux ... ok
+test managers::permission::permission_gate_test::the_users_gesture_lets_the_held_subscribe_go_once ... ok
+test managers::permission::autotest_generated::set_status_get_status_round_trips_over_the_whole_matrix ... ok
+test managers::permission::pump_provider_tests::status_flip_yields_targeted_permission_changed_event ... ok
+test managers::permission::pump_provider_tests::unchanged_status_emits_no_event ... ok
+test managers::permission::tests::async_results_round_trip_through_manager ... ok
+test managers::permission::tests::diff_layout_picks_up_appearing_node_and_releases_it_next_frame ... ok
+test managers::permission::tests::diff_layout_re_emits_subscribe_after_release_cycle ... ok
+test managers::permission::tests::force_release_drops_refcount_and_emits_event ... ok
+test managers::permission::tests::input_monitoring_is_appended_and_does_not_renumber_the_others ... ok
+test managers::permission::tests::release_only_after_last_subscriber_drops ... ok
+test managers::permission::tests::second_subscriber_does_not_re_emit_subscribe ... ok
+test managers::permission::tests::set_status_returns_change_flag ... ok
+test managers::permission::tests::subscribe_release_round_trip_emits_paired_events ... ok
+
+test result: ok. 75 passed; 0 failed; 0 ignored; 0 measured; 10876 filtered out; finished in 0.01s
+
+    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+    Finished `dev` profile [unoptimized] target(s) in 2m 35s
