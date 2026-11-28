@@ -99,3 +99,11 @@ test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 zero-test-guard: OK — every test binary in e2e-json.txt ran at least one test.
 === STEP e2e_json exit 0
 === STEP wpt: bash -c set -o pipefail; AZ_WPT_OUT=$PWD/wpt-out cargo test -p azul-layout --features wpt_tests --test wpt 2>&1 | grep -E "test result|^error|panicked|expected not to pass" | cut -c1-300 | tail -20; [ -s wpt-out/reftest_results.tsv ] && [ "$(awk -F"\t" "NR>1 && ((\$2!=\"PASS\" && \$4==\"-\") || (\$2==\"PASS\" && \$4!=\"-\"))" wpt-out/reftest_results.tsv | wc -l)" -eq 0 ]
+  expected not to pass: 38, regressions: 1, unexpected passes: 3
+test result: FAILED. 171 passed; 39 failed; 0 ignored; 0 measured; 0 filtered out; finished in 55.29s
+  expected not to pass: 657, regressions: 0, unexpected passes: 0
+test result: ok. 46 passed; 657 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.99s
+error: test failed, to rerun pass `-p azul-layout --test wpt`
+=== STEP wpt exit 1
+=== SUMMARY failed steps: clippy clippy_features tests wpt
+=== box: finished with exit 1 ===
