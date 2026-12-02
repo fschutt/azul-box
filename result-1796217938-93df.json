@@ -1,0 +1,18 @@
+{
+ "id": "1796217938-93df",
+ "exit": 0,
+ "started": "2026-12-02T14:30:39+0100",
+ "finished": "2026-12-02T15:01:48+0100",
+ "seconds": 1869,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "fb5a22411edb4db32191137b79523895d61095b7",
+ "ref": "fb5a22411edb4db32191137b79523895d61095b7",
+ "slot": 2,
+ "artifacts": [
+  {
+   "path": "artifacts/1796217938-93df/out/one-node-table.txt",
+   "bytes": 8118114
+  }
+ ],
+ "artifacts_skipped": []
+}
