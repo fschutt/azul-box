@@ -1,0 +1,26 @@
+{
+ "id": "1796217905-781d",
+ "exit": 0,
+ "started": "2026-12-02T14:29:00+0100",
+ "finished": "2026-12-02T15:37:31+0100",
+ "seconds": 4110,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "594a3d45c0e209a5dfda0cc11ee4eb3834166808",
+ "ref": "594a3d45c0e209a5dfda0cc11ee4eb3834166808",
+ "slot": 1,
+ "artifacts": [
+  {
+   "path": "artifacts/1796217905-781d/dll-lib-tests.txt",
+   "bytes": 8157479
+  },
+  {
+   "path": "artifacts/1796217905-781d/dll-tests.txt",
+   "bytes": 1316351
+  },
+  {
+   "path": "artifacts/1796217905-781d/api.diff",
+   "bytes": 0
+  }
+ ],
+ "artifacts_skipped": []
+}
