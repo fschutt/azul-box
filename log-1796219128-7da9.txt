@@ -1,0 +1,93 @@
+box job 1796219128-7da9 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 99e7baff1f7000d2a2d2ab603d0bc4992a923ae9 = 99e7baff1f7000d2a2d2ab603d0bc4992a923ae9
+command: A11Y_ONLY=clippy,doc_tests,dll_default_tests,dll_tests bash scripts/ci/a11y_gate.sh
+started: 2026-12-02T16:34:08+0100
+
+=== box: checkout ===
+$ git fetch -q origin 99e7baff1f7000d2a2d2ab603d0bc4992a923ae9
+$ git checkout -q -f --detach 99e7baff1f7000d2a2d2ab603d0bc4992a923ae9
+$ git clean -fdxq
+=== box: begins ===
+=== STEP clippy: clippy ===
+clippy_filtered: 342 changed line(s) in 62 file(s) against FETCH_HEAD
++ cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets --features azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater --message-format=json -- --cap-lints warn
+   Compiling syn v2.0.119
+   Compiling syn v3.0.4
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+   Compiling libc v0.2.189
+    Checking stable_deref_trait v1.2.1
+    Checking bitflags v2.13.1
+    Checking digest v0.10.7
+    Checking writeable v0.6.4
+    Checking litemap v0.8.3
+    Checking serde_core v1.0.229
+   Compiling zerovec-derive v0.11.6
+   Compiling synstructure v0.13.2
+   Compiling displaydoc v0.2.7
+   Compiling serde_derive v1.0.229
+    Checking once_cell v1.21.4
+    Checking getrandom v0.4.3
+   Compiling zerofrom-derive v0.1.7
+   Compiling yoke-derive v0.8.2
+    Checking zerofrom v0.1.8
+   Compiling zerocopy-derive v0.8.56
+    Checking yoke v0.8.3
+    Checking zerovec v0.11.8
+    Checking tinystr v0.8.4
+    Checking icu_locale_core v2.3.0
+    Checking potential_utf v0.1.6
+    Checking zerotrie v0.2.5
+   Compiling curve25519-dalek-derive v0.1.1
+    Checking zerocopy v0.8.56
+    Checking icu_collections v2.3.0
+    Checking icu_provider v2.3.1
+   Compiling proc-macro2-diagnostics v0.10.1
+    Checking serde v1.0.229
+    Checking smallvec v1.15.2
+    Checking icu_normalizer v2.3.0
+   Compiling ouroboros_macro v0.18.5
+    Checking icu_properties v2.3.0
+    Checking curve25519-dalek v5.0.0
+    Checking sha2 v0.10.9
+   Compiling enumflags2_derive v0.7.12
+    Checking dirs-sys v0.5.0
+    Checking ouroboros v0.18.5
+    Checking idna_adapter v1.2.2
+    Checking rustls v0.23.46
+    Checking enumflags2 v0.7.12
+    Checking bincode v1.3.3
+    Checking signature v2.2.0
+    Checking allsorts-azul v0.17.4
+    Checking ed25519 v2.2.3
+    Checking ed25519-dalek v3.0.0
+    Checking idna v1.1.0
+    Checking curve25519-dalek v4.1.3
+    Checking dirs v6.0.0
+    Checking x25519-dalek v3.0.0
+    Checking mmapio v0.9.1
+    Checking url v2.5.9
+    Checking serde_json v1.0.151
+    Checking rustls-rustcrypto-azul v0.1.0
+    Checking ed25519-dalek v2.2.0
+    Checking getrandom v0.3.4
+   Compiling rustix v1.1.4
+    Checking rand_core v0.9.5
+    Checking linux-raw-sys v0.12.1
+    Checking ppv-lite86 v0.2.21
+    Checking wait-timeout v0.2.1
+    Checking bit-vec v0.8.0
+    Checking quick-error v1.2.3
+    Checking bit-set v0.8.0
+    Checking rand_chacha v0.9.0
+    Checking rand_xorshift v0.4.0
+    Checking rand v0.9.5
+    Checking unarray v0.1.4
+    Checking regex-syntax v0.8.11
+    Checking tempfile v3.27.0
+    Checking rusty-fork v0.3.1
+    Checking rust-fontconfig v5.2.0
+    Checking euclid v0.22.14
+    Checking proptest v1.11.0
+    Checking lyon_geom v1.0.19
+   Compiling hyphenation_commons v0.8.4
+    Checking lyon_path v1.0.19
