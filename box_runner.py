@@ -16,6 +16,8 @@ Environment (all optional):
   BOX_TOOLCHAIN    the rust toolchain of the jobs (default 1.91.0)
   BOX_JOB_TIMEOUT_SEC (7200)  BOX_POLL_SEC (15)  BOX_LOG_EVERY_SEC (180)  BOX_HEARTBEAT_SEC (600)  BOX_PRUNE_AFTER_SEC (21600)
   BOX_MIN_FREE_GB  no new job below this much free disk (default 4)
+  BOX_CLEAN_BELOW_GB  below this much free disk, the cargo target dirs of idle slots are emptied (what `cargo clean` does),
+                   the largest first, before a job is taken (default 20; 0 turns it off). Such a job builds from scratch.
 
 Exit codes of a job's result: the command's own; 124 timeout; 125 the runner could not do it (bad job file, checkout failed, the
 runner restarted during the job); 126 refused by the sanity filter; 143 the runner was stopped (Ctrl-C / SIGTERM) during the job.
@@ -254,6 +256,18 @@ def exit_code_of(returncode):
     return returncode if returncode >= 0 else 128 - returncode
 
 
+def dir_bytes(path):
+    """The bytes of the files under `path`, symlinks not followed; 0 when it does not exist."""
+    total = 0
+    for dirpath, _dirnames, filenames in os.walk(path):
+        for f in filenames:
+            try:
+                total += os.lstat(os.path.join(dirpath, f)).st_size
+            except OSError:
+                pass
+    return total
+
+
 # =============================================================================================================== the runner
 class Ctx:
     """Everything one running job knows."""
@@ -288,9 +302,11 @@ class Runner:
         self.prune_every = float(env.get("BOX_PRUNE_EVERY_SEC", "1800"))
         self.prune_after = float(env.get("BOX_PRUNE_AFTER_SEC", str(6 * 3600)))
         self.min_free_gb = float(env.get("BOX_MIN_FREE_GB", "4"))
+        self.clean_below_gb = float(env.get("BOX_CLEAN_BELOW_GB", "20"))
         self.stop = threading.Event()
         self.lock = threading.Lock()
         self.running = {}  # slot -> (thread, job id)
+        self.cleaned = {}  # slot -> why its target dir was emptied, for the log of the next job there
         self.ignored = set()
         self.low_disk_said = False
 
@@ -302,6 +318,24 @@ class Runner:
     def running_ids(self):
         with self.lock:
             return sorted(j for _, j in self.running.values())
+
+    def clean_idle_targets(self, idle):
+        """Below BOX_CLEAN_BELOW_GB free: empty the target dirs of the `idle` slots, the largest first, until there is that much
+        free again. Only the poll loop starts jobs and it is the caller, so no job starts in these slots meanwhile."""
+        free = self.free_gb()
+        if free >= self.clean_below_gb:
+            return
+        targets = {n: os.path.join(self.home, f"slot{n}", "target") for n in idle}
+        sizes = {n: dir_bytes(t) for n, t in targets.items() if os.path.isdir(t) and not os.path.islink(t)}
+        for n in sorted(sizes, key=lambda n: -sizes[n]):
+            if free >= self.clean_below_gb or sizes[n] == 0:
+                break
+            shutil.rmtree(targets[n], ignore_errors=True)
+            why = (f"{free:.1f} GB free (below BOX_CLEAN_BELOW_GB={self.clean_below_gb:g}): "
+                   f"emptied the target dir of slot {n} ({sizes[n] / 1e9:.1f} GB)")
+            say(why)
+            self.cleaned[n] = why
+            free = self.free_gb()
 
     def put_retry(self, tries, **kw):
         """board.commit with a few more tries of its own (the network may be down for a minute); True when it went through."""
@@ -447,6 +481,9 @@ class Runner:
         job = ctx.job
         os.makedirs(ctx.dir, exist_ok=True)
         open(ctx.logpath, "wb").close()
+        cleaned = self.cleaned.pop(ctx.slot, None)
+        if cleaned:
+            self.note(ctx, f"=== box: {cleaned}; this job builds from scratch ===")
         why = refusal_reason(job["cmd"])
         if why:
             self.note(ctx, f"=== box: REFUSED: the command contains '{why}' (this runner does not run it; exit {EXIT_REFUSED}) ===")
@@ -541,6 +578,7 @@ class Runner:
         pending = [i for i in ids if f"claim-{i}.json" not in files and f"result-{i}.json" not in files and i not in self.ignored]
         if not free or not pending:
             return len(pending)
+        self.clean_idle_targets(free)
         if self.free_gb() < self.min_free_gb:
             if not self.low_disk_said:
                 say(f"less than {self.min_free_gb} GB free in {self.home}: no new job is taken until there is space")

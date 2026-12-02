@@ -111,6 +111,7 @@ the release night is over**.
 | `BOX_POLL_SEC` / `BOX_LOG_EVERY_SEC` / `BOX_HEARTBEAT_SEC` | 15 / 180 / 600 | |
 | `BOX_PRUNE_AFTER_SEC` / `BOX_PRUNE_EVERY_SEC` | 21600 / 1800 | age after which a job is deleted from the tree / how often that is checked |
 | `BOX_MIN_FREE_GB` | 4 | below this much free disk no new job is taken |
+| `BOX_CLEAN_BELOW_GB` | 20 | below this much free disk, the cargo target dirs of idle slots are emptied (largest first) before a job is taken; that job builds from scratch (its log says so). 0 turns it off |
 
 ## Troubleshooting
 

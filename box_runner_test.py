@@ -214,5 +214,82 @@ class Misc(unittest.TestCase):
                                       "AZ_REQUIRE_TEST_FONTS": "1"})
 
 
+class CleanIdleTargets(unittest.TestCase):
+    """Runner.clean_idle_targets with a temporary BOX_HOME and a stand-in for the free space."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.home = self.tmp.name
+        self.runner = br.Runner(board=None, owner="t", env={"BOX_HOME": self.home, "BOX_CLEAN_BELOW_GB": "20"})
+        self.free = 5.0
+        self.runner.free_gb = lambda: self.free
+        self.say, br.say = br.say, lambda msg: None
+
+    def tearDown(self):
+        br.say = self.say
+        self.tmp.cleanup()
+
+    def target(self, slot, size):
+        t = os.path.join(self.home, f"slot{slot}", "target")
+        os.makedirs(os.path.join(t, "debug"), exist_ok=True)
+        with open(os.path.join(t, "debug", "lib.rlib"), "wb") as f:
+            f.write(b"x" * size)
+        return t
+
+    def test_largest_idle_first_and_stops_when_enough(self):
+        small, big = self.target(1, 100), self.target(2, 300)
+        removed = []
+        real_rmtree = br.shutil.rmtree
+
+        def rmtree(path, **kw):
+            removed.append(path)
+            real_rmtree(path, **kw)
+            self.free = 25.0  # one is enough
+
+        br.shutil.rmtree = rmtree
+        try:
+            self.runner.clean_idle_targets([1, 2])
+        finally:
+            br.shutil.rmtree = real_rmtree
+        self.assertEqual(removed, [big])
+        self.assertTrue(os.path.isdir(small))
+        self.assertEqual(list(self.runner.cleaned), [2])
+
+    def test_all_idle_when_not_enough(self):
+        a, b = self.target(1, 100), self.target(2, 300)
+        self.runner.clean_idle_targets([1, 2])
+        self.assertFalse(os.path.exists(a) or os.path.exists(b))
+        self.assertEqual(sorted(self.runner.cleaned), [1, 2])
+
+    def test_a_running_slot_is_never_touched(self):
+        busy = self.target(1, 300)
+        self.target(2, 100)
+        self.runner.clean_idle_targets([2])
+        self.assertTrue(os.path.isdir(busy))
+        self.assertEqual(list(self.runner.cleaned), [2])
+
+    def test_nothing_with_enough_free_or_turned_off(self):
+        t = self.target(1, 100)
+        self.free = 20.0
+        self.runner.clean_idle_targets([1])
+        self.free, self.runner.clean_below_gb = 5.0, 0
+        self.runner.clean_idle_targets([1])
+        self.assertTrue(os.path.isdir(t))
+        self.assertEqual(self.runner.cleaned, {})
+
+    def test_a_symlinked_target_is_left_alone(self):
+        elsewhere = os.path.join(self.home, "elsewhere")
+        os.makedirs(os.path.join(elsewhere, "debug"))
+        os.makedirs(os.path.join(self.home, "slot1"))
+        os.symlink(elsewhere, os.path.join(self.home, "slot1", "target"))
+        self.runner.clean_idle_targets([1])
+        self.assertTrue(os.path.isdir(os.path.join(elsewhere, "debug")))
+
+    def test_dir_bytes(self):
+        self.target(1, 123)
+        self.assertEqual(br.dir_bytes(os.path.join(self.home, "slot1", "target")), 123)
+        self.assertEqual(br.dir_bytes(os.path.join(self.home, "missing")), 0)
+
+
 if __name__ == "__main__":
     unittest.main()
