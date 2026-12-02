@@ -8430,3 +8430,5 @@ All language bindings generated successfully.
 === machine: Linux fs-To-be-filled-by-O-E-M 7.0.0-44-generic #44~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 20:33:11 UTC 2 x86_64 x86_64 x86_64 GNU/Linux, cores 8, model name	: AMD FX(tm)-8320 Eight-Core Processor
 === font files: 1018
 === commit 153320efd2f, apps: AzDrive AzWidgets
+cache filled for AzDrive: 2 files
+cache filled for AzWidgets: 2 files
