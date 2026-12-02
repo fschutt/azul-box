@@ -1,0 +1,10 @@
+{
+ "id": "1795851875-f0fa",
+ "exit": 125,
+ "started": "2026-12-02T14:14:35+0100",
+ "finished": "2026-12-02T14:14:35+0100",
+ "seconds": 0,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "",
+ "note": "the runner was restarted while this job was running; it was not run again (queue it again)"
+}
