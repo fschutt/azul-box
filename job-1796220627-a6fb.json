@@ -1,0 +1,10 @@
+{
+ "id": "1796220627-a6fb",
+ "ref": "c12df177a4c420331086c6db563e52a3b80dd595",
+ "sha": "c12df177a4c420331086c6db563e52a3b80dd595",
+ "cmd": "F=\"azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater\"; AZ_REQUIRE_TEST_FONTS=1 cargo test -p azul-layout --lib --features \"$F\" --no-fail-fast -- sidebar_family_ops location_bar sidebar preview app_frame 2>&1 | grep -vE \"^\\[azul\\]|^warning: unused|^\\s*$|^test .* ok$\" | tail -150",
+ "codegen": false,
+ "artifacts": [],
+ "by": "sidebar",
+ "created": "2026-12-02T15:10:27+0100"
+}
