@@ -468,3 +468,12 @@ help: remove the unnecessary path segments
 40968 +     prop: &CssProperty,
       |
 
+warning: `azul-layout` (lib) generated 37 warnings (run `cargo fix --lib -p azul-layout` to apply 36 suggestions)
+   Compiling azul-doc v0.0.8 (/home/fs/azul-box/slot1/src/doc)
+    Finished `release` profile [optimized + debuginfo] target(s) in 8m 26s
+     Running `/home/fs/azul-box/slot1/target/release/azul-doc codegen all`
+[CODEGEN] Generating all language bindings using v2...
+
+Building IR from api.json...
+IR built: 1757 structs, 1414 enums, 28667 functions
+[1/35] Generating DLL internal API...
