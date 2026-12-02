@@ -1,0 +1,49 @@
+== scan_profile: linux x86_64, 8 cores, dirs: the system's
+
+== scan, 7 builder threads, round 1 of 1: wall 130.6 ms, 477 faces in the cache
+scout   began     14.1 ms   listed     55.7 ms   walk     33.3 ms (451 files)   register      8.2 ms
+builders done at    142.4 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle    325.6 ms   lock wait      0.0 ms   busy    469.7 ms (sum over builder threads)
+    open + map             310.0 ms  66.0 %
+    head post OS/2           2.4 ms   0.5 %
+    cmap coverage           71.8 ms  15.3 %
+    monospace                0.0 ms   0.0 %
+    name table              47.0 ms  10.0 %
+    make patterns            9.1 ms   1.9 %
+    content hash             1.9 ms   0.4 %
+    insert into cache       27.6 ms   5.9 %
+    file header              0.2 ms        of the parse of the files: 450.6 ms in all, 8.2 ms in none of the phases
+  builders: busy 469.7 ms over 130.6 ms of wall = 3.60 cores used of 7; scout 55.7 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       24.08 ms  cmap   23.48  name   0.19   19484784 B   10 faces   20320 ranges  NotoSansCJK-Regular.ttc
+       23.49 ms  cmap    8.78  name  14.24   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+       19.80 ms  cmap   19.46  name   0.08   27294356 B    5 faces    9890 ranges  NotoSerifCJK-Bold.ttc
+       17.75 ms  cmap   17.42  name   0.09   26286892 B    5 faces    9890 ranges  NotoSerifCJK-Regular.ttc
+       17.27 ms  cmap    0.01  name  17.21     637648 B    1 faces     225 ranges  DejaVuSans-Oblique.ttf
+       14.78 ms  cmap    0.01  name   0.01     258152 B    1 faces      47 ranges  NotoSerifBengali-Bold.ttf
+       12.48 ms  cmap    0.00  name   0.01     130420 B    1 faces      21 ranges  NotoSansKhmerUI-Bold.ttf
+       12.43 ms  cmap    0.00  name   0.01     130184 B    1 faces      21 ranges  NotoSansKhmerUI-Regular.ttf
+       12.36 ms  cmap    0.00  name   0.01     229340 B    1 faces       6 ranges  NotoSansBamum-Bold.ttf
+       11.97 ms  cmap    0.01  name   0.02     147628 B    1 faces      37 ranges  NotoSerifGujarati-Bold.ttf
+       10.14 ms  cmap    0.01  name   0.01     252940 B    1 faces      26 ranges  NotoSansArabic-Bold.ttf
+        8.88 ms  cmap    0.00  name   0.01     156336 B    1 faces      41 ranges  NotoSansKannada-Bold.ttf
+        8.30 ms  cmap    0.01  name   0.01     110980 B    1 faces     142 ranges  P052-Bold.otf
+        8.18 ms  cmap    0.01  name   0.02     247792 B    1 faces      10 ranges  NotoSansBhaiksuki-Regular.ttf
+        7.58 ms  cmap    0.00  name   0.01     196500 B    1 faces      15 ranges  NotoSansMyanmarUI-Regular.ttf
+  by size of the file:
+    0.2-1 MB     139 files   139 faces     173.0 ms
+    1-5 MB        10 files    10 faces       1.1 ms
+    50-200 KB    131 files   131 faces     200.0 ms
+    < 50 KB      165 files   165 faces      19.1 ms
+    >= 5 MB        6 files    32 faces      85.2 ms
+  per file: median 0.083 ms, p90 3.353 ms, p99 17.275 ms, sum 478.5 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== manifest: written true in 56.6 ms
+  1253796 bytes, 451 files, 477 faces: collect 29.3 ms, encode 1.9 ms, write 24.4 ms
+== a start that finds the manifest, pass 1: loaded true in 30.23 ms (read 1.40, decode 16.98, insert 11.83); 477 faces
+== a start that finds the manifest, pass 2: loaded true in 25.09 ms (read 4.23, decode 9.02, insert 11.83); 477 faces
+== a start that finds the manifest, pass 3: loaded true in 24.33 ms (read 0.49, decode 11.98, insert 11.85); 477 faces
+== looking at the 451 font files (one metadata call each), pass 1: 451 found, 0.89 ms, 2.0 us each
+== looking at the 451 font files (one metadata call each), pass 2: 451 found, 0.68 ms, 1.5 us each
+== looking at the 451 font files (one metadata call each), pass 3: 451 found, 0.92 ms, 2.0 us each

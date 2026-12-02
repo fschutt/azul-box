@@ -13,3 +13,362 @@ $ git clean -fdxq
 === cpu: model name	: AMD FX(tm)-8320 Eight-Core Processor, cores 8, memory MemTotal:       16330980 kB
 === font files: 1018, size 207M
 === rust-fontconfig at db1d098 (feat/scan-stats)
+warning: methods `add` and `parse_total` are never used
+   --> src/stats.rs:87:19
+    |
+ 86 | impl ParseTimes {
+    | --------------- methods in this implementation
+ 87 |     pub(crate) fn add(&mut self, other: &Self) {
+    |                   ^^^
+...
+102 |     pub(crate) fn parse_total(&self) -> u64 {
+    |                   ^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `rust-fontconfig` (lib) generated 6 warnings
+    Finished `release` profile [optimized] target(s) in 4m 34s
+##### Linux: COLD (page cache dropped), the default thread count
+(no root here: the page cache is as it is, so the first scan is cold only for files nothing has read lately)
+== scan_profile: linux x86_64, 8 cores, dirs: the system's
+
+== scan, 7 builder threads, round 1 of 1: wall 130.6 ms, 477 faces in the cache
+scout   began     14.1 ms   listed     55.7 ms   walk     33.3 ms (451 files)   register      8.2 ms
+builders done at    142.4 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle    325.6 ms   lock wait      0.0 ms   busy    469.7 ms (sum over builder threads)
+    open + map             310.0 ms  66.0 %
+    head post OS/2           2.4 ms   0.5 %
+    cmap coverage           71.8 ms  15.3 %
+    monospace                0.0 ms   0.0 %
+    name table              47.0 ms  10.0 %
+    make patterns            9.1 ms   1.9 %
+    content hash             1.9 ms   0.4 %
+    insert into cache       27.6 ms   5.9 %
+    file header              0.2 ms        of the parse of the files: 450.6 ms in all, 8.2 ms in none of the phases
+  builders: busy 469.7 ms over 130.6 ms of wall = 3.60 cores used of 7; scout 55.7 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       24.08 ms  cmap   23.48  name   0.19   19484784 B   10 faces   20320 ranges  NotoSansCJK-Regular.ttc
+       23.49 ms  cmap    8.78  name  14.24   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+       19.80 ms  cmap   19.46  name   0.08   27294356 B    5 faces    9890 ranges  NotoSerifCJK-Bold.ttc
+       17.75 ms  cmap   17.42  name   0.09   26286892 B    5 faces    9890 ranges  NotoSerifCJK-Regular.ttc
+       17.27 ms  cmap    0.01  name  17.21     637648 B    1 faces     225 ranges  DejaVuSans-Oblique.ttf
+       14.78 ms  cmap    0.01  name   0.01     258152 B    1 faces      47 ranges  NotoSerifBengali-Bold.ttf
+       12.48 ms  cmap    0.00  name   0.01     130420 B    1 faces      21 ranges  NotoSansKhmerUI-Bold.ttf
+       12.43 ms  cmap    0.00  name   0.01     130184 B    1 faces      21 ranges  NotoSansKhmerUI-Regular.ttf
+       12.36 ms  cmap    0.00  name   0.01     229340 B    1 faces       6 ranges  NotoSansBamum-Bold.ttf
+       11.97 ms  cmap    0.01  name   0.02     147628 B    1 faces      37 ranges  NotoSerifGujarati-Bold.ttf
+       10.14 ms  cmap    0.01  name   0.01     252940 B    1 faces      26 ranges  NotoSansArabic-Bold.ttf
+        8.88 ms  cmap    0.00  name   0.01     156336 B    1 faces      41 ranges  NotoSansKannada-Bold.ttf
+        8.30 ms  cmap    0.01  name   0.01     110980 B    1 faces     142 ranges  P052-Bold.otf
+        8.18 ms  cmap    0.01  name   0.02     247792 B    1 faces      10 ranges  NotoSansBhaiksuki-Regular.ttf
+        7.58 ms  cmap    0.00  name   0.01     196500 B    1 faces      15 ranges  NotoSansMyanmarUI-Regular.ttf
+  by size of the file:
+    0.2-1 MB     139 files   139 faces     173.0 ms
+    1-5 MB        10 files    10 faces       1.1 ms
+    50-200 KB    131 files   131 faces     200.0 ms
+    < 50 KB      165 files   165 faces      19.1 ms
+    >= 5 MB        6 files    32 faces      85.2 ms
+  per file: median 0.083 ms, p90 3.353 ms, p99 17.275 ms, sum 478.5 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== manifest: written true in 56.6 ms
+  1253796 bytes, 451 files, 477 faces: collect 29.3 ms, encode 1.9 ms, write 24.4 ms
+== a start that finds the manifest, pass 1: loaded true in 30.23 ms (read 1.40, decode 16.98, insert 11.83); 477 faces
+== a start that finds the manifest, pass 2: loaded true in 25.09 ms (read 4.23, decode 9.02, insert 11.83); 477 faces
+== a start that finds the manifest, pass 3: loaded true in 24.33 ms (read 0.49, decode 11.98, insert 11.85); 477 faces
+== looking at the 451 font files (one metadata call each), pass 1: 451 found, 0.89 ms, 2.0 us each
+== looking at the 451 font files (one metadata call each), pass 2: 451 found, 0.68 ms, 1.5 us each
+== looking at the 451 font files (one metadata call each), pass 3: 451 found, 0.92 ms, 2.0 us each
+##### Linux: WARM, a sweep of the builder threads, two scans each
+== scan_profile: linux x86_64, 8 cores, dirs: the system's
+
+== scan, 1 builder threads, round 1 of 2: wall 256.3 ms, 477 faces in the cache
+scout   began      0.3 ms   listed     32.5 ms   walk     25.2 ms (451 files)   register      6.9 ms
+builders done at    256.0 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle     29.9 ms   lock wait      0.0 ms   busy    186.9 ms (sum over builder threads)
+    open + map              77.9 ms  41.7 %
+    head post OS/2           0.9 ms   0.5 %
+    cmap coverage           50.5 ms  27.0 %
+    monospace                0.0 ms   0.0 %
+    name table              26.9 ms  14.4 %
+    make patterns           12.2 ms   6.5 %
+    content hash             7.7 ms   4.1 %
+    insert into cache       10.6 ms   5.7 %
+    file header              1.7 ms        of the parse of the files: 202.7 ms in all, 24.7 ms in none of the phases
+  builders: busy 186.9 ms over 256.3 ms of wall = 0.73 cores used of 1; scout 32.5 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       21.41 ms  cmap   19.60  name   0.22   19484784 B   10 faces   20320 ranges  NotoSansCJK-Regular.ttc
+       12.75 ms  cmap   12.17  name   0.18   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+        8.98 ms  cmap    6.85  name   0.12   27294356 B    5 faces    9890 ranges  NotoSerifCJK-Bold.ttc
+        5.17 ms  cmap    0.00  name   0.01     327660 B    1 faces      36 ranges  NotoSerifTelugu-Bold.ttf
+  by size of the file:
+    0.2-1 MB     139 files   139 faces      70.1 ms
+    1-5 MB        10 files    10 faces       2.9 ms
+    50-200 KB    131 files   131 faces      59.4 ms
+    < 50 KB      165 files   165 faces      34.6 ms
+    >= 5 MB        6 files    32 faces      46.7 ms
+  per file: median 0.080 ms, p90 1.782 ms, p99 5.109 ms, sum 213.7 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== scan, 1 builder threads, round 2 of 2: wall 250.7 ms, 477 faces in the cache
+scout   began      0.2 ms   listed     32.8 ms   walk     25.7 ms (451 files)   register      6.2 ms
+builders done at    250.3 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle     33.0 ms   lock wait      0.0 ms   busy    197.1 ms (sum over builder threads)
+    open + map              89.9 ms  45.6 %
+    head post OS/2           5.0 ms   2.5 %
+    cmap coverage           48.8 ms  24.7 %
+    monospace                0.0 ms   0.0 %
+    name table              18.1 ms   9.2 %
+    make patterns           19.1 ms   9.7 %
+    content hash             5.9 ms   3.0 %
+    insert into cache       10.3 ms   5.2 %
+    file header              0.2 ms        of the parse of the files: 194.3 ms in all, 7.3 ms in none of the phases
+  builders: busy 197.1 ms over 250.7 ms of wall = 0.79 cores used of 1; scout 32.8 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       16.01 ms  cmap   15.44  name   0.18   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+       12.23 ms  cmap   10.36  name   0.21   19484784 B   10 faces   20320 ranges  NotoSansCJK-Regular.ttc
+        9.21 ms  cmap    8.80  name   0.13   27294356 B    5 faces    9890 ranges  NotoSerifCJK-Bold.ttc
+        5.73 ms  cmap    3.67  name   0.10   26286892 B    5 faces    9890 ranges  NotoSerifCJK-Regular.ttc
+  by size of the file:
+    0.2-1 MB     139 files   139 faces      59.7 ms
+    1-5 MB        10 files    10 faces       3.5 ms
+    50-200 KB    131 files   131 faces      53.6 ms
+    < 50 KB      165 files   165 faces      46.5 ms
+    >= 5 MB        6 files    32 faces      43.3 ms
+  per file: median 0.082 ms, p90 1.761 ms, p99 4.740 ms, sum 206.7 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== scan, 2 builder threads, round 1 of 2: wall 136.5 ms, 477 faces in the cache
+scout   began      1.2 ms   listed     26.3 ms   walk     23.2 ms (451 files)   register      1.7 ms
+builders done at    136.1 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle     38.0 ms   lock wait      0.0 ms   busy    165.8 ms (sum over builder threads)
+    open + map              42.0 ms  25.4 %
+    head post OS/2           3.6 ms   2.2 %
+    cmap coverage           36.4 ms  21.9 %
+    monospace                0.0 ms   0.0 %
+    name table              24.6 ms  14.8 %
+    make patterns            7.4 ms   4.5 %
+    content hash            24.7 ms  14.9 %
+    insert into cache       27.0 ms  16.3 %
+    file header              0.1 ms        of the parse of the files: 148.4 ms in all, 9.5 ms in none of the phases
+  builders: busy 165.8 ms over 136.5 ms of wall = 1.21 cores used of 2; scout 26.3 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       14.09 ms  cmap    0.00  name   0.01     820248 B    1 faces       8 ranges  NotoSansCuneiform-Regular.ttf
+       12.71 ms  cmap   10.15  name   2.05   19484784 B   10 faces   20320 ranges  NotoSansCJK-Regular.ttc
+       10.49 ms  cmap   10.15  name   0.09   27294356 B    5 faces    9890 ranges  NotoSerifCJK-Bold.ttc
+       10.34 ms  cmap    9.73  name   0.19   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+  by size of the file:
+    0.2-1 MB     139 files   139 faces      49.3 ms
+    1-5 MB        10 files    10 faces       1.8 ms
+    50-200 KB    131 files   131 faces      53.0 ms
+    < 50 KB      165 files   165 faces      32.2 ms
+    >= 5 MB        6 files    32 faces      39.5 ms
+  per file: median 0.075 ms, p90 0.200 ms, p99 9.615 ms, sum 175.7 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== scan, 2 builder threads, round 2 of 2: wall 135.4 ms, 477 faces in the cache
+scout   began      1.9 ms   listed     30.2 ms   walk     26.3 ms (451 files)   register      1.8 ms
+builders done at    134.8 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle     56.3 ms   lock wait      0.0 ms   busy    141.4 ms (sum over builder threads)
+    open + map              63.0 ms  44.6 %
+    head post OS/2           0.8 ms   0.5 %
+    cmap coverage           29.5 ms  20.9 %
+    monospace                0.0 ms   0.0 %
+    name table               6.5 ms   4.6 %
+    make patterns            3.3 ms   2.3 %
+    content hash             1.8 ms   1.3 %
+    insert into cache       36.5 ms  25.8 %
+    file header              9.1 ms        of the parse of the files: 131.4 ms in all, 17.4 ms in none of the phases
+  builders: busy 141.4 ms over 135.4 ms of wall = 1.04 cores used of 2; scout 30.2 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       21.08 ms  cmap    0.01  name   0.02      79628 B    1 faces      46 ranges  NotoSerifTamil-Regular.ttf
+       14.64 ms  cmap   14.04  name   0.18   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+       10.49 ms  cmap   10.10  name   0.11   27294356 B    5 faces    9890 ranges  NotoSerifCJK-Bold.ttc
+        9.26 ms  cmap    0.01  name   0.02     223724 B    1 faces      27 ranges  NotoSansDevanagariUI-Bold.ttf
+  by size of the file:
+    0.2-1 MB     139 files   139 faces      46.4 ms
+    1-5 MB        10 files    10 faces       0.7 ms
+    50-200 KB    131 files   131 faces      67.8 ms
+    < 50 KB      165 files   165 faces      17.9 ms
+    >= 5 MB        6 files    32 faces      35.5 ms
+  per file: median 0.067 ms, p90 0.127 ms, p99 9.240 ms, sum 168.2 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== scan, 3 builder threads, round 1 of 2: wall 108.9 ms, 477 faces in the cache
+scout   began      1.8 ms   listed     29.9 ms   walk     26.2 ms (451 files)   register      1.8 ms
+builders done at    108.8 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle     92.2 ms   lock wait      0.0 ms   busy    192.7 ms (sum over builder threads)
+    open + map              33.4 ms  17.3 %
+    head post OS/2           0.8 ms   0.4 %
+    cmap coverage           62.5 ms  32.4 %
+    monospace                0.0 ms   0.0 %
+    name table              11.8 ms   6.1 %
+    make patterns            5.8 ms   3.0 %
+    content hash             1.8 ms   1.0 %
+    insert into cache       76.6 ms  39.7 %
+    file header              0.1 ms        of the parse of the files: 123.6 ms in all, 7.4 ms in none of the phases
+  builders: busy 192.7 ms over 108.9 ms of wall = 1.77 cores used of 3; scout 29.9 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       25.06 ms  cmap    9.02  name   0.02     263856 B    1 faces      27 ranges  NotoSerifDevanagari-Regular.ttf
+       15.12 ms  cmap   14.52  name   0.18   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+       13.58 ms  cmap    0.00  name   0.01     228424 B    1 faces       6 ranges  NotoSansAnatolianHieroglyphs-Regular.ttf
+        9.17 ms  cmap    9.04  name   0.05     345868 B    1 faces     178 ranges  DejaVuSerifCondensed-Italic.ttf
+  by size of the file:
+    0.2-1 MB     139 files   139 faces      88.3 ms
+    1-5 MB        10 files    10 faces       9.7 ms
+    50-200 KB    131 files   131 faces      43.9 ms
+    < 50 KB      165 files   165 faces      33.3 ms
+    >= 5 MB        6 files    32 faces      25.4 ms
+  per file: median 0.076 ms, p90 0.176 ms, p99 9.124 ms, sum 200.6 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== scan, 3 builder threads, round 2 of 2: wall 105.7 ms, 477 faces in the cache
+scout   began      0.3 ms   listed     30.5 ms   walk     23.0 ms (451 files)   register      7.1 ms
+builders done at    105.2 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle     97.2 ms   lock wait      0.0 ms   busy    174.7 ms (sum over builder threads)
+    open + map              62.9 ms  36.0 %
+    head post OS/2           0.8 ms   0.4 %
+    cmap coverage            8.8 ms   5.0 %
+    monospace                0.0 ms   0.0 %
+    name table              39.9 ms  22.8 %
+    make patterns            8.4 ms   4.8 %
+    content hash            13.9 ms   7.9 %
+    insert into cache       40.1 ms  23.0 %
+    file header              0.1 ms        of the parse of the files: 146.2 ms in all, 11.5 ms in none of the phases
+  builders: busy 174.7 ms over 105.7 ms of wall = 1.65 cores used of 3; scout 30.5 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       20.32 ms  cmap    1.99  name   0.16   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+       12.15 ms  cmap    0.00  name   0.01      91276 B    1 faces      12 ranges  NotoSansKaithi-Regular.ttf
+       12.14 ms  cmap    0.01  name  12.04     679224 B    1 faces     100 ranges  Ubuntu-LI.ttf
+       12.13 ms  cmap    0.00  name  12.04      29068 B    1 faces       9 ranges  NotoSansMandaic-Regular.ttf
+  by size of the file:
+    0.2-1 MB     139 files   139 faces      53.0 ms
+    1-5 MB        10 files    10 faces       0.6 ms
+    50-200 KB    131 files   131 faces      26.8 ms
+    < 50 KB      165 files   165 faces      61.1 ms
+    >= 5 MB        6 files    32 faces      45.1 ms
+  per file: median 0.069 ms, p90 0.133 ms, p99 12.122 ms, sum 186.6 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== scan, 4 builder threads, round 1 of 2: wall 100.2 ms, 477 faces in the cache
+scout   began      1.9 ms   listed     27.1 ms   walk     23.3 ms (451 files)   register      1.8 ms
+builders done at     99.8 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle    110.7 ms   lock wait      0.0 ms   busy    217.1 ms (sum over builder threads)
+    open + map              50.8 ms  23.4 %
+    head post OS/2           4.4 ms   2.0 %
+    cmap coverage           42.1 ms  19.4 %
+    monospace                0.0 ms   0.0 %
+    name table              18.2 ms   8.4 %
+    make patterns            9.8 ms   4.5 %
+    content hash             3.6 ms   1.6 %
+    insert into cache       88.2 ms  40.6 %
+    file header              0.1 ms        of the parse of the files: 140.6 ms in all, 11.6 ms in none of the phases
+  builders: busy 217.1 ms over 100.2 ms of wall = 2.17 cores used of 4; scout 27.1 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       15.05 ms  cmap   14.34  name   0.22   19484784 B   10 faces   20320 ranges  NotoSansCJK-Regular.ttc
+       13.01 ms  cmap    0.03  name   0.02     656852 B    1 faces     166 ranges  NotoSansSymbols2-Regular.ttf
+       12.14 ms  cmap   11.41  name   0.22   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+       11.07 ms  cmap    0.00  name   0.01       7808 B    1 faces       7 ranges  NotoSansBassaVah-Regular.ttf
+  by size of the file:
+    0.2-1 MB     139 files   139 faces      66.6 ms
+    1-5 MB        10 files    10 faces      10.2 ms
+    50-200 KB    131 files   131 faces      55.0 ms
+    < 50 KB      165 files   165 faces      63.2 ms
+    >= 5 MB        6 files    32 faces      34.2 ms
+  per file: median 0.075 ms, p90 0.235 ms, p99 10.663 ms, sum 229.2 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== scan, 4 builder threads, round 2 of 2: wall 98.6 ms, 477 faces in the cache
+scout   began      1.5 ms   listed     26.8 ms   walk     23.4 ms (451 files)   register      1.9 ms
+builders done at     98.6 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle    126.2 ms   lock wait      0.0 ms   busy    212.4 ms (sum over builder threads)
+    open + map              52.4 ms  24.7 %
+    head post OS/2           0.8 ms   0.4 %
+    cmap coverage           58.9 ms  27.7 %
+    monospace                0.0 ms   0.0 %
+    name table              28.6 ms  13.4 %
+    make patterns           11.7 ms   5.5 %
+    content hash            10.9 ms   5.1 %
+    insert into cache       49.2 ms  23.1 %
+    file header              0.1 ms        of the parse of the files: 169.6 ms in all, 6.2 ms in none of the phases
+  builders: busy 212.4 ms over 98.6 ms of wall = 2.15 cores used of 4; scout 26.8 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       15.57 ms  cmap   14.90  name   0.21   19484784 B   10 faces   20320 ranges  NotoSansCJK-Regular.ttc
+       14.59 ms  cmap   14.01  name   0.16   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+       13.16 ms  cmap   13.03  name   0.06     614068 B    1 faces     226 ranges  DejaVuSansCondensed-BoldOblique.ttf
+        9.18 ms  cmap    0.01  name   0.02      70556 B    1 faces      36 ranges  NotoLoopedThai-Bold.ttf
+  by size of the file:
+    0.2-1 MB     139 files   139 faces      84.3 ms
+    1-5 MB        10 files    10 faces       1.8 ms
+    50-200 KB    131 files   131 faces      45.6 ms
+    < 50 KB      165 files   165 faces      51.3 ms
+    >= 5 MB        6 files    32 faces      37.2 ms
+  per file: median 0.079 ms, p90 0.198 ms, p99 9.146 ms, sum 220.3 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== scan, 8 builder threads, round 1 of 2: wall 87.0 ms, 477 faces in the cache
+scout   began      0.9 ms   listed     26.0 ms   walk     23.1 ms (451 files)   register      1.8 ms
+builders done at     86.8 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle    233.4 ms   lock wait      0.0 ms   busy    340.6 ms (sum over builder threads)
+    open + map              39.7 ms  11.6 %
+    head post OS/2           0.8 ms   0.2 %
+    cmap coverage           36.9 ms  10.8 %
+    monospace                0.0 ms   0.0 %
+    name table              42.4 ms  12.5 %
+    make patterns            6.4 ms   1.9 %
+    content hash             4.6 ms   1.4 %
+    insert into cache      209.7 ms  61.6 %
+    file header              0.1 ms        of the parse of the files: 136.3 ms in all, 5.3 ms in none of the phases
+  builders: busy 340.6 ms over 87.0 ms of wall = 3.91 cores used of 8; scout 26.0 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       27.09 ms  cmap    0.01  name   0.01     252940 B    1 faces      26 ranges  NotoSansArabic-Bold.ttf
+       21.96 ms  cmap   12.37  name   0.17   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+       21.01 ms  cmap    0.00  name   0.01      21176 B    1 faces       4 ranges  StandardSymbolsPS.otf
+       20.30 ms  cmap   19.53  name   0.23   19484784 B   10 faces   20320 ranges  NotoSansCJK-Regular.ttc
+  by size of the file:
+    0.2-1 MB     139 files   139 faces      98.2 ms
+    1-5 MB        10 files    10 faces      15.7 ms
+    50-200 KB    131 files   131 faces     134.3 ms
+    < 50 KB      165 files   165 faces      45.8 ms
+    >= 5 MB        6 files    32 faces      52.5 ms
+  per file: median 0.077 ms, p90 0.266 ms, p99 19.656 ms, sum 346.4 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== scan, 8 builder threads, round 2 of 2: wall 88.7 ms, 477 faces in the cache
+scout   began      1.4 ms   listed     36.4 ms   walk     23.7 ms (451 files)   register      2.1 ms
+builders done at     88.5 ms   451 files (0 failed), 477 faces, 194.0 MB mapped, 83978 ranges of coverage
+  idle    328.2 ms   lock wait      0.0 ms   busy    321.5 ms (sum over builder threads)
+    open + map              54.0 ms  16.8 %
+    head post OS/2           0.8 ms   0.2 %
+    cmap coverage           33.0 ms  10.3 %
+    monospace                0.0 ms   0.0 %
+    name table              35.7 ms  11.1 %
+    make patterns            3.6 ms   1.1 %
+    content hash             7.9 ms   2.5 %
+    insert into cache      186.5 ms  58.0 %
+    file header              0.1 ms        of the parse of the files: 137.6 ms in all, 2.5 ms in none of the phases
+  builders: busy 321.5 ms over 88.7 ms of wall = 3.63 cores used of 8; scout 36.4 ms of the wall
+  slowest files (build time of the file: open, parse, insert):
+       35.30 ms  cmap   19.53  name   0.17   20050760 B   10 faces   20320 ranges  NotoSansCJK-Bold.ttc
+       33.14 ms  cmap    0.01  name  14.03     172232 B    1 faces      99 ranges  UbuntuMono-R.ttf
+       33.09 ms  cmap    0.01  name  14.91    4033420 B    1 faces      94 ranges  DroidSansFallbackFull.ttf
+       31.11 ms  cmap    0.00  name   0.01      19440 B    1 faces       6 ranges  NotoSansZanabazarSquare-Regular.ttf
+  by size of the file:
+    0.2-1 MB     139 files   139 faces      42.6 ms
+    1-5 MB        10 files    10 faces      33.7 ms
+    50-200 KB    131 files   131 faces      71.0 ms
+    < 50 KB      165 files   165 faces     129.4 ms
+    >= 5 MB        6 files    32 faces      47.8 ms
+  per file: median 0.074 ms, p90 0.147 ms, p99 26.677 ms, sum 324.5 ms
+  faces with more than 2000 ranges of coverage: 30
+
+== manifest: written true in 53.3 ms
+  1253796 bytes, 451 files, 477 faces: collect 26.6 ms, encode 1.7 ms, write 24.3 ms
+== a start that finds the manifest, pass 1: loaded true in 31.26 ms (read 1.31, decode 15.21, insert 14.72); 477 faces
+== a start that finds the manifest, pass 2: loaded true in 25.11 ms (read 1.22, decode 12.00, insert 11.87); 477 faces
+== a start that finds the manifest, pass 3: loaded true in 24.36 ms (read 0.50, decode 11.97, insert 11.88); 477 faces
+== looking at the 451 font files (one metadata call each), pass 1: 451 found, 0.92 ms, 2.0 us each
+== looking at the 451 font files (one metadata call each), pass 2: 451 found, 7.11 ms, 15.8 us each
+== looking at the 451 font files (one metadata call each), pass 3: 451 found, 0.91 ms, 2.0 us each
+=== box: finished with exit 0 ===
+=== box: 2 artifact file(s) in artifacts/1796218309-b43f/ ===
