@@ -1,0 +1,10 @@
+{
+ "id": "1796217996-e155",
+ "ref": "ca97f7441b091c0f7939cc3dae6df3ca4483d4ec",
+ "sha": "ca97f7441b091c0f7939cc3dae6df3ca4483d4ec",
+ "cmd": "set +e\nst=0\necho \"=== 1. layout integration tests (one binary, `all`): the keyboard test, the scroll-into-view tests, the registry guard\"\ncargo test -p azul-layout --test all -- the_keyboard_never_covers_the_focused_field_of_a_scrolling_page:: a_reveal_scrolls_only_the_boxes_that_move_its_target:: viewport_scroll_frame:: integration_test_registry_is_exhaustive:: 2>&1 | grep -E \"^test |test result|FAILED|panicked|^error|could not compile|^  --> \" -A4 | head -120; [ ${PIPESTATUS[0]} -eq 0 ] || { echo \"STEP 1 FAILED\"; st=1; }\necho \"=== 2. layout lib: the keyboard ops and their neighbours, the scroll manager and scroll-into-view\"\ncargo test -p azul-layout --lib --features azul-layout/e2e-server -- e2e::keyboard_inset_ops_tests e2e::tooling_tests e2e::display_ops_tests e2e::click_on_screen_tests managers::scroll 2>&1 | grep -E \"^test .*(FAILED|keyboard)|test result|FAILED|panicked|^error|could not compile|^  --> \" -A4 | head -120; [ ${PIPESTATUS[0]} -eq 0 ] || { echo \"STEP 2 FAILED\"; st=1; }\necho \"=== 3. the shells' source contract and every android contract\"\ncargo test -p azul-dll --test shells_set_the_insets_through_the_layout_windows_setter --test 'android_*' 2>&1 | grep -E \"test result|FAILED|panicked|^error\" | sort | uniq -c | tail -12; [ ${PIPESTATUS[0]} -eq 0 ] || { echo \"STEP 3 FAILED\"; st=1; }\necho \"=== done (status $st)\"\nexit $st",
+ "codegen": true,
+ "artifacts": [],
+ "by": "wp-s",
+ "created": "2026-12-02T14:26:36+0100"
+}
