@@ -3,147 +3,7 @@ ref: 0c948467026eb2ce08ab579d5130f812a1f54142 = 0c948467026eb2ce08ab579d5130f812
 command: FILES_BASE=0be09b6ca3f6ad5a8fb975c7b9826ab9e023e53d FILES_ONLY=tests,clippy,autofix,doc_check,dll_check,jni_check,selftest_check,selftest_clippy,contracts,python bash scripts/ci/files_gate.sh
 started: 2026-12-02T15:02:03+0100
 
-... (6189504 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzColumnWidthParseErrorOwned.java (3332 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzColumnRuleWidthParseErrorOwned_Tag.java (559 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzColumnRuleWidthParseErrorOwnedVariant_Pixel.java (987 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzColumnRuleWidthParseErrorOwned.java (3296 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleWordSpacingParseErrorOwned_Tag.java (567 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleWordSpacingParseErrorOwnedVariant_PixelValue.java (1017 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleWordSpacingParseErrorOwned.java (3328 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutHeightParseErrorOwned_Tag.java (578 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutHeightParseErrorOwnedVariant_PixelValue.java (997 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutHeightParseErrorOwnedVariant_InvalidKeyword.java (995 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutHeightParseErrorOwned.java (3270 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwned_Tag.java (633 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_Error.java (950 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_InvalidArguments.java (1005 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_ParseFloat.java (1018 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_CornerError.java (1007 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_AngleError.java (997 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwned.java (3605 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutPaddingParseErrorOwned_Tag.java (611 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutPaddingParseErrorOwnedVariant_PixelValueParseError.java (1052 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutPaddingParseErrorOwnedVariant_TooManyValues.java (955 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutPaddingParseErrorOwnedVariant_TooFewValues.java (950 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutPaddingParseErrorOwned.java (3461 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStyleBlurParseErrorOwned_Tag.java (576 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStyleBlurParseErrorOwnedVariant_Pixel.java (972 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStyleBlurParseErrorOwnedVariant_TooManyComponents.java (1010 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStyleBlurParseErrorOwned.java (3351 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutWidthParseErrorOwned_Tag.java (575 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutWidthParseErrorOwnedVariant_PixelValue.java (992 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutWidthParseErrorOwnedVariant_InvalidKeyword.java (990 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutWidthParseErrorOwned.java (3253 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssBorderRadiusParseErrorOwned_Tag.java (586 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssBorderRadiusParseErrorOwnedVariant_TooManyValues.java (1005 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssBorderRadiusParseErrorOwnedVariant_PixelValue.java (1012 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssBorderRadiusParseErrorOwned.java (3375 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwned_Tag.java (630 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwnedVariant_WrongNumberOfComponents.java (1113 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwnedVariant_PixelValueParseError.java (1102 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwned.java (3613 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwned_Tag.java (665 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_NoPosition.java (1020 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_TooManyComponents.java (1055 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_FirstComponentWrong.java (1087 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_SecondComponentWrong.java (1092 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwned.java (3773 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderBottomRightRadiusParseErrorOwned_Tag.java (603 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderBottomRightRadiusParseErrorOwnedVariant_PixelValue.java (1077 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderBottomRightRadiusParseErrorOwned.java (3429 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderBottomLeftRadiusParseErrorOwned_Tag.java (600 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderBottomLeftRadiusParseErrorOwnedVariant_PixelValue.java (1072 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderBottomLeftRadiusParseErrorOwned.java (3413 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMaxWidthParseErrorOwned_Tag.java (561 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMaxWidthParseErrorOwnedVariant_PixelValue.java (1007 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMaxWidthParseErrorOwned.java (3205 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderTopLeftRadiusParseErrorOwned_Tag.java (591 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderTopLeftRadiusParseErrorOwnedVariant_PixelValue.java (1057 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderTopLeftRadiusParseErrorOwned.java (3365 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMinHeightParseErrorOwned_Tag.java (564 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMinHeightParseErrorOwnedVariant_PixelValue.java (1012 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMinHeightParseErrorOwned.java (3221 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMinWidthParseErrorOwned_Tag.java (561 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMinWidthParseErrorOwnedVariant_PixelValue.java (1007 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMinWidthParseErrorOwned.java (3205 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMaxHeightParseErrorOwned_Tag.java (564 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMaxHeightParseErrorOwnedVariant_PixelValue.java (1012 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutMaxHeightParseErrorOwned.java (3221 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderTopRightRadiusParseErrorOwned_Tag.java (594 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderTopRightRadiusParseErrorOwnedVariant_PixelValue.java (1062 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleBorderTopRightRadiusParseErrorOwned.java (3381 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutLeftParseErrorOwned_Tag.java (549 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutLeftParseErrorOwnedVariant_PixelValue.java (987 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutLeftParseErrorOwned.java (3141 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutTopParseErrorOwned_Tag.java (546 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutTopParseErrorOwnedVariant_PixelValue.java (982 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutTopParseErrorOwned.java (3125 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutInsetBottomParseErrorOwned_Tag.java (570 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutInsetBottomParseErrorOwnedVariant_PixelValue.java (1022 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutInsetBottomParseErrorOwned.java (3253 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutRightParseErrorOwned_Tag.java (552 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutRightParseErrorOwnedVariant_PixelValue.java (992 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutRightParseErrorOwned.java (3157 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommand_Tag.java (863 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_ToggleFormat.java (968 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_ToggleKind.java (922 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_ToggleQuote.java (880 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_Indent.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_Outdent.java (860 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_SetAlign.java (948 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_InsertRule.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_InsertPageBreak.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_InsertImage.java (923 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_InsertTable.java (927 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_SetLink.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_RemoveLink.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_ToggleCheck.java (880 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_Undo.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_Redo.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_SetFontFamily.java (936 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_SetFontSize.java (965 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_Cut.java (840 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_Copy.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommandVariant_Paste.java (850 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzRichTextCommand.java (4400 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelector_Tag.java (695 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_Global.java (855 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_Root.java (892 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_Type.java (928 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_Class.java (890 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_Id.java (875 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_PseudoSelector.java (950 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_Attribute.java (924 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_DirectChildren.java (895 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_Children.java (865 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_AdjacentSibling.java (900 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelectorVariant_GeneralSibling.java (895 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPathSelector.java (4746 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwned_Tag.java (652 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_EmptyNthChild.java (975 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_UnknownSelector.java (1039 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_InvalidNthChildPattern.java (1060 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_InvalidNthChild.java (1068 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwned.java (3690 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzZoomParseErrorOwned_Tag.java (553 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzZoomParseErrorOwnedVariant_ParsePercentage.java (983 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzZoomParseErrorOwnedVariant_Negative.java (925 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzZoomParseErrorOwned.java (3208 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionTimer_Tag.java (514 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionTimerVariant_None.java (825 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionTimerVariant_Some.java (864 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionTimer.java (2873 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionDragState_Tag.java (526 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionDragStateVariant_None.java (845 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionDragStateVariant_Some.java (888 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionDragState.java (3548 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionClipboardContent_Tag.java (547 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionClipboardContentVariant_None.java (880 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionClipboardContentVariant_Some.java (930 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionClipboardContent.java (3688 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionJson_Tag.java (511 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionJsonVariant_None.java (820 bytes)
+... (6206276 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionJsonVariant_Some.java (858 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionJson.java (3448 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzOptionFmtArg_Tag.java (517 bytes)
@@ -8437,3 +8297,344 @@ started: 2026-12-02T15:02:03+0100
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/vb6/CssParseErrorOwned.cls (2566 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/vb6/Azul.vbp (50859 bytes)
 [35/35] Generating Node bindings...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/node/azul.js (23761440 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/node/package.json (781 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/node/package.json (781 bytes)
+[conformance] Generating conformance programs...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/conformance/c/conformance.c (3345274 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/api.json.br (531808 bytes, 27x compression from 14128143 bytes raw)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/material_icons.ttf.br (156050 bytes, 2x compression from 356840 bytes raw)
+
+[OK] All outputs generated successfully!
+
+All language bindings generated successfully.
+   Compiling syn v2.0.119
+   Compiling crossbeam-utils v0.8.22
+   Compiling rustix v1.1.4
+    Checking serde v1.0.229
+    Checking linux-raw-sys v0.12.1
+    Checking concurrent-queue v2.5.0
+    Checking errno v0.3.14
+    Checking zvariant_utils v4.2.0
+    Checking signal-hook-registry v1.4.8
+    Checking async-channel v2.5.0
+    Checking zcheapstr v1.1.0
+   Compiling azul-dll v0.0.8 (/home/fs/azul-box/slot2/src/dll)
+    Checking blocking v1.7.0
+warning: function `check_tool` is never used
+   --> dll/build.rs:714:4
+    |
+714 | fn check_tool(name: &str, args: &[&str], install_hint: &str) {
+    |    ^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+    Checking async-executor v1.14.1
+    Checking uuid v1.26.0
+    Checking getrandom v0.2.17
+warning: `azul-dll` (build script) generated 1 warning
+   Compiling enumflags2_derive v0.7.12
+   Compiling tracing-attributes v0.1.31
+   Compiling enumflags2 v0.7.12
+   Compiling zvariant v5.15.0
+    Checking polling v3.11.0
+    Checking async-io v2.6.0
+    Checking async-signal v0.2.14
+    Checking async-process v2.5.0
+    Checking tracing v0.1.44
+   Compiling async-recursion v1.1.1
+   Compiling zbus_names v4.3.4
+   Compiling zbus_macros v5.19.0
+warning: azul-dll@0.0.8: Linking against /tmp/tmp.Gpf2uvAPkq/libazul.so [local]
+    Checking zbus v5.19.0
+warning: extern crate `libloading` is unused in crate `azul`
+   |
+   = help: remove the dependency or add `use libloading as _;` to the crate root
+note: the lint level is defined here
+  --> dll/src/lib.rs:29:5
+   |
+29 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: extern crate `zbus` is unused in crate `azul`
+  |
+  = help: remove the dependency or add `use zbus as _;` to the crate root
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:163449:6
+       |
+163449 | impl<'a, T> Drop for AzRef<'a, T> {
+       |      ^^ this lifetime...   -- ...is used only here
+       |
+note: the lint level is defined here
+      --> dll/src/lib.rs:34:5
+       |
+    34 |     single_use_lifetimes,
+       |     ^^^^^^^^^^^^^^^^^^^^
+help: elide the single-use lifetime
+       |
+163449 - impl<'a, T> Drop for AzRef<'a, T> {
+163449 + impl<T> Drop for AzRef<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:163453:6
+       |
+163453 | impl<'a, T> core::ops::Deref for AzRef<'a, T> {
+       |      ^^ this lifetime...               -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+163453 - impl<'a, T> core::ops::Deref for AzRef<'a, T> {
+163453 + impl<T> core::ops::Deref for AzRef<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:163465:6
+       |
+163465 | impl<'a, T> Drop for AzRefMut<'a, T> {
+       |      ^^ this lifetime...      -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+163465 - impl<'a, T> Drop for AzRefMut<'a, T> {
+163465 + impl<T> Drop for AzRefMut<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:163469:6
+       |
+163469 | impl<'a, T> core::ops::Deref for AzRefMut<'a, T> {
+       |      ^^ this lifetime...                  -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+163469 - impl<'a, T> core::ops::Deref for AzRefMut<'a, T> {
+163469 + impl<T> core::ops::Deref for AzRefMut<'_, T> {
+       |
+
+warning: lifetime parameter `'a` only used once
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:163474:6
+       |
+163474 | impl<'a, T> core::ops::DerefMut for AzRefMut<'a, T> {
+       |      ^^ this lifetime...                     -- ...is used only here
+       |
+help: elide the single-use lifetime
+       |
+163474 - impl<'a, T> core::ops::DerefMut for AzRefMut<'a, T> {
+163474 + impl<T> core::ops::DerefMut for AzRefMut<'_, T> {
+       |
+
+warning: unreachable `pub` item
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:257399:9
+       |
+257399 | pub use __dll_api_inner::dll::*;
+       | ---     ^^^^^^^^^^^^^^^^^^^^
+       | |
+       | help: consider restricting its visibility: `pub(crate)`
+       |
+       = help: or consider exporting it for use by other crates
+note: the lint level is defined here
+      --> dll/src/lib.rs:24:5
+       |
+    24 |     unreachable_pub,
+       |     ^^^^^^^^^^^^^^^
+
+warning: `azul-dll` (lib) generated 8 warnings (run `cargo fix --lib -p azul-dll` to apply 6 suggestions)
+    Checking AzSelfTest v0.1.0 (/home/fs/azul-box/slot2/src/examples/azul-selftest)
+error[E0599]: no method named `describe` found for reference `&AzDocumentError` in the current scope
+   --> examples/azul-selftest/src/probes/files.rs:291:42
+    |
+291 |     format!("{what}: {kind} - {}", error.describe().as_str())
+    |                                          ^^^^^^^^ method not found in `&AzDocumentError`
+
+error[E0283]: type annotations needed
+      --> examples/azul-selftest/src/probes/files.rs:317:35
+       |
+   317 |     let written = match documents.write(created.uri.clone(), bytes.clone().into()).into_result() {
+       |                                   ^^^^^                      -------------------- type must be known at this point
+       |                                   |
+       |                                   cannot infer type of the type parameter `I1` declared on the method `write`
+       |
+       = note: cannot satisfy `_: Into<AzU8Vec>`
+note: required by a bound in `AzDocuments::write`
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:143804:42
+       |
+143804 |     pub fn write<I0: Into<AzString>, I1: Into<AzU8Vec>>(&self, locator: I0, bytes: I1) -> AzResultDocumentEntryDocumentError { unsafe { A...
+       |                                          ^^^^^^^^^^^^^ required by this bound in `Documents::write`
+help: consider specifying the generic arguments
+       |
+   317 |     let written = match documents.write::<AzString, I1>(created.uri.clone(), bytes.clone().into()).into_result() {
+       |                                        ++++++++++++++++
+help: consider removing this method call, as the receiver has type `Vec<u8>` and `Vec<u8>: Into<AzU8Vec>` trivially holds
+       |
+   317 -     let written = match documents.write(created.uri.clone(), bytes.clone().into()).into_result() {
+   317 +     let written = match documents.write(created.uri.clone(), bytes.clone()).into_result() {
+       |
+
+error[E0283]: type annotations needed
+      --> examples/azul-selftest/src/probes/files.rs:402:31
+       |
+   402 |     if let Err(e) = documents.write(created.uri.clone(), bytes.clone().into()).into_result() {
+       |                               ^^^^^                      -------------------- type must be known at this point
+       |                               |
+       |                               cannot infer type of the type parameter `I1` declared on the method `write`
+       |
+       = note: cannot satisfy `_: Into<AzU8Vec>`
+note: required by a bound in `AzDocuments::write`
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:143804:42
+       |
+143804 |     pub fn write<I0: Into<AzString>, I1: Into<AzU8Vec>>(&self, locator: I0, bytes: I1) -> AzResultDocumentEntryDocumentError { unsafe { A...
+       |                                          ^^^^^^^^^^^^^ required by this bound in `Documents::write`
+help: consider specifying the generic arguments
+       |
+   402 |     if let Err(e) = documents.write::<AzString, I1>(created.uri.clone(), bytes.clone().into()).into_result() {
+       |                                    ++++++++++++++++
+help: consider removing this method call, as the receiver has type `Vec<u8>` and `Vec<u8>: Into<AzU8Vec>` trivially holds
+       |
+   402 -     if let Err(e) = documents.write(created.uri.clone(), bytes.clone().into()).into_result() {
+   402 +     if let Err(e) = documents.write(created.uri.clone(), bytes.clone()).into_result() {
+       |
+
+error[E0283]: type annotations needed
+      --> examples/azul-selftest/src/probes/files.rs:427:24
+       |
+   427 |         let _request = FileDialog::open_folder(
+       |                        ^^^^^^^^^^^^^^^^^^^^^^^ cannot infer type of the type parameter `I0` declared on the associated function `open_folder`
+   428 |             "AzSelfTest: choose a folder".into(),
+       |             ------------------------------------ type must be known at this point
+       |
+       = note: cannot satisfy `_: Into<AzString>`
+note: required by a bound in `AzFileDialog::open_folder`
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:144537:28
+       |
+144537 |     pub fn open_folder<I0: Into<AzString>, I1: Into<AzOptionString>, I2: Into<AzRefAny>>(title: I0, default_path: I1, data: I2, on_result...
+       |                            ^^^^^^^^^^^^^^ required by this bound in `FileDialog::open_folder`
+help: consider specifying the generic arguments
+       |
+   427 |         let _request = FileDialog::open_folder::<I0, AzOptionString, AzRefAny>(
+       |                                               ++++++++++++++++++++++++++++++++
+help: consider removing this method call, as the receiver has type `&'static str` and `&'static str: Into<AzString>` trivially holds
+       |
+   428 -             "AzSelfTest: choose a folder".into(),
+   428 +             "AzSelfTest: choose a folder",
+       |
+
+error[E0283]: type annotations needed
+      --> examples/azul-selftest/src/probes/files.rs:498:24
+       |
+   498 |         let _request = FileDialog::export_bytes(
+       |                        ^^^^^^^^^^^^^^^^^^^^^^^^ cannot infer type of the type parameter `I0` declared on the associated function `export_bytes`
+   499 |             "selftest-export.azt".into(),
+       |             ---------------------------- type must be known at this point
+       |
+       = note: cannot satisfy `_: Into<AzString>`
+note: required by a bound in `AzFileDialog::export_bytes`
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:144536:29
+       |
+144536 |     pub fn export_bytes<I0: Into<AzString>, I1: Into<AzString>, I2: Into<AzU8Vec>, I3: Into<AzRefAny>>(suggested_name: I0, mime: I1, byte...
+       |                             ^^^^^^^^^^^^^^ required by this bound in `FileDialog::export_bytes`
+help: consider specifying the generic arguments
+       |
+   498 |         let _request = FileDialog::export_bytes::<I0, I1, I2, AzRefAny>(
+       |                                                ++++++++++++++++++++++++
+help: consider removing this method call, as the receiver has type `&'static str` and `&'static str: Into<AzString>` trivially holds
+       |
+   499 -             "selftest-export.azt".into(),
+   499 +             "selftest-export.azt",
+       |
+
+error[E0308]: mismatched types
+   --> examples/azul-selftest/src/probes/files.rs:535:20
+    |
+535 |     if writable != "writable" {
+    |                    ^^^^^^^^^^ expected `Option<&str>`, found `&str`
+    |
+    = note:   expected enum `Option<&str>`
+            found reference `&'static str`
+help: try wrapping the expression in `Some`
+    |
+535 |     if writable != Some("writable") {
+    |                    +++++          +
+
+error[E0277]: the trait bound `AzCoreCallback: From<extern "C" fn(AzRefAny, AzCallbackInfo) -> AzUpdate {on_open}>` is not satisfied
+      --> examples/azul-selftest/src/lib.rs:471:41
+       |
+   471 |     info.set_open_handler(data.clone(), on_open);
+       |          ----------------               ^^^^^^^ the trait `From<extern "C" fn(AzRefAny, AzCallbackInfo) -> AzUpdate {on_open}>` is not implemented for `AzCoreCallback`
+       |          |
+       |          required by a bound introduced by this call
+       |
+       = help: the trait `From<extern "C" fn(AzRefAny, AzCallbackInfo) -> AzUpdate {on_open}>` is not implemented for `AzCoreCallback`
+               but trait `From<AzCallback>` is implemented for it
+       = help: for that trait implementation, expected `AzCallback`, found `extern "C" fn(AzRefAny, AzCallbackInfo) -> AzUpdate {on_open}`
+       = note: required for `extern "C" fn(AzRefAny, AzCallbackInfo) -> AzUpdate {on_open}` to implement `Into<AzCoreCallback>`
+note: required by a bound in `AzCallbackInfo::set_open_handler`
+      --> /home/fs/azul-box/slot2/target/codegen/dll_api_external.rs:139656:53
+       |
+139656 |     pub fn set_open_handler<I0: Into<AzRefAny>, I1: Into<AzCoreCallback>>(&self, data: I0, callback: I1) { unsafe { AzCallbackInfo_setOpe...
+       |                                                     ^^^^^^^^^^^^^^^^^^^^ required by this bound in `CallbackInfo::set_open_handler`
+
+error[E0507]: cannot move out of `ctx.scratch` which is behind a mutable reference
+   --> examples/azul-selftest/src/probes/files.rs:257:17
+    |
+257 |     let heard = ctx.scratch;
+    |                 ^^^^^^^^^^^ move occurs because `ctx.scratch` has type `&mut Vec<u64>`, which does not implement the `Copy` trait
+    |
+help: consider borrowing here
+    |
+257 |     let heard = &ctx.scratch;
+    |                 +
+
+Some errors have detailed explanations: E0277, E0283, E0308, E0507, E0599.
+For more information about an error, try `rustc --explain E0277`.
+error: could not compile `AzSelfTest` (lib) due to 8 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `AzSelfTest` (lib test) due to 8 previous errors
+=== STEP selftest_check: exit 101 ===
+=== STEP selftest_clippy: selftest_clippy ===
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 1.02s
+     Running `/home/fs/azul-box/slot2/target/release/azul-doc codegen all`
+[CODEGEN] Generating all language bindings using v2...
+
+Building IR from api.json...
+IR built: 1775 structs, 1437 enums, 28989 functions
+[1/35] Generating DLL internal API...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/dll_api_internal.rs (26841977 bytes)
+[2/35] Generating DLL external API...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/dll_api_external.rs (10988483 bytes)
+[3/35] Generating re-exports...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/reexports.rs (542198 bytes)
+[4/35] Generating C header...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.h (11891714 bytes)
+[5-10/35] Generating C++ headers for all versions...
+  Generating azul03.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul03.hpp (11147872 bytes)
+  Generating azul11.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul11.hpp (10678485 bytes)
+  Generating azul14.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul14.hpp (10678734 bytes)
+  Generating azul17.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul17.hpp (10835981 bytes)
+  Generating azul20.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul20.hpp (10685947 bytes)
+  Generating azul23.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul23.hpp (11176497 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.cppm (1222546 bytes)
+[11/35] Generating public Rust API...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.rs (10715553 bytes)
+[12/35] Generating Python extension...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/python_api.rs (19159772 bytes)
+[12b/35] Generating PHP extension...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/php_api.rs (181860 bytes)
+[13/35] Generating memtest...
