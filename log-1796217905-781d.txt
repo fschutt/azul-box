@@ -1,0 +1,470 @@
+box job 1796217905-781d on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 594a3d45c0e209a5dfda0cc11ee4eb3834166808 = 594a3d45c0e209a5dfda0cc11ee4eb3834166808
+command: OVERLAY_ONLY=autofix,doc_check,dll_check,dll_tests bash scripts/ci/overlay_gate.sh
+codegen first: yes
+started: 2026-12-02T14:29:00+0100
+
+=== box: checkout ===
+$ git fetch -q origin 594a3d45c0e209a5dfda0cc11ee4eb3834166808
+$ git checkout -q -f --detach 594a3d45c0e209a5dfda0cc11ee4eb3834166808
+$ git clean -fdxq
+=== box: codegen (cargo run -r -p azul-doc codegen all) ===
+   Compiling azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+   Compiling image v0.25.10
+   Compiling rayon v1.12.0
+   Compiling open v5.4.2
+   Compiling syn v2.0.119
+   Compiling colored v2.2.0
+   Compiling cargo_toml v0.22.3
+   Compiling azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+   Compiling sha2 v0.10.9
+   Compiling brotli v8.0.4
+   Compiling material-icons v0.3.0
+   Compiling nanospinner v0.3.2
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13241:20
+      |
+13241 |         props: Vec<azul_css::props::property::CssProperty>,
+      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+note: the lint level is defined here
+     --> layout/src/lib.rs:37:5
+      |
+   37 |     unused_qualifications,
+      |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+      |
+13241 -         props: Vec<azul_css::props::property::CssProperty>,
+13241 +         props: Vec<CssProperty>,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13377:44
+      |
+13377 |                         .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
+      |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13377 -                         .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
+13377 +                         .unwrap_or_else(|| CssProperty::auto(ty));
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13435:21
+      |
+13435 |                     azul_css::props::property::CssProperty::Animation(v) => {
+      |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13435 -                     azul_css::props::property::CssProperty::Animation(v) => {
+13435 +                     CssProperty::Animation(v) => {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13450:48
+      |
+13450 | ...                   .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
+      |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13450 -                             .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
+13450 +                             .unwrap_or_else(|| CssProperty::auto(ty));
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13541:34
+      |
+13541 |         let writes: Vec<(NodeId, azul_css::props::property::CssProperty)> = props
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13541 -         let writes: Vec<(NodeId, azul_css::props::property::CssProperty)> = props
+13541 +         let writes: Vec<(NodeId, CssProperty)> = props
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13675:18
+      |
+13675 |         props: &[azul_css::props::property::CssProperty],
+      |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13675 -         props: &[azul_css::props::property::CssProperty],
+13675 +         props: &[CssProperty],
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:20915:25
+      |
+20915 |                         azul_css::props::property::CssProperty::Animation(v) => {
+      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+20915 -                         azul_css::props::property::CssProperty::Animation(v) => {
+20915 +                         CssProperty::Animation(v) => {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:20973:49
+      |
+20973 |                         let value = |v: Option<&azul_css::props::property::CssProperty>| {
+      |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+20973 -                         let value = |v: Option<&azul_css::props::property::CssProperty>| {
+20973 +                         let value = |v: Option<&CssProperty>| {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:20975:36
+      |
+20975 | ...                   || azul_css::props::property::CssProperty::auto(ty),
+      |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+20975 -                                 || azul_css::props::property::CssProperty::auto(ty),
+20975 +                                 || CssProperty::auto(ty),
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21114:33
+      |
+21114 |         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
+      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21114 -         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
+21114 +         let holds: Vec<(NodeId, CssProperty)> = captured_transitions
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21176:29
+      |
+21176 |                         let azul_css::props::property::CssProperty::AnimationOut(v) = prop else {
+      |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21176 -                         let azul_css::props::property::CssProperty::AnimationOut(v) = prop else {
+21176 +                         let CssProperty::AnimationOut(v) = prop else {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21658:33
+      |
+21658 |         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
+      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21658 -         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
+21658 +         let holds: Vec<(NodeId, CssProperty)> = captured_transitions
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21761:41
+      |
+21761 |                 let value = |v: Option<&azul_css::props::property::CssProperty>| {
+      |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21761 -                 let value = |v: Option<&azul_css::props::property::CssProperty>| {
+21761 +                 let value = |v: Option<&CssProperty>| {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21763:28
+      |
+21763 |                         || azul_css::props::property::CssProperty::auto(ty),
+      |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21763 -                         || azul_css::props::property::CssProperty::auto(ty),
+21763 +                         || CssProperty::auto(ty),
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21809:13
+      |
+21809 |         let azul_css::props::property::CssProperty::AnimationIn(v) = prop else {
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21809 -         let azul_css::props::property::CssProperty::AnimationIn(v) = prop else {
+21809 +         let CssProperty::AnimationIn(v) = prop else {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:22862:25
+      |
+22862 |                         azul_css::props::property::CssProperty::initial(tr.prop_type)
+      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+22862 -                         azul_css::props::property::CssProperty::initial(tr.prop_type)
+22862 +                         CssProperty::initial(tr.prop_type)
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:22916:40
+      |
+22916 | ...                   if let azul_css::props::property::CssProperty::Opacity(v) = &shown {
+      |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+22916 -                                 if let azul_css::props::property::CssProperty::Opacity(v) = &shown {
+22916 +                                 if let CssProperty::Opacity(v) = &shown {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:26206:40
+      |
+26206 |                     let mut props: Vec<azul_css::props::property::CssProperty> = Vec::new();
+      |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+26206 -                     let mut props: Vec<azul_css::props::property::CssProperty> = Vec::new();
+26206 +                     let mut props: Vec<CssProperty> = Vec::new();
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:26208:36
+      |
+26208 |                         props.push(azul_css::props::property::CssProperty::width(
+      |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+26208 -                         props.push(azul_css::props::property::CssProperty::width(
+26208 +                         props.push(CssProperty::width(
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:26215:36
+      |
+26215 |                         props.push(azul_css::props::property::CssProperty::height(
+      |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+26215 -                         props.push(azul_css::props::property::CssProperty::height(
+26215 +                         props.push(CssProperty::height(
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:39854:15
+      |
+39854 |     pub from: azul_css::props::property::CssProperty,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+39854 -     pub from: azul_css::props::property::CssProperty,
+39854 +     pub from: CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:39855:13
+      |
+39855 |     pub to: azul_css::props::property::CssProperty,
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+39855 -     pub to: azul_css::props::property::CssProperty,
+39855 +     pub to: CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:39895:15
+      |
+39895 |         from: azul_css::props::property::CssProperty,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+39895 -         from: azul_css::props::property::CssProperty,
+39895 +         from: CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:39896:13
+      |
+39896 |         to: azul_css::props::property::CssProperty,
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+39896 -         to: azul_css::props::property::CssProperty,
+39896 +         to: CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40116:5
+      |
+40116 |     azul_css::props::property::CssProperty,
+      |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40116 -     azul_css::props::property::CssProperty,
+40116 +     CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40431:20
+      |
+40431 |         Option<&'c azul_css::props::property::CssProperty>,
+      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40431 -         Option<&'c azul_css::props::property::CssProperty>,
+40431 +         Option<&'c CssProperty>,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40432:20
+      |
+40432 |         Option<&'c azul_css::props::property::CssProperty>,
+      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40432 -         Option<&'c azul_css::props::property::CssProperty>,
+40432 +         Option<&'c CssProperty>,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40808:12
+      |
+40808 |     from: &azul_css::props::property::CssProperty,
+      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40808 -     from: &azul_css::props::property::CssProperty,
+40808 +     from: &CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40809:10
+      |
+40809 |     to: &azul_css::props::property::CssProperty,
+      |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40809 -     to: &azul_css::props::property::CssProperty,
+40809 +     to: &CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40811:13
+      |
+40811 | ) -> Option<azul_css::props::property::CssProperty> {
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40811 - ) -> Option<azul_css::props::property::CssProperty> {
+40811 + ) -> Option<CssProperty> {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40848:12
+      |
+40848 |     from: &azul_css::props::property::CssProperty,
+      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40848 -     from: &azul_css::props::property::CssProperty,
+40848 +     from: &CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40849:10
+      |
+40849 |     to: &azul_css::props::property::CssProperty,
+      |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40849 -     to: &azul_css::props::property::CssProperty,
+40849 +     to: &CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40851:13
+      |
+40851 | ) -> Option<azul_css::props::property::CssProperty> {
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40851 - ) -> Option<azul_css::props::property::CssProperty> {
+40851 + ) -> Option<CssProperty> {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40890:16
+      |
+40890 |     prop: &mut azul_css::props::property::CssProperty,
+      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40890 -     prop: &mut azul_css::props::property::CssProperty,
+40890 +     prop: &mut CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40922:12
+      |
+40922 |     prop: &azul_css::props::property::CssProperty,
+      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40922 -     prop: &azul_css::props::property::CssProperty,
+40922 +     prop: &CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40968:12
+      |
+40968 |     prop: &azul_css::props::property::CssProperty,
+      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40968 -     prop: &azul_css::props::property::CssProperty,
+40968 +     prop: &CssProperty,
+      |
+
