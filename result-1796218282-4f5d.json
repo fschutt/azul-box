@@ -1,0 +1,98 @@
+{
+ "id": "1796218282-4f5d",
+ "exit": 0,
+ "started": "2026-12-02T15:44:01+0100",
+ "finished": "2026-12-02T16:33:47+0100",
+ "seconds": 2985,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "153320efd2f75e22cb4fc66da6cf1240cab6c971",
+ "ref": "153320efd2f75e22cb4fc66da6cf1240cab6c971",
+ "slot": 1,
+ "artifacts": [
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzDrive-hit-2.txt",
+   "bytes": 32716
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzDrive-hit-3.txt",
+   "bytes": 32664
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzDrive-hit-4.txt",
+   "bytes": 32664
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzDrive-hit-5.txt",
+   "bytes": 32665
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzDrive-hit-6.txt",
+   "bytes": 32716
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzDrive-miss-1.txt",
+   "bytes": 32889
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzDrive-miss-2.txt",
+   "bytes": 32735
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzDrive-miss-3.txt",
+   "bytes": 32735
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzDrive-miss-4.txt",
+   "bytes": 32733
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzDrive-miss-5.txt",
+   "bytes": 32735
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzWidgets-hit-2.txt",
+   "bytes": 42390
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzWidgets-hit-3.txt",
+   "bytes": 42400
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzWidgets-hit-4.txt",
+   "bytes": 42398
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzWidgets-hit-5.txt",
+   "bytes": 42401
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzWidgets-hit-6.txt",
+   "bytes": 42418
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzWidgets-miss-1.txt",
+   "bytes": 42434
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzWidgets-miss-2.txt",
+   "bytes": 42436
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzWidgets-miss-3.txt",
+   "bytes": 42571
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzWidgets-miss-4.txt",
+   "bytes": 42440
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-AzWidgets-miss-5.txt",
+   "bytes": 42446
+  },
+  {
+   "path": "artifacts/1796218282-4f5d/out/engine-table.txt",
+   "bytes": 735
+  }
+ ],
+ "artifacts_skipped": []
+}

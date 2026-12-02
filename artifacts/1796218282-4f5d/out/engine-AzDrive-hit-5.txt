@@ -1,0 +1,316 @@
+[azdrive] 2 drive(s); drives file /home/fs/.config/azul-storage/drives.json; downloads to /home/fs/Downloads
+AZDRIVE_TITLE This PC - AzDrive
+AZDRIVE_PLACE this-pc
+AZDRIVE_CLIENT_HEALTH 100 transfers=4 recompress=allowed index=allowed
+AZDRIVE_NETWORK WiFi connected=true metered=false constrained=false hotspot=false
+
+(process:115923): libsecret-CRITICAL **: 16:31:24.100: secret_service_read_alias_dbus_path_sync: assertion 'SECRET_IS_SERVICE (self)' failed
+
+(process:115923): libsecret-CRITICAL **: 16:31:24.100: secret_service_read_alias_dbus_path_sync: assertion 'SECRET_IS_SERVICE (self)' failed
+
+(process:115923): libsecret-CRITICAL **: 16:31:24.100: secret_service_read_alias_dbus_path_sync: assertion 'SECRET_IS_SERVICE (self)' failed
+[azul][font] UNRESOLVED font-family "Georgia": no font file and no registered in-memory font matches this family. Text that asks for it renders in a FALLBACK font. Register it with FontManager::register_named_font(), or install it.
+[azul][font] UNRESOLVED font-family "Hoefler Text": no font file and no registered in-memory font matches this family. Text that asks for it renders in a FALLBACK font. Register it with FontManager::register_named_font(), or install it.
+[CPU] === layout pass (99 phases) ===
+[CPU] phase                             n   total(µs)    avg(µs)    p99(µs)    max(µs)
+[CPU] layout_formatting_context        27     73854.5    2735.35   24854.82   24973.53
+[CPU] solver3_layout_document           1     55929.9   55929.90   55929.90   55929.90
+[CPU] font_chain_resolve                2     49793.5   24896.76   11585.31   38208.22
+[CPU] fc_flex_grid                     25     48655.2    1946.21    6097.37   24854.46
+[CPU] size_node                        42     48522.2    1155.29    6146.21   24935.76
+[CPU] fc_block                         90     48472.9     538.59    6157.11   24972.40
+[CPU] font_requirements                 1     46233.6   46233.62   46233.62   46233.62
+[CPU] regen_style_user_dom              1     38132.1   38132.07   38132.07   38132.07
+[CPU] pos_node                          4     26272.0    6567.99     458.83   25260.92
+[CPU] root_layout_pass                  3     26035.6    8678.52     461.20   25263.95
+[CPU] cb:+0xa6ab50                      1     14896.8   14896.85   14896.85   14896.85
+[CPU] fc_inline                       250     14873.9      59.49     335.93     478.49
+[CPU] generate_display_list             3     12516.7    4172.24     752.41   11468.46
+[CPU] dl_generate                       3     12487.2    4162.41     732.01   11463.10
+[CPU] regen_csd                         1      9960.0    9960.02    9960.02    9960.02
+[CPU] calc_intrinsic_sizes              3      9420.9    3140.30      48.73    9345.58
+[CPU] reconcile_and_invalidate          3      9179.2    3059.74     351.02    8609.99
+[CPU] intrinsic_node_compute          321      8941.8      27.86     364.79     930.99
+[CPU] intrinsic_ifc_root              155      8435.1      54.42     634.38     928.47
+[CPU] font_load_missing                 1      7264.3    7264.34    7264.34    7264.34
+[CPU] intrinsic_measure_widths         76      7155.4      94.15     636.19     918.10
+[CPU] text_shape_stage                149      6396.2      42.93     601.59     898.47
+[CPU] dl_content                      321      5265.9      16.40     201.97     289.17
+[CPU] text_layout_flow                139      4639.2      33.38     144.28     349.46
+[CPU] dl_inline_text                   77      4261.2      55.34     262.18     270.88
+[CPU] dl_bg_border                    321      2756.5       8.59      92.98     132.69
+[CPU] style_props_build               152      2753.2      18.11      50.32      77.00
+[CPU] decode_glyph                    128      2601.2      20.32      59.91      63.16
+[CPU] ifc_collect_content              89      2543.9      28.58     253.86     255.94
+[CPU] regen_fingerprint_dom             1      2489.9    2489.91    2489.91    2489.91
+[CPU] regen_begin_reconciliation        1      1946.8    1946.81    1946.81    1946.81
+[CPU] reconcile_dom                     1      1755.0    1755.02    1755.02    1755.02
+[CPU] fingerprint_compute             321      1548.7       4.82      32.55      47.84
+[CPU] probe_rss_sample_cost            28      1326.3      47.37     103.28     141.40
+[CPU] cb:+0xa77e80                      1      1275.0    1275.04    1275.04    1275.04
+[CPU] fc_inline_block                  16      1078.5      67.41     217.49     230.31
+[CPU] dispatch.timer                    3       899.2     299.75      67.77     827.86
+[CPU] cb:+0xe3b7c0                      1       793.6     793.56     793.56     793.56
+[CPU] intrinsic_collect_inline         78       600.6       7.70      51.74      67.37
+[CPU] regen_preamble                    1       518.2     518.17     518.17     518.17
+[CPU] cache_writeback                   3       198.9      66.29      42.96     125.39
+[CPU] doc_tail_writeback                3       163.1      54.36      39.54      95.23
+[CPU] dl_collect_stacking               3       157.0      52.33      40.14     109.15
+[CPU] position_out_of_flow              3       156.1      52.02      40.85      76.75
+[CPU] ifc_content_hash                250       129.8       0.52       1.64       1.86
+[CPU] compute_scroll_ids                3       126.3      42.09      11.84     106.17
+[CPU] ifc_content_hash_base            89       106.1       1.19       3.64       4.31
+[CPU] dispatch.threads                  1       105.7     105.67     105.67     105.67
+[CPU] prepare_layout_context           27       104.7       3.88       9.56      10.02
+[CPU] reconcile_remap_node_ids          1       103.1     103.09     103.09     103.09
+[CPU] sync_css_gpu_values               1        94.8      94.79      94.79      94.79
+[CPU] compute_counters                  3        89.2      29.74      14.20      64.13
+[CPU] regen_form_controls               1        78.7      78.72      78.72      78.72
+[CPU] font_stack_build                  7        76.3      10.90      18.48      19.95
+[CPU] taffy_cache_get_hit             448        63.8       0.14       1.14       1.79
+[CPU] taffy_cache_get_miss            376        57.9       0.15       1.09       1.26
+[CPU] recon_old_tree_none             321        57.9       0.18       1.22       3.26
+[CPU] style_props_memo_hit            343        57.0       0.17       1.10       1.61
+[CPU] fp_new_node                     321        52.4       0.16       1.04       1.42
+[CPU] adjust_relative_positions         3        42.9      14.31       6.34      34.23
+[CPU] taffy_width_only_answer         330        38.8       0.12       0.89       1.26
+[CPU] ifc_visit_definite              200        34.8       0.17       1.15       1.63
+[CPU] resolve_loca_glyf                 3        34.0      11.32      13.23      14.72
+[CPU] taffy_final_layout_stale        210        33.5       0.16       0.98       1.12
+[CPU] cb:+0xa510f0                      3        30.0       9.99       9.70      17.33
+[CPU] cache_map_remap                   3        28.6       9.55       2.77      24.03
+[CPU] taffy_width_only_row_hit        248        26.3       0.11       0.73       0.96
+[CPU] adjust_sticky_positions           3        24.1       8.02       2.73      20.24
+[CPU] taffy_width_only_row_item       162        23.6       0.14       1.02       1.57
+[CPU] font_stack_memo_hit             101        23.5       0.23       1.10       9.15
+[CPU] taffy_width_only_row            132        22.3       0.17       1.23       1.69
+[CPU] ifc_collect_cached              161        20.4       0.13       1.01       1.23
+[CPU] named_flows                       3        16.2       5.39       3.89      11.41
+[CPU] style_props_value_shared        108        15.6       0.14       1.08       1.33
+[CPU] cb:+0xef9840                      1        14.8      14.75      14.75      14.75
+[CPU] taffy_pure_measure_miss          95        13.5       0.14       1.28       1.34
+[CPU] taffy_pure_measure_hit          119        13.3       0.11       0.81       0.85
+[CPU] regen_runtime_states              1        12.6      12.64      12.64      12.64
+[CPU] taffy_width_only_column_hit     126        11.3       0.09       0.66       0.76
+[CPU] ifc_reflow_cold                  76         9.2       0.12       0.69       0.87
+[CPU] reconcile_arena_copy              1         6.9       6.86       6.86       6.86
+[CPU] ifc_visit_min                    31         6.7       0.21       1.19       1.55
+[CPU] size_cache_miss                  23         4.9       0.21       0.88       0.98
+[CPU] ifc_reflow_width_type            48         4.2       0.09       0.47       0.48
+[CPU] ifc_visit_max                    19         3.9       0.20       0.75       0.98
+[CPU] reposition_clean_subtrees         3         2.4       0.81       0.74       1.14
+[CPU] size_cache_miss_empty            13         2.1       0.16       0.31       0.82
+[CPU] doc_setup_to_reconcile            3         2.1       0.70       0.65       1.27
+[CPU] regen_lifecycle_queue             1         2.0       2.04       2.04       2.04
+[CPU] taffy_width_only_column          14         2.0       0.14       0.26       0.40
+[CPU] size_cache_hit_sizing            19         1.8       0.09       0.20       0.30
+[CPU] ifc_reflow_width_dd_big          15         1.7       0.11       0.07       0.84
+[CPU] size_cache_miss_laykey            8         1.2       0.15       0.10       0.72
+[CPU] clone_calculated_positions        3         0.7       0.22       0.12       0.42
+[CPU] pos_cache_miss                    4         0.6       0.14       0.10       0.34
+[CPU] reconcile_css_diff                1         0.5       0.50       0.50       0.50
+[CPU] reconcile_transfer_states         1         0.2       0.24       0.24       0.24
+[CPU] regen_layout_equivalent           1         0.2       0.18       0.18       0.18
+[CPU] size_cache_miss_sizekey_h_finite      2         0.1       0.06       0.06       0.06
+[CPU]   -- RSS checkpoints (wall-clock order) --
+[CPU]   rss:enter_layout_document     85.65 MiB
+[CPU]   rss:after_reconcile           86.30 MiB  (Δ +0.65 MiB)
+[CPU]   rss:peak_during_reconcile     0.00 MiB  (Δ -86.30 MiB)
+[CPU]   rss:after_cache_remap         86.36 MiB  (Δ +86.36 MiB)
+[CPU]   rss:after_calc_intrinsic      86.43 MiB  (Δ +0.06 MiB)
+[CPU]   rss:peak_during_intrinsic     0.00 MiB  (Δ -86.43 MiB)
+[CPU]   rss:before_root_layout        86.43 MiB  (Δ +86.43 MiB)
+[CPU]   rss:after_root_layout         86.67 MiB  (Δ +0.25 MiB)
+[CPU]   rss:peak_during_root_layout   0.00 MiB  (Δ -86.67 MiB)
+[CPU]   rss:before_display_list       86.67 MiB  (Δ +86.67 MiB)
+[CPU]   rss:peak_during_display_list  0.00 MiB  (Δ -86.67 MiB)
+[CPU]   rss:after_layout_document     87.18 MiB  (Δ +87.18 MiB)
+[CPU]   rss:enter_layout_document     87.18 MiB  (Δ +0.00 MiB)
+[CPU]   rss:after_reconcile           87.18 MiB  (Δ +0.00 MiB)
+[CPU]   rss:peak_during_reconcile     0.00 MiB  (Δ -87.18 MiB)
+[CPU]   rss:after_cache_remap         87.18 MiB  (Δ +87.18 MiB)
+[CPU]   rss:after_calc_intrinsic      87.18 MiB  (Δ +0.00 MiB)
+[CPU]   rss:peak_during_intrinsic     0.00 MiB  (Δ -87.18 MiB)
+[CPU]   rss:before_root_layout        87.18 MiB  (Δ +87.18 MiB)
+[CPU]   rss:after_root_layout         87.18 MiB  (Δ +0.00 MiB)
+[CPU]   rss:peak_during_root_layout   0.00 MiB  (Δ -87.18 MiB)
+[CPU]   rss:before_display_list       87.18 MiB  (Δ +87.18 MiB)
+[CPU]   rss:peak_during_display_list  0.00 MiB  (Δ -87.18 MiB)
+[CPU]   rss:after_layout_document     87.18 MiB  (Δ +87.18 MiB)
+[CPU]   rss:before_font_chain         87.37 MiB  (Δ +0.19 MiB)
+[CPU]   rss:after_font_chain          88.24 MiB  (Δ +0.87 MiB)
+[CPU]   rss:before_font_load          88.24 MiB  (Δ +0.00 MiB)
+[CPU]   rss:after_font_load           96.46 MiB  (Δ +8.22 MiB)
+[CPU]   rss:enter_layout_document     96.46 MiB  (Δ +0.00 MiB)
+[CPU]   rss:after_reconcile           97.53 MiB  (Δ +1.07 MiB)
+[CPU]   rss:peak_during_reconcile     0.00 MiB  (Δ -97.53 MiB)
+[CPU]   rss:after_cache_remap         97.53 MiB  (Δ +97.53 MiB)
+[CPU]   rss:after_calc_intrinsic      98.73 MiB  (Δ +1.20 MiB)
+[CPU]   rss:peak_during_intrinsic     0.00 MiB  (Δ -98.73 MiB)
+[CPU]   rss:before_root_layout        98.73 MiB  (Δ +98.73 MiB)
+[CPU]   rss:after_root_layout         99.56 MiB  (Δ +0.83 MiB)
+[CPU]   rss:peak_during_root_layout   0.00 MiB  (Δ -99.56 MiB)
+[CPU]   rss:before_display_list       99.56 MiB  (Δ +99.56 MiB)
+[CPU]   rss:peak_during_display_list  0.00 MiB  (Δ -99.56 MiB)
+[CPU]   rss:after_layout_document     100.58 MiB  (Δ +100.58 MiB)
+[CPU] === layout pass (38 phases) ===
+[CPU] phase                             n   total(µs)    avg(µs)    p99(µs)    max(µs)
+[CPU] solver3_layout_document           1       692.4     692.38     692.38     692.38
+[CPU] font_chain_resolve                2       527.8     263.91     257.78     270.04
+[CPU] font_requirements                 1       455.5     455.50     455.50     455.50
+[CPU] probe_rss_sample_cost            12       335.8      27.98      25.57      92.20
+[CPU] root_layout_pass                  1       189.2     189.16     189.16     189.16
+[CPU] pos_node                          1       187.5     187.54     187.54     187.54
+[CPU] layout_formatting_context         1       166.7     166.66     166.66     166.66
+[CPU] fc_flex_grid                      1       164.6     164.63     164.63     164.63
+[CPU] generate_display_list             1       113.9     113.93     113.93     113.93
+[CPU] dl_generate                       1       109.0     108.98     108.98     108.98
+[CPU] reconcile_and_invalidate          1       104.8     104.81     104.81     104.81
+[CPU] dl_bg_border                      3        42.0      13.99      11.02      28.26
+[CPU] cache_writeback                   1        34.8      34.82      34.82      34.82
+[CPU] doc_tail_writeback                1        27.5      27.55      27.55      27.55
+[CPU] fc_block                          6        27.5       4.59       3.09      15.17
+[CPU] font_load_missing                 1        21.4      21.38      21.38      21.38
+[CPU] fingerprint_compute               3        16.5       5.51       2.69      11.57
+[CPU] calc_intrinsic_sizes              1        14.8      14.76      14.76      14.76
+[CPU] sync_css_gpu_values               1         9.9       9.87       9.87       9.87
+[CPU] prepare_layout_context            1         9.6       9.56       9.56       9.56
+[CPU] intrinsic_node_compute            3         9.1       3.03       2.07       6.70
+[CPU] dl_collect_stacking               1         7.0       7.03       7.03       7.03
+[CPU] compute_counters                  1         6.0       5.96       5.96       5.96
+[CPU] dl_content                        3         4.3       1.44       1.02       3.10
+[CPU] taffy_cache_get_miss              4         2.8       0.70       1.03       1.63
+[CPU] cache_map_remap                   1         2.6       2.62       2.62       2.62
+[CPU] adjust_sticky_positions           1         2.5       2.48       2.48       2.48
+[CPU] compute_scroll_ids                1         2.0       2.03       2.03       2.03
+[CPU] adjust_relative_positions         1         1.8       1.83       1.83       1.83
+[CPU] position_out_of_flow              1         1.4       1.39       1.39       1.39
+[CPU] fp_new_node                       3         1.0       0.35       0.24       0.75
+[CPU] taffy_final_layout_stale          2         0.7       0.36       0.09       0.64
+[CPU] named_flows                       1         0.5       0.53       0.53       0.53
+[CPU] reposition_clean_subtrees         1         0.5       0.51       0.51       0.51
+[CPU] recon_old_tree_none               3         0.4       0.12       0.10       0.18
+[CPU] clone_calculated_positions        1         0.3       0.28       0.28       0.28
+[CPU] doc_setup_to_reconcile            1         0.2       0.20       0.20       0.20
+[CPU] pos_cache_miss                    1         0.1       0.06       0.06       0.06
+[CPU]   -- RSS checkpoints (wall-clock order) --
+[CPU]   rss:before_font_chain         100.82 MiB
+[CPU]   rss:after_font_chain          100.82 MiB  (Δ +0.00 MiB)
+[CPU]   rss:before_font_load          100.82 MiB  (Δ +0.00 MiB)
+[CPU]   rss:after_font_load           100.82 MiB  (Δ +0.00 MiB)
+[CPU]   rss:enter_layout_document     100.82 MiB  (Δ +0.00 MiB)
+[CPU]   rss:after_reconcile           100.82 MiB  (Δ +0.00 MiB)
+[CPU]   rss:peak_during_reconcile     0.00 MiB  (Δ -100.82 MiB)
+[CPU]   rss:after_cache_remap         100.82 MiB  (Δ +100.82 MiB)
+[CPU]   rss:after_calc_intrinsic      100.82 MiB  (Δ +0.00 MiB)
+[CPU]   rss:peak_during_intrinsic     0.00 MiB  (Δ -100.82 MiB)
+[CPU]   rss:before_root_layout        100.82 MiB  (Δ +100.82 MiB)
+[CPU]   rss:after_root_layout         100.82 MiB  (Δ +0.00 MiB)
+[CPU]   rss:peak_during_root_layout   0.00 MiB  (Δ -100.82 MiB)
+[CPU]   rss:before_display_list       100.82 MiB  (Δ +100.82 MiB)
+[CPU]   rss:peak_during_display_list  0.00 MiB  (Δ -100.82 MiB)
+[CPU]   rss:after_layout_document     100.82 MiB  (Δ +100.82 MiB)
+[CPU] === layout pass (38 phases) ===
+[CPU] phase                             n   total(µs)    avg(µs)    p99(µs)    max(µs)
+[CPU] font_chain_resolve                2      3015.1    1507.56    1472.56    1542.56
+[CPU] font_requirements                 1      1759.3    1759.30    1759.30    1759.30
+[CPU] solver3_layout_document           1       930.9     930.94     930.94     930.94
+[CPU] probe_rss_sample_cost            12       359.6      29.96      39.37      85.28
+[CPU] generate_display_list             1       233.9     233.92     233.92     233.92
+[CPU] dl_generate                       1       228.3     228.27     228.27     228.27
+[CPU] reconcile_and_invalidate          1       216.1     216.09     216.09     216.09
+[CPU] root_layout_pass                  1       150.7     150.72     150.72     150.72
+[CPU] pos_node                          1       149.6     149.62     149.62     149.62
+[CPU] layout_formatting_context         1       117.8     117.75     117.75     117.75
+[CPU] fc_flex_grid                      1       116.8     116.79     116.79     116.79
+[CPU] dl_bg_border                      5        55.5      11.11      13.33      17.76
+[CPU] fingerprint_compute               5        47.9       9.57      10.45      12.18
+[CPU] cache_writeback                   1        35.2      35.24      35.24      35.24
+[CPU] position_out_of_flow              1        34.8      34.84      34.84      34.84
+[CPU] fc_block                          3        31.2      10.39       5.69      20.16
+[CPU] doc_tail_writeback                1        26.6      26.55      26.55      26.55
+[CPU] font_load_missing                 1        18.1      18.12      18.12      18.12
+[CPU] sync_css_gpu_values               1        17.9      17.88      17.88      17.88
+[CPU] calc_intrinsic_sizes              1        17.4      17.39      17.39      17.39
+[CPU] compute_counters                  1        10.6      10.62      10.62      10.62
+[CPU] intrinsic_node_compute            5         9.3       1.86       1.93       5.45
+[CPU] prepare_layout_context            1         8.8       8.79       8.79       8.79
+[CPU] dl_collect_stacking               1         7.8       7.75       7.75       7.75
+[CPU] adjust_relative_positions         1         6.4       6.39       6.39       6.39
+[CPU] dl_content                        5         4.6       0.93       0.88       2.32
+[CPU] compute_scroll_ids                1         2.3       2.32       2.32       2.32
+[CPU] adjust_sticky_positions           1         2.3       2.25       2.25       2.25
+[CPU] cache_map_remap                   1         1.8       1.77       1.77       1.77
+[CPU] recon_old_tree_none               5         1.4       0.28       0.32       0.82
+[CPU] named_flows                       1         0.5       0.53       0.53       0.53
+[CPU] reposition_clean_subtrees         1         0.4       0.40       0.40       0.40
+[CPU] pos_cache_miss                    1         0.4       0.39       0.39       0.39
+[CPU] fp_new_node                       5         0.3       0.06       0.06       0.07
+[CPU] doc_setup_to_reconcile            1         0.2       0.15       0.15       0.15
+[CPU] clone_calculated_positions        1         0.1       0.12       0.12       0.12
+[CPU] taffy_cache_get_miss              1         0.1       0.10       0.10       0.10
+[CPU] taffy_final_layout_stale          1         0.1       0.07       0.07       0.07
+[CPU]   -- RSS checkpoints (wall-clock order) --
+[CPU]   rss:before_font_chain         100.84 MiB
+[CPU]   rss:after_font_chain          100.96 MiB  (Δ +0.12 MiB)
+[CPU]   rss:before_font_load          100.96 MiB  (Δ +0.00 MiB)
+[CPU]   rss:after_font_load           100.96 MiB  (Δ +0.00 MiB)
+[CPU]   rss:enter_layout_document     100.96 MiB  (Δ +0.00 MiB)
+[CPU]   rss:after_reconcile           100.97 MiB  (Δ +0.01 MiB)
+[CPU]   rss:peak_during_reconcile     0.00 MiB  (Δ -100.97 MiB)
+[CPU]   rss:after_cache_remap         100.97 MiB  (Δ +100.97 MiB)
+[CPU]   rss:after_calc_intrinsic      100.97 MiB  (Δ +0.00 MiB)
+[CPU]   rss:peak_during_intrinsic     0.00 MiB  (Δ -100.97 MiB)
+[CPU]   rss:before_root_layout        100.97 MiB  (Δ +100.97 MiB)
+[CPU]   rss:after_root_layout         100.97 MiB  (Δ +0.00 MiB)
+[CPU]   rss:peak_during_root_layout   0.00 MiB  (Δ -100.97 MiB)
+[CPU]   rss:before_display_list       100.97 MiB  (Δ +100.97 MiB)
+[CPU]   rss:peak_during_display_list  0.00 MiB  (Δ -100.97 MiB)
+[CPU]   rss:after_layout_document     100.97 MiB  (Δ +100.97 MiB)
+[azul][a11y] controls with a callback but no accessible name, and no text child that could serve as one (5 nodes: node 325 (a Dialog), node 350 (a Dialog), node 446 (#csd-button-minimize .csd-button .csd-minimize), node 455 (#csd-button-maximize .csd-button .csd-maximize) and 1 more). An icon-only control reads to a screen reader as a private-use codepoint, or as nothing. Add one: .with_accessibility_info(AccessibilityInfo { accessibility_name: Some("...".into()).into(), ..Default::default() }). (suppress with AZ_SUPPRESS=a11y)
+[azul][a11y-shape] KEYBOARD-FOCUSABLE nodes (they have a tab_index) that declare no accessibility info (3 nodes: node 12 (a Ribbon "\u{e8d8}"), node 330 (a Dialog "Hier wird nichts synchro..."), node 356 (a Dialog "Hier wird nichts synchro...")). Tabbing lands on something the screen reader cannot describe. At minimum give it a `role` and an `accessibility_name`. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] interactive nodes that declare accessibility, but their role is Unknown (14 nodes: node 247 (#__azdrive_side_favorites .__azdrive_side_row .__azdrive_side_section "\u{e5cf}"), node 253 (.__azdrive_side_row #__azdrive_side_quick_access "\u{e838}"), node 260 (.__azdrive_side_row #__azdrive_side_fav_downloads "\u{f090}"), node 267 (.__azdrive_side_row #__azdrive_side_fav_videos "\u{e02c}") and 10 more). A screen reader can say the name and not what the control IS. Pick from AccessibilityRole (PushButton, CheckBox, ComboBox, Slider, Link, PageTab, MenuItem, ListItem, ...). (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-shape] nodes that declare accessibility but have neither an `accessibility_name` nor a `labelled_by` (3 nodes: node 35 (a Ribbon) as Separator, node 44 (a Ribbon) as Separator, node 63 (a Ribbon) as Separator). It is in the tree and anonymous, with no text of its own to derive a name from, and only the CALL SITE knows what it is called: add `.with_accessibility_name("...")` there - it MERGES, so the role, value and states survive - or point at the label you already render with `.with_accessibility_labelled_by(node)`, which cannot drift out of sync the way a copied string does. (suppress with AZ_SUPPRESS=a11y_shape)
+[azul][a11y-nav] node 202 (a Address .__azul-theme-flora "\u{e5c4}") is a Toolbar with 6 Tab stops inside it. A composite is ONE stop in the Tab order and the arrow keys move between its items: build the active item with TabIndex::Auto and the others with TabIndex::NoKeyboardFocus, move the stop on the arrow keys (widgets::roving), or use the toolbar / tab / list widget that does. (suppress with AZ_SUPPRESS=a11y_nav)
+[startup] timeline: process start from /proc/self/stat (resolution 10000 us), origin = App::create entry 30.000 ms after it
+[startup]   #      at_ms       +ms  thread                 mark
+[startup]   0      0.000         -  -                      process_start
+[startup]   1     30.000    30.000  ThreadId(5)            library_entered
+[startup]   2     30.353     0.353  ThreadId(5)            app_create:env_and_settings
+[startup]   3     30.402     0.049  ThreadId(5)            app_create:settings_and_rice
+[startup]   4     30.435     0.033  ThreadId(5)            app_create:e2e_services_logger
+[startup]   5     30.438     0.003  ThreadId(5)            app_create:identity_and_trust
+[startup]   6    128.942    98.504  ThreadId(5)            app_create:system_style
+[startup]   7    159.233    30.291  ThreadId(5)            app_create:system_icons
+[startup]   8    159.254     0.021  ThreadId(5)            app_create:theme_light_rice_watcher
+[startup]   9    165.938     6.684  ThreadId(5)            app_create:icons
+[startup]  10    170.427     4.489  ThreadId(5)            fonts:registry_created
+[startup]  11    183.910    13.483  ThreadId(5)            fonts:disk_cache_read loaded=true
+[startup]  12    183.914     0.004  ThreadId(5)            fonts:cache hit, 477 faces, check 4.0 ms, load 9.3 ms
+[startup]  13    184.417     0.503  ThreadId(5)            fonts:scan_threads_spawned
+[startup]  14    184.671     0.254  ThreadId(5)            app_internal:fonts_registered
+[startup]  15    184.696     0.025  ThreadId(5)            app_internal:app_shared
+[startup]  16    187.643     2.947  ThreadId(5)            app_create:app_internal
+[startup]  17    187.644     0.001  ThreadId(5)            app_create:done
+[startup]  18    187.649     0.005  ThreadId(5)            app_run:entered
+[startup]  19    188.397     0.748  ThreadId(5)            app_run:services_ready
+[startup]  20    190.372     1.975  ThreadId(5)            x11:new_begin
+[startup]  21    191.254     0.882  ThreadId(5)            x11:libs_loaded
+[startup]  22    191.801     0.547  ThreadId(5)            x11:display_opened
+[startup]  23    193.360     1.559  ThreadId(5)            x11:window_created
+[startup]  24    199.381         -  azul-startup-fonts     font_dirs_scanned
+[startup]  25    199.384     0.003  azul-startup-fonts     font_scan_complete fonts=485 disk_cache_loaded=true
+[startup]  26    221.144    27.784  ThreadId(5)            render_backend backend=cpu requested=cpu device=x11
+[startup]  27    221.668     0.524  ThreadId(5)            x11:a11y_initialized
+[startup]  28    221.682     0.014  ThreadId(5)            x11:window_mapped
+[startup]  29    233.686    12.004  ThreadId(5)            x11:new_done
+[startup]  30    237.060     3.374  ThreadId(5)            layout_begin #1 reason=Initial
+[startup]  31    238.316         -  azul-font-cache-persis fonts:cache_written Unchanged, 477 disk faces, 3.7 ms
+[startup]  32    434.288   197.228  ThreadId(5)            layout_phases [phases] total 197.2ms | after_layout_and_dl 127.3ms | after_create_from_dom 38.1ms | after_callback 15.0ms | after_csd 6.5ms | after_recompute_cache 3.5ms | precascade_full 2.6ms | after_state_migrate 2.0ms | end 1.7ms | rest 0.5ms
+[startup]  33    436.164     1.876  ThreadId(5)            a11y_tree_first_built
+[startup]  34    436.170     0.006  ThreadId(5)            layout_end #1 passes=1
+[startup]  35   1325.461   889.291  ThreadId(5)            first_present x11 cpu
+[startup] layout passes begun: 1
+[startup] first_present at 1325.461 ms (1295.461 ms after the library was entered)
+[startup-json] {"enabled":true,"process_start_known":true,"process_start_source":"/proc/self/stat","process_start_resolution_us":10000,"before_library_ms":30.000,"layout_passes":1,"first_present_ms":1325.461,"font_scan_complete_ms":199.384,"a11y_tree_first_built_ms":436.164,"render_backend":"backend=cpu requested=cpu device=x11"}
+[startup-marks] [{"i":1,"name":"library_entered","at_ms":30.000,"since_library_ms":0.000,"thread":"ThreadId(5)","detail":""},{"i":2,"name":"app_create:env_and_settings","at_ms":30.353,"since_library_ms":0.353,"thread":"ThreadId(5)","detail":""},{"i":3,"name":"app_create:settings_and_rice","at_ms":30.402,"since_library_ms":0.402,"thread":"ThreadId(5)","detail":""},{"i":4,"name":"app_create:e2e_services_logger","at_ms":30.435,"since_library_ms":0.435,"thread":"ThreadId(5)","detail":""},{"i":5,"name":"app_create:identity_and_trust","at_ms":30.438,"since_library_ms":0.438,"thread":"ThreadId(5)","detail":""},{"i":6,"name":"app_create:system_style","at_ms":128.942,"since_library_ms":98.942,"thread":"ThreadId(5)","detail":""},{"i":7,"name":"app_create:system_icons","at_ms":159.233,"since_library_ms":129.233,"thread":"ThreadId(5)","detail":""},{"i":8,"name":"app_create:theme_light_rice_watcher","at_ms":159.254,"since_library_ms":129.254,"thread":"ThreadId(5)","detail":""},{"i":9,"name":"app_create:icons","at_ms":165.938,"since_library_ms":135.938,"thread":"ThreadId(5)","detail":""},{"i":10,"name":"fonts:registry_created","at_ms":170.427,"since_library_ms":140.427,"thread":"ThreadId(5)","detail":""},{"i":11,"name":"fonts:disk_cache_read","at_ms":183.910,"since_library_ms":153.910,"thread":"ThreadId(5)","detail":"loaded=true"},{"i":12,"name":"fonts:cache","at_ms":183.914,"since_library_ms":153.914,"thread":"ThreadId(5)","detail":"hit, 477 faces, check 4.0 ms, load 9.3 ms"},{"i":13,"name":"fonts:scan_threads_spawned","at_ms":184.417,"since_library_ms":154.417,"thread":"ThreadId(5)","detail":""},{"i":14,"name":"app_internal:fonts_registered","at_ms":184.671,"since_library_ms":154.671,"thread":"ThreadId(5)","detail":""},{"i":15,"name":"app_internal:app_shared","at_ms":184.696,"since_library_ms":154.696,"thread":"ThreadId(5)","detail":""},{"i":16,"name":"app_create:app_internal","at_ms":187.643,"since_library_ms":157.643,"thread":"ThreadId(5)","detail":""},{"i":17,"name":"app_create:done","at_ms":187.644,"since_library_ms":157.644,"thread":"ThreadId(5)","detail":""},{"i":18,"name":"app_run:entered","at_ms":187.649,"since_library_ms":157.649,"thread":"ThreadId(5)","detail":""},{"i":19,"name":"app_run:services_ready","at_ms":188.397,"since_library_ms":158.397,"thread":"ThreadId(5)","detail":""},{"i":20,"name":"x11:new_begin","at_ms":190.372,"since_library_ms":160.372,"thread":"ThreadId(5)","detail":""},{"i":21,"name":"x11:libs_loaded","at_ms":191.254,"since_library_ms":161.254,"thread":"ThreadId(5)","detail":""},{"i":22,"name":"x11:display_opened","at_ms":191.801,"since_library_ms":161.801,"thread":"ThreadId(5)","detail":""},{"i":23,"name":"x11:window_created","at_ms":193.360,"since_library_ms":163.360,"thread":"ThreadId(5)","detail":""},{"i":24,"name":"font_dirs_scanned","at_ms":199.381,"since_library_ms":169.381,"thread":"azul-startup-fonts","detail":""},{"i":25,"name":"font_scan_complete","at_ms":199.384,"since_library_ms":169.384,"thread":"azul-startup-fonts","detail":"fonts=485 disk_cache_loaded=true"},{"i":26,"name":"render_backend","at_ms":221.144,"since_library_ms":191.144,"thread":"ThreadId(5)","detail":"backend=cpu requested=cpu device=x11"},{"i":27,"name":"x11:a11y_initialized","at_ms":221.668,"since_library_ms":191.668,"thread":"ThreadId(5)","detail":""},{"i":28,"name":"x11:window_mapped","at_ms":221.682,"since_library_ms":191.682,"thread":"ThreadId(5)","detail":""},{"i":29,"name":"x11:new_done","at_ms":233.686,"since_library_ms":203.686,"thread":"ThreadId(5)","detail":""},{"i":30,"name":"layout_begin","at_ms":237.060,"since_library_ms":207.060,"thread":"ThreadId(5)","detail":"#1 reason=Initial"},{"i":31,"name":"fonts:cache_written","at_ms":238.316,"since_library_ms":208.316,"thread":"azul-font-cache-persist","detail":"Unchanged, 477 disk faces, 3.7 ms"},{"i":32,"name":"layout_phases","at_ms":434.288,"since_library_ms":404.288,"thread":"ThreadId(5)","detail":"[phases] total 197.2ms | after_layout_and_dl 127.3ms | after_create_from_dom 38.1ms | after_callback 15.0ms | after_csd 6.5ms | after_recompute_cache 3.5ms | precascade_full 2.6ms | after_state_migrate 2.0ms | end 1.7ms | rest 0.5ms"},{"i":33,"name":"a11y_tree_first_built","at_ms":436.164,"since_library_ms":406.164,"thread":"ThreadId(5)","detail":""},{"i":34,"name":"layout_end","at_ms":436.170,"since_library_ms":406.170,"thread":"ThreadId(5)","detail":"#1 passes=1"},{"i":35,"name":"first_present","at_ms":1325.461,"since_library_ms":1295.461,"thread":"ThreadId(5)","detail":"x11 cpu"}]

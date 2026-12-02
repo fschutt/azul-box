@@ -4,15 +4,7 @@ command: bash scripts/ci/font_engine_profile.sh
 codegen first: yes
 started: 2026-12-02T15:44:01+0100
 
-... (955899 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlNodeChild.java (3753 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeOutside_Tag.java (518 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeOutsideVariant_None.java (830 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeOutsideVariant_Shape.java (877 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeOutside.java (3974 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeInside_Tag.java (515 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeInsideVariant_None.java (825 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeInsideVariant_Shape.java (872 bytes)
+... (956716 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzShapeInside.java (3946 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzClipPath_Tag.java (506 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzClipPathVariant_None.java (810 bytes)
@@ -8432,3 +8424,11 @@ All language bindings generated successfully.
 === commit 153320efd2f, apps: AzDrive AzWidgets
 cache filled for AzDrive: 2 files
 cache filled for AzWidgets: 2 files
+| app | kind | n | cache check ms | cache load ms | first layout total ms | wait | decode_glyph ms | font_chain_resolve ms | font_load_missing ms | font_requirements ms | font_stack_build ms | font_stack_memo_hit ms | solver3_layout_document ms | text_shape_stage ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| AzDrive | hit | 5 | 3.2 | 9.5 | 137.5 | - | 1.5 | 36.2 | 6.4 | 35.8 | 0.1 | 0.0 | 38.8 | 4.7 |
+| AzDrive | miss | 5 | 0.0 | 0.0 | 210.1 | - | 2.6 | 49.1 | 7.3 | 45.9 | 0.1 | 0.0 | 55.2 | 6.3 |
+| AzWidgets | hit | 5 | 15.1 | 33.0 | 1721.6 | - | 2.4 | 199.7 | 11.2 | 176.4 | 0.1 | 0.1 | 767.5 | 78.2 |
+| AzWidgets | miss | 5 | 0.0 | 0.0 | 728.1 | - | 2.4 | 71.7 | 5.1 | 66.9 | 0.1 | 0.1 | 300.2 | 39.2 |
+=== box: finished with exit 0 ===
+=== box: 21 artifact file(s) in artifacts/1796218282-4f5d/ ===
