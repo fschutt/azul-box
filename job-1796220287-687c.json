@@ -1,0 +1,10 @@
+{
+ "id": "1796220287-687c",
+ "ref": "9d4652e5069468c3ba1fd0af7e4a45fcbc48786a",
+ "sha": "9d4652e5069468c3ba1fd0af7e4a45fcbc48786a",
+ "cmd": "which perf valgrind heaptrack samply flamegraph 2>&1; perf --version 2>&1 | head -2; cat /proc/sys/kernel/perf_event_paranoid; nproc; uname -r",
+ "codegen": false,
+ "artifacts": [],
+ "by": "engperf",
+ "created": "2026-12-02T15:04:47+0100"
+}
