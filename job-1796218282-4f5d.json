@@ -1,0 +1,12 @@
+{
+ "id": "1796218282-4f5d",
+ "ref": "153320efd2f75e22cb4fc66da6cf1240cab6c971",
+ "sha": "153320efd2f75e22cb4fc66da6cf1240cab6c971",
+ "cmd": "bash scripts/ci/font_engine_profile.sh",
+ "codegen": true,
+ "artifacts": [
+  "out/engine-*.txt"
+ ],
+ "by": "startup",
+ "created": "2026-12-02T14:31:22+0100"
+}
