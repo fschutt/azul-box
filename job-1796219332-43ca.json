@@ -1,0 +1,14 @@
+{
+ "id": "1796219332-43ca",
+ "ref": "4768b5874ffd3ea884868f0e17bb54b892507752",
+ "sha": "4768b5874ffd3ea884868f0e17bb54b892507752",
+ "cmd": "OVERLAY_ONLY=tests,teeth,workspace,clippy bash scripts/ci/overlay_gate.sh",
+ "codegen": false,
+ "artifacts": [
+  "overlay-tests*.txt",
+  "workspace-tests.txt",
+  "teeth-*.txt"
+ ],
+ "by": "wp-p",
+ "created": "2026-12-02T14:48:52+0100"
+}
