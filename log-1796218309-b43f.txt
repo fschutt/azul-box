@@ -1,0 +1,15 @@
+box job 1796218309-b43f on fs-To-be-filled-by-O-E-M (slot 2)
+ref: e593351de2a8cc6a580af80ee17546b82d4c61c7 = e593351de2a8cc6a580af80ee17546b82d4c61c7
+command: bash scripts/ci/font_scan_profile.sh feat/scan-stats
+started: 2026-12-02T16:32:00+0100
+
+=== box: 7.3 GB free (below BOX_CLEAN_BELOW_GB=20): emptied the target dir of slot 2 (14.5 GB); this job builds from scratch ===
+=== box: checkout ===
+$ git fetch -q origin e593351de2a8cc6a580af80ee17546b82d4c61c7
+$ git checkout -q -f --detach e593351de2a8cc6a580af80ee17546b82d4c61c7
+$ git clean -fdxq
+=== box: begins ===
+=== runner: Linux fs-To-be-filled-by-O-E-M 7.0.0-44-generic #44~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 20:33:11 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+=== cpu: model name	: AMD FX(tm)-8320 Eight-Core Processor, cores 8, memory MemTotal:       16330980 kB
+=== font files: 1018, size 207M
+=== rust-fontconfig at db1d098 (feat/scan-stats)
