@@ -4,7 +4,759 @@ command: OVERLAY_ONLY=autofix,doc_check,dll_check,dll_tests bash scripts/ci/over
 codegen first: yes
 started: 2026-12-02T14:29:00+0100
 
-... (2967700 bytes of the start of the output left out)
+... (4780595 bytes of the start of the output left out)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutWidthParseErrorOwned_Tag.java (575 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutWidthParseErrorOwnedVariant_PixelValue.java (992 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutWidthParseErrorOwnedVariant_InvalidKeyword.java (990 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutWidthParseErrorOwned.java (3253 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderRadiusParseErrorOwned_Tag.java (586 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderRadiusParseErrorOwnedVariant_TooManyValues.java (1005 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderRadiusParseErrorOwnedVariant_PixelValue.java (1012 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderRadiusParseErrorOwned.java (3375 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwned_Tag.java (630 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwnedVariant_WrongNumberOfComponents.java (1113 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwnedVariant_PixelValueParseError.java (1102 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleTransformOriginParseErrorOwned.java (3613 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwned_Tag.java (665 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_NoPosition.java (1020 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_TooManyComponents.java (1055 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_FirstComponentWrong.java (1087 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwnedVariant_SecondComponentWrong.java (1092 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundPositionParseErrorOwned.java (3773 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomRightRadiusParseErrorOwned_Tag.java (603 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomRightRadiusParseErrorOwnedVariant_PixelValue.java (1077 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomRightRadiusParseErrorOwned.java (3429 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomLeftRadiusParseErrorOwned_Tag.java (600 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomLeftRadiusParseErrorOwnedVariant_PixelValue.java (1072 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderBottomLeftRadiusParseErrorOwned.java (3413 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxWidthParseErrorOwned_Tag.java (561 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxWidthParseErrorOwnedVariant_PixelValue.java (1007 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxWidthParseErrorOwned.java (3205 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopLeftRadiusParseErrorOwned_Tag.java (591 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopLeftRadiusParseErrorOwnedVariant_PixelValue.java (1057 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopLeftRadiusParseErrorOwned.java (3365 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinHeightParseErrorOwned_Tag.java (564 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinHeightParseErrorOwnedVariant_PixelValue.java (1012 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinHeightParseErrorOwned.java (3221 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinWidthParseErrorOwned_Tag.java (561 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinWidthParseErrorOwnedVariant_PixelValue.java (1007 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMinWidthParseErrorOwned.java (3205 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxHeightParseErrorOwned_Tag.java (564 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxHeightParseErrorOwnedVariant_PixelValue.java (1012 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutMaxHeightParseErrorOwned.java (3221 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopRightRadiusParseErrorOwned_Tag.java (594 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopRightRadiusParseErrorOwnedVariant_PixelValue.java (1062 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleBorderTopRightRadiusParseErrorOwned.java (3381 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutLeftParseErrorOwned_Tag.java (549 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutLeftParseErrorOwnedVariant_PixelValue.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutLeftParseErrorOwned.java (3141 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutTopParseErrorOwned_Tag.java (546 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutTopParseErrorOwnedVariant_PixelValue.java (982 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutTopParseErrorOwned.java (3125 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutInsetBottomParseErrorOwned_Tag.java (570 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutInsetBottomParseErrorOwnedVariant_PixelValue.java (1022 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutInsetBottomParseErrorOwned.java (3253 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutRightParseErrorOwned_Tag.java (552 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutRightParseErrorOwnedVariant_PixelValue.java (992 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutRightParseErrorOwned.java (3157 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommand_Tag.java (863 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_ToggleFormat.java (968 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_ToggleKind.java (922 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_ToggleQuote.java (880 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Indent.java (855 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Outdent.java (860 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_SetAlign.java (948 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_InsertRule.java (875 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_InsertPageBreak.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_InsertImage.java (923 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_InsertTable.java (927 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_SetLink.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_RemoveLink.java (875 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_ToggleCheck.java (880 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Undo.java (845 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Redo.java (845 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_SetFontFamily.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_SetFontSize.java (965 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Cut.java (840 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Copy.java (845 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommandVariant_Paste.java (850 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRichTextCommand.java (4400 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelector_Tag.java (695 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Global.java (855 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Root.java (892 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Type.java (928 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Class.java (890 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Id.java (875 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_PseudoSelector.java (950 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Attribute.java (924 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_DirectChildren.java (895 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_Children.java (865 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_AdjacentSibling.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelectorVariant_GeneralSibling.java (895 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPathSelector.java (4746 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwned_Tag.java (652 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_EmptyNthChild.java (975 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_UnknownSelector.java (1039 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_InvalidNthChildPattern.java (1060 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwnedVariant_InvalidNthChild.java (1068 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPseudoSelectorParseErrorOwned.java (3690 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzZoomParseErrorOwned_Tag.java (553 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzZoomParseErrorOwnedVariant_ParsePercentage.java (983 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzZoomParseErrorOwnedVariant_Negative.java (925 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzZoomParseErrorOwned.java (3208 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionTimer_Tag.java (514 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionTimerVariant_None.java (825 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionTimerVariant_Some.java (864 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionTimer.java (2873 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDragState_Tag.java (526 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDragStateVariant_None.java (845 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDragStateVariant_Some.java (888 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDragState.java (3548 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionClipboardContent_Tag.java (547 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionClipboardContentVariant_None.java (880 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionClipboardContentVariant_Some.java (930 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionClipboardContent.java (3688 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJson_Tag.java (511 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJsonVariant_None.java (820 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJsonVariant_Some.java (858 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJson.java (3448 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFmtArg_Tag.java (517 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFmtArgVariant_None.java (830 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFmtArgVariant_Some.java (870 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFmtArg.java (4387 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMonitor_Tag.java (520 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMonitorVariant_None.java (835 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMonitorVariant_Some.java (876 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMonitor.java (4411 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyleBackgroundContent_Tag.java (565 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyleBackgroundContentVariant_None.java (910 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyleBackgroundContentVariant_Some.java (966 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyleBackgroundContent.java (4614 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyledTextRun_Tag.java (538 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyledTextRunVariant_None.java (865 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyledTextRunVariant_Some.java (912 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStyledTextRun.java (3628 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDynamicSelector_Tag.java (544 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDynamicSelectorVariant_None.java (875 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDynamicSelectorVariant_Some.java (924 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDynamicSelector.java (3668 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionAttributeType_Tag.java (538 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionAttributeTypeVariant_None.java (865 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionAttributeTypeVariant_Some.java (912 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionAttributeType.java (4380 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssMockEnvironment_Tag.java (553 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssMockEnvironmentVariant_None.java (890 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssMockEnvironmentVariant_Some.java (942 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssMockEnvironment.java (3015 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefaultValue_Tag.java (562 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefaultValueVariant_None.java (905 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefaultValueVariant_Some.java (960 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefaultValue.java (3788 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentFieldOverride_Tag.java (565 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentFieldOverrideVariant_None.java (910 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentFieldOverrideVariant_Some.java (966 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentFieldOverride.java (3808 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHidReport_Tag.java (526 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHidReportVariant_None.java (845 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHidReportVariant_Some.java (888 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHidReport.java (3548 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMarginBoxContent_Tag.java (547 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMarginBoxContentVariant_None.java (880 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMarginBoxContentVariant_Some.java (930 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMarginBoxContent.java (3688 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileOpenMultiResult_Tag.java (556 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileOpenMultiResultVariant_None.java (895 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileOpenMultiResultVariant_Some.java (948 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileOpenMultiResult.java (3748 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpReachableResult_Tag.java (556 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpReachableResultVariant_None.java (895 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpReachableResultVariant_Some.java (948 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpReachableResult.java (3748 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionVideoDecodeResult_Tag.java (550 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionVideoDecodeResultVariant_None.java (885 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionVideoDecodeResultVariant_Some.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionVideoDecodeResult.java (3000 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionScreenRecordingResult_Tag.java (562 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionScreenRecordingResultVariant_None.java (905 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionScreenRecordingResultVariant_Some.java (960 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionScreenRecordingResult.java (3788 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatus_Tag.java (535 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatusVariant_None.java (860 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatusVariant_Some.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatus.java (3608 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbRowsResult_Tag.java (535 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbRowsResultVariant_None.java (860 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbRowsResultVariant_Some.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbRowsResult.java (3608 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInputOutputTypeIdInfoMap_Tag.java (571 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInputOutputTypeIdInfoMapVariant_None.java (920 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInputOutputTypeIdInfoMapVariant_Some.java (978 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInputOutputTypeIdInfoMap.java (3105 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeIdInfoMap_Tag.java (550 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeIdInfoMapVariant_None.java (885 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeIdInfoMapVariant_Some.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeIdInfoMap.java (3000 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFluentArgKV_Tag.java (532 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFluentArgKVVariant_None.java (855 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFluentArgKVVariant_Some.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFluentArgKV.java (3588 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellNavigationGroup_Tag.java (559 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellNavigationGroupVariant_None.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellNavigationGroupVariant_Some.java (954 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellNavigationGroup.java (3768 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSettingValue_Tag.java (550 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSettingValueVariant_None.java (885 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSettingValueVariant_Some.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSettingValue.java (3708 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionWebViewEvent_Tag.java (535 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionWebViewEventVariant_None.java (860 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionWebViewEventVariant_Some.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionWebViewEvent.java (4354 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToastAction_Tag.java (532 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToastActionVariant_None.java (855 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToastActionVariant_Some.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToastAction.java (3588 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSpeechEvent_Tag.java (532 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSpeechEventVariant_None.java (855 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSpeechEventVariant_Some.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSpeechEvent.java (3588 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultHttpResponseHttpError_Tag.java (559 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultHttpResponseHttpErrorVariant_Ok.java (941 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultHttpResponseHttpErrorVariant_Err.java (943 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultHttpResponseHttpError.java (3662 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecHttpError_Tag.java (538 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecHttpErrorVariant_Ok.java (899 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecHttpErrorVariant_Err.java (908 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultU8VecHttpError.java (3536 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultJsonJsonParseError_Tag.java (550 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultJsonJsonParseErrorVariant_Ok.java (918 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultJsonJsonParseErrorVariant_Err.java (933 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzResultJsonJsonParseError.java (3603 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMenuItem_Tag.java (530 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMenuItemVariant_String.java (868 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMenuItemVariant_Separator.java (835 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMenuItemVariant_BreakLine.java (835 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzMenuItem.java (3843 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperation_Tag.java (697 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_InsertText.java (915 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_DeleteText.java (915 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_ReplaceText.java (921 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_SetSelection.java (975 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_ExtendSelection.java (993 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_ClearSelection.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_MoveCursor.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_Copy.java (879 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_Cut.java (873 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_Paste.java (885 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperationVariant_SelectAll.java (957 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzTextOperation.java (3036 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwned_Tag.java (864 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_InvalidColor.java (965 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_InvalidFunctionName.java (1000 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_InvalidColorComponent.java (1054 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_IntValueParseErr.java (1028 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_FloatValueParseErr.java (1038 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_FloatValueOutOfRange.java (1050 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_MissingColorComponent.java (1053 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_ExtraArguments.java (975 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_UnclosedColor.java (970 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_EmptyInput.java (915 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_DirectionParseError.java (1021 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_UnsupportedDirection.java (1005 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwnedVariant_InvalidPercentage.java (1004 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssColorParseErrorOwned.java (4433 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssConicGradientParseErrorOwned_Tag.java (595 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssConicGradientParseErrorOwnedVariant_Position.java (1015 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssConicGradientParseErrorOwnedVariant_Angle.java (992 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssConicGradientParseErrorOwnedVariant_NoAngle.java (980 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssConicGradientParseErrorOwned.java (3476 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionExternalResource_Tag.java (547 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionExternalResourceVariant_None.java (880 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionExternalResourceVariant_Some.java (930 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionExternalResource.java (4458 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJsonKeyValue_Tag.java (535 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJsonKeyValueVariant_None.java (860 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJsonKeyValueVariant_Some.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionJsonKeyValue.java (3608 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionXmlNodeChild_Tag.java (535 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionXmlNodeChildVariant_None.java (860 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionXmlNodeChildVariant_Some.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionXmlNodeChild.java (4354 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssPathSelector_Tag.java (544 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssPathSelectorVariant_None.java (875 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssPathSelectorVariant_Some.java (924 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionCssPathSelector.java (4432 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeData_Tag.java (523 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeDataVariant_None.java (840 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeDataVariant_Some.java (882 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeData.java (3753 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDef_Tag.java (535 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefVariant_None.java (860 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDefVariant_Some.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDef.java (2160 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentCallbackArg_Tag.java (559 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentCallbackArgVariant_None.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentCallbackArgVariant_Some.java (954 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentCallbackArg.java (4562 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRibbonGroup_Tag.java (532 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRibbonGroupVariant_None.java (855 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRibbonGroupVariant_Some.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRibbonGroup.java (2910 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarZoom_Tag.java (538 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarZoomVariant_None.java (865 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarZoomVariant_Some.java (912 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarZoom.java (3628 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarViewSwitcher_Tag.java (562 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarViewSwitcherVariant_None.java (905 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarViewSwitcherVariant_Some.java (960 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarViewSwitcher.java (3060 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionQuickAccessAction_Tag.java (550 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionQuickAccessActionVariant_None.java (885 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionQuickAccessActionVariant_Some.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionQuickAccessAction.java (3000 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarSegment_Tag.java (547 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarSegmentVariant_None.java (880 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarSegmentVariant_Some.java (930 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarSegment.java (3688 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileOpenResult_Tag.java (541 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileOpenResultVariant_None.java (870 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileOpenResultVariant_Some.java (918 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileOpenResult.java (3648 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSaveTarget_Tag.java (529 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSaveTargetVariant_None.java (850 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSaveTargetVariant_Some.java (894 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionSaveTarget.java (3568 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileReadBytesResult_Tag.java (556 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileReadBytesResultVariant_None.java (895 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileReadBytesResultVariant_Some.java (948 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileReadBytesResult.java (3030 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileReadStringResult_Tag.java (559 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileReadStringResultVariant_None.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileReadStringResultVariant_Some.java (954 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileReadStringResult.java (3045 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileDirListResult_Tag.java (550 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileDirListResultVariant_None.java (885 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileDirListResultVariant_Some.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionFileDirListResult.java (3000 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionImageDecodeResult_Tag.java (550 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionImageDecodeResultVariant_None.java (885 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionImageDecodeResultVariant_Some.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionImageDecodeResult.java (3000 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbKeyRange_Tag.java (529 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbKeyRangeVariant_None.java (850 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbKeyRangeVariant_Some.java (894 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbKeyRange.java (3568 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbOpenResult_Tag.java (535 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbOpenResultVariant_None.java (860 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbOpenResultVariant_Some.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbOpenResult.java (2925 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbValueResult_Tag.java (538 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbValueResultVariant_None.java (865 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbValueResultVariant_Some.java (912 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbValueResult.java (3628 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbChangeResult_Tag.java (541 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbChangeResultVariant_None.java (870 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbChangeResultVariant_Some.java (918 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbChangeResult.java (3648 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatusResult_Tag.java (553 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatusResultVariant_None.java (890 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatusResultVariant_Some.java (942 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbSyncStatusResult.java (3728 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeField_Tag.java (538 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeFieldVariant_None.java (865 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeFieldVariant_Some.java (912 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionNodeTypeField.java (2940 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionGlobalHotkeyInfo_Tag.java (547 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionGlobalHotkeyInfoVariant_None.java (880 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionGlobalHotkeyInfoVariant_Some.java (930 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionGlobalHotkeyInfo.java (4458 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarSync_Tag.java (538 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarSyncVariant_None.java (865 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarSyncVariant_Some.java (912 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionStatusBarSync.java (3628 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInfoBar_Tag.java (520 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInfoBarVariant_None.java (835 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInfoBarVariant_Some.java (876 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionInfoBar.java (3508 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSetting_Tag.java (535 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSettingVariant_None.java (860 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSettingVariant_Some.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionShellSetting.java (3608 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichBlock_Tag.java (526 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichBlockVariant_None.java (845 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichBlockVariant_Some.java (888 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichBlock.java (3548 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichTypingStyle_Tag.java (544 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichTypingStyleVariant_None.java (875 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichTypingStyleVariant_Some.java (924 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichTypingStyle.java (3668 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichRun_Tag.java (520 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichRunVariant_None.java (835 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichRunVariant_Some.java (876 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionRichRun.java (3508 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionE2eCommand_Tag.java (529 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionE2eCommandVariant_None.java (850 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionE2eCommandVariant_Some.java (894 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionE2eCommand.java (3568 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseError_Tag.java (721 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseErrorVariant_InvalidDeclaration.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseErrorVariant_InvalidComment.java (931 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseErrorVariant_InvalidPI.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseErrorVariant_InvalidDoctype.java (931 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseErrorVariant_InvalidEntity.java (926 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseErrorVariant_InvalidElement.java (931 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseErrorVariant_InvalidAttribute.java (941 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseErrorVariant_InvalidCdata.java (921 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseErrorVariant_InvalidCharData.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseErrorVariant_UnknownToken.java (967 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlParseError.java (4609 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssProperty_Tag.java (5656 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_CaretColor.java (952 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_CaretAnimationDuration.java (1024 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Animation.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_AnimationIn.java (916 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_AnimationOut.java (921 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_CaretWidth.java (904 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_SelectionBackgroundColor.java (1036 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_SelectionColor.java (976 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_SelectionRadius.java (934 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextColor.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontSize.java (897 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontFamily.java (912 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontWeight.java (909 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontStyle.java (903 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextAlign.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextJustify.java (964 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_VerticalAlign.java (927 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_LetterSpacing.java (927 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextIndent.java (909 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_InitialLetter.java (975 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_LineClamp.java (903 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_HangingPunctuation.java (1005 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextCombineUpright.java (1005 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_UnicodeBidi.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextBoxTrim.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextBoxEdge.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_DominantBaseline.java (993 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_AlignmentBaseline.java (999 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BaselineSource.java (981 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_LineFitEdge.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_InitialLetterAlign.java (1005 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_InitialLetterWrap.java (999 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarGutter.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_OverflowClipMargin.java (957 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Clip.java (925 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ExclusionMargin.java (939 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_HyphenationLanguage.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_LineHeight.java (909 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_WordSpacing.java (915 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TabSize.java (891 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_WhiteSpace.java (957 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Hyphens.java (939 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_WordBreak.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_OverflowWrap.java (969 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_LineBreak.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextOverflow.java (969 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ObjectFit.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ObjectPosition.java (933 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_AspectRatio.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextOrientation.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextAlignLast.java (975 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextTransform.java (975 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Direction.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_UserSelect.java (957 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextDecoration.java (981 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Cursor.java (933 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Display.java (940 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Float.java (928 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BoxSizing.java (952 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Width.java (880 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Height.java (886 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_MinWidth.java (898 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_MinHeight.java (904 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_MaxWidth.java (898 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_MaxHeight.java (904 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Position.java (946 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Top.java (868 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Right.java (880 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Left.java (874 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Bottom.java (891 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ZIndex.java (934 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FlexWrap.java (946 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FlexDirection.java (976 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FlexGrow.java (898 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FlexShrink.java (910 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FlexBasis.java (904 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_JustifyContent.java (982 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_AlignItems.java (958 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_AlignContent.java (970 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ColumnGap.java (904 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_RowGap.java (886 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_GridTemplateColumns.java (964 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_GridTemplateRows.java (946 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_GridAutoColumns.java (940 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_GridAutoRows.java (922 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_GridColumn.java (910 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_GridRow.java (892 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_GridTemplateAreas.java (952 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_WritingMode.java (964 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Clear.java (928 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BackgroundContent.java (954 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BackgroundPosition.java (960 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BackgroundSize.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BackgroundRepeat.java (948 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_OverflowX.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_OverflowY.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_OverflowBlock.java (971 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_OverflowInline.java (976 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_GridAutoFlow.java (970 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_JustifySelf.java (964 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_JustifyItems.java (970 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Gap.java (868 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_GridGap.java (888 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_AlignSelf.java (952 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Font.java (873 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_PaddingTop.java (910 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_PaddingLeft.java (916 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_PaddingRight.java (922 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_PaddingBottom.java (928 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_PaddingInlineStart.java (958 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_PaddingInlineEnd.java (946 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_MarginTop.java (904 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_MarginLeft.java (910 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_MarginRight.java (916 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_MarginBottom.java (922 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderTopLeftRadius.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderTopRightRadius.java (969 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderBottomLeftRadius.java (981 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderBottomRightRadius.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderTopColor.java (981 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderRightColor.java (993 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderLeftColor.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderBottomColor.java (999 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderTopStyle.java (981 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderRightStyle.java (993 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderLeftStyle.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderBottomStyle.java (999 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderTopWidth.java (934 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderRightWidth.java (946 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderLeftWidth.java (940 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderBottomWidth.java (952 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BoxShadowLeft.java (923 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BoxShadowRight.java (928 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BoxShadowTop.java (918 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BoxShadowBottom.java (933 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarTrack.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarThumb.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarButton.java (941 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarCorner.java (941 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarResizer.java (946 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarWidth.java (982 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_OverscrollBehaviorX.java (1005 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_OverscrollBehaviorY.java (1005 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarColor.java (981 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarVisibility.java (1010 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarFadeDelay.java (1000 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ScrollbarFadeDuration.java (1018 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Opacity.java (891 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Visibility.java (957 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Transform.java (906 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TransformOrigin.java (939 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_PerspectiveOrigin.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BackfaceVisibility.java (1005 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_AppRegion.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_SpatialNavigationAction.java (1035 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_SpatialNavigationContain.java (1041 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_SpatialNavigationFunction.java (1047 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_MixBlendMode.java (969 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Filter.java (888 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BackdropFilter.java (928 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextShadow.java (908 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BreakBefore.java (956 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BreakAfter.java (951 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BreakInside.java (958 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Orphans.java (934 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Widows.java (928 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BoxDecorationBreak.java (1000 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ColumnCount.java (958 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ColumnWidth.java (910 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ColumnSpan.java (952 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ColumnFill.java (952 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ColumnRuleWidth.java (934 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ColumnRuleStyle.java (982 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ColumnRuleColor.java (982 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FlowInto.java (892 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FlowFrom.java (892 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_WrapThrough.java (958 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_WrapFlow.java (940 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_RegionFragment.java (976 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ShapeOutside.java (916 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ShapeInside.java (910 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ClipPath.java (892 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ShapeMargin.java (910 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ShapeImageThreshold.java (958 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TableLayout.java (964 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderCollapse.java (981 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BorderSpacing.java (928 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_CaptionSide.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_EmptyCells.java (957 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Content.java (886 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_CounterReset.java (916 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_CounterIncrement.java (940 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ListStyleType.java (927 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_ListStylePosition.java (999 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_StringSet.java (898 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Zoom.java (873 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BackgroundClip.java (936 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontVariantNumeric.java (1005 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontVariantCaps.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontFeatureSettings.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_CounterSet.java (904 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_Quotes.java (885 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BackgroundOrigin.java (948 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_BackgroundColor.java (941 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontStretch.java (915 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontVariationSettings.java (975 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontOpticalSizing.java (999 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontKerning.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextDecorationStyle.java (1011 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextUnderlineOffset.java (963 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextUnderlinePosition.java (1023 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextDecorationColor.java (1011 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextDecorationThickness.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextWrap.java (945 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontVariantPosition.java (1011 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_TextRendering.java (975 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontVariantLigatures.java (1017 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontVariantEastAsian.java (1017 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontSynthesisWeight.java (1005 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontSynthesisStyle.java (1000 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontSynthesisSmallCaps.java (1020 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssPropertyVariant_FontSynthesisPosition.java (1015 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssProperty.java (55890 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleTextColorParseErrorOwned_Tag.java (566 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleTextColorParseErrorOwnedVariant_ColorParseError.java (1027 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleTextColorParseErrorOwned.java (3309 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzColumnRuleColorParseErrorOwned_Tag.java (559 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzColumnRuleColorParseErrorOwnedVariant_Color.java (982 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzColumnRuleColorParseErrorOwned.java (3296 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderSideParseErrorOwned_Tag.java (608 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderSideParseErrorOwnedVariant_InvalidDeclaration.java (1020 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderSideParseErrorOwnedVariant_Width.java (977 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderSideParseErrorOwnedVariant_Style.java (978 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderSideParseErrorOwnedVariant_Color.java (972 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBorderSideParseErrorOwned.java (3514 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssGradientStopParseErrorOwned_Tag.java (616 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssGradientStopParseErrorOwnedVariant_Error.java (965 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssGradientStopParseErrorOwnedVariant_Percentage.java (1009 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssGradientStopParseErrorOwnedVariant_Angle.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssGradientStopParseErrorOwnedVariant_ColorParseError.java (1032 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssGradientStopParseErrorOwned.java (3560 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssShadowParseErrorOwned_Tag.java (607 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssShadowParseErrorOwnedVariant_TooManyOrTooFewComponents.java (1035 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssShadowParseErrorOwnedVariant_ValueParseErr.java (997 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssShadowParseErrorOwnedVariant_ColorParseError.java (1002 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssShadowParseErrorOwned.java (3409 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleScrollbarColorParseErrorOwned_Tag.java (592 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleScrollbarColorParseErrorOwnedVariant_InvalidValue.java (1020 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleScrollbarColorParseErrorOwnedVariant_Color.java (1002 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzStyleScrollbarColorParseErrorOwned.java (3462 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItem_Tag.java (642 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItemVariant_LargeButton.java (901 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItemVariant_SmallButton.java (901 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItemVariant_Column.java (876 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItemVariant_Row.java (858 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItemVariant_Combo.java (867 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItemVariant_Drop.java (862 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItemVariant_Check.java (867 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItemVariant_Gallery.java (882 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItemVariant_Separator.java (845 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItemVariant_Custom.java (867 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzRibbonItem.java (2838 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDom_Tag.java (508 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDomVariant_None.java (815 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDomVariant_Some.java (852 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDom.java (4120 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMenuItem_Tag.java (523 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMenuItemVariant_None.java (840 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMenuItemVariant_Some.java (882 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionMenuItem.java (4250 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDataField_Tag.java (553 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDataFieldVariant_None.java (890 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDataFieldVariant_Some.java (942 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionComponentDataField.java (3728 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionPageSetup_Tag.java (526 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionPageSetupVariant_None.java (845 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionPageSetupVariant_Some.java (888 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionPageSetup.java (3548 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpGetResult_Tag.java (538 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpGetResultVariant_None.java (865 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpGetResultVariant_Some.java (912 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpGetResult.java (2940 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpBytesResult_Tag.java (544 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpBytesResultVariant_None.java (875 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpBytesResultVariant_Some.java (924 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionHttpBytesResult.java (2970 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbIndexPredicate_Tag.java (547 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbIndexPredicateVariant_None.java (880 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbIndexPredicateVariant_Some.java (930 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionDbIndexPredicate.java (3688 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToast_Tag.java (514 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToastVariant_None.java (825 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToastVariant_Some.java (864 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzOptionToast.java (3468 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlError_Tag.java (1383 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_NoParserAvailable.java (875 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_InvalidXmlPrefixUri.java (977 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_UnexpectedXmlUri.java (962 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_UnexpectedXmlnsUri.java (972 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_InvalidElementNamePrefix.java (1002 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_DuplicatedNamespace.java (943 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_UnknownNamespace.java (925 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_UnexpectedCloseTag.java (937 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_UnexpectedEntityCloseTag.java (1002 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_UnknownEntityReference.java (961 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_MalformedEntityReference.java (1002 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_EntityReferenceLoop.java (977 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_InvalidAttributeValue.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_DuplicatedAttribute.java (943 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_NoRootNode.java (840 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_SizeLimit.java (835 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_DtdDetected.java (845 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_MalformedHierarchy.java (937 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_ParserError.java (892 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_UnclosedRootNode.java (870 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_UnexpectedDeclaration.java (987 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_NodesLimitReached.java (875 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_AttributesLimitReached.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_NamespacesLimitReached.java (900 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_InvalidName.java (937 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_NonXmlChar.java (932 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_InvalidChar.java (937 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_InvalidChar2.java (942 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_InvalidString.java (947 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_InvalidExternalID.java (967 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_InvalidComment.java (952 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_InvalidCharacterData.java (982 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_UnknownToken.java (942 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlErrorVariant_UnexpectedEndOfStream.java (895 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzXmlError.java (6639 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwned_Tag.java (802 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_Error.java (955 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_InvalidBackground.java (1035 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_UnclosedGradient.java (1010 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_NoDirection.java (985 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_TooFewGradientStops.java (1025 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_DirectionParseError.java (1046 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_GradientParseError.java (1044 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_ConicGradient.java (1020 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_ShapeParseError.java (1022 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_ImageParseError.java (1022 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwnedVariant_ColorParseError.java (1022 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssBackgroundParseErrorOwned.java (4295 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFilterParseErrorOwned_Tag.java (791 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFilterParseErrorOwnedVariant_InvalidFilter.java (1000 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFilterParseErrorOwnedVariant_InvalidParenthesis.java (1045 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFilterParseErrorOwnedVariant_Shadow.java (983 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFilterParseErrorOwnedVariant_BlendMode.java (994 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssStyleFilterParseErrorOwnedVariant_Color.java (977 bytes)
@@ -7593,1880 +8345,324 @@ started: 2026-12-02T14:29:00+0100
 [OK] All outputs generated successfully!
 
 All language bindings generated successfully.
-warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
-   |
-   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
-note: the lint level is defined here
-  --> layout/src/lib.rs:41:5
-   |
-41 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13241:20
-      |
-13241 |         props: Vec<azul_css::props::property::CssProperty>,
-      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-note: the lint level is defined here
-     --> layout/src/lib.rs:37:5
-      |
-   37 |     unused_qualifications,
-      |     ^^^^^^^^^^^^^^^^^^^^^
-help: remove the unnecessary path segments
-      |
-13241 -         props: Vec<azul_css::props::property::CssProperty>,
-13241 +         props: Vec<CssProperty>,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13377:44
-      |
-13377 |                         .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-      |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13377 -                         .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-13377 +                         .unwrap_or_else(|| CssProperty::auto(ty));
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13435:21
-      |
-13435 |                     azul_css::props::property::CssProperty::Animation(v) => {
-      |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13435 -                     azul_css::props::property::CssProperty::Animation(v) => {
-13435 +                     CssProperty::Animation(v) => {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13450:48
-      |
-13450 | ...                   .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-      |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13450 -                             .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-13450 +                             .unwrap_or_else(|| CssProperty::auto(ty));
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13541:34
-      |
-13541 |         let writes: Vec<(NodeId, azul_css::props::property::CssProperty)> = props
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13541 -         let writes: Vec<(NodeId, azul_css::props::property::CssProperty)> = props
-13541 +         let writes: Vec<(NodeId, CssProperty)> = props
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13675:18
-      |
-13675 |         props: &[azul_css::props::property::CssProperty],
-      |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13675 -         props: &[azul_css::props::property::CssProperty],
-13675 +         props: &[CssProperty],
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:20915:25
-      |
-20915 |                         azul_css::props::property::CssProperty::Animation(v) => {
-      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-20915 -                         azul_css::props::property::CssProperty::Animation(v) => {
-20915 +                         CssProperty::Animation(v) => {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:20973:49
-      |
-20973 |                         let value = |v: Option<&azul_css::props::property::CssProperty>| {
-      |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-20973 -                         let value = |v: Option<&azul_css::props::property::CssProperty>| {
-20973 +                         let value = |v: Option<&CssProperty>| {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:20975:36
-      |
-20975 | ...                   || azul_css::props::property::CssProperty::auto(ty),
-      |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-20975 -                                 || azul_css::props::property::CssProperty::auto(ty),
-20975 +                                 || CssProperty::auto(ty),
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21114:33
-      |
-21114 |         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21114 -         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-21114 +         let holds: Vec<(NodeId, CssProperty)> = captured_transitions
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21176:29
-      |
-21176 |                         let azul_css::props::property::CssProperty::AnimationOut(v) = prop else {
-      |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21176 -                         let azul_css::props::property::CssProperty::AnimationOut(v) = prop else {
-21176 +                         let CssProperty::AnimationOut(v) = prop else {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21658:33
-      |
-21658 |         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21658 -         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-21658 +         let holds: Vec<(NodeId, CssProperty)> = captured_transitions
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21761:41
-      |
-21761 |                 let value = |v: Option<&azul_css::props::property::CssProperty>| {
-      |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21761 -                 let value = |v: Option<&azul_css::props::property::CssProperty>| {
-21761 +                 let value = |v: Option<&CssProperty>| {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21763:28
-      |
-21763 |                         || azul_css::props::property::CssProperty::auto(ty),
-      |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21763 -                         || azul_css::props::property::CssProperty::auto(ty),
-21763 +                         || CssProperty::auto(ty),
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21809:13
-      |
-21809 |         let azul_css::props::property::CssProperty::AnimationIn(v) = prop else {
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21809 -         let azul_css::props::property::CssProperty::AnimationIn(v) = prop else {
-21809 +         let CssProperty::AnimationIn(v) = prop else {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:22862:25
-      |
-22862 |                         azul_css::props::property::CssProperty::initial(tr.prop_type)
-      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-22862 -                         azul_css::props::property::CssProperty::initial(tr.prop_type)
-22862 +                         CssProperty::initial(tr.prop_type)
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:22916:40
-      |
-22916 | ...                   if let azul_css::props::property::CssProperty::Opacity(v) = &shown {
-      |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-22916 -                                 if let azul_css::props::property::CssProperty::Opacity(v) = &shown {
-22916 +                                 if let CssProperty::Opacity(v) = &shown {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:26206:40
-      |
-26206 |                     let mut props: Vec<azul_css::props::property::CssProperty> = Vec::new();
-      |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-26206 -                     let mut props: Vec<azul_css::props::property::CssProperty> = Vec::new();
-26206 +                     let mut props: Vec<CssProperty> = Vec::new();
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:26208:36
-      |
-26208 |                         props.push(azul_css::props::property::CssProperty::width(
-      |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-26208 -                         props.push(azul_css::props::property::CssProperty::width(
-26208 +                         props.push(CssProperty::width(
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:26215:36
-      |
-26215 |                         props.push(azul_css::props::property::CssProperty::height(
-      |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-26215 -                         props.push(azul_css::props::property::CssProperty::height(
-26215 +                         props.push(CssProperty::height(
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39854:15
-      |
-39854 |     pub from: azul_css::props::property::CssProperty,
-      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39854 -     pub from: azul_css::props::property::CssProperty,
-39854 +     pub from: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39855:13
-      |
-39855 |     pub to: azul_css::props::property::CssProperty,
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39855 -     pub to: azul_css::props::property::CssProperty,
-39855 +     pub to: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39895:15
-      |
-39895 |         from: azul_css::props::property::CssProperty,
-      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39895 -         from: azul_css::props::property::CssProperty,
-39895 +         from: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39896:13
-      |
-39896 |         to: azul_css::props::property::CssProperty,
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39896 -         to: azul_css::props::property::CssProperty,
-39896 +         to: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40116:5
-      |
-40116 |     azul_css::props::property::CssProperty,
-      |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40116 -     azul_css::props::property::CssProperty,
-40116 +     CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40431:20
-      |
-40431 |         Option<&'c azul_css::props::property::CssProperty>,
-      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40431 -         Option<&'c azul_css::props::property::CssProperty>,
-40431 +         Option<&'c CssProperty>,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40432:20
-      |
-40432 |         Option<&'c azul_css::props::property::CssProperty>,
-      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40432 -         Option<&'c azul_css::props::property::CssProperty>,
-40432 +         Option<&'c CssProperty>,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40808:12
-      |
-40808 |     from: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40808 -     from: &azul_css::props::property::CssProperty,
-40808 +     from: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40809:10
-      |
-40809 |     to: &azul_css::props::property::CssProperty,
-      |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40809 -     to: &azul_css::props::property::CssProperty,
-40809 +     to: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40811:13
-      |
-40811 | ) -> Option<azul_css::props::property::CssProperty> {
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40811 - ) -> Option<azul_css::props::property::CssProperty> {
-40811 + ) -> Option<CssProperty> {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40848:12
-      |
-40848 |     from: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40848 -     from: &azul_css::props::property::CssProperty,
-40848 +     from: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40849:10
-      |
-40849 |     to: &azul_css::props::property::CssProperty,
-      |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40849 -     to: &azul_css::props::property::CssProperty,
-40849 +     to: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40851:13
-      |
-40851 | ) -> Option<azul_css::props::property::CssProperty> {
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40851 - ) -> Option<azul_css::props::property::CssProperty> {
-40851 + ) -> Option<CssProperty> {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40890:16
-      |
-40890 |     prop: &mut azul_css::props::property::CssProperty,
-      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40890 -     prop: &mut azul_css::props::property::CssProperty,
-40890 +     prop: &mut CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40922:12
-      |
-40922 |     prop: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40922 -     prop: &azul_css::props::property::CssProperty,
-40922 +     prop: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40968:12
-      |
-40968 |     prop: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40968 -     prop: &azul_css::props::property::CssProperty,
-40968 +     prop: &CssProperty,
-      |
-
-warning: `azul-layout` (lib) generated 37 warnings (run `cargo fix --lib -p azul-layout` to apply 36 suggestions)
-    Finished `release` profile [optimized + debuginfo] target(s) in 0.66s
-     Running `/home/fs/azul-box/slot1/target/release/azul-doc check`
-[ok] api.json layout matches source (field order + types in sync)
-[ok] double-drop invariant: no aggregate carries a mirror `impl Drop`
-[ok] all FFI-exposed structs are #[repr(C)]
-[ok] no orphaned wiring functions or unreferenced glue
-[ok] examples reference no removed/renamed API symbols
-[ok] every guide link, anchor and documented path resolves
-[ok] every type api.json references is a type api.json defines
-
-azul-doc check: PASSED
-warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
-   |
-   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
-note: the lint level is defined here
-  --> layout/src/lib.rs:41:5
-   |
-41 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13241:20
-      |
-13241 |         props: Vec<azul_css::props::property::CssProperty>,
-      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-note: the lint level is defined here
-     --> layout/src/lib.rs:37:5
-      |
-   37 |     unused_qualifications,
-      |     ^^^^^^^^^^^^^^^^^^^^^
-help: remove the unnecessary path segments
-      |
-13241 -         props: Vec<azul_css::props::property::CssProperty>,
-13241 +         props: Vec<CssProperty>,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13377:44
-      |
-13377 |                         .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-      |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13377 -                         .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-13377 +                         .unwrap_or_else(|| CssProperty::auto(ty));
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13435:21
-      |
-13435 |                     azul_css::props::property::CssProperty::Animation(v) => {
-      |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13435 -                     azul_css::props::property::CssProperty::Animation(v) => {
-13435 +                     CssProperty::Animation(v) => {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13450:48
-      |
-13450 | ...                   .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-      |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13450 -                             .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-13450 +                             .unwrap_or_else(|| CssProperty::auto(ty));
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13541:34
-      |
-13541 |         let writes: Vec<(NodeId, azul_css::props::property::CssProperty)> = props
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13541 -         let writes: Vec<(NodeId, azul_css::props::property::CssProperty)> = props
-13541 +         let writes: Vec<(NodeId, CssProperty)> = props
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13675:18
-      |
-13675 |         props: &[azul_css::props::property::CssProperty],
-      |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13675 -         props: &[azul_css::props::property::CssProperty],
-13675 +         props: &[CssProperty],
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:20915:25
-      |
-20915 |                         azul_css::props::property::CssProperty::Animation(v) => {
-      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-20915 -                         azul_css::props::property::CssProperty::Animation(v) => {
-20915 +                         CssProperty::Animation(v) => {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:20973:49
-      |
-20973 |                         let value = |v: Option<&azul_css::props::property::CssProperty>| {
-      |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-20973 -                         let value = |v: Option<&azul_css::props::property::CssProperty>| {
-20973 +                         let value = |v: Option<&CssProperty>| {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:20975:36
-      |
-20975 | ...                   || azul_css::props::property::CssProperty::auto(ty),
-      |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-20975 -                                 || azul_css::props::property::CssProperty::auto(ty),
-20975 +                                 || CssProperty::auto(ty),
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21114:33
-      |
-21114 |         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21114 -         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-21114 +         let holds: Vec<(NodeId, CssProperty)> = captured_transitions
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21176:29
-      |
-21176 |                         let azul_css::props::property::CssProperty::AnimationOut(v) = prop else {
-      |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21176 -                         let azul_css::props::property::CssProperty::AnimationOut(v) = prop else {
-21176 +                         let CssProperty::AnimationOut(v) = prop else {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21658:33
-      |
-21658 |         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21658 -         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-21658 +         let holds: Vec<(NodeId, CssProperty)> = captured_transitions
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21761:41
-      |
-21761 |                 let value = |v: Option<&azul_css::props::property::CssProperty>| {
-      |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21761 -                 let value = |v: Option<&azul_css::props::property::CssProperty>| {
-21761 +                 let value = |v: Option<&CssProperty>| {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21763:28
-      |
-21763 |                         || azul_css::props::property::CssProperty::auto(ty),
-      |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21763 -                         || azul_css::props::property::CssProperty::auto(ty),
-21763 +                         || CssProperty::auto(ty),
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21809:13
-      |
-21809 |         let azul_css::props::property::CssProperty::AnimationIn(v) = prop else {
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21809 -         let azul_css::props::property::CssProperty::AnimationIn(v) = prop else {
-21809 +         let CssProperty::AnimationIn(v) = prop else {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:22862:25
-      |
-22862 |                         azul_css::props::property::CssProperty::initial(tr.prop_type)
-      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-22862 -                         azul_css::props::property::CssProperty::initial(tr.prop_type)
-22862 +                         CssProperty::initial(tr.prop_type)
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:22916:40
-      |
-22916 | ...                   if let azul_css::props::property::CssProperty::Opacity(v) = &shown {
-      |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-22916 -                                 if let azul_css::props::property::CssProperty::Opacity(v) = &shown {
-22916 +                                 if let CssProperty::Opacity(v) = &shown {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:26206:40
-      |
-26206 |                     let mut props: Vec<azul_css::props::property::CssProperty> = Vec::new();
-      |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-26206 -                     let mut props: Vec<azul_css::props::property::CssProperty> = Vec::new();
-26206 +                     let mut props: Vec<CssProperty> = Vec::new();
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:26208:36
-      |
-26208 |                         props.push(azul_css::props::property::CssProperty::width(
-      |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-26208 -                         props.push(azul_css::props::property::CssProperty::width(
-26208 +                         props.push(CssProperty::width(
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:26215:36
-      |
-26215 |                         props.push(azul_css::props::property::CssProperty::height(
-      |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-26215 -                         props.push(azul_css::props::property::CssProperty::height(
-26215 +                         props.push(CssProperty::height(
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39854:15
-      |
-39854 |     pub from: azul_css::props::property::CssProperty,
-      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39854 -     pub from: azul_css::props::property::CssProperty,
-39854 +     pub from: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39855:13
-      |
-39855 |     pub to: azul_css::props::property::CssProperty,
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39855 -     pub to: azul_css::props::property::CssProperty,
-39855 +     pub to: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39895:15
-      |
-39895 |         from: azul_css::props::property::CssProperty,
-      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39895 -         from: azul_css::props::property::CssProperty,
-39895 +         from: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39896:13
-      |
-39896 |         to: azul_css::props::property::CssProperty,
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39896 -         to: azul_css::props::property::CssProperty,
-39896 +         to: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40116:5
-      |
-40116 |     azul_css::props::property::CssProperty,
-      |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40116 -     azul_css::props::property::CssProperty,
-40116 +     CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40431:20
-      |
-40431 |         Option<&'c azul_css::props::property::CssProperty>,
-      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40431 -         Option<&'c azul_css::props::property::CssProperty>,
-40431 +         Option<&'c CssProperty>,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40432:20
-      |
-40432 |         Option<&'c azul_css::props::property::CssProperty>,
-      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40432 -         Option<&'c azul_css::props::property::CssProperty>,
-40432 +         Option<&'c CssProperty>,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40808:12
-      |
-40808 |     from: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40808 -     from: &azul_css::props::property::CssProperty,
-40808 +     from: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40809:10
-      |
-40809 |     to: &azul_css::props::property::CssProperty,
-      |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40809 -     to: &azul_css::props::property::CssProperty,
-40809 +     to: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40811:13
-      |
-40811 | ) -> Option<azul_css::props::property::CssProperty> {
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40811 - ) -> Option<azul_css::props::property::CssProperty> {
-40811 + ) -> Option<CssProperty> {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40848:12
-      |
-40848 |     from: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40848 -     from: &azul_css::props::property::CssProperty,
-40848 +     from: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40849:10
-      |
-40849 |     to: &azul_css::props::property::CssProperty,
-      |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40849 -     to: &azul_css::props::property::CssProperty,
-40849 +     to: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40851:13
-      |
-40851 | ) -> Option<azul_css::props::property::CssProperty> {
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40851 - ) -> Option<azul_css::props::property::CssProperty> {
-40851 + ) -> Option<CssProperty> {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40890:16
-      |
-40890 |     prop: &mut azul_css::props::property::CssProperty,
-      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40890 -     prop: &mut azul_css::props::property::CssProperty,
-40890 +     prop: &mut CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40922:12
-      |
-40922 |     prop: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40922 -     prop: &azul_css::props::property::CssProperty,
-40922 +     prop: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40968:12
-      |
-40968 |     prop: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40968 -     prop: &azul_css::props::property::CssProperty,
-40968 +     prop: &CssProperty,
-      |
-
-warning: `azul-layout` (lib) generated 37 warnings (run `cargo fix --lib -p azul-layout` to apply 36 suggestions)
-    Finished `release` profile [optimized + debuginfo] target(s) in 0.63s
-     Running `/home/fs/azul-box/slot1/target/release/azul-doc check layout`
-[ok] api.json layout matches source (field order + types in sync)
-[ok] double-drop invariant: no aggregate carries a mirror `impl Drop`
-[ok] all FFI-exposed structs are #[repr(C)]
-[ok] no orphaned wiring functions or unreferenced glue
-[ok] examples reference no removed/renamed API symbols
-[ok] every type api.json references is a type api.json defines
-
-azul-doc check: PASSED
-=== STEP doc_check: exit 0 ===
-=== STEP dll_check: dll_check ===
-warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
-   |
-   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
-note: the lint level is defined here
-  --> layout/src/lib.rs:41:5
-   |
-41 |     unused_crate_dependencies,
-   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13241:20
-      |
-13241 |         props: Vec<azul_css::props::property::CssProperty>,
-      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-note: the lint level is defined here
-     --> layout/src/lib.rs:37:5
-      |
-   37 |     unused_qualifications,
-      |     ^^^^^^^^^^^^^^^^^^^^^
-help: remove the unnecessary path segments
-      |
-13241 -         props: Vec<azul_css::props::property::CssProperty>,
-13241 +         props: Vec<CssProperty>,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13377:44
-      |
-13377 |                         .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-      |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13377 -                         .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-13377 +                         .unwrap_or_else(|| CssProperty::auto(ty));
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13435:21
-      |
-13435 |                     azul_css::props::property::CssProperty::Animation(v) => {
-      |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13435 -                     azul_css::props::property::CssProperty::Animation(v) => {
-13435 +                     CssProperty::Animation(v) => {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13450:48
-      |
-13450 | ...                   .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-      |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13450 -                             .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
-13450 +                             .unwrap_or_else(|| CssProperty::auto(ty));
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13541:34
-      |
-13541 |         let writes: Vec<(NodeId, azul_css::props::property::CssProperty)> = props
-      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13541 -         let writes: Vec<(NodeId, azul_css::props::property::CssProperty)> = props
-13541 +         let writes: Vec<(NodeId, CssProperty)> = props
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:13675:18
-      |
-13675 |         props: &[azul_css::props::property::CssProperty],
-      |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-13675 -         props: &[azul_css::props::property::CssProperty],
-13675 +         props: &[CssProperty],
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:20915:25
-      |
-20915 |                         azul_css::props::property::CssProperty::Animation(v) => {
-      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-20915 -                         azul_css::props::property::CssProperty::Animation(v) => {
-20915 +                         CssProperty::Animation(v) => {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:20973:49
-      |
-20973 |                         let value = |v: Option<&azul_css::props::property::CssProperty>| {
-      |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-20973 -                         let value = |v: Option<&azul_css::props::property::CssProperty>| {
-20973 +                         let value = |v: Option<&CssProperty>| {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:20975:36
-      |
-20975 | ...                   || azul_css::props::property::CssProperty::auto(ty),
-      |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-20975 -                                 || azul_css::props::property::CssProperty::auto(ty),
-20975 +                                 || CssProperty::auto(ty),
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21114:33
-      |
-21114 |         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21114 -         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-21114 +         let holds: Vec<(NodeId, CssProperty)> = captured_transitions
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21176:29
-      |
-21176 |                         let azul_css::props::property::CssProperty::AnimationOut(v) = prop else {
-      |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21176 -                         let azul_css::props::property::CssProperty::AnimationOut(v) = prop else {
-21176 +                         let CssProperty::AnimationOut(v) = prop else {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21658:33
-      |
-21658 |         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21658 -         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
-21658 +         let holds: Vec<(NodeId, CssProperty)> = captured_transitions
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21761:41
-      |
-21761 |                 let value = |v: Option<&azul_css::props::property::CssProperty>| {
-      |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21761 -                 let value = |v: Option<&azul_css::props::property::CssProperty>| {
-21761 +                 let value = |v: Option<&CssProperty>| {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21763:28
-      |
-21763 |                         || azul_css::props::property::CssProperty::auto(ty),
-      |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21763 -                         || azul_css::props::property::CssProperty::auto(ty),
-21763 +                         || CssProperty::auto(ty),
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:21809:13
-      |
-21809 |         let azul_css::props::property::CssProperty::AnimationIn(v) = prop else {
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-21809 -         let azul_css::props::property::CssProperty::AnimationIn(v) = prop else {
-21809 +         let CssProperty::AnimationIn(v) = prop else {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:22862:25
-      |
-22862 |                         azul_css::props::property::CssProperty::initial(tr.prop_type)
-      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-22862 -                         azul_css::props::property::CssProperty::initial(tr.prop_type)
-22862 +                         CssProperty::initial(tr.prop_type)
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:22916:40
-      |
-22916 | ...                   if let azul_css::props::property::CssProperty::Opacity(v) = &shown {
-      |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-22916 -                                 if let azul_css::props::property::CssProperty::Opacity(v) = &shown {
-22916 +                                 if let CssProperty::Opacity(v) = &shown {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:26206:40
-      |
-26206 |                     let mut props: Vec<azul_css::props::property::CssProperty> = Vec::new();
-      |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-26206 -                     let mut props: Vec<azul_css::props::property::CssProperty> = Vec::new();
-26206 +                     let mut props: Vec<CssProperty> = Vec::new();
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:26208:36
-      |
-26208 |                         props.push(azul_css::props::property::CssProperty::width(
-      |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-26208 -                         props.push(azul_css::props::property::CssProperty::width(
-26208 +                         props.push(CssProperty::width(
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:26215:36
-      |
-26215 |                         props.push(azul_css::props::property::CssProperty::height(
-      |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-26215 -                         props.push(azul_css::props::property::CssProperty::height(
-26215 +                         props.push(CssProperty::height(
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39854:15
-      |
-39854 |     pub from: azul_css::props::property::CssProperty,
-      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39854 -     pub from: azul_css::props::property::CssProperty,
-39854 +     pub from: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39855:13
-      |
-39855 |     pub to: azul_css::props::property::CssProperty,
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39855 -     pub to: azul_css::props::property::CssProperty,
-39855 +     pub to: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39895:15
-      |
-39895 |         from: azul_css::props::property::CssProperty,
-      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39895 -         from: azul_css::props::property::CssProperty,
-39895 +         from: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:39896:13
-      |
-39896 |         to: azul_css::props::property::CssProperty,
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-39896 -         to: azul_css::props::property::CssProperty,
-39896 +         to: CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40116:5
-      |
-40116 |     azul_css::props::property::CssProperty,
-      |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40116 -     azul_css::props::property::CssProperty,
-40116 +     CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40431:20
-      |
-40431 |         Option<&'c azul_css::props::property::CssProperty>,
-      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40431 -         Option<&'c azul_css::props::property::CssProperty>,
-40431 +         Option<&'c CssProperty>,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40432:20
-      |
-40432 |         Option<&'c azul_css::props::property::CssProperty>,
-      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40432 -         Option<&'c azul_css::props::property::CssProperty>,
-40432 +         Option<&'c CssProperty>,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40808:12
-      |
-40808 |     from: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40808 -     from: &azul_css::props::property::CssProperty,
-40808 +     from: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40809:10
-      |
-40809 |     to: &azul_css::props::property::CssProperty,
-      |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40809 -     to: &azul_css::props::property::CssProperty,
-40809 +     to: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40811:13
-      |
-40811 | ) -> Option<azul_css::props::property::CssProperty> {
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40811 - ) -> Option<azul_css::props::property::CssProperty> {
-40811 + ) -> Option<CssProperty> {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40848:12
-      |
-40848 |     from: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40848 -     from: &azul_css::props::property::CssProperty,
-40848 +     from: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40849:10
-      |
-40849 |     to: &azul_css::props::property::CssProperty,
-      |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40849 -     to: &azul_css::props::property::CssProperty,
-40849 +     to: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40851:13
-      |
-40851 | ) -> Option<azul_css::props::property::CssProperty> {
-      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40851 - ) -> Option<azul_css::props::property::CssProperty> {
-40851 + ) -> Option<CssProperty> {
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40890:16
-      |
-40890 |     prop: &mut azul_css::props::property::CssProperty,
-      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40890 -     prop: &mut azul_css::props::property::CssProperty,
-40890 +     prop: &mut CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40922:12
-      |
-40922 |     prop: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40922 -     prop: &azul_css::props::property::CssProperty,
-40922 +     prop: &CssProperty,
-      |
-
-warning: unnecessary qualification
-     --> layout/src/window.rs:40968:12
-      |
-40968 |     prop: &azul_css::props::property::CssProperty,
-      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-      |
-help: remove the unnecessary path segments
-      |
-40968 -     prop: &azul_css::props::property::CssProperty,
-40968 +     prop: &CssProperty,
-      |
-
-warning: `azul-layout` (lib) generated 37 warnings (run `cargo fix --lib -p azul-layout` to apply 36 suggestions)
-    Finished `release` profile [optimized + debuginfo] target(s) in 0.66s
-     Running `/home/fs/azul-box/slot1/target/release/azul-doc codegen all`
-[CODEGEN] Generating all language bindings using v2...
-
-Building IR from api.json...
-IR built: 1757 structs, 1414 enums, 28667 functions
-[1/35] Generating DLL internal API...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/dll_api_internal.rs (26541444 bytes)
-[2/35] Generating DLL external API...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/dll_api_external.rs (10854772 bytes)
-[3/35] Generating re-exports...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/reexports.rs (536733 bytes)
-[4/35] Generating C header...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.h (11756039 bytes)
-[5-10/35] Generating C++ headers for all versions...
-  Generating azul03.hpp...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul03.hpp (11014728 bytes)
-  Generating azul11.hpp...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul11.hpp (10553895 bytes)
-  Generating azul14.hpp...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul14.hpp (10554144 bytes)
-  Generating azul17.hpp...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul17.hpp (10700530 bytes)
-  Generating azul20.hpp...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul20.hpp (10554596 bytes)
-  Generating azul23.hpp...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul23.hpp (11040503 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.cppm (1210671 bytes)
-[11/35] Generating public Rust API...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.rs (10585394 bytes)
-[12/35] Generating Python extension...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/python_api.rs (18969064 bytes)
-[12b/35] Generating PHP extension...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/php_api.rs (181860 bytes)
-[13/35] Generating memtest...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/memtest.rs (28632273 bytes)
-[14/35] Generating C# bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/Azul.cs (32292736 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/Azul.csproj (3456 bytes)
-[15/35] Generating Ruby bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.rb (14697429 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.gemspec (934 bytes)
-[16/35] Generating Lua bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul_cffi.lua (15051943 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.lua (15051943 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul-0.2.0-1.rockspec (2044 bytes)
-[17/35] Generating Pascal bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.pas (18565807 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.lpi (1833 bytes)
-[18/35] Generating Ada bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.ads (10622082 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.adb (2591667 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.gpr (940 bytes)
-[19/35] Generating FreeBASIC bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.bi (11592314 bytes)
-[20/35] Generating Zig bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.zig (16312327 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/build.zig (1684 bytes)
-[20b/35] Generating Odin bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.odin (7362145 bytes)
-[20c/35] Generating Nim bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.nim (8314429 bytes)
-[20d/35] Generating Racket bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.rkt (9034554 bytes)
-[20e/35] Generating Red bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.reds (5219374 bytes)
-[20f/35] Generating D bindings (azul.d + d/ dub package)...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.d (17108879 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/dub.json (405 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/README.md (4792 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/raw.d (3297084 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/runtime.d (14461 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/trampolines.d (220464 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/app.d (81738 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/audio.d (58603 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/biometric.d (5219 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/callbacks.d (272419 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/camera.d (3213 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/component.d (98957 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/css.d (2673988 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/db.d (82101 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/dialog.d (33909 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/dom.d (985985 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/error.d (396933 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/file.d (46780 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/fluent.d (32353 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/fmt.d (14912 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/font.d (54218 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/gamepad.d (20360 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/gesture.d (39642 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/gl.d (182915 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/http.d (49834 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/icu.d (5714 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/image.d (82631 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/iroh.d (43099 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/json.d (18272 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/menu.d (21939 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/misc.d (58555 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/notification.d (29017 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/option.d (2364842 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/pdf.d (95588 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/screen.d (15294 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/sensor.d (18505 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/shells.d (271284 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/speech.d (45739 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/str.d (20438 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/svg.d (126201 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/task.d (42558 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/text.d (21680 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/time.d (33465 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/tray.d (23506 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/url.d (27231 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/uuid.d (3886 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/vec.d (2003409 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/video.d (50501 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/webtransport.d (10216 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/widgets.d (2633160 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/window.d (269191 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/xml.d (114001 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/zip.d (6158 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/source/azul/package.d (1441 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/d/tests/compile_check.d (3664850 bytes)
-[20g/35] Generating Crystal bindings (azul.cr + crystal/ shard)...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.cr (23000548 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/crystal/src/azul.cr (897 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/crystal/src/azul/lib_azul.cr (5993655 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/crystal/src/azul/runtime.cr (7755 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/crystal/src/azul/wrappers.cr (16998528 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/crystal/shard.yml (334 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/crystal/README.md (2340 bytes)
-[20h/35] Generating V bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.v (5689926 bytes)
-[20i/35] Generating Swift bindings (azul.swift + swift/ package)...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.swift (12879275 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/module.modulemap (243 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Package.swift (496 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/README.md (4780 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/CAzul/module.modulemap (143 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Runtime.swift (10785 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Trampolines.swift (164999 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/App.swift (94516 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Audio.swift (58008 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Biometric.swift (8141 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Callbacks.swift (275205 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Camera.swift (4248 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Component.swift (83311 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Css.swift (2625681 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Db.swift (76266 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Dialog.swift (42827 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Dom.swift (811986 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Error.swift (349301 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/File.swift (46893 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Fluent.swift (25402 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Fmt.swift (8144 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Font.swift (47927 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Gamepad.swift (23028 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Gesture.swift (38283 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Gl.swift (205852 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Http.swift (50217 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Icu.swift (7861 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Image.swift (78147 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Iroh.swift (44526 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Json.swift (16918 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Menu.swift (26107 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Misc.swift (74167 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Notification.swift (28628 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Option.swift (1776005 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Pdf.swift (85019 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Screen.swift (11844 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Sensor.swift (24415 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Shells.swift (304274 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Speech.swift (55800 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Str.swift (21593 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Svg.swift (106698 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Task.swift (39285 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Text.swift (19377 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Time.swift (30323 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Tray.swift (28164 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Url.swift (29672 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Uuid.swift (4065 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Vec.swift (1617190 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Video.swift (43349 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Webtransport.swift (11314 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Widgets.swift (2950582 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Window.swift (298874 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Xml.swift (92606 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/Azul/Zip.swift (5436 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/swift/Sources/CAzul/azul.h (11756039 bytes)
-[20j/35] Generating Julia bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.jl (10151461 bytes)
-[21/35] Generating PowerShell bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/Azul.psm1 (35658522 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/Azul.psd1 (1721 bytes)
-[22/35] Generating PHP bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/Azul.php (23702093 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/composer.json (628 bytes)
-[23/35] Generating Perl bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/Azul.pm (7962931 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/cpanfile (369 bytes)
-[24/35] Generating OCaml bindings...
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_loader.ml (1536 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_vec.ml (15653 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_css.ml (392013 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_widgets.ml (254664 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_window.ml (86294 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_dom.ml (130247 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_callbacks.ml (35161 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_dom_2.ml (47607 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_widgets_2.ml (189350 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_svg.ml (36342 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_misc.ml (14673 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_error.ml (11916 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_gl.ml (9478 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_speech.ml (10707 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_app.ml (17015 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_image.ml (17701 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_shells.ml (20430 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_audio.ml (12966 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_task.ml (16805 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_dialog.ml (6206 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_gesture.ml (24021 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_pdf.ml (14357 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_callbacks_2.ml (11117 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_css_2.ml (16892 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_video.ml (22122 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_widgets_3.ml (17539 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_font.ml (17955 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_window_2.ml (23029 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_sensor.ml (10209 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_time.ml (6613 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_tray.ml (10284 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_widgets_4.ml (56658 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_dom_3.ml (46845 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_text.ml (28056 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_str.ml (15935 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_widgets_5.ml (310119 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_css_3.ml (211649 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_callbacks_3.ml (12586 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_dom_4.ml (61806 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_widgets_6.ml (174525 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_error_2.ml (70885 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_xml.ml (33517 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_css_4.ml (76320 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_shells_2.ml (51029 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_window_3.ml (36714 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_file.ml (65334 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_dom_5.ml (12563 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_component.ml (53975 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_css_5.ml (22491 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_widgets_7.ml (65628 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_db.ml (71559 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_fluent.ml (8467 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_gl_2.ml (9971 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_http.ml (41139 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_pdf_2.ml (60901 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_svg_2.ml (30404 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_font_2.ml (22211 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_notification.ml (13783 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_app_2.ml (14619 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_speech_2.ml (20283 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_css_6.ml (10951 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_dom_6.ml (18837 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_widgets_8.ml (207607 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_shells_3.ml (85764 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_gamepad.ml (28742 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_json.ml (104216 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types_component_2.ml (30501 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_types.ml (2076 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_app.ml (47883 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_audio.ml (30656 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_biometric.ml (6646 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_callbacks.ml (172699 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_camera.ml (2277 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_component.ml (67681 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_css.ml (1130098 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_db.ml (45999 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_dialog.ml (21069 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_dom.ml (562212 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_error.ml (121427 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_file.ml (34736 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_fluent.ml (17802 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_fmt.ml (7657 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_font.ml (28888 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_gamepad.ml (16975 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_gesture.ml (21598 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_gl.ml (85982 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_http.ml (26285 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_icu.ml (5494 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_image.ml (46281 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_iroh.ml (26074 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_json.ml (17606 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_menu.ml (19334 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_misc.ml (42209 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_notification.ml (19208 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_option.ml (8372 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_pdf.ml (58068 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_screen.ml (6218 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_sensor.ml (13495 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_shells.ml (156291 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_speech.ml (37609 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_str.ml (21216 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_svg.ml (63813 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_task.ml (26082 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_text.ml (15011 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_time.ml (16503 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_tray.ml (17409 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_url.ml (14346 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_uuid.ml (2969 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_vec.ml (14701 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_video.ml (23460 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_webtransport.ml (5739 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_widgets.ml (1512339 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_window.ml (190684 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_xml.ml (45130 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi_zip.ml (3903 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_ffi.ml (1459 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_app.ml (22639 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_audio.ml (11513 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_biometric.ml (6903 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_callbacks.ml (25958 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_camera.ml (2188 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_component.ml (24270 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_css.ml (833185 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_db.ml (18672 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_dialog.ml (12899 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_dom.ml (156336 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_error.ml (82707 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_file.ml (12136 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_fluent.ml (5172 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_fmt.ml (3487 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_font.ml (9709 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_gamepad.ml (9068 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_gesture.ml (14156 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_gl.ml (120474 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_http.ml (9016 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_icu.ml (4069 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_image.ml (20413 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_iroh.ml (7284 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_json.ml (5827 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_menu.ml (15312 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_misc.ml (30439 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_notification.ml (9366 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_option.ml (12740 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_pdf.ml (18785 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_screen.ml (2679 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_sensor.ml (10458 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_shells.ml (38544 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_speech.ml (17201 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_str.ml (6732 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_svg.ml (22655 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_task.ml (12948 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_text.ml (6908 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_time.ml (10397 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_tray.ml (12314 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_url.ml (6069 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_uuid.ml (401 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_vec.ml (400 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_video.ml (6098 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_webtransport.ml (4667 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_widgets.ml (547548 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_window.ml (102159 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_xml.ml (36326 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums_zip.ml (400 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_enums.ml (1543 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_app.ml (7437 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_audio.ml (10345 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_biometric.ml (1638 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_callbacks.ml (17810 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_camera.ml (658 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_component.ml (21192 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_css.ml (80174 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_db.ml (19006 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_dialog.ml (5268 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_dom.ml (169820 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_error.ml (26289 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_file.ml (8437 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_fluent.ml (5144 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_fmt.ml (2040 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_font.ml (7154 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_gamepad.ml (3907 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_gesture.ml (2360 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_gl.ml (11142 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_http.ml (8701 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_icu.ml (655 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_image.ml (12642 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_iroh.ml (5583 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_json.ml (4448 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_menu.ml (3005 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_misc.ml (8642 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_notification.ml (5229 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_option.ml (658 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_pdf.ml (18465 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_screen.ml (2634 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_sensor.ml (658 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_shells.ml (38365 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_speech.ml (7590 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_str.ml (5350 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_svg.ml (12981 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_task.ml (6929 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_text.ml (3585 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_time.ml (2452 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_tray.ml (3591 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_url.ml (4553 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_uuid.ml (656 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_vec.ml (2682 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_video.ml (11722 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_webtransport.ml (2319 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_widgets.ml (358689 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_window.ml (23466 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_xml.ml (5294 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records_zip.ml (1381 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_records.ml (1640 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_managed.ml (374166 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_app.ml (75891 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_app.mli (24512 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_audio.ml (42193 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_audio.mli (13644 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_biometric.ml (3093 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_biometric.mli (1740 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_callbacks.ml (213305 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_callbacks.mli (65072 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_camera.ml (3026 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_camera.mli (1942 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_component.ml (88167 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_component.mli (28539 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_css.ml (733151 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_css.mli (261379 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_db.ml (75661 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_db.mli (24579 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_dialog.ml (28666 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_dialog.mli (8962 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_dom.ml (609253 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_dom.mli (190075 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_error.ml (87071 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_error.mli (28312 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_file.ml (55495 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_file.mli (16348 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_fluent.ml (21246 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_fluent.mli (7967 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_fmt.ml (8629 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_fmt.mli (3624 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_font.ml (52197 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_font.mli (19356 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_gamepad.ml (24592 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_gamepad.mli (9555 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_gesture.ml (30837 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_gesture.mli (12193 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_gl.ml (93023 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_gl.mli (33654 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_http.ml (42361 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_http.mli (13206 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_icu.ml (5492 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_icu.mli (2778 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_image.ml (63780 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_image.mli (22181 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_iroh.ml (39875 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_iroh.mli (12514 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_json.ml (24888 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_json.mli (8125 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_menu.ml (16988 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_menu.mli (6066 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_misc.ml (37018 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_misc.mli (12243 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_notification.ml (24525 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_notification.mli (7916 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_option.ml (1486 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_option.mli (1035 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_pdf.ml (97619 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_pdf.mli (33181 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_screen.ml (7950 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_screen.mli (3429 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_sensor.ml (12141 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_sensor.mli (5185 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_shells.ml (285117 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_shells.mli (76572 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_speech.ml (42256 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_speech.mli (13538 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_str.ml (26396 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_str.mli (9395 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_svg.ml (100388 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_svg.mli (36854 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_task.ml (29949 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_task.mli (11632 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_text.ml (24266 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_text.mli (9364 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_time.ml (13296 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_time.mli (5964 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_tray.ml (20534 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_tray.mli (6872 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_url.ml (21741 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_url.mli (7398 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_uuid.ml (3860 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_uuid.mli (2029 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_vec.ml (12604 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_vec.mli (4942 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_video.ml (35508 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_video.mli (12120 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_webtransport.ml (7496 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_webtransport.mli (3530 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_widgets.ml (2530410 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_widgets.mli (748404 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_window.ml (244049 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_window.mli (85208 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_xml.ml (22115 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_xml.mli (7255 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_zip.ml (4786 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul_api_zip.mli (2234 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul.ml (6999 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/azul.opam (645 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/hello_world.ml (1385 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/dune-project (28 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/ocaml/dune (966 bytes)
-[25/35] Generating Haskell bindings...
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.24
+   Compiling serde_core v1.0.229
+   Compiling serde v1.0.229
+    Checking zeroize v1.9.0
+    Checking cfg-if v1.0.4
+    Checking subtle v2.6.1
+    Checking typenum v1.20.1
+   Compiling autocfg v1.5.1
+   Compiling syn v3.0.4
+   Compiling syn v2.0.119
+   Compiling libm v0.2.16
+    Checking hybrid-array v0.4.14
+    Checking stable_deref_trait v1.2.1
+    Checking rand_core v0.10.1
+   Compiling libc v0.2.189
+    Checking crypto-common v0.2.2
+   Compiling thiserror v2.0.20
+    Checking cmov v0.5.4
+    Checking ctutils v0.4.6
+    Checking either v1.18.0
+   Compiling num-traits v0.2.19
+    Checking writeable v0.6.4
+    Checking bitflags v2.13.1
+   Compiling synstructure v0.13.2
+    Checking litemap v0.8.3
+    Checking block-buffer v0.12.1
+    Checking const-oid v0.10.2
+   Compiling crossbeam-utils v0.8.22
+   Compiling version_check v0.9.5
+   Compiling serde_derive v1.0.229
+   Compiling displaydoc v0.2.7
+   Compiling zerofrom-derive v0.1.7
+   Compiling yoke-derive v0.8.2
+    Checking zerofrom v0.1.8
+   Compiling zerovec-derive v0.11.6
+    Checking yoke v0.8.3
+   Compiling thiserror-impl v2.0.20
+   Compiling enumflags2_derive v0.7.12
+   Compiling winnow v1.0.4
+   Compiling hashbrown v0.17.1
+    Checking cobs v0.3.0
+   Compiling equivalent v1.0.2
+    Checking pin-project-lite v0.2.17
+   Compiling indexmap v2.14.1
+    Checking zerovec v0.11.8
+    Checking postcard v1.1.3
+   Compiling toml_parser v1.1.3+spec-1.1.0
+    Checking digest v0.11.3
+    Checking cpubits v0.1.1
+   Compiling toml_datetime v1.1.1+spec-1.1.0
+    Checking smallvec v1.15.2
+   Compiling toml_edit v0.25.13+spec-1.1.0
+   Compiling semver v1.0.28
+    Checking base64ct v1.8.3
+    Checking simd-adler32 v0.3.10
+    Checking cpufeatures v0.3.1
+    Checking pem-rfc7468 v1.0.0
+   Compiling rustc_version v0.4.1
+   Compiling zvariant_utils v4.2.0
+    Checking tinystr v0.8.4
+    Checking icu_locale_core v2.3.0
+    Checking zerotrie v0.2.5
+    Checking potential_utf v0.1.6
+   Compiling proc-macro-crate v3.5.0
+    Checking enumflags2 v0.7.12
+    Checking parking v2.2.1
+    Checking log v0.4.34
+    Checking der v0.8.1
+    Checking icu_provider v2.3.1
+    Checking adler2 v2.0.1
+   Compiling zvariant_derive v5.15.0
+    Checking futures-core v0.3.34
+   Compiling icu_locale_fallback_data v2.3.0
+   Compiling crc32fast v1.5.1
+    Checking utf8_iter v1.0.4
+   Compiling rustix v1.1.4
+    Checking icu_collections v2.3.0
+    Checking crypto-bigint v0.7.10
+    Checking linux-raw-sys v0.12.1
+   Compiling icu_properties_data v2.3.0
+    Checking once_cell v1.21.4
+    Checking spki v0.8.0
+    Checking memchr v2.8.3
+    Checking icu_locale_fallback v2.3.0
+    Checking miniz_oxide v0.9.1
+    Checking uuid v1.26.0
+    Checking fastrand v2.5.0
+    Checking static_assertions v1.1.0
+   Compiling icu_normalizer_data v2.3.0
+    Checking futures-io v0.3.34
+    Checking flate2 v1.1.10
+    Checking pkcs8 v0.11.0
+    Checking event-listener v5.4.2
+   Compiling zcheapstr v1.1.0
+    Checking concurrent-queue v2.5.0
+    Checking ff v0.14.0
+   Compiling endi v1.1.1
+    Checking event-listener-strategy v0.5.4
+    Checking icu_properties v2.3.0
+   Compiling zvariant v5.15.0
+    Checking futures-lite v2.6.1
+    Checking hmac v0.13.0
+    Checking euclid v0.22.14
+   Compiling proc-macro2-diagnostics v0.10.1
+    Checking inout v0.2.2
+    Checking rustls-pki-types v1.15.1
+    Checking utf16_iter v1.0.5
+    Checking rustc-hash v2.1.3
+    Checking rclip-core v0.1.0
+    Checking write16 v1.0.0
+    Checking slab v0.4.12
+    Checking icu_normalizer v2.3.0
+   Compiling zbus_names v4.3.4
+    Checking group v0.14.0
+   Compiling pathfinder_simd v0.5.6
+    Checking signature v3.0.0
+   Compiling async-io v2.6.0
+   Compiling yansi v1.0.1
+    Checking alloc-no-stdlib v2.0.4
+    Checking base16ct v1.0.0
+    Checking alloc-stdlib v0.2.4
+    Checking sec1 v0.8.1
+    Checking polling v3.11.0
+    Checking cipher v0.5.2
+    Checking hkdf v0.13.0
+    Checking unic-langid-impl v0.9.6
+   Compiling generic-array v0.14.7
+    Checking errno v0.3.14
+    Checking universal-hash v0.6.1
+    Checking core_maths v0.1.1
+   Compiling heck v0.4.1
+    Checking arrayvec v0.7.8
+   Compiling unicode-canonical-combining-class v1.0.0
+   Compiling unicode-joining-type v1.0.0
+    Checking untrusted v0.9.0
+    Checking async-task v4.7.1
+   Compiling icu_calendar_data v2.3.0
+   Compiling unicode-general-category v1.1.0
+    Checking itoa v1.0.18
+    Checking tinyvec_macros v0.1.1
+    Checking tinyvec v1.12.0
+    Checking rustls-webpki v0.103.16
+   Compiling ouroboros_macro v0.18.5
+    Checking signal-hook-registry v1.4.8
+    Checking unic-langid v0.9.6
+    Checking elliptic-curve v0.14.1
+    Checking brotli-decompressor v5.0.3
+    Checking primefield v0.14.0
+    Checking async-channel v2.5.0
+   Compiling curve25519-dalek v5.0.0
+    Checking sha2 v0.11.0
+   Compiling zerocopy v0.8.56
+   Compiling zmij v1.0.23
+    Checking aliasable v0.1.3
+    Checking percent-encoding v2.3.2
+   Compiling icu_plurals_data v2.3.0
+   Compiling icu_time_data v2.3.0
+    Checking option-ext v0.2.0
+    Checking atomic-waker v1.1.2
+   Compiling icu_decimal_data v2.3.0
+    Checking piper v0.2.5
+    Checking dirs-sys v0.5.0
+    Checking ouroboros v0.18.5
+    Checking wnaf v0.14.1
+    Checking pathfinder_geometry v0.5.1
+    Checking async-signal v0.2.14
+    Checking lyon_geom v1.0.19
+    Checking calendrical_calculations v0.2.4
+   Compiling zbus_xml v5.2.1
+    Checking idna_adapter v1.2.2
+    Checking rfc6979 v0.6.0
+    Checking async-lock v3.4.2
+    Checking tracing-core v0.1.36
+    Checking fixed_decimal v0.7.2
+   Compiling tracing-attributes v0.1.31
+   Compiling zerocopy-derive v0.8.56
+   Compiling curve25519-dalek-derive v0.1.1
+    Checking encoding_rs v0.8.35
+   Compiling crossbeam-epoch v0.9.20
+   Compiling icu_list_data v2.3.0
+   Compiling icu_segmenter_data v2.3.0
+   Compiling httparse v1.10.1
+   Compiling rustls v0.23.46
+   Compiling serde_json v1.0.151
+   Compiling icu_collator_data v2.3.0
+    Checking glyph-names v0.2.0
+    Checking byteorder v1.5.0
+    Checking ixdtf v0.6.6
+   Compiling icu_datetime_data v2.3.0
+    Checking ucd-trie v0.1.7
+   Compiling icu_locale_data v2.3.0
+   Compiling icu_casemap_data v2.3.0
+    Checking icu_calendar v2.3.0
+    Checking allsorts-azul v0.17.4
+    Checking tracing v0.1.44
+   Compiling zbus-lockstep v0.5.2
+    Checking async-process v2.5.0
+    Checking lyon_path v1.0.19
+    Checking ecdsa v0.17.0
+    Checking idna v1.1.0
+    Checking primeorder v0.14.0
+    Checking dirs v6.0.0
+    Checking blocking v1.7.0
+    Checking form_urlencoded v1.2.3
+    Checking async-executor v1.14.1
+    Checking polyval v0.7.3
+   Compiling zbus_macros v5.19.0
+    Checking type-map v0.5.1
+    Checking aead v0.6.1
+    Checking async-broadcast v0.7.2
+    Checking accesskit v0.24.1
+    Checking ordered-stream v0.2.0
+    Checking miniz_oxide v0.8.9
+    Checking bincode v1.3.3
+   Compiling async-recursion v1.1.1
+   Compiling serde_repr v0.1.21
+   Compiling async-trait v0.1.92
+   Compiling slotmap v1.1.1
+    Checking mmapio v0.9.1
+    Checking weezl v0.1.12
+    Checking hex v0.4.3
+   Compiling getrandom v0.4.3
+    Checking azul-simplecss v0.2.3
+    Checking quick-error v2.0.1
+    Checking bytes v1.12.1
+    Checking zune-core v0.5.3
+   Compiling paste v1.0.15
+    Checking xmlparser v0.13.6
+   Compiling crossbeam-deque v0.8.7
+   Compiling siphasher v1.0.3
+    Checking http v1.5.0
+    Checking rust-fontconfig v5.2.0
+    Checking zbus v5.19.0
+   Compiling phf_shared v0.13.1
+    Checking zune-jpeg v0.5.15
+    Checking azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+    Checking half v2.7.1
+    Checking intl-memoizer v0.5.3
+    Checking ghash v0.6.0
+   Compiling brotli v8.0.4
+    Checking url v2.5.9
+    Checking icu_decimal v2.3.0
+    Checking icu_time v2.3.0
+    Checking icu_plurals v2.3.0
+   Compiling zbus-lockstep-macros v0.5.2
+    Checking crypto-common v0.1.7
+    Checking block-buffer v0.10.4
+    Checking fluent-langneg v0.13.1
+    Checking intl_pluralrules v7.0.2
+    Checking poly1305 v0.9.1
+    Checking ctr v0.10.1
+    Checking chacha20 v0.10.2
+    Checking aes v0.9.3
+    Checking ed25519 v3.0.0
+    Checking webpki-root-certs v1.0.10
+    Checking crypto-primes v0.7.2
+    Checking fluent-syntax v0.12.0
+    Checking pkcs1 v0.8.0-rc.4
+    Checking icu_pattern v0.5.0
+    Checking fdeflate v0.3.7
+    Checking regex-automata v0.4.18
+    Checking fax v0.2.7
+    Checking base64 v0.23.1
+    Checking color_quant v1.1.0
+    Checking float_next_after v1.0.0
+   Compiling rayon-core v1.13.0
+    Checking self_cell v1.3.0
+   Compiling zip v2.4.2
+    Checking gl-context-loader v0.1.10
+   Compiling cfg_aliases v0.2.2
+    Checking bumpalo v3.20.3
+    Checking pxfm v0.1.30
+    Checking byteorder-lite v0.1.0
+   Compiling pulldown-cmark v0.9.6
+   Compiling inotify-sys v0.1.8
+    Checking image-webp v0.2.4
+    Checking zopfli v0.8.3
+   Compiling nix v0.31.3
+   Compiling phf_generator v0.13.1
+    Checking icu_list v2.3.0
+    Checking fluent-bundle v0.16.0
+    Checking azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+    Checking rsa v0.10.0-rc.18
+    Checking lyon_tessellation v1.0.20
+    Checking gif v0.14.2
+    Checking ureq-proto v0.6.1
+    Checking tiff v0.11.3
+    Checking moxcms v0.8.1
+    Checking png v0.18.1
+    Checking icu_datetime v2.3.0
+    Checking aes-gcm v0.11.1
+    Checking ed25519-dalek v3.0.0
+    Checking chacha20poly1305 v0.11.0
+    Checking digest v0.10.7
+    Checking icu_locale v2.3.1
+    Checking icu_casemap v2.3.0
+    Checking atspi-common v0.13.0
+    Checking icu_collator v2.3.1
+    Checking icu_segmenter v2.3.0
+    Checking p384 v0.14.0
+    Checking p256 v0.14.0
+    Checking lyon_algorithms v1.0.20
+    Checking x25519-dalek v3.0.0
+    Checking socks v0.3.4
+    Checking webpki-roots v1.0.10
+    Checking cpufeatures v0.2.17
+    Checking num-conv v0.2.2
+    Checking powerfmt v0.2.0
+    Checking unicase v2.9.0
+   Compiling lazy_static v1.5.0
+    Checking deranged v0.5.8
+    Checking utf8-zero v0.8.1
+    Checking time-core v0.1.9
+    Checking foldhash v0.2.0
+    Checking grid v1.0.1
+    Checking bytemuck v1.25.2
+    Checking iana-time-zone v0.1.65
+    Checking time v0.3.55
+    Checking chrono v0.4.45
