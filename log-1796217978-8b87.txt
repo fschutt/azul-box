@@ -77,3 +77,113 @@ note: the lint level is defined here
 41 |     unused_crate_dependencies,
    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
 
+error[E0509]: cannot move out of type `SystemStyle`, which implements the `Drop` trait
+    --> layout/src/e2e/runner.rs:3907:40
+     |
+3907 |                     .unwrap_or_else(|| SystemStyle::default().language);
+     |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |                                        |
+     |                                        cannot move out of here
+     |                                        move occurs because value has type `SystemLanguage`, which does not implement the `Copy` trait
+     |
+help: consider cloning the value if the performance cost is acceptable
+     |
+3907 |                     .unwrap_or_else(|| SystemStyle::default().language.clone());
+     |                                                                       ++++++++
+
+For more information about this error, try `rustc --explain E0509`.
+warning: `azul-layout` (lib) generated 1 warning
+error: could not compile `azul-layout` (lib) due to 1 previous error; 1 warning emitted
+ADD FAILED: CallbackInfo.set_accessibility_override
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0509]: cannot move out of type `SystemStyle`, which implements the `Drop` trait
+    --> layout/src/e2e/runner.rs:3907:40
+     |
+3907 |                     .unwrap_or_else(|| SystemStyle::default().language);
+     |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |                                        |
+     |                                        cannot move out of here
+     |                                        move occurs because value has type `SystemLanguage`, which does not implement the `Copy` trait
+     |
+help: consider cloning the value if the performance cost is acceptable
+     |
+3907 |                     .unwrap_or_else(|| SystemStyle::default().language.clone());
+     |                                                                       ++++++++
+
+For more information about this error, try `rustc --explain E0509`.
+warning: `azul-layout` (lib) generated 1 warning
+error: could not compile `azul-layout` (lib) due to 1 previous error; 1 warning emitted
+ADD FAILED: CallbackInfo.set_system_language_override
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0509]: cannot move out of type `SystemStyle`, which implements the `Drop` trait
+    --> layout/src/e2e/runner.rs:3907:40
+     |
+3907 |                     .unwrap_or_else(|| SystemStyle::default().language);
+     |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |                                        |
+     |                                        cannot move out of here
+     |                                        move occurs because value has type `SystemLanguage`, which does not implement the `Copy` trait
+     |
+help: consider cloning the value if the performance cost is acceptable
+     |
+3907 |                     .unwrap_or_else(|| SystemStyle::default().language.clone());
+     |                                                                       ++++++++
+
+For more information about this error, try `rustc --explain E0509`.
+warning: `azul-layout` (lib) generated 1 warning
+error: could not compile `azul-layout` (lib) due to 1 previous error; 1 warning emitted
+ADD FAILED: LayoutCallbackInfo.get_accessibility_preferences
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0509]: cannot move out of type `SystemStyle`, which implements the `Drop` trait
+    --> layout/src/e2e/runner.rs:3907:40
+     |
+3907 |                     .unwrap_or_else(|| SystemStyle::default().language);
+     |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |                                        |
+     |                                        cannot move out of here
+     |                                        move occurs because value has type `SystemLanguage`, which does not implement the `Copy` trait
+     |
+help: consider cloning the value if the performance cost is acceptable
+     |
+3907 |                     .unwrap_or_else(|| SystemStyle::default().language.clone());
+     |                                                                       ++++++++
+
+For more information about this error, try `rustc --explain E0509`.
+warning: `azul-layout` (lib) generated 1 warning
+error: could not compile `azul-layout` (lib) due to 1 previous error; 1 warning emitted
+=== STEP autofix: exit 1 ===
+
+STEP autofix 1
+=== box: finished with exit 1 ===
+
+=== box: artifacts skipped ===
+api.diff: no match
+api.round1.json: no match
+=== box: 1 artifact file(s) in artifacts/1796217978-8b87/ ===

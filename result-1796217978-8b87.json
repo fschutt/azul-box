@@ -1,0 +1,27 @@
+{
+ "id": "1796217978-8b87",
+ "exit": 1,
+ "started": "2026-12-02T15:37:52+0100",
+ "finished": "2026-12-02T15:43:31+0100",
+ "seconds": 339,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "508911570d729f771c2821bfbbb56ad9cf228725",
+ "ref": "508911570d729f771c2821bfbbb56ad9cf228725",
+ "slot": 1,
+ "artifacts": [
+  {
+   "path": "artifacts/1796217978-8b87/api.json",
+   "bytes": 13995945
+  }
+ ],
+ "artifacts_skipped": [
+  {
+   "path": "api.diff",
+   "reason": "no match"
+  },
+  {
+   "path": "api.round1.json",
+   "reason": "no match"
+  }
+ ]
+}
