@@ -253,3 +253,84 @@ $ git clean -fdxq
    Compiling uuid v1.26.0
    Compiling grid v1.0.1
    Compiling pxfm v0.1.30
+   Compiling arrayvec v0.7.8
+   Compiling unicode-width v0.2.2
+   Compiling gl-context-loader v0.1.10
+   Compiling lazy_static v1.5.0
+   Compiling byteorder-lite v0.1.0
+   Compiling image-webp v0.2.4
+   Compiling azul-core v0.0.21 (/home/fs/azul-box/slot2/src/core)
+   Compiling getopts v0.2.24
+   Compiling taffy v0.10.1
+   Compiling moxcms v0.8.1
+   Compiling accesskit v0.24.1
+   Compiling walkdir v2.5.0
+   Compiling time v0.3.55
+   Compiling ureq-proto v0.6.1
+   Compiling csv v1.4.0
+   Compiling cargo_metadata v0.21.0
+   Compiling rsa v0.10.0-rc.18
+   Compiling ed25519-dalek v3.0.0
+   Compiling is-wsl v0.4.0
+   Compiling chacha20poly1305 v0.11.0
+   Compiling aes-gcm v0.11.1
+   Compiling parking_lot v0.12.5
+   Compiling rand v0.8.8
+   Compiling clap v4.6.6
+   Compiling fancy-regex v0.13.0
+   Compiling itertools v0.14.0
+   Compiling sha1 v0.10.7
+   Compiling caseless v0.2.2
+   Compiling globset v0.4.20
+   Compiling p384 v0.14.0
+   Compiling p256 v0.14.0
+   Compiling x25519-dalek v3.0.0
+   Compiling webpki-roots v1.0.10
+   Compiling regex v1.13.1
+   Compiling spdx v0.10.9
+   Compiling roxmltree v0.21.1
+   Compiling bytemuck v1.25.2
+   Compiling strfmt v0.2.5
+   Compiling byteorder v1.5.0
+   Compiling base64 v0.21.7
+   Compiling unsafe-libyaml v0.2.11
+   Compiling unicode_categories v0.1.1
+   Compiling lru v0.18.3
+   Compiling data-encoding v2.11.1
+   Compiling spmc v0.3.0
+   Compiling xmlwriter v0.1.0
+   Compiling utf-8 v0.7.6
+   Compiling fastrand v2.5.0
+   Compiling base64 v0.22.1
+   Compiling unicode-segmentation v1.13.3
+   Compiling agg-rust-azul v1.1.5
+   Compiling rustc-hash v1.1.0
+   Compiling typed-arena v2.0.2
+   Compiling regex-lite v0.1.9
+   Compiling utf8-zero v0.8.1
+   Compiling typed-path v0.12.3
+   Compiling unicode-bidi v0.3.18
+   Compiling iana-time-zone v0.1.65
+   Compiling chrono v0.4.45
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot2/src/layout)
+   Compiling zip v9.0.5
+   Compiling ureq v3.4.0
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+   Compiling tiktoken-rs v0.6.0
+   Compiling tempfile v3.27.0
+   Compiling tungstenite v0.24.0
+   Compiling serde_yaml v0.9.34+deprecated
+   Compiling image v0.25.10
+   Compiling cargo-license v0.7.0
+   Compiling rustls-rustcrypto-azul v0.1.0
+   Compiling ignore v0.4.33
+   Compiling rayon v1.12.0
+   Compiling open v5.4.2
