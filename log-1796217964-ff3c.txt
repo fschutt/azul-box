@@ -4943,3 +4943,130 @@ note: the lint level is defined here
 41 |     unused_crate_dependencies,
    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
 
+warning: `azul-layout` (lib) generated 1 warning
+   Compiling azul-doc v0.0.8 (/home/fs/azul-box/slot2/src/doc)
+    Finished `release` profile [optimized + debuginfo] target(s) in 7m 37s
+     Running `/home/fs/azul-box/slot2/target/release/azul-doc autofix add ShareItem.file ShareItem.text ShareItem.url ShareItem.with_mime ShareItem.with_name ShareRequest.new ShareRequest.file ShareRequest.files ShareRequest.text ShareRequest.url ShareRequest.with_item ShareRequest.with_title ShareRequest.with_anchor ShareRequest.with_open_with CallbackInfo.share CallbackInfo.can_share CallbackInfo.set_open_handler CallbackInfo.get_open_request CallbackInfo.documents FileDialog.open_folder FolderPickResult.downcast FileDialog.export_bytes ExportResult.downcast Documents.places Documents.forget Documents.stat Documents.children Documents.read Documents.write Documents.create_file Documents.create_dir Documents.rename Documents.remove Documents.all_files_access Documents.request_all_files_access Documents.backend_name Documents.origin Documents.write_back`
+No matching public methods found for 'ShareItem.file'
+No matching public methods found for 'ShareItem.text'
+No matching public methods found for 'ShareItem.url'
+No matching public methods found for 'ShareItem.with_mime'
+No matching public methods found for 'ShareItem.with_name'
+No matching public methods found for 'ShareRequest.new'
+No matching public methods found for 'ShareRequest.file'
+No matching public methods found for 'ShareRequest.files'
+No matching public methods found for 'ShareRequest.text'
+No matching public methods found for 'ShareRequest.url'
+No matching public methods found for 'ShareRequest.with_item'
+No matching public methods found for 'ShareRequest.with_title'
+No matching public methods found for 'ShareRequest.with_anchor'
+No matching public methods found for 'ShareRequest.with_open_with'
+No matching public methods found for 'CallbackInfo.share'
+No matching public methods found for 'CallbackInfo.can_share'
+No matching public methods found for 'CallbackInfo.set_open_handler'
+No matching public methods found for 'CallbackInfo.get_open_request'
+No matching public methods found for 'CallbackInfo.documents'
+No matching public methods found for 'FileDialog.open_folder'
+No matching public methods found for 'FolderPickResult.downcast'
+No matching public methods found for 'FileDialog.export_bytes'
+No matching public methods found for 'ExportResult.downcast'
+No matching public methods found for 'Documents.places'
+No matching public methods found for 'Documents.forget'
+No matching public methods found for 'Documents.stat'
+No matching public methods found for 'Documents.children'
+No matching public methods found for 'Documents.read'
+No matching public methods found for 'Documents.write'
+No matching public methods found for 'Documents.create_file'
+No matching public methods found for 'Documents.create_dir'
+No matching public methods found for 'Documents.rename'
+No matching public methods found for 'Documents.remove'
+No matching public methods found for 'Documents.all_files_access'
+No matching public methods found for 'Documents.request_all_files_access'
+No matching public methods found for 'Documents.backend_name'
+No matching public methods found for 'Documents.origin'
+No matching public methods found for 'Documents.write_back'
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.62s
+     Running `/home/fs/azul-box/slot2/target/release/azul-doc autofix apply`
+[FIX] Applying patches from /home/fs/azul-box/slot2/src/target/autofix/patches...
+
+[INFO]  No patch files found in /home/fs/azul-box/slot2/src/target/autofix/patches
+
+Patch Summary
+
+Statistics:
+  Total patch files: 0
+  Successfully applied: 0
+  Failed: 0
+  Total changes made: 0
+
+All patches applied successfully.
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 1 patches in /home/fs/azul-box/slot2/src/target/autofix/patches
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.60s
+     Running `/home/fs/azul-box/slot2/target/release/azul-doc patch safe target/autofix/patches`
+[FIX] Applying safe (path-only) patches to api.json...
+
+[INFO]  No path-only patches found in /home/fs/azul-box/slot2/src/target/autofix/patches
+   All 1 patches contain structural changes
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.60s
+     Running `/home/fs/azul-box/slot2/target/release/azul-doc patch target/autofix/patches`
+[FIX] Applying patches to api.json...
+
+[FIX] Applying 1 patch files...
+
+  Applying 0000_modify_ShareRequest.patch.json... [OK] (1 changes)
+
+Patch Summary
+
+Statistics:
+  Total patch files: 1
+  Successfully applied: 1
+  Failed: 0
+  Total changes made: 1
+
+All patches applied successfully.
+
+[SAVE] Saved updated api.json
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot2/src/target/autofix/patches
+[Diff] Generated 0 path fixes, 0 additions, 0 removals
+  - Path fixes needed: 0
+  - Types to add: 0
+  - Type modifications: 0
+Generated 0 patches in /home/fs/azul-box/slot2/src/target/autofix/patches
