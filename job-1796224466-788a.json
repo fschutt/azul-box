@@ -1,0 +1,12 @@
+{
+ "id": "1796224466-788a",
+ "ref": "8168ff04e9127a6291142d0dfd5d816266ef387a",
+ "sha": "8168ff04e9127a6291142d0dfd5d816266ef387a",
+ "cmd": "OVERLAY_ONLY=autofix bash scripts/ci/overlay_gate.sh",
+ "codegen": false,
+ "artifacts": [
+  "api.diff"
+ ],
+ "by": "wp-p",
+ "created": "2026-12-02T16:14:26+0100"
+}
