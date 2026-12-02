@@ -1,2 +1,0 @@
-    Checking azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
-    Finished `dev` profile [unoptimized] target(s) in 2m 38s
