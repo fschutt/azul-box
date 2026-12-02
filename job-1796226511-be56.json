@@ -1,0 +1,10 @@
+{
+ "id": "1796226511-be56",
+ "ref": "e980e1f82f6949ea9a5c18390af0e8b710e60e4e",
+ "sha": "e980e1f82f6949ea9a5c18390af0e8b710e60e4e",
+ "cmd": "scripts/ci/ios_cross_check.sh 2>&1 | tail -80; echo ===SHADE-TEST===; cargo test -p webrender --lib shade 2>&1 | tail -40",
+ "codegen": true,
+ "artifacts": [],
+ "by": "box",
+ "created": "2026-12-02T16:48:31+0100"
+}
