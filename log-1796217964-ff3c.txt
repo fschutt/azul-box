@@ -3,19 +3,7 @@ ref: 0c948467026eb2ce08ab579d5130f812a1f54142 = 0c948467026eb2ce08ab579d5130f812
 command: FILES_BASE=0be09b6ca3f6ad5a8fb975c7b9826ab9e023e53d FILES_ONLY=tests,clippy,autofix,doc_check,dll_check,jni_check,selftest_check,selftest_clippy,contracts,python bash scripts/ci/files_gate.sh
 started: 2026-12-02T15:02:03+0100
 
-... (1184522 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzColumnWidthParseErrorOwned.java (3332 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzColumnRuleWidthParseErrorOwned_Tag.java (559 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzColumnRuleWidthParseErrorOwnedVariant_Pixel.java (987 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzColumnRuleWidthParseErrorOwned.java (3296 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleWordSpacingParseErrorOwned_Tag.java (567 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleWordSpacingParseErrorOwnedVariant_PixelValue.java (1017 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzStyleWordSpacingParseErrorOwned.java (3328 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutHeightParseErrorOwned_Tag.java (578 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutHeightParseErrorOwnedVariant_PixelValue.java (997 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutHeightParseErrorOwnedVariant_InvalidKeyword.java (995 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzLayoutHeightParseErrorOwned.java (3270 bytes)
-[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwned_Tag.java (633 bytes)
+... (1185954 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_Error.java (950 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_InvalidArguments.java (1005 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_ParseFloat.java (1018 bytes)
@@ -8437,3 +8425,29 @@ started: 2026-12-02T15:02:03+0100
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/vb6/CssParseErrorOwned.cls (2566 bytes)
 [OK] Generated /home/fs/azul-box/slot2/src/target/codegen/vb6/Azul.vbp (50859 bytes)
 [35/35] Generating Node bindings...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/node/azul.js (23761440 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/node/package.json (781 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/node/package.json (781 bytes)
+[conformance] Generating conformance programs...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/conformance/c/conformance.c (3345274 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/api.json.br (531808 bytes, 27x compression from 14128143 bytes raw)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/material_icons.ttf.br (156050 bytes, 2x compression from 356840 bytes raw)
+
+[OK] All outputs generated successfully!
+
+All language bindings generated successfully.
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.74s
+     Running `/home/fs/azul-box/slot2/target/release/azul-doc check`
+[ok] api.json layout matches source (field order + types in sync)
+[ok] double-drop invariant: no aggregate carries a mirror `impl Drop`
+[ok] all FFI-exposed structs are #[repr(C)]
