@@ -1,0 +1,15 @@
+{
+ "id": "1796221426-b8ec",
+ "ref": "73a90307fff5",
+ "sha": "73a90307fff5f4f4e74364e52d005ff09b563382",
+ "cmd": "FILES_BASE=0be09b6ca3f6ad5a8fb975c7b9826ab9e023e53d FILES_ONLY=tests,clippy,autofix,doc_check,dll_check,jni_check,selftest_check,selftest_clippy,contracts,python bash scripts/ci/files_gate.sh",
+ "codegen": false,
+ "artifacts": [
+  "files-tests.txt",
+  "clippy.txt",
+  "api.diff",
+  "selftest-clippy.txt"
+ ],
+ "by": "wp-f",
+ "created": "2026-12-02T15:23:46+0100"
+}
