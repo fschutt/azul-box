@@ -1,0 +1,12 @@
+{
+ "id": "1796217938-5bd9",
+ "ref": "965bba9f9ee91fb10fa272d0c4d5440db458082c",
+ "sha": "965bba9f9ee91fb10fa272d0c4d5440db458082c",
+ "cmd": "bash scripts/ci/font_scan_profile.sh feat/scan-stats",
+ "codegen": false,
+ "artifacts": [
+  "out/scan-*.txt"
+ ],
+ "by": "startup",
+ "created": "2026-12-02T14:25:38+0100"
+}
