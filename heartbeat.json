@@ -1,18 +1,15 @@
 {
  "box": "fs-To-be-filled-by-O-E-M",
- "time": "2026-12-02T14:24:54+0100",
- "epoch": 1796217894,
- "state": "up",
- "running": [
-  "1795852246-9dd2",
-  "1795852585-c794"
- ],
+ "time": "2026-12-02T14:28:25+0100",
+ "epoch": 1796218105,
+ "state": "stopped",
+ "running": [],
  "slots": 2,
  "load": [
-  8.92,
-  4.42,
-  2.11
+  5.96,
+  5.21,
+  2.91
  ],
- "disk_free_gb": 41.9,
+ "disk_free_gb": 41.0,
  "runner": 1
 }
