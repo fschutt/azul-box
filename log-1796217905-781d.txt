@@ -4,675 +4,7 @@ command: OVERLAY_ONLY=autofix,doc_check,dll_check,dll_tests bash scripts/ci/over
 codegen first: yes
 started: 2026-12-02T14:29:00+0100
 
-... (6047833 bytes of the start of the output left out)
-7662 +                 defines::SubstructureNotifyMask | SubstructureRedirectMask,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:7663:46
-     |
-7663 |                 &mut event as *mut _ as *mut defines::XEvent,
-     |                                              ^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-7663 -                 &mut event as *mut _ as *mut defines::XEvent,
-7663 +                 &mut event as *mut _ as *mut XEvent,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8352:65
-     |
-8352 | unsafe fn handle_xi_gesture_event(win: &mut X11Window, cookie: &defines::XGenericEventCookie) {
-     |                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8352 - unsafe fn handle_xi_gesture_event(win: &mut X11Window, cookie: &defines::XGenericEventCookie) {
-8352 + unsafe fn handle_xi_gesture_event(win: &mut X11Window, cookie: &XGenericEventCookie) {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8365:9
-     |
-8365 |         defines::XI_GesturePinchBegin => {
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8365 -         defines::XI_GesturePinchBegin => {
-8365 +         XI_GesturePinchBegin => {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8369:9
-     |
-8369 |         defines::XI_GesturePinchUpdate => {
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8369 -         defines::XI_GesturePinchUpdate => {
-8369 +         XI_GesturePinchUpdate => {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8370:47
-     |
-8370 |             let ev = &*(cookie.data as *const defines::XIGesturePinchEvent);
-     |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8370 -             let ev = &*(cookie.data as *const defines::XIGesturePinchEvent);
-8370 +             let ev = &*(cookie.data as *const XIGesturePinchEvent);
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8404:9
-     |
-8404 |         defines::XI_GesturePinchEnd => {
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8404 -         defines::XI_GesturePinchEnd => {
-8404 +         XI_GesturePinchEnd => {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8405:47
-     |
-8405 |             let ev = &*(cookie.data as *const defines::XIGesturePinchEvent);
-     |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8405 -             let ev = &*(cookie.data as *const defines::XIGesturePinchEvent);
-8405 +             let ev = &*(cookie.data as *const XIGesturePinchEvent);
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8409:44
-     |
-8409 |             let was_cancelled = ev.flags & defines::XIGesturePinchEventCancelled != 0;
-     |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8409 -             let was_cancelled = ev.flags & defines::XIGesturePinchEventCancelled != 0;
-8409 +             let was_cancelled = ev.flags & XIGesturePinchEventCancelled != 0;
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8427:9
-     |
-8427 |         defines::XI_GestureSwipeBegin => {
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8427 -         defines::XI_GestureSwipeBegin => {
-8427 +         XI_GestureSwipeBegin => {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8430:9
-     |
-8430 |         defines::XI_GestureSwipeUpdate => {
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8430 -         defines::XI_GestureSwipeUpdate => {
-8430 +         XI_GestureSwipeUpdate => {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8431:47
-     |
-8431 |             let ev = &*(cookie.data as *const defines::XIGestureSwipeEvent);
-     |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8431 -             let ev = &*(cookie.data as *const defines::XIGestureSwipeEvent);
-8431 +             let ev = &*(cookie.data as *const XIGestureSwipeEvent);
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8435:9
-     |
-8435 |         defines::XI_GestureSwipeEnd => {
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8435 -         defines::XI_GestureSwipeEnd => {
-8435 +         XI_GestureSwipeEnd => {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8436:47
-     |
-8436 |             let ev = &*(cookie.data as *const defines::XIGestureSwipeEvent);
-     |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8436 -             let ev = &*(cookie.data as *const defines::XIGestureSwipeEvent);
-8436 +             let ev = &*(cookie.data as *const XIGestureSwipeEvent);
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8441:27
-     |
-8441 |             if ev.flags & defines::XIGestureSwipeEventCancelled != 0 {
-     |                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8441 -             if ev.flags & defines::XIGestureSwipeEventCancelled != 0 {
-8441 +             if ev.flags & XIGestureSwipeEventCancelled != 0 {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8468:62
-     |
-8468 | unsafe fn handle_xi_raw_motion(win: &mut X11Window, cookie: &defines::XGenericEventCookie) {
-     |                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8468 - unsafe fn handle_xi_raw_motion(win: &mut X11Window, cookie: &defines::XGenericEventCookie) {
-8468 + unsafe fn handle_xi_raw_motion(win: &mut X11Window, cookie: &XGenericEventCookie) {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8477:39
-     |
-8477 |     let ev = &*(cookie.data as *const defines::XIRawEvent);
-     |                                       ^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8477 -     let ev = &*(cookie.data as *const defines::XIRawEvent);
-8477 +     let ev = &*(cookie.data as *const XIRawEvent);
-     |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/shell2/linux/wpe_thread.rs:581:20
-    |
-581 |         let data = core::ptr::from_ref(self).cast_mut().cast::<c_void>();
-    |                    ^^^^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-581 -         let data = core::ptr::from_ref(self).cast_mut().cast::<c_void>();
-581 +         let data = ptr::from_ref(self).cast_mut().cast::<c_void>();
-    |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:1939:9
-     |
-1939 |         std::sync::Arc<azul_layout::font_traits::FontManager<azul_css::props::basic::FontRef>>,
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1939 -         std::sync::Arc<azul_layout::font_traits::FontManager<azul_css::props::basic::FontRef>>,
-1939 +         Arc<azul_layout::font_traits::FontManager<azul_css::props::basic::FontRef>>,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2073:9
-     |
-2073 |         debug_server::LogCategory::EventLoop,
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2073 -         debug_server::LogCategory::EventLoop,
-2073 +         LogCategory::EventLoop,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2139:9
-     |
-2139 |         debug_server::LogCategory::EventLoop,
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2139 -         debug_server::LogCategory::EventLoop,
-2139 +         LogCategory::EventLoop,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2204:17
-     |
-2204 |                 debug_server::LogCategory::EventLoop,
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2204 -                 debug_server::LogCategory::EventLoop,
-2204 +                 LogCategory::EventLoop,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2214:17
-     |
-2214 |                 debug_server::LogCategory::EventLoop,
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2214 -                 debug_server::LogCategory::EventLoop,
-2214 +                 LogCategory::EventLoop,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2280:25
-     |
-2280 |                         debug_server::LogCategory::Window,
-     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2280 -                         debug_server::LogCategory::Window,
-2280 +                         LogCategory::Window,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2306:33
-     |
-2306 | ...                   debug_server::LogCategory::Window,
-     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2306 -                                 debug_server::LogCategory::Window,
-2306 +                                 LogCategory::Window,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2344:41
-     |
-2344 | ...                   debug_server::LogCategory::Window,
-     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2344 -                                         debug_server::LogCategory::Window,
-2344 +                                         LogCategory::Window,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2359:41
-     |
-2359 | ...                   debug_server::LogCategory::Window,
-     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2359 -                                         debug_server::LogCategory::Window,
-2359 +                                         LogCategory::Window,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2372:33
-     |
-2372 | ...                   debug_server::LogCategory::Window,
-     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2372 -                                 debug_server::LogCategory::Window,
-2372 +                                 LogCategory::Window,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2384:41
-     |
-2384 | ...                   debug_server::LogCategory::Window,
-     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2384 -                                         debug_server::LogCategory::Window,
-2384 +                                         LogCategory::Window,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2437:41
-     |
-2437 | ...                   debug_server::LogCategory::Window,
-     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2437 -                                         debug_server::LogCategory::Window,
-2437 +                                         LogCategory::Window,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2452:41
-     |
-2452 | ...                   debug_server::LogCategory::Window,
-     |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2452 -                                         debug_server::LogCategory::Window,
-2452 +                                         LogCategory::Window,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2491:9
-     |
-2491 |         debug_server::LogCategory::EventLoop,
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2491 -         debug_server::LogCategory::EventLoop,
-2491 +         LogCategory::EventLoop,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2507:17
-     |
-2507 |                 debug_server::LogCategory::EventLoop,
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2507 -                 debug_server::LogCategory::EventLoop,
-2507 +                 LogCategory::EventLoop,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2514:17
-     |
-2514 |                 debug_server::LogCategory::EventLoop,
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2514 -                 debug_server::LogCategory::EventLoop,
-2514 +                 LogCategory::EventLoop,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2521:17
-     |
-2521 |                 debug_server::LogCategory::EventLoop,
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2521 -                 debug_server::LogCategory::EventLoop,
-2521 +                 LogCategory::EventLoop,
-     |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/wr_translate2.rs:901:12
-    |
-901 |     names: std::rc::Rc<ListNames>,
-    |            ^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-901 -     names: std::rc::Rc<ListNames>,
-901 +     names: Rc<ListNames>,
-    |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/wr_translate2.rs:923:12
-    |
-923 |     list: &std::sync::Arc<azul_layout::solver3::display_list::DisplayList>,
-    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-923 -     list: &std::sync::Arc<azul_layout::solver3::display_list::DisplayList>,
-923 +     list: &Arc<azul_layout::solver3::display_list::DisplayList>,
-    |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/wr_translate2.rs:924:6
-    |
-924 | ) -> std::rc::Rc<ListNames> {
-    |      ^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-924 - ) -> std::rc::Rc<ListNames> {
-924 + ) -> Rc<ListNames> {
-    |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/wr_translate2.rs:927:14
-    |
-927 |     let at = std::sync::Arc::as_ptr(list);
-    |              ^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-927 -     let at = std::sync::Arc::as_ptr(list);
-927 +     let at = Arc::as_ptr(list);
-    |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/wr_translate2.rs:933:25
-    |
-933 |             .map(|held| std::rc::Rc::clone(&held.names))
-    |                         ^^^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-933 -             .map(|held| std::rc::Rc::clone(&held.names))
-933 +             .map(|held| Rc::clone(&held.names))
-    |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/wr_translate2.rs:954:17
-    |
-954 |     let names = std::rc::Rc::new(ListNames {
-    |                 ^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-954 -     let names = std::rc::Rc::new(ListNames {
-954 +     let names = Rc::new(ListNames {
-    |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/wr_translate2.rs:960:19
-    |
-960 |             list: std::sync::Arc::downgrade(list),
-    |                   ^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-960 -             list: std::sync::Arc::downgrade(list),
-960 +             list: Arc::downgrade(list),
-    |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/wr_translate2.rs:961:20
-    |
-961 |             names: std::rc::Rc::clone(&names),
-    |                    ^^^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-961 -             names: std::rc::Rc::clone(&names),
-961 +             names: Rc::clone(&names),
-    |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/wr_translate2.rs:3454:22
-     |
-3454 |     pub(crate) node: azul_core::dom::NodeId,
-     |                      ^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-3454 -     pub(crate) node: azul_core::dom::NodeId,
-3454 +     pub(crate) node: NodeId,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/wr_translate2.rs:3471:11
-     |
-3471 |     node: azul_core::dom::NodeId,
-     |           ^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-3471 -     node: azul_core::dom::NodeId,
-3471 +     node: NodeId,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/wr_translate2.rs:3481:11
-     |
-3481 |     node: azul_core::dom::NodeId,
-     |           ^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-3481 -     node: azul_core::dom::NodeId,
-3481 +     node: NodeId,
-     |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/native_screenshot.rs:785:27
-    |
-785 |         let mut lib: *mut core::ffi::c_void = core::ptr::null_mut();
-    |                           ^^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-785 -         let mut lib: *mut core::ffi::c_void = core::ptr::null_mut();
-785 +         let mut lib: *mut c_void = core::ptr::null_mut();
-    |
-
-warning: trivial numeric cast: `u64` as `u64`
-    --> dll/src/desktop/display.rs:1066:51
-     |
-1066 | ...                   let refresh = (mode.dot_clock as u64) / (h_total * v_total);
-     |                                     ^^^^^^^^^^^^^^^^^^^^^^^
-     |
-     = help: cast can be replaced by coercion; this might require a temporary variable
-note: the lint level is defined here
-    --> dll/src/lib.rs:32:5
-     |
-  32 |     trivial_numeric_casts,
-     |     ^^^^^^^^^^^^^^^^^^^^^
-
-warning: trivial cast: `Box<AlsaPcm>` as `Box<dyn OutputDevice>`
-   --> dll/src/desktop/extra/audio/mod.rs:145:24
-    |
-145 |             .map(|pcm| Box::new(pcm) as Box<dyn OutputDevice>)
-    |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-note: the lint level is defined here
-   --> dll/src/lib.rs:31:5
-    |
- 31 |     trivial_casts,
-    |     ^^^^^^^^^^^^^
-
-warning: trivial cast: `std::sync::Arc<HttpFetch>` as `std::sync::Arc<dyn RangeFetch>`
-   --> dll/src/desktop/extra/byte_source.rs:365:13
-    |
-365 |             Arc::new(HttpFetch::new(url, &client)) as Arc<dyn RangeFetch>
-    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_capability` as `*mut v4l2_capability`
-   --> dll/src/desktop/extra/camera/v4l2.rs:344:45
-    |
-344 |         if (f.ioctl)(fd, vidioc_querycap(), &mut cap as *mut _ as *mut c_void) < 0 {
-    |                                             ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_format` as `*mut v4l2_format`
-   --> dll/src/desktop/extra/camera/v4l2.rs:364:42
-    |
-364 |         if (f.ioctl)(fd, vidioc_s_fmt(), &mut fmt as *mut _ as *mut c_void) < 0 {
-    |                                          ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_streamparm` as `*mut v4l2_streamparm`
-   --> dll/src/desktop/extra/camera/v4l2.rs:394:47
-    |
-394 |             if (f.ioctl)(fd, vidioc_s_parm(), &mut parm as *mut _ as *mut c_void) < 0 {
-    |                                               ^^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_requestbuffers` as `*mut v4l2_requestbuffers`
-   --> dll/src/desktop/extra/camera/v4l2.rs:415:44
-    |
-415 |         if (f.ioctl)(fd, vidioc_reqbufs(), &mut req as *mut _ as *mut c_void) < 0 || req.count == 0
-    |                                            ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
-   --> dll/src/desktop/extra/camera/v4l2.rs:427:49
-    |
-427 |             if (f.ioctl)(fd, vidioc_querybuf(), &mut buf as *mut _ as *mut c_void) < 0 {
-    |                                                 ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
-   --> dll/src/desktop/extra/camera/v4l2.rs:448:45
-    |
-448 |             if (f.ioctl)(fd, vidioc_qbuf(), &mut buf as *mut _ as *mut c_void) < 0 {
-    |                                             ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut i32` as `*mut i32`
-   --> dll/src/desktop/extra/camera/v4l2.rs:456:45
-    |
-456 |         if (f.ioctl)(fd, vidioc_streamon(), &mut ty as *mut _ as *mut c_void) < 0 {
-    |                                             ^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
-   --> dll/src/desktop/extra/camera/v4l2.rs:493:50
-    |
-493 |             if (f.ioctl)(cam.fd, vidioc_dqbuf(), &mut buf as *mut _ as *mut c_void) >= 0 {
-    |                                                  ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut v4l2_buffer` as `*mut v4l2_buffer`
-   --> dll/src/desktop/extra/camera/v4l2.rs:519:50
-    |
-519 |         let _ = (f.ioctl)(cam.fd, vidioc_qbuf(), &mut buf as *mut _ as *mut c_void);
-    |                                                  ^^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
-
-warning: trivial cast: `&mut i32` as `*mut i32`
-   --> dll/src/desktop/extra/camera/v4l2.rs:546:55
-    |
-546 |         let _ = (f.ioctl)(cam.fd, vidioc_streamoff(), &mut ty as *mut _ as *mut c_void);
-    |                                                       ^^^^^^^^^^^^^^^^^
-    |
-    = help: cast can be replaced by coercion; this might require a temporary variable
+... (6071538 bytes of the start of the output left out)
 
 warning: trivial cast: `&unsafe extern "C" fn()` as `*const unsafe extern "C" fn()`
    --> dll/src/desktop/extra/screencap/dmabuf.rs:221:12
@@ -19334,3 +18666,589 @@ running 4 tests
 test a_table_whose_path_names_no_file_is_no_target ... ok
 test without_the_table_the_same_files_are_files_no_build_compiles ... ok
 test a_bin_that_stands_where_its_manifest_says_is_read_with_its_modules ... ok
+test the_tray_binary_of_the_bridge_is_read_by_the_gates_that_read_the_bridge ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.57s
+
+     Running tests/retired_delete_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/retired_delete_gate-fb3ac865c8215957)
+
+running 4 tests
+test a_deleter_that_does_not_ask_is_found_and_one_that_does_is_not ... ok
+test a_deleter_in_a_crate_the_gate_used_to_leave_out_is_found ... ok
+test the_table_of_the_evidence_is_asked_in_one_place_and_that_is_the_one_gate ... ok
+test every_deleter_of_data_the_history_may_still_name_asks_the_one_gate ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.60s
+
+     Running tests/scratch_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/scratch_gate-7ca6303977286781)
+
+running 8 tests
+test a_local_named_temp_dir_a_comment_a_message_and_a_test_are_no_read ... ok
+test print_reads ... ignored, X-EDGE-C-1: prints the reads; the list above is written from it
+test every_allowance_names_a_file_that_exists ... ok
+test another_types_keep_a_definition_a_comment_and_a_test_are_no_piece_of_the_procedure ... ok
+test a_planted_temp_dir_read_in_an_unlisted_file_is_caught_and_a_listed_one_is_counted ... ok
+test a_planted_mark_downloaded_outside_scratch_rs_is_caught_and_a_listed_one_is_counted ... ok
+test a_planted_open_copy_composed_by_hand_is_caught_and_a_listed_one_is_counted ... ok
+test the_temp_folder_is_read_in_scratch_rs_and_the_counted_allowances_only ... ok
+
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.53s
+
+     Running tests/speech_engine_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/speech_engine_gate-c10165ef55a36991)
+
+running 5 tests
+test a_workflow_or_a_script_or_another_manifest_that_names_it_fails ... ok
+test a_feature_list_of_azul_dll_that_holds_it_fails_and_its_definition_and_comments_do_not ... ok
+test the_check_script_may_test_and_compile_it_but_never_make_a_thing_to_ship_and_no_workflow_runs_it ... ok
+test the_code_it_gates_documentation_and_the_fetch_script_comments_may_name_it ... ok
+test nothing_that_ships_or_builds_for_others_names_the_static_speech_engine ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.62s
+
+     Running tests/todo_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/todo_gate-676410e14847dd76)
+
+running 5 tests
+test a_todo_in_test_code_or_a_comment_is_no_finding_and_a_file_no_build_compiles_is ... ok
+test a_root_that_holds_too_few_files_was_read_in_the_wrong_place ... ok
+test a_planted_todo_or_unimplemented_is_caught_with_its_file_and_line ... ok
+test the_gate_reads_the_shipped_files_of_the_three_crates_and_not_their_tests ... ok
+test the_storage_crates_hold_no_todo_and_no_unimplemented ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.46s
+
+     Running tests/token_server_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/token_server_gate-4d6046ca6033d8f1)
+
+running 6 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
+test a_third_place_that_chooses_the_token_server_is_caught_whatever_its_spelling ... ok
+test the_identifier_in_a_comment_a_string_or_a_test_is_no_site ... ok
+test x_delta_struct4_5_a_use_of_the_resolver_with_a_bool_is_a_counted_line_whatever_its_spelling ... ok
+test a_new_reader_of_the_entrys_address_is_caught_and_a_listed_one_is_counted ... ok
+test the_drive_entrys_token_server_address_is_named_only_in_the_listed_files ... ok
+
+test result: ok. 5 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 5.43s
+
+     Running tests/transport_class_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/transport_class_gate-3bd27194cbf8ccb4)
+
+running 4 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
+test an_azlin_transport_a_comment_and_a_test_are_no_foreign_site ... ok
+test a_new_foreign_site_is_caught_and_a_listed_one_is_counted ... ok
+test a_foreign_transport_is_made_only_in_the_listed_files ... ok
+
+test result: ok. 3 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.81s
+
+     Running tests/tree_reads.rs (/home/fs/azul-box/slot1/target/debug/deps/tree_reads-bf3f8fb6a5cff4c6)
+
+running 1 test
+test every_rs_file_of_the_workspace_is_lexed_and_blanked_without_losing_a_byte_or_a_line ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.70s
+
+     Running tests/vault_gate.rs (/home/fs/azul-box/slot1/target/debug/deps/vault_gate-5f05c95c6092d1aa)
+
+running 3 tests
+test print_reads ... ignored, X-EDGE-C-1: prints the sites; the list above is written from it
+test a_new_plain_store_is_caught_and_a_sealed_one_a_comment_and_a_test_are_not ... ok
+test a_plain_period_store_is_made_only_in_the_listed_files ... ok
+
+test result: ok. 2 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 3.79s
+
+   Doc-tests azul_srcgate
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+=== STEP dll_check: exit 0 ===
+=== STEP dll_tests: dll_tests ===
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13241:20
+      |
+13241 |         props: Vec<azul_css::props::property::CssProperty>,
+      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+note: the lint level is defined here
+     --> layout/src/lib.rs:37:5
+      |
+   37 |     unused_qualifications,
+      |     ^^^^^^^^^^^^^^^^^^^^^
+help: remove the unnecessary path segments
+      |
+13241 -         props: Vec<azul_css::props::property::CssProperty>,
+13241 +         props: Vec<CssProperty>,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13377:44
+      |
+13377 |                         .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
+      |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13377 -                         .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
+13377 +                         .unwrap_or_else(|| CssProperty::auto(ty));
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13435:21
+      |
+13435 |                     azul_css::props::property::CssProperty::Animation(v) => {
+      |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13435 -                     azul_css::props::property::CssProperty::Animation(v) => {
+13435 +                     CssProperty::Animation(v) => {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13450:48
+      |
+13450 | ...                   .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
+      |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13450 -                             .unwrap_or_else(|| azul_css::props::property::CssProperty::auto(ty));
+13450 +                             .unwrap_or_else(|| CssProperty::auto(ty));
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13541:34
+      |
+13541 |         let writes: Vec<(NodeId, azul_css::props::property::CssProperty)> = props
+      |                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13541 -         let writes: Vec<(NodeId, azul_css::props::property::CssProperty)> = props
+13541 +         let writes: Vec<(NodeId, CssProperty)> = props
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:13675:18
+      |
+13675 |         props: &[azul_css::props::property::CssProperty],
+      |                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+13675 -         props: &[azul_css::props::property::CssProperty],
+13675 +         props: &[CssProperty],
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:20915:25
+      |
+20915 |                         azul_css::props::property::CssProperty::Animation(v) => {
+      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+20915 -                         azul_css::props::property::CssProperty::Animation(v) => {
+20915 +                         CssProperty::Animation(v) => {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:20973:49
+      |
+20973 |                         let value = |v: Option<&azul_css::props::property::CssProperty>| {
+      |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+20973 -                         let value = |v: Option<&azul_css::props::property::CssProperty>| {
+20973 +                         let value = |v: Option<&CssProperty>| {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:20975:36
+      |
+20975 | ...                   || azul_css::props::property::CssProperty::auto(ty),
+      |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+20975 -                                 || azul_css::props::property::CssProperty::auto(ty),
+20975 +                                 || CssProperty::auto(ty),
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21114:33
+      |
+21114 |         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
+      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21114 -         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
+21114 +         let holds: Vec<(NodeId, CssProperty)> = captured_transitions
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21176:29
+      |
+21176 |                         let azul_css::props::property::CssProperty::AnimationOut(v) = prop else {
+      |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21176 -                         let azul_css::props::property::CssProperty::AnimationOut(v) = prop else {
+21176 +                         let CssProperty::AnimationOut(v) = prop else {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21658:33
+      |
+21658 |         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
+      |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21658 -         let holds: Vec<(NodeId, azul_css::props::property::CssProperty)> = captured_transitions
+21658 +         let holds: Vec<(NodeId, CssProperty)> = captured_transitions
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21761:41
+      |
+21761 |                 let value = |v: Option<&azul_css::props::property::CssProperty>| {
+      |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21761 -                 let value = |v: Option<&azul_css::props::property::CssProperty>| {
+21761 +                 let value = |v: Option<&CssProperty>| {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21763:28
+      |
+21763 |                         || azul_css::props::property::CssProperty::auto(ty),
+      |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21763 -                         || azul_css::props::property::CssProperty::auto(ty),
+21763 +                         || CssProperty::auto(ty),
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:21809:13
+      |
+21809 |         let azul_css::props::property::CssProperty::AnimationIn(v) = prop else {
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+21809 -         let azul_css::props::property::CssProperty::AnimationIn(v) = prop else {
+21809 +         let CssProperty::AnimationIn(v) = prop else {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:22862:25
+      |
+22862 |                         azul_css::props::property::CssProperty::initial(tr.prop_type)
+      |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+22862 -                         azul_css::props::property::CssProperty::initial(tr.prop_type)
+22862 +                         CssProperty::initial(tr.prop_type)
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:22916:40
+      |
+22916 | ...                   if let azul_css::props::property::CssProperty::Opacity(v) = &shown {
+      |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+22916 -                                 if let azul_css::props::property::CssProperty::Opacity(v) = &shown {
+22916 +                                 if let CssProperty::Opacity(v) = &shown {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:26206:40
+      |
+26206 |                     let mut props: Vec<azul_css::props::property::CssProperty> = Vec::new();
+      |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+26206 -                     let mut props: Vec<azul_css::props::property::CssProperty> = Vec::new();
+26206 +                     let mut props: Vec<CssProperty> = Vec::new();
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:26208:36
+      |
+26208 |                         props.push(azul_css::props::property::CssProperty::width(
+      |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+26208 -                         props.push(azul_css::props::property::CssProperty::width(
+26208 +                         props.push(CssProperty::width(
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:26215:36
+      |
+26215 |                         props.push(azul_css::props::property::CssProperty::height(
+      |                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+26215 -                         props.push(azul_css::props::property::CssProperty::height(
+26215 +                         props.push(CssProperty::height(
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:39854:15
+      |
+39854 |     pub from: azul_css::props::property::CssProperty,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+39854 -     pub from: azul_css::props::property::CssProperty,
+39854 +     pub from: CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:39855:13
+      |
+39855 |     pub to: azul_css::props::property::CssProperty,
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+39855 -     pub to: azul_css::props::property::CssProperty,
+39855 +     pub to: CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:39895:15
+      |
+39895 |         from: azul_css::props::property::CssProperty,
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+39895 -         from: azul_css::props::property::CssProperty,
+39895 +         from: CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:39896:13
+      |
+39896 |         to: azul_css::props::property::CssProperty,
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+39896 -         to: azul_css::props::property::CssProperty,
+39896 +         to: CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40116:5
+      |
+40116 |     azul_css::props::property::CssProperty,
+      |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40116 -     azul_css::props::property::CssProperty,
+40116 +     CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40431:20
+      |
+40431 |         Option<&'c azul_css::props::property::CssProperty>,
+      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40431 -         Option<&'c azul_css::props::property::CssProperty>,
+40431 +         Option<&'c CssProperty>,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40432:20
+      |
+40432 |         Option<&'c azul_css::props::property::CssProperty>,
+      |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40432 -         Option<&'c azul_css::props::property::CssProperty>,
+40432 +         Option<&'c CssProperty>,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40808:12
+      |
+40808 |     from: &azul_css::props::property::CssProperty,
+      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40808 -     from: &azul_css::props::property::CssProperty,
+40808 +     from: &CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40809:10
+      |
+40809 |     to: &azul_css::props::property::CssProperty,
+      |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40809 -     to: &azul_css::props::property::CssProperty,
+40809 +     to: &CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40811:13
+      |
+40811 | ) -> Option<azul_css::props::property::CssProperty> {
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40811 - ) -> Option<azul_css::props::property::CssProperty> {
+40811 + ) -> Option<CssProperty> {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40848:12
+      |
+40848 |     from: &azul_css::props::property::CssProperty,
+      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40848 -     from: &azul_css::props::property::CssProperty,
+40848 +     from: &CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40849:10
+      |
+40849 |     to: &azul_css::props::property::CssProperty,
+      |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40849 -     to: &azul_css::props::property::CssProperty,
+40849 +     to: &CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40851:13
+      |
+40851 | ) -> Option<azul_css::props::property::CssProperty> {
+      |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40851 - ) -> Option<azul_css::props::property::CssProperty> {
+40851 + ) -> Option<CssProperty> {
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40890:16
+      |
+40890 |     prop: &mut azul_css::props::property::CssProperty,
+      |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40890 -     prop: &mut azul_css::props::property::CssProperty,
+40890 +     prop: &mut CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40922:12
+      |
+40922 |     prop: &azul_css::props::property::CssProperty,
+      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40922 -     prop: &azul_css::props::property::CssProperty,
+40922 +     prop: &CssProperty,
+      |
+
+warning: unnecessary qualification
+     --> layout/src/window.rs:40968:12
+      |
+40968 |     prop: &azul_css::props::property::CssProperty,
+      |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      |
+help: remove the unnecessary path segments
+      |
+40968 -     prop: &azul_css::props::property::CssProperty,
+40968 +     prop: &CssProperty,
+      |
+
+warning: `azul-layout` (lib) generated 37 warnings (run `cargo fix --lib -p azul-layout` to apply 36 suggestions)
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.97s
+     Running `/home/fs/azul-box/slot1/target/release/azul-doc codegen all`
+[CODEGEN] Generating all language bindings using v2...
+
+Building IR from api.json...
+IR built: 1757 structs, 1414 enums, 28667 functions
+[1/35] Generating DLL internal API...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/dll_api_internal.rs (26541444 bytes)
+[2/35] Generating DLL external API...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/dll_api_external.rs (10854772 bytes)
+[3/35] Generating re-exports...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/reexports.rs (536733 bytes)
+[4/35] Generating C header...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.h (11756039 bytes)
+[5-10/35] Generating C++ headers for all versions...
+  Generating azul03.hpp...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul03.hpp (11014728 bytes)
+  Generating azul11.hpp...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul11.hpp (10553895 bytes)
+  Generating azul14.hpp...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul14.hpp (10554144 bytes)
+  Generating azul17.hpp...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul17.hpp (10700530 bytes)
+  Generating azul20.hpp...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul20.hpp (10554596 bytes)
+  Generating azul23.hpp...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul23.hpp (11040503 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.cppm (1210671 bytes)
+[11/35] Generating public Rust API...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.rs (10585394 bytes)
+[12/35] Generating Python extension...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/python_api.rs (18969064 bytes)
+[12b/35] Generating PHP extension...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/php_api.rs (181860 bytes)
+[13/35] Generating memtest...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/memtest.rs (28632273 bytes)
+[14/35] Generating C# bindings...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/Azul.cs (32292736 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/Azul.csproj (3456 bytes)
+[15/35] Generating Ruby bindings...
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.rb (14697429 bytes)
+[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/azul.gemspec (934 bytes)
+[16/35] Generating Lua bindings...
