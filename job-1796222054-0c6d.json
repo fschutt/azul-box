@@ -1,0 +1,15 @@
+{
+ "id": "1796222054-0c6d",
+ "ref": "b63411adbaca",
+ "sha": "b63411adbacafd0e050228228b8207f8a08dbe99",
+ "cmd": "FILES_ONLY=selftest_check,selftest_clippy,storage,contracts bash scripts/ci/files_gate.sh",
+ "codegen": false,
+ "artifacts": [
+  "selftest-clippy.txt",
+  "storage-tests.txt",
+  "storage-clippy.txt",
+  "storage-azul-clippy.txt"
+ ],
+ "by": "wp-f",
+ "created": "2026-12-02T15:34:14+0100"
+}
