@@ -266,3 +266,9 @@ $ git clean -fdxq
    Compiling lru v0.18.3
    Compiling regex-lite v0.1.9
    Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot2/src/layout)
+=== box: the runner is stopping; the job is killed ===
+=== box: finished with exit 143 ===
+
+=== box: artifacts skipped ===
+clippy.txt: no match
+=== box: 1 artifact file(s) in artifacts/1795852585-c794/ ===
