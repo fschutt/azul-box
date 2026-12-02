@@ -3,89 +3,7 @@ ref: 0c948467026eb2ce08ab579d5130f812a1f54142 = 0c948467026eb2ce08ab579d5130f812
 command: FILES_BASE=0be09b6ca3f6ad5a8fb975c7b9826ab9e023e53d FILES_ONLY=tests,clippy,autofix,doc_check,dll_check,jni_check,selftest_check,selftest_clippy,contracts,python bash scripts/ci/files_gate.sh
 started: 2026-12-02T15:02:03+0100
 
-... (4319887 bytes of the start of the output left out)
-8441 +             if ev.flags & XIGestureSwipeEventCancelled != 0 {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8468:62
-     |
-8468 | unsafe fn handle_xi_raw_motion(win: &mut X11Window, cookie: &defines::XGenericEventCookie) {
-     |                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8468 - unsafe fn handle_xi_raw_motion(win: &mut X11Window, cookie: &defines::XGenericEventCookie) {
-8468 + unsafe fn handle_xi_raw_motion(win: &mut X11Window, cookie: &XGenericEventCookie) {
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/linux/x11/mod.rs:8477:39
-     |
-8477 |     let ev = &*(cookie.data as *const defines::XIRawEvent);
-     |                                       ^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-8477 -     let ev = &*(cookie.data as *const defines::XIRawEvent);
-8477 +     let ev = &*(cookie.data as *const XIRawEvent);
-     |
-
-warning: unnecessary qualification
-   --> dll/src/desktop/shell2/linux/wpe_thread.rs:581:20
-    |
-581 |         let data = core::ptr::from_ref(self).cast_mut().cast::<c_void>();
-    |                    ^^^^^^^^^^^^^^^^^^^
-    |
-help: remove the unnecessary path segments
-    |
-581 -         let data = core::ptr::from_ref(self).cast_mut().cast::<c_void>();
-581 +         let data = ptr::from_ref(self).cast_mut().cast::<c_void>();
-    |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:1939:9
-     |
-1939 |         std::sync::Arc<azul_layout::font_traits::FontManager<azul_css::props::basic::FontRef>>,
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-1939 -         std::sync::Arc<azul_layout::font_traits::FontManager<azul_css::props::basic::FontRef>>,
-1939 +         Arc<azul_layout::font_traits::FontManager<azul_css::props::basic::FontRef>>,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2073:9
-     |
-2073 |         debug_server::LogCategory::EventLoop,
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2073 -         debug_server::LogCategory::EventLoop,
-2073 +         LogCategory::EventLoop,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2139:9
-     |
-2139 |         debug_server::LogCategory::EventLoop,
-     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
-     |
-2139 -         debug_server::LogCategory::EventLoop,
-2139 +         LogCategory::EventLoop,
-     |
-
-warning: unnecessary qualification
-    --> dll/src/desktop/shell2/run.rs:2204:17
-     |
-2204 |                 debug_server::LogCategory::EventLoop,
-     |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-     |
-help: remove the unnecessary path segments
+... (4322883 bytes of the start of the output left out)
      |
 2204 -                 debug_server::LogCategory::EventLoop,
 2204 +                 LogCategory::EventLoop,
@@ -19281,3 +19199,50 @@ warning: `azul-layout` (lib) generated 1 warning
 Building IR from api.json...
 IR built: 1775 structs, 1437 enums, 28989 functions
 [1/35] Generating DLL internal API...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/dll_api_internal.rs (26841977 bytes)
+[2/35] Generating DLL external API...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/dll_api_external.rs (10988483 bytes)
+[3/35] Generating re-exports...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/reexports.rs (542198 bytes)
+[4/35] Generating C header...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.h (11891714 bytes)
+[5-10/35] Generating C++ headers for all versions...
+  Generating azul03.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul03.hpp (11147872 bytes)
+  Generating azul11.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul11.hpp (10678485 bytes)
+  Generating azul14.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul14.hpp (10678734 bytes)
+  Generating azul17.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul17.hpp (10835981 bytes)
+  Generating azul20.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul20.hpp (10685947 bytes)
+  Generating azul23.hpp...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul23.hpp (11176497 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.cppm (1222546 bytes)
+[11/35] Generating public Rust API...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.rs (10715553 bytes)
+[12/35] Generating Python extension...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/python_api.rs (19159772 bytes)
+[12b/35] Generating PHP extension...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/php_api.rs (181860 bytes)
+[13/35] Generating memtest...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/memtest.rs (28958283 bytes)
+[14/35] Generating C# bindings...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/Azul.cs (32683743 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/Azul.csproj (3456 bytes)
+[15/35] Generating Ruby bindings...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.rb (14857548 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.gemspec (934 bytes)
+[16/35] Generating Lua bindings...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul_cffi.lua (15216954 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.lua (15216954 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul-0.2.0-1.rockspec (2044 bytes)
+[17/35] Generating Pascal bindings...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.pas (18759807 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.lpi (1833 bytes)
+[18/35] Generating Ada bindings...
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.ads (10741002 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.adb (2621578 bytes)
+[OK] Generated /home/fs/azul-box/slot2/src/target/codegen/azul.gpr (940 bytes)
+[19/35] Generating FreeBASIC bindings...
