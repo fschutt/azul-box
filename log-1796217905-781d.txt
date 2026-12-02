@@ -8748,3 +8748,4 @@ warning: `azul-layout` (lib) generated 37 warnings (run `cargo fix --lib -p azul
 [ok] api.json layout matches source (field order + types in sync)
 [ok] double-drop invariant: no aggregate carries a mirror `impl Drop`
 [ok] all FFI-exposed structs are #[repr(C)]
+[ok] no orphaned wiring functions or unreferenced glue
