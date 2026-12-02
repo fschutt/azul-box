@@ -1,0 +1,10 @@
+{
+ "id": "1796226559-fd21",
+ "ref": "97af623d501f465748d49801400785b8de65e635",
+ "sha": "97af623d501f465748d49801400785b8de65e635",
+ "cmd": "SHEET_ONLY=tests,e2e_all,clippy bash scripts/ci/sheet_gate.sh",
+ "codegen": false,
+ "artifacts": [],
+ "by": "wp-e2",
+ "created": "2026-12-02T16:49:19+0100"
+}
