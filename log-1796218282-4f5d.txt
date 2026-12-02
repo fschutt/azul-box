@@ -1,0 +1,23 @@
+box job 1796218282-4f5d on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 153320efd2f75e22cb4fc66da6cf1240cab6c971 = 153320efd2f75e22cb4fc66da6cf1240cab6c971
+command: bash scripts/ci/font_engine_profile.sh
+codegen first: yes
+started: 2026-12-02T15:44:01+0100
+
+=== box: checkout ===
+$ git fetch -q origin 153320efd2f75e22cb4fc66da6cf1240cab6c971
+$ git checkout -q -f --detach 153320efd2f75e22cb4fc66da6cf1240cab6c971
+$ git clean -fdxq
+=== box: codegen (cargo run -r -p azul-doc codegen all) ===
+   Compiling azul-css v0.0.21 (/home/fs/azul-box/slot1/src/css)
+   Compiling azul-core v0.0.21 (/home/fs/azul-box/slot1/src/core)
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
