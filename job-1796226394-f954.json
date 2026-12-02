@@ -1,0 +1,12 @@
+{
+ "id": "1796226394-f954",
+ "ref": "13198f41249ea70050629d776be4e2a59add1c8e",
+ "sha": "13198f41249ea70050629d776be4e2a59add1c8e",
+ "cmd": "bash scripts/ci/one_node_table.sh",
+ "codegen": true,
+ "artifacts": [
+  "out/*.txt"
+ ],
+ "by": "engperf",
+ "created": "2026-12-02T16:46:34+0100"
+}
