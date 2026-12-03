@@ -1,0 +1,10 @@
+{
+ "id": "1796276132-b754",
+ "ref": "7d2e03a90e46cda87433c16862a3c6ff0a0a7039",
+ "sha": "7d2e03a90e46cda87433c16862a3c6ff0a0a7039",
+ "cmd": "set +e\nrun() {\n  echo \"=== $*\"\n  timeout 2400 \"$@\" 2>&1 | grep -a -E '^(test result|test .* FAILED|failures:|error(\\[|:)|warning: (unused|function|constant|struct|field|method|associated|variable|value|enum|type|import|variant)|thread .* panicked|   --> |.*never (used|read|constructed))' | head -70\n}\nrun cargo test -p azul-srcgate --no-fail-fast\nrun cargo test -p azlin-chain -p azlin-teamlog --no-fail-fast\nrun cargo test -p azlin-enroll -p azlin-links -p azlin-policy -p azlin-spaces -p azlin-sync --test '*' --no-fail-fast\nrun cargo test -p azlin-escalate-e1 --no-fail-fast\nrun cargo test -p azlin-preflate -p azlin-compress --no-fail-fast\nrun cargo test -p azlin-sim --no-run\nrun cargo test -p azul-storage --features encryption --no-fail-fast\nrun cargo test -p azcloud-kit --features encryption,state-db --no-fail-fast\nrun cargo test -p AzReview --lib --no-fail-fast",
+ "codegen": false,
+ "artifacts": [],
+ "by": "ignored",
+ "created": "2026-12-03T06:35:32+0100"
+}
