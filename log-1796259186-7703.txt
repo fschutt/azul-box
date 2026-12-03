@@ -19,3 +19,4 @@ $ git checkout -q -f --detach 42541ccd04140712db49f299e3bf5dff0a6363d5
 $ git clean -fdxq
 === box: begins ===
 === clippy, the two lines of the CI job (rust.yml, job clippy), -D warnings; every finding with its place
+default features: exit 0; errors: 0
