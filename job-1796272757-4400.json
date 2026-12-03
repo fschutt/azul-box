@@ -1,0 +1,12 @@
+{
+ "id": "1796272757-4400",
+ "ref": "995f7442e84b10c47040a10201d360d8b234f6a7",
+ "sha": "995f7442e84b10c47040a10201d360d8b234f6a7",
+ "cmd": "cargo build -r -p azul-doc 2>&1 | tail -1\nexport AZ_BACKEND=headless AZ_PATCH_VERIFY=1\n( time timeout 1700 ./target/release/azul-doc e2e e2e > /tmp/r0.txt 2>&1 ); echo rc=$?\nsed \"s/\\x1b\\[[0-9;]*m//g\" /tmp/r0.txt | grep -a -E \"^test |test result:|panicked at|^thread\" > e2e_lines.txt\nwc -l e2e_lines.txt\ngrep -a -E \"^test .* \\.\\.\\. (FAIL|XPASS)|test result:|panicked at\" e2e_lines.txt | head -40",
+ "codegen": false,
+ "artifacts": [
+  "e2e_lines.txt"
+ ],
+ "by": "azul-session-2026-11-21",
+ "created": "2026-12-03T05:39:17+0100"
+}
