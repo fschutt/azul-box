@@ -1,0 +1,15 @@
+box job 1796272757-4400 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 995f7442e84b10c47040a10201d360d8b234f6a7 = 995f7442e84b10c47040a10201d360d8b234f6a7
+command: cargo build -r -p azul-doc 2>&1 | tail -1
+export AZ_BACKEND=headless AZ_PATCH_VERIFY=1
+( time timeout 1700 ./target/release/azul-doc e2e e2e > /tmp/r0.txt 2>&1 ); echo rc=$?
+sed "s/\x1b\[[0-9;]*m//g" /tmp/r0.txt | grep -a -E "^test |test result:|panicked at|^thread" > e2e_lines.txt
+wc -l e2e_lines.txt
+grep -a -E "^test .* \.\.\. (FAIL|XPASS)|test result:|panicked at" e2e_lines.txt | head -40
+started: 2026-12-03T05:59:41+0100
+
+=== box: checkout ===
+$ git fetch -q origin 995f7442e84b10c47040a10201d360d8b234f6a7
+$ git checkout -q -f --detach 995f7442e84b10c47040a10201d360d8b234f6a7
+$ git clean -fdxq
+=== box: begins ===
