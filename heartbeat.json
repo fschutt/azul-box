@@ -1,14 +1,14 @@
 {
  "box": "fs-To-be-filled-by-O-E-M",
- "time": "2026-12-03T03:03:21+0100",
- "epoch": 1796263401,
+ "time": "2026-12-03T03:13:29+0100",
+ "epoch": 1796264009,
  "state": "up",
  "running": [],
  "slots": 1,
  "load": [
   0.0,
-  0.0,
-  0.14
+  0.02,
+  0.08
  ],
  "disk_free_gb": 40.0,
  "runner": 1
