@@ -1,0 +1,10 @@
+{
+ "id": "1796279344-db22",
+ "ref": "f3c5b9ee83fb27ed63dfa98c5e84b21f222004ee",
+ "sha": "f3c5b9ee83fb27ed63dfa98c5e84b21f222004ee",
+ "cmd": "cargo test -p azul-dll --lib ribbon_tab_click 2>&1 | grep -a -E \"^(test |test result|thread|a ribbon|a tab|error)|FULL|NO damage|damaged\" | head -20",
+ "codegen": true,
+ "artifacts": [],
+ "by": "ignored",
+ "created": "2026-12-03T07:29:04+0100"
+}
