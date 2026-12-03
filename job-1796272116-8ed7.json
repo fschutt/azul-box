@@ -1,0 +1,12 @@
+{
+ "id": "1796272116-8ed7",
+ "ref": "fb1b73bdb85bc719400f85037cdb7ee33837d721",
+ "sha": "fb1b73bdb85bc719400f85037cdb7ee33837d721",
+ "cmd": "cargo build -p azul-doc 2>&1 | tail -2\nexport AZ_BACKEND=headless AZ_PATCH_VERIFY=1 RUST_BACKTRACE=1\nD=/tmp/devout_$$\nmkdir -p $D\n./target/debug/azul-doc e2e e2e --list 2>/dev/null | sed 's/\\x1b\\[[0-9;]*m//g' | grep -a -E '^[A-Za-z0-9_]+$' > $D/names.txt\nwc -l < $D/names.txt\n( time (xargs -P 6 -a $D/names.txt -I{} sh -c \"timeout 300 ./target/debug/azul-doc e2e e2e --filter {} > $D/{}.txt 2>&1; echo {} \\$? >> $D/_rc.txt\") ) 2>&1 | tail -4\ngrep -a -l 'panicked at' $D/*.txt | wc -l\nfor f in $(grep -a -l 'panicked at' $D/*.txt | head -80); do echo \"== $(basename $f .txt)\"; grep -a -m1 -A1 'panicked at' $f | cut -c1-320; done > dev_panics.txt\nhead -120 dev_panics.txt",
+ "codegen": false,
+ "artifacts": [
+  "dev_panics.txt"
+ ],
+ "by": "azul-session-2026-11-21",
+ "created": "2026-12-03T05:28:36+0100"
+}
