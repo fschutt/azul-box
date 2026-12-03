@@ -1,0 +1,10 @@
+{
+ "id": "1796275510-cf7a",
+ "ref": "ff9d1506d97b291f2c214aa1f44cc91d80acef98",
+ "sha": "ff9d1506d97b291f2c214aa1f44cc91d80acef98",
+ "cmd": "cargo build -r -p azul-doc 2>&1 | tail -3\nexport AZ_BACKEND=headless AZ_PATCH_VERIFY=1\n./target/release/azul-doc e2e e2e --filter focus_change_undo_snapshot_per_keystroke_reaches_fixpoint_640e65d0 2>&1 | grep -a -v div-as-text | cut -c1-1500 | tail -30",
+ "codegen": false,
+ "artifacts": [],
+ "by": "box",
+ "created": "2026-12-03T06:25:10+0100"
+}
