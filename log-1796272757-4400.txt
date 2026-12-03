@@ -13,3 +13,14 @@ $ git fetch -q origin 995f7442e84b10c47040a10201d360d8b234f6a7
 $ git checkout -q -f --detach 995f7442e84b10c47040a10201d360d8b234f6a7
 $ git clean -fdxq
 === box: begins ===
+    Finished `release` profile [optimized + debuginfo] target(s) in 7m 09s
+bash: Zeile 3: 288330 Abgebrochen             timeout 1700 ./target/release/azul-doc e2e e2e > /tmp/r0.txt 2>&1
+
+real	0m24,715s
+user	2m22,405s
+sys	0m37,539s
+rc=134
+1 e2e_lines.txt
+thread 'e2e-4' (288336) panicked at layout/src/window.rs:32544:13:
+=== box: finished with exit 0 ===
+=== box: 1 artifact file(s) in artifacts/1796272757-4400/ ===

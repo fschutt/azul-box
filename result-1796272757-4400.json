@@ -1,0 +1,18 @@
+{
+ "id": "1796272757-4400",
+ "exit": 0,
+ "started": "2026-12-03T05:59:41+0100",
+ "finished": "2026-12-03T06:07:23+0100",
+ "seconds": 462,
+ "box": "fs-To-be-filled-by-O-E-M",
+ "sha": "995f7442e84b10c47040a10201d360d8b234f6a7",
+ "ref": "995f7442e84b10c47040a10201d360d8b234f6a7",
+ "slot": 1,
+ "artifacts": [
+  {
+   "path": "artifacts/1796272757-4400/e2e_lines.txt",
+   "bytes": 67
+  }
+ ],
+ "artifacts_skipped": []
+}
