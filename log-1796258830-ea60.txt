@@ -11,3 +11,17 @@ See "git help gc" for manual housekeeping.
 $ git checkout -q -f --detach 28ca060456c10291a67991ed1ed92a9a52066dfc
 $ git clean -fdxq
 === box: begins ===
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+  --> layout/src/lib.rs:41:5
+warning: lifetime parameter `'de` only used once
+  --> layout/src/e2e/float_words.rs:71:10
+  --> layout/src/lib.rs:46:5
+warning: non-binding let on a type that has a destructor
+    --> layout/src/e2e/runner.rs:1273:13
+    --> layout/src/lib.rs:50:5
+warning: non-binding let on a type that has a destructor
+    --> layout/src/e2e/runner.rs:1282:13
+warning: non-binding let on a type that has a destructor
+    --> layout/src/e2e/runner.rs:1283:13
+warning: `azul-layout` (lib) generated 5 warnings (run `cargo fix --lib -p azul-layout` to apply 4 suggestions)
+=== box: finished with exit 0 ===
