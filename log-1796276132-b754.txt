@@ -191,3 +191,27 @@ thread 'near_miss_reused_id' (306666) panicked at examples/azlin-escalate-e1/tes
 thread 'near_miss_private_to_managed_without_consent' (306651) panicked at examples/azlin-escalate-e1/tests/e1_nearmiss.rs:23:9:
 thread 'near_miss_revoked_device_signs' (306671) panicked at examples/azlin-escalate-e1/tests/e1_nearmiss.rs:23:9:
 === cargo test -p azlin-preflate -p azlin-compress --no-fail-fast
+warning: unused imports: `Kind`, `encode_member`, `encode`, and `segment::Choice`
+warning: function `originals` is never used
+   --> examples/azlin-compress/tests/golden.rs:138:4
+warning: function `writer_options` is never used
+   --> examples/azlin-compress/tests/golden.rs:185:4
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.60s
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.96s
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.43s
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.75s
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.89s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 43.79s
+test result: ok. 30 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.68s
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.80s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+=== cargo test -p azlin-sim --no-run
+=== cargo test -p azul-storage --features encryption --no-fail-fast
+test result: ok. 1456 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 90.03s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+test result: ok. 47 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.59s
+=== cargo test -p azcloud-kit --features encryption,state-db --no-fail-fast
