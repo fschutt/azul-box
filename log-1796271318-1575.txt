@@ -14,3 +14,13 @@ $ git checkout -q -f --detach fb1b73bdb85bc719400f85037cdb7ee33837d721
 $ git clean -fdxq
 === box: begins ===
     Finished `release` profile [optimized + debuginfo] target(s) in 7m 12s
+
+real	2m43,363s
+user	12m30,402s
+sys	2m58,709s
+rc=1
+2639 e2e_lines.txt
+test instant_scroll_scrollbar_fade_completes_vertical_list_624d4dd8 ... XPASS (901 ms) (unexpectedly passed — remove the "expect":"fail" marker)
+test result: FAILED. 1817 passed; 0 failed; 708 xfailed; 1 xpassed; 0 skipped; 112 pending; 0 measured; 0 filtered out
+=== box: finished with exit 0 ===
+=== box: 1 artifact file(s) in artifacts/1796271318-1575/ ===
