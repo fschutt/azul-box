@@ -14,3 +14,5 @@ $ git fetch -q origin 186e616f3fac3efa3fe9a4f64417ba6cf6d2fe5c
 $ git checkout -q -f --detach 186e616f3fac3efa3fe9a4f64417ba6cf6d2fe5c
 $ git clean -fdxq
 === box: begins ===
+    Finished `release` profile [optimized + debuginfo] target(s) in 7m 19s
+selected: 7317 files: 7317
