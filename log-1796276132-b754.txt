@@ -215,3 +215,11 @@ test result: ok. 1456 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; f
 test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
 test result: ok. 47 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.59s
 === cargo test -p azcloud-kit --features encryption,state-db --no-fail-fast
+test result: ok. 1057 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 355.25s
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.46s
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s
+=== cargo test -p AzReview --lib --no-fail-fast
+warning: function `check_tool` is never used
+   --> dll/build.rs:714:4
+error: failed to run custom build command for `azul-dll v0.0.8 (/home/fs/azul-box/slot1/src/dll)`
+=== box: finished with exit 0 ===
