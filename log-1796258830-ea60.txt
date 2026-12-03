@@ -1,0 +1,13 @@
+box job 1796258830-ea60 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 28ca060456c10291a67991ed1ed92a9a52066dfc = 28ca060456c10291a67991ed1ed92a9a52066dfc
+command: touch layout/src/lib.rs; cargo build -r -p azul-doc 2>&1 | grep -a -E "^(warning|error)|^ +--> " | head -40
+started: 2026-12-03T01:47:35+0100
+
+=== box: 19.4 GB free (below BOX_CLEAN_BELOW_GB=20): emptied the target dir of slot 1 (24.5 GB); this job builds from scratch ===
+=== box: checkout ===
+$ git fetch -q origin 28ca060456c10291a67991ed1ed92a9a52066dfc
+Auto packing the repository in background for optimum performance.
+See "git help gc" for manual housekeeping.
+$ git checkout -q -f --detach 28ca060456c10291a67991ed1ed92a9a52066dfc
+$ git clean -fdxq
+=== box: begins ===
