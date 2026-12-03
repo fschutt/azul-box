@@ -1,0 +1,11 @@
+box job 1796304387-ab9c on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 8b6e123cdb11f8d35126894f797b4327d0580037 = 8b6e123cdb11f8d35126894f797b4327d0580037
+command: bash probe4/run2.sh
+started: 2026-12-03T14:26:43+0100
+
+=== box: checkout ===
+$ git fetch -q origin 8b6e123cdb11f8d35126894f797b4327d0580037
+$ git checkout -q -f --detach 8b6e123cdb11f8d35126894f797b4327d0580037
+$ git clean -fdxq
+=== box: begins ===
+stripped 525
