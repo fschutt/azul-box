@@ -1,0 +1,10 @@
+{
+ "id": "1796275266-5352",
+ "ref": "fb1b73bdb85bc719400f85037cdb7ee33837d721",
+ "sha": "fb1b73bdb85bc719400f85037cdb7ee33837d721",
+ "cmd": "set +e\nfor p in azul-srcgate azlin-chain azlin-policy azlin-enroll azlin-spaces azlin-sync azlin-links azlin-teamlog azlin-escalate-e1 azlin-sim azlin-compress azul-storage azcloud-kit; do\n  echo \"=== $p\"\n  timeout 1500 cargo test -p $p -- --ignored --no-fail-fast 2>&1 | grep -a -E '^(test |running [0-9]+ test|error(\\[|:)|test result|failures:|warning: unused)' | head -60\ndone",
+ "codegen": false,
+ "artifacts": [],
+ "by": "ignored",
+ "created": "2026-12-03T06:21:06+0100"
+}
