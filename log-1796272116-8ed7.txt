@@ -17,3 +17,6 @@ $ git fetch -q origin fb1b73bdb85bc719400f85037cdb7ee33837d721
 $ git checkout -q -f --detach fb1b73bdb85bc719400f85037cdb7ee33837d721
 $ git clean -fdxq
 === box: begins ===
+   Compiling azul-doc v0.0.8 (/home/fs/azul-box/slot1/src/doc)
+    Finished `dev` profile [unoptimized] target(s) in 3m 38s
+2638
