@@ -1,0 +1,16 @@
+box job 1796277233-7df8 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 186e616f3fac3efa3fe9a4f64417ba6cf6d2fe5c = 186e616f3fac3efa3fe9a4f64417ba6cf6d2fe5c
+command: cargo build -r -p azul-doc 2>&1 | tail -1
+export AZ_BACKEND=headless AZ_PATCH_VERIFY=1
+./target/release/azul-doc e2e e2e --list > /tmp/sel.txt 2>/dev/null; echo "selected: $(wc -l < /tmp/sel.txt) files: $(ls e2e/*.json | wc -l)"
+( time timeout 1500 ./target/release/azul-doc e2e e2e > /tmp/r.txt 2>&1 ); echo rc=$?
+sed 's/\x1b\[[0-9;]*m//g' /tmp/r.txt | grep -a -E "^test .* \.\.\. (FAIL|XPASS)|test result:|panicked at" | head -80 > e2e_lines.txt
+sed 's/\x1b\[[0-9;]*m//g' /tmp/r.txt | grep -a -E -A1 "^test .* \.\.\. (FAIL|XPASS)" | head -160 >> e2e_lines.txt
+cat e2e_lines.txt | head -100
+started: 2026-12-03T07:01:23+0100
+
+=== box: checkout ===
+$ git fetch -q origin 186e616f3fac3efa3fe9a4f64417ba6cf6d2fe5c
+$ git checkout -q -f --detach 186e616f3fac3efa3fe9a4f64417ba6cf6d2fe5c
+$ git clean -fdxq
+=== box: begins ===
