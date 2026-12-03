@@ -1,0 +1,11 @@
+box job 1796303508-d7a3 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 429a4f0131a0c5daa502bd50882d0f2282d1d119 = 429a4f0131a0c5daa502bd50882d0f2282d1d119
+command: bash probe4/run.sh
+started: 2026-12-03T14:11:55+0100
+
+=== box: checkout ===
+$ git fetch -q origin 429a4f0131a0c5daa502bd50882d0f2282d1d119
+$ git checkout -q -f --detach 429a4f0131a0c5daa502bd50882d0f2282d1d119
+$ git clean -fdxq
+=== box: begins ===
+stripped 525
