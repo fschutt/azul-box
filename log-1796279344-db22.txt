@@ -4,11 +4,7 @@ command: cargo test -p azul-dll --lib ribbon_tab_click 2>&1 | grep -a -E "^(test
 codegen first: yes
 started: 2026-12-03T07:29:19+0100
 
-... (980146 bytes of the start of the output left out)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_Error.java (950 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_InvalidArguments.java (1005 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_ParseFloat.java (1018 bytes)
-[OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_CornerError.java (1007 bytes)
+... (980663 bytes of the start of the output left out)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwnedVariant_AngleError.java (997 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzCssDirectionParseErrorOwned.java (3605 bytes)
 [OK] Generated /home/fs/azul-box/slot1/src/target/codegen/java/AzLayoutPaddingParseErrorOwned_Tag.java (611 bytes)
@@ -8443,3 +8439,10 @@ started: 2026-12-03T07:29:19+0100
 
 All language bindings generated successfully.
 === box: begins ===
+77 | |     /// The cell WebRender reports the damaged region of each frame to, when the shell swaps with damage (EGL buffer
+11932 | /         let _ = azul_layout::cpurender::render_display_list_damaged(
+11932 |         let _unused = azul_layout::cpurender::render_display_list_damaged(
+11932 ~         drop(azul_layout::cpurender::render_display_list_damaged(
+test desktop::shell2::headless::tests::ribbon_tab_click_does_not_damage_the_document_below ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5244 filtered out; finished in 0.48s
+=== box: finished with exit 0 ===
