@@ -13,3 +13,4 @@ $ git fetch -q origin fb1b73bdb85bc719400f85037cdb7ee33837d721
 $ git checkout -q -f --detach fb1b73bdb85bc719400f85037cdb7ee33837d721
 $ git clean -fdxq
 === box: begins ===
+    Finished `release` profile [optimized + debuginfo] target(s) in 7m 12s
