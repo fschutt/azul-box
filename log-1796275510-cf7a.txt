@@ -10,3 +10,14 @@ $ git fetch -q origin ff9d1506d97b291f2c214aa1f44cc91d80acef98
 $ git checkout -q -f --detach ff9d1506d97b291f2c214aa1f44cc91d80acef98
 $ git clean -fdxq
 === box: begins ===
+warning: `azul-layout` (lib) generated 1 warning
+   Compiling azul-doc v0.0.8 (/home/fs/azul-box/slot1/src/doc)
+    Finished `release` profile [optimized + debuginfo] target(s) in 7m 13s
+
+running 1 e2e scenario(s) in parallel on 8 thread(s)
+
+test focus_change_undo_snapshot_per_keystroke_reaches_fixpoint_640e65d0 ... [32mPASS[0m (22 ms)
+
+test result: [32mok[0m. 1 passed; 0 failed; 0 xfailed; 0 xpassed; 0 skipped; 0 pending; 0 measured; 0 filtered out
+wall clock: 0.05s
+=== box: finished with exit 0 ===
