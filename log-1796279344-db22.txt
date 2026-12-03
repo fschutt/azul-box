@@ -1,0 +1,21 @@
+box job 1796279344-db22 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: f3c5b9ee83fb27ed63dfa98c5e84b21f222004ee = f3c5b9ee83fb27ed63dfa98c5e84b21f222004ee
+command: cargo test -p azul-dll --lib ribbon_tab_click 2>&1 | grep -a -E "^(test |test result|thread|a ribbon|a tab|error)|FULL|NO damage|damaged" | head -20
+codegen first: yes
+started: 2026-12-03T07:29:19+0100
+
+=== box: checkout ===
+$ git fetch -q origin f3c5b9ee83fb27ed63dfa98c5e84b21f222004ee
+$ git checkout -q -f --detach f3c5b9ee83fb27ed63dfa98c5e84b21f222004ee
+$ git clean -fdxq
+=== box: codegen (cargo run -r -p azul-doc codegen all) ===
+   Compiling azul-layout v0.0.21 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
