@@ -1,0 +1,10 @@
+box job 1796257169-b7d2 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: bfe2600de1353682b80c4d4a88033fb76e0f55e2 = bfe2600de1353682b80c4d4a88033fb76e0f55e2
+command: cargo build -r -p azul-doc 2>&1 | tail -2; export PATH="$PWD/target/release:$PATH"; azul-doc autofix 2>&1 | tail -3; azul-doc autofix explain 2>&1 | tail -3; azul-doc patch safe target/autofix/patches 2>&1 | tail -2; azul-doc patch target/autofix/patches 2>&1 | tail -2; azul-doc normalize 2>&1 | tail -2; echo ===DIFF===; git diff --stat | tail -8; git diff | head -70
+started: 2026-12-03T01:19:43+0100
+
+=== box: checkout ===
+$ git fetch -q origin bfe2600de1353682b80c4d4a88033fb76e0f55e2
+$ git checkout -q -f --detach bfe2600de1353682b80c4d4a88033fb76e0f55e2
+$ git clean -fdxq
+=== box: begins ===
