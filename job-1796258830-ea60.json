@@ -1,0 +1,10 @@
+{
+ "id": "1796258830-ea60",
+ "ref": "28ca060456c10291a67991ed1ed92a9a52066dfc",
+ "sha": "28ca060456c10291a67991ed1ed92a9a52066dfc",
+ "cmd": "touch layout/src/lib.rs; cargo build -r -p azul-doc 2>&1 | grep -a -E \"^(warning|error)|^ +--> \" | head -40",
+ "codegen": false,
+ "artifacts": [],
+ "by": "box",
+ "created": "2026-12-03T01:47:10+0100"
+}
