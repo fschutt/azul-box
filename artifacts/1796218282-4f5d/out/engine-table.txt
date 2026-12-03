@@ -1,6 +1,0 @@
-| app | kind | n | cache check ms | cache load ms | first layout total ms | wait | decode_glyph ms | font_chain_resolve ms | font_load_missing ms | font_requirements ms | font_stack_build ms | font_stack_memo_hit ms | solver3_layout_document ms | text_shape_stage ms |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| AzDrive | hit | 5 | 3.2 | 9.5 | 137.5 | - | 1.5 | 36.2 | 6.4 | 35.8 | 0.1 | 0.0 | 38.8 | 4.7 |
-| AzDrive | miss | 5 | 0.0 | 0.0 | 210.1 | - | 2.6 | 49.1 | 7.3 | 45.9 | 0.1 | 0.0 | 55.2 | 6.3 |
-| AzWidgets | hit | 5 | 15.1 | 33.0 | 1721.6 | - | 2.4 | 199.7 | 11.2 | 176.4 | 0.1 | 0.1 | 767.5 | 78.2 |
-| AzWidgets | miss | 5 | 0.0 | 0.0 | 728.1 | - | 2.4 | 71.7 | 5.1 | 66.9 | 0.1 | 0.1 | 300.2 | 39.2 |
