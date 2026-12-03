@@ -1,0 +1,19 @@
+box job 1796272116-8ed7 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: fb1b73bdb85bc719400f85037cdb7ee33837d721 = fb1b73bdb85bc719400f85037cdb7ee33837d721
+command: cargo build -p azul-doc 2>&1 | tail -2
+export AZ_BACKEND=headless AZ_PATCH_VERIFY=1 RUST_BACKTRACE=1
+D=/tmp/devout_$$
+mkdir -p $D
+./target/debug/azul-doc e2e e2e --list 2>/dev/null | sed 's/\x1b\[[0-9;]*m//g' | grep -a -E '^[A-Za-z0-9_]+$' > $D/names.txt
+wc -l < $D/names.txt
+( time (xargs -P 6 -a $D/names.txt -I{} sh -c "timeout 300 ./target/debug/azul-doc e2e e2e --filter {} > $D/{}.txt 2>&1; echo {} \$? >> $D/_rc.txt") ) 2>&1 | tail -4
+grep -a -l 'panicked at' $D/*.txt | wc -l
+for f in $(grep -a -l 'panicked at' $D/*.txt | head -80); do echo "== $(basename $f .txt)"; grep -a -m1 -A1 'panicked at' $f | cut -c1-320; done > dev_panics.txt
+head -120 dev_panics.txt
+started: 2026-12-03T05:28:55+0100
+
+=== box: checkout ===
+$ git fetch -q origin fb1b73bdb85bc719400f85037cdb7ee33837d721
+$ git checkout -q -f --detach fb1b73bdb85bc719400f85037cdb7ee33837d721
+$ git clean -fdxq
+=== box: begins ===
