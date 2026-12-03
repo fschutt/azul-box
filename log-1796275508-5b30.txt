@@ -9,3 +9,271 @@ $ git fetch -q origin fb1b73bdb85bc719400f85037cdb7ee33837d721
 $ git checkout -q -f --detach fb1b73bdb85bc719400f85037cdb7ee33837d721
 $ git clean -fdxq
 === box: begins ===
+
+running 1 test
+test cpurender::raster::dilate_disk_tests::how_long_a_labels_halo_takes_to_dilate ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11720 filtered out; finished in 1.22s
+
+
+running 5 tests
+test a_rebuild_of_an_unchanged_page_costs_little::a_rebuild_of_an_unchanged_page_costs_little ... ok
+[azul][a11y-shape] IMAGES with no accessibility info (1 node: node 1 ("label")). A screen reader announces nothing where a sighted user sees a picture. Give it .with_accessibility_info(AccessibilityInfo::named("what it shows", AccessibilityRole::Graphic)), or, when it only decorates something named elsewhere, mark it decorative with `role: AccessibilityRole::Nothing` and no name. (suppress with AZ
+test image_child_paint::dbg_image_child_tree ... ok
+test inline_atomic_after_block::dbg_dump_two_passes ... ok
+test flex_intrinsic_text::frame_around_overflow_hidden_strip_shrinks_too ... FAILED
+[azul][text-without-block] WARNING: text node 103 ("AaBbCcDc") is one of 2 items in a Flex container — a raw text run competes in flex/grid layout with no box of its own (browsers auto-wrap it in an anonymous block; azul does not). Wrap it: create_p_with_text / create_div_with_text. (suppress with AZ_SUPPRESS=bare_text)
+[azul][text-without-block] WARNING: text node 107 ("AaBbCcDc") is one of 2 items in a Flex container — a raw text run competes in flex/grid layout with no box of its own (browsers auto-wrap it in an anonymous block; azul does not). Wrap it: create_p_with_text / create_div_with_text. (suppress with AZ_SUPPRESS=bare_text)
+test ribbon_tab_whitespace::probe_tab_wrap_and_caption_centering_across_widths has been running for over 60 seconds
+test ribbon_tab_whitespace::probe_tab_wrap_and_caption_centering_across_widths ... ok
+
+failures:
+
+---- flex_intrinsic_text::frame_around_overflow_hidden_strip_shrinks_too stdout ----
+frame = 975x40 @ (8, 8)
+tail = 120x40 @ (983, 8)
+
+thread 'flex_intrinsic_text::frame_around_overflow_hidden_strip_shrinks_too' (303046) panicked at layout/tests/flex_intrinsic_text.rs:517:5:
+frame around a scroll container did not shrink: width = 975
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: all::flex_intrinsic_text::frame_around_overflow_hidden_strip_shrinks_too
+   3: all::flex_intrinsic_text::frame_around_overflow_hidden_strip_shrinks_too::{{closure}}
+   4: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+
+failures:
+    flex_intrinsic_text::frame_around_overflow_hidden_strip_shrinks_too
+
+test result: FAILED. 4 passed; 1 failed; 0 ignored; 0 measured; 3503 filtered out; finished in 117.94s
+
+error: test failed, to rerun pass `-p azul-layout --test all`
+
+running 12 tests
+test three::test_get_glyph_positions ... FAILED
+test four::test_get_glyph_positions ... FAILED
+test three::test_bidi_with_start_alignment ... FAILED
+test five::test_move_cursor_left_right_simple ... FAILED
+test one::test_simple_line_break ... FAILED
+test five::test_move_cursor_line_start_end ... FAILED
+test five::test_move_cursor_up_down ... FAILED
+test four::test_multi_column_layout ... FAILED
+test three::test_inline_object_baseline_alignment ... FAILED
+test three::test_glyph_positions_rtl ... FAILED
+test two::test_simple_line_break ... FAILED
+test three::test_multi_column_layout ... FAILED
+
+failures:
+
+---- three::test_get_glyph_positions stdout ----
+
+thread 'three::test_get_glyph_positions' (303066) panicked at layout/tests/text3/three.rs:505:5:
+assertion failed: (positioned_glyphs[0].position.y - 8.0).abs() < 1e-5
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::panic
+   3: text3_suite::three::test_get_glyph_positions
+   4: text3_suite::three::test_get_glyph_positions::{{closure}}
+   5: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- four::test_get_glyph_positions stdout ----
+
+thread 'four::test_get_glyph_positions' (303062) panicked at layout/tests/text3/four.rs:503:5:
+assertion failed: (positioned_glyphs[0].position.y - 8.0).abs() < 1e-5
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::panic
+   3: text3_suite::four::test_get_glyph_positions
+   4: text3_suite::four::test_get_glyph_positions::{{closure}}
+   5: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- three::test_bidi_with_start_alignment stdout ----
+
+thread 'three::test_bidi_with_start_alignment' (303065) panicked at layout/tests/text3/three.rs:592:5:
+RTL text with text-align:start should be right-aligned
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: text3_suite::three::test_bidi_with_start_alignment
+   3: text3_suite::three::test_bidi_with_start_alignment::{{closure}}
+   4: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- five::test_move_cursor_left_right_simple stdout ----
+
+thread 'five::test_move_cursor_left_right_simple' (303059) panicked at layout/tests/text3/five.rs:354:5:
+assertion `left == right` failed
+  left: 2
+ right: 1
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::assert_failed_inner
+   3: core::panicking::assert_failed
+   4: text3_suite::five::test_move_cursor_left_right_simple
+   5: text3_suite::five::test_move_cursor_left_right_simple::{{closure}}
+   6: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- one::test_simple_line_break stdout ----
+
+thread 'one::test_simple_line_break' (303064) panicked at layout/tests/text3/one.rs:180:5:
+assertion `left == right` failed: Line 2 should have 4 items
+  left: 3
+ right: 4
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::assert_failed_inner
+   3: core::panicking::assert_failed
+   4: text3_suite::one::test_simple_line_break
+   5: text3_suite::one::test_simple_line_break::{{closure}}
+   6: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- five::test_move_cursor_line_start_end stdout ----
+[Cursor] move_cursor_to_line_start: starting at byte 7, affinity Leading
+[Cursor] move_cursor_to_line_start: current line 1, position (10, 15.6)
+[Cursor] move_cursor_to_line_start: result byte 6, affinity Leading
+[Cursor] move_cursor_to_line_end: starting at byte 7, affinity Leading
+[Cursor] move_cursor_to_line_end: current line 1, position (10, 15.6)
+[Cursor] move_cursor_to_line_end: result byte 10, affinity Trailing
+
+thread 'five::test_move_cursor_line_start_end' (303060) panicked at layout/tests/text3/five.rs:238:5:
+assertion `left == right` failed: Cursor should be at end of 'world ' (including trailing space)
+  left: 10
+ right: 11
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::assert_failed_inner
+   3: core::panicking::assert_failed
+   4: text3_suite::five::test_move_cursor_line_start_end
+   5: text3_suite::five::test_move_cursor_line_start_end::{{closure}}
+   6: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- five::test_move_cursor_up_down stdout ----
+[Cursor] move_cursor_up: from byte 7 (affinity Leading)
+[Cursor] move_cursor_up: current line 1, position (10, 15.6)
+[Cursor] move_cursor_up: target line 0, hittesting at (10, 7.8)
+[Cursor] move_cursor_up: result byte 1 (affinity Leading)
+[Cursor] move_cursor_down: from byte 1 (affinity Leading)
+[Cursor] move_cursor_down: current line 0, position (9, 1.8000002)
+[Cursor] move_cursor_down: hit testing at (10, 21.6)
+[Cursor] move_cursor_down: result byte 6, affinity Trailing
+
+thread 'five::test_move_cursor_up_down' (303061) panicked at layout/tests/text3/five.rs:190:5:
+assertion `left == right` failed: Cursor should return to 'o'
+  left: 6
+ right: 7
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::assert_failed_inner
+   3: core::panicking::assert_failed
+   4: text3_suite::five::test_move_cursor_up_down
+   5: text3_suite::five::test_move_cursor_up_down::{{closure}}
+   6: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- four::test_multi_column_layout stdout ----
+
+thread 'four::test_multi_column_layout' (303063) panicked at layout/tests/text3/four.rs:230:5:
+assertion `left == right` failed: Column 1 should have 12 items
+  left: 5
+ right: 12
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::assert_failed_inner
+   3: core::panicking::assert_failed
+   4: text3_suite::four::test_multi_column_layout
+   5: text3_suite::four::test_multi_column_layout::{{closure}}
+   6: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- three::test_inline_object_baseline_alignment stdout ----
+
+thread 'three::test_inline_object_baseline_alignment' (303068) panicked at layout/tests/text3/three.rs:656:5:
+text should be at y=7
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: text3_suite::three::test_inline_object_baseline_alignment
+   3: text3_suite::three::test_inline_object_baseline_alignment::{{closure}}
+   4: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- three::test_glyph_positions_rtl stdout ----
+
+thread 'three::test_glyph_positions_rtl' (303067) panicked at layout/tests/text3/three.rs:767:5:
+First glyph should be at x=70
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: text3_suite::three::test_glyph_positions_rtl
+   3: text3_suite::three::test_glyph_positions_rtl::{{closure}}
+   4: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- two::test_simple_line_break stdout ----
+
+thread 'two::test_simple_line_break' (303070) panicked at layout/tests/text3/two.rs:672:5:
+assertion `left == right` failed: Line 2 should have 4 items (' a a')
+  left: 3
+ right: 4
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::assert_failed_inner
+   3: core::panicking::assert_failed
+   4: text3_suite::two::test_simple_line_break
+   5: text3_suite::two::test_simple_line_break::{{closure}}
+   6: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+---- three::test_multi_column_layout stdout ----
+
+thread 'three::test_multi_column_layout' (303069) panicked at layout/tests/text3/three.rs:232:5:
+assertion `left == right` failed: Column 1 should have 12 items
+  left: 5
+ right: 12
+stack backtrace:
+   0: __rustc::rust_begin_unwind
+   1: core::panicking::panic_fmt
+   2: core::panicking::assert_failed_inner
+   3: core::panicking::assert_failed
+   4: text3_suite::three::test_multi_column_layout
+   5: text3_suite::three::test_multi_column_layout::{{closure}}
+   6: core::ops::function::FnOnce::call_once
+note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+
+
+failures:
+    five::test_move_cursor_left_right_simple
+    five::test_move_cursor_line_start_end
+    five::test_move_cursor_up_down
+    four::test_get_glyph_positions
+    four::test_multi_column_layout
+    one::test_simple_line_break
+    three::test_bidi_with_start_alignment
+    three::test_get_glyph_positions
+    three::test_glyph_positions_rtl
+    three::test_inline_object_baseline_alignment
+    three::test_multi_column_layout
+    two::test_simple_line_break
+
+test result: FAILED. 0 passed; 12 failed; 0 ignored; 0 measured; 45 filtered out; finished in 0.10s
+
+error: test failed, to rerun pass `-p azul-layout --test text3_suite`
+error: 2 targets failed:
+    `-p azul-layout --test all`
+    `-p azul-layout --test text3_suite`
+=== box: finished with exit 0 ===
