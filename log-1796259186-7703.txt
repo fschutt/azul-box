@@ -1,0 +1,21 @@
+box job 1796259186-7703 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 42541ccd04140712db49f299e3bf5dff0a6363d5 = 42541ccd04140712db49f299e3bf5dff0a6363d5
+command: set +e
+echo "=== clippy, the two lines of the CI job (rust.yml, job clippy), -D warnings; every finding with its place"
+cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets -- -D warnings > clippy.txt 2>&1; code1=$?
+echo "default features: exit $code1; errors: $(grep -c '^error' clippy.txt)"
+grep -E "^error|^ *--> " clippy.txt | head -150
+cargo clippy -p azul-core -p azul-css -p azul-layout --all-targets \
+  --features azul-core/serde-json,azul-core/url,azul-layout/json,azul-layout/e2e-server,azul-layout/updater \
+  -- -D warnings > clippy-features.txt 2>&1; code2=$?
+echo "test features: exit $code2; errors: $(grep -c '^error' clippy-features.txt)"
+grep -E "^error|^ *--> " clippy-features.txt | head -300
+[ $code1 -eq 0 ] && [ $code2 -eq 0 ]
+started: 2026-12-03T02:24:41+0100
+
+=== box: checkout ===
+$ git fetch -q origin 42541ccd04140712db49f299e3bf5dff0a6363d5
+$ git checkout -q -f --detach 42541ccd04140712db49f299e3bf5dff0a6363d5
+$ git clean -fdxq
+=== box: begins ===
+=== clippy, the two lines of the CI job (rust.yml, job clippy), -D warnings; every finding with its place
