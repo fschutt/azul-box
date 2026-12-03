@@ -1,0 +1,204 @@
+test clear_selection_owner_color_repeat_no_leak_mixed_fixture_f9066d01 ... FAIL (70 ms)
+test click_repeat_1000_no_leak_contenteditable_mixed_c0eebad4 ... FAIL (2054 ms)
+test css_override_fuzz_resources_stable_mixed_content_665255cf ... FAIL (775 ms)
+test cursor_line_start_repeat_resources_bounded_editable_mixed_2c103613 ... FAIL (209 ms)
+test cursor_visibility_repeat_no_leak_editable_scroller_media_bdcb99be ... FAIL (244 ms)
+test focus_first_repeat_no_leak_mixed_fixture_30b9cfd5 ... FAIL (231 ms)
+test focus_previous_repeated_stable_mixed_tree_480142a4 ... FAIL (233 ms)
+test get_app_state_repeat_settles_simple_box_d78b19c5 ... FAIL (30 ms)
+test get_scroll_states_repeat_stays_bounded_scroller_d93d63b7 ... FAIL (216 ms)
+test haptic_repeat_no_leak_window_alive_mixed_fixture_b15aad24 ... FAIL (214 ms)
+test haptic_request_flood_resources_bounded_mixed_media_608df5ac ... FAIL (241 ms)
+test mark_text_revision_synced_repeat_stable_editable_scroller_13ac81a3 ... FAIL (214 ms)
+test mark_text_revision_synced_spam_no_leak_editable_scroller_media_9f84c9a0 ... FAIL (521 ms)
+test media_advance_repeat_resources_bounded_mixed_fixture_a9def776 ... FAIL (55 ms)
+test media_play_repeated_resources_bounded_mixed_fixture_31cbab81 ... FAIL (238 ms)
+test media_seek_repeated_no_leak_editor_scroll_media_fixture_3bdeb8a5 ... FAIL (87 ms)
+test media_set_muted_repeat_resources_bounded_mixed_fixture_dc509205 ... FAIL (206 ms)
+test momentum_scroll_subtree_replace_insert_x200_scroller_0a71d2ef ... FAIL (1268 ms)
+test mount_rebuild_midanim_repeat_scroll_list_74af4098 ... FAIL (12501 ms)
+test move_cursor_left_1000x_no_leak_still_works_contenteditable_mixed_ffc0cecc ... FAIL (501 ms)
+test move_cursor_right_repeated_keeps_resources_bounded_mixed_media_2e44facb ... FAIL (225 ms)
+test override_css_properties_repeat_no_leak_editable_mixed_fixture_5a901799 ... FAIL (183 ms)
+test override_css_properties_repeated_no_leak_editable_fixture_0d402e75 ... FAIL (790 ms)
+test pick_screen_color_repeat_no_leak_editable_scroll_media_tree_350442b7 ... FAIL (284 ms)
+test play_haptic_flood_resources_bounded_mixed_fixture_73bfd5b9 ... FAIL (352 ms)
+test play_system_sound_repeated_resources_bounded_mixed_fixture_2026d0dd ... FAIL (238 ms)
+test remove_selection_by_id_repeated_stays_stable_mixed_media_fixture_65b1a3c4 ... FAIL (240 ms)
+test request_notification_permission_repeat_stable_mixed_media_fixture_74802285 ... FAIL (234 ms)
+test resize_same_size_noop_then_bg_override_x200_editable_textarea_2f0799d8 ... FAIL (342 ms)
+test scroll_node_by_repeat_resources_bounded_editable_scroller_media_49be2696 ... FAIL (29356 ms)
+test scroll_state_repeat_scroll_survives_scroll_container_6bbf7d95 ... FAIL (6200 ms)
+test scroll_to_animated_repeat_no_leak_scroller_media_fixture_068f9ac3 ... FAIL (232 ms)
+test scroll_to_repeated_resources_bounded_scroller_fixture_aab2a431 ... FAIL (77 ms)
+test scroll_to_unclamped_repeat_no_leak_scroller_fixture_0c55fd48 ... FAIL (210 ms)
+test set_accessibility_state_repeat_keeps_window_sane_editable_scroll_media_574e7f7f ... FAIL (242 ms)
+test set_drag_data_repeat_stays_bounded_contenteditable_scroller_b88a45cc ... FAIL (240 ms)
+test set_drag_image_repeated_no_leak_mixed_fixture_38922f99 ... FAIL (237 ms)
+test set_focus_to_node_repeated_stable_resources_editable_scroller_4d30fced ... FAIL (266 ms)
+test set_focus_to_path_repeat_stable_mixed_media_tree_6727a753 ... FAIL (232 ms)
+test set_route_param_repeat_resources_bounded_editable_scroll_media_0d298821 ... FAIL (503 ms)
+test set_selection_owner_color_repeated_resources_bounded_mixed_dom_f5361633 ... FAIL (218 ms)
+test settle_scroll_gesture_repeat_resources_stable_mixed_media_0642e2af ... FAIL (612 ms)
+test show_tooltip_at_repeated_resources_bounded_editable_scroll_media_webview_05d30572 ... FAIL (250 ms)
+test simulate_webview_title_repeat_50_bounded_webview_b091a3ec ... FAIL (32 ms)
+test snapshot_resources_repeat_no_growth_text_fixture_e6f23a34 ... FAIL (47 ms)
+test text_input_repeat_dirty_latch_contenteditable_205eac43 ... FAIL (945 ms)
+test text_selection_click_repeat_resources_stable_mixed_fixture_a958dd71 ... FAIL (219 ms)
+test transient_torn_repeat_no_leak_mixed_fixture_2fd90636 ... FAIL (98 ms)
+test transient_window_open_repeat_no_leak_contenteditable_d7531ed4 ... FAIL (233 ms)
+test undo_structural_edit_1000x_stays_stable_editor_scroller_media_ec4bd554 ... FAIL (560 ms)
+test virtual_view_scroll_repeat_hostile_manager_invariants_5c990909 ... FAIL (13038 ms)
+test virtual_view_scroll_repeat_no_dirty_latch_7007d6a9 ... FAIL (17943 ms)
+test webview_navigate_repeat_leak_free_mixed_fixture_451cfe52 ... FAIL (581 ms)
+test webview_navigate_repeat_resources_bounded_mixed_fixture_230c2257 ... FAIL (362 ms)
+test result: FAILED. 6611 passed; 54 failed; 525 xfailed; 0 xpassed; 0 skipped; 0 pending; 0 measured; 0 filtered out
+test clear_selection_owner_color_repeat_no_leak_mixed_fixture_f9066d01 ... FAIL (70 ms)
+test clear_selection_owner_color_repeat_survives_mixed_fixture_47fa316a ... PASS (466 ms)
+--
+test click_repeat_1000_no_leak_contenteditable_mixed_c0eebad4 ... FAIL (2054 ms)
+test click_repeat_bounded_counters_button_row_eb1876c8 ... XFAIL (220 ms) (expected failure)
+--
+test css_override_fuzz_resources_stable_mixed_content_665255cf ... FAIL (775 ms)
+test css_override_fuzz_volume_resources_bounded_mixed_media_11dd385d ... PASS (508 ms)
+--
+test cursor_line_start_repeat_resources_bounded_editable_mixed_2c103613 ... FAIL (209 ms)
+test cursor_line_start_survives_newline_only_text_contenteditable_71c17c99 ... PASS (45 ms)
+--
+test cursor_visibility_repeat_no_leak_editable_scroller_media_bdcb99be ... FAIL (244 ms)
+test cut_changeset_deleted_node_index_survives_contenteditable_scroller_601c5d3d ... PASS (334 ms)
+--
+test focus_first_repeat_no_leak_mixed_fixture_30b9cfd5 ... FAIL (231 ms)
+test focus_first_repeated_1000_no_leak_mixed_fixture_b37d5372 ... PASS (1457 ms)
+--
+test focus_previous_repeated_stable_mixed_tree_480142a4 ... FAIL (233 ms)
+test focus_previous_settles_idle_tabindex_row_0018b8b1 ... PASS (354 ms)
+--
+test get_app_state_repeat_settles_simple_box_d78b19c5 ... FAIL (30 ms)
+test get_app_state_resources_return_to_baseline_text_row_ba1f48ac ... PASS (275 ms)
+--
+test get_scroll_states_repeat_stays_bounded_scroller_d93d63b7 ... FAIL (216 ms)
+test get_scroll_states_resources_return_baseline_scroller_dea76c41 ... PASS (26 ms)
+--
+test haptic_repeat_no_leak_window_alive_mixed_fixture_b15aad24 ... FAIL (214 ms)
+test haptic_request_flood_resources_bounded_mixed_media_608df5ac ... FAIL (241 ms)
+test haptic_request_repeat_no_leak_mixed_fixture_02977a83 ... PASS (239 ms)
+--
+test mark_text_revision_synced_repeat_stable_editable_scroller_13ac81a3 ... FAIL (214 ms)
+test mark_text_revision_synced_spam_no_leak_editable_scroller_media_9f84c9a0 ... FAIL (521 ms)
+test media_advance_deleted_node_refused_not_revived_mixed_media_tree_cafc6508 ... PASS (59 ms)
+--
+test media_advance_repeat_resources_bounded_mixed_fixture_a9def776 ... FAIL (55 ms)
+test media_advance_stale_index_after_delete_survives_window_f2904527 ... PASS (190 ms)
+--
+test media_play_repeated_resources_bounded_mixed_fixture_31cbab81 ... FAIL (238 ms)
+test media_play_seek_pause_no_latched_dirty_video_69e1e2bd ... PASS (510 ms)
+--
+test media_seek_repeated_no_leak_editor_scroll_media_fixture_3bdeb8a5 ... FAIL (87 ms)
+test media_set_duration_deleted_node_stays_gone_mixed_media_tree_396ab57a ... PASS (59 ms)
+--
+test media_set_muted_repeat_resources_bounded_mixed_fixture_dc509205 ... FAIL (206 ms)
+test media_set_muted_repeat_resources_stable_editable_scroll_media_fixture_ef48b802 ... PASS (611 ms)
+--
+test momentum_scroll_subtree_replace_insert_x200_scroller_0a71d2ef ... FAIL (1268 ms)
+test momentum_scroll_x9_fade_inactive_scroll_list_c42dabfe ... PASS (199 ms)
+test mount_rebuild_midanim_repeat_scroll_list_74af4098 ... FAIL (12501 ms)
+test mount_repeat_50_counters_bounded_settles_35d01658 ... PASS (3132 ms)
+--
+test move_cursor_left_1000x_no_leak_still_works_contenteditable_mixed_ffc0cecc ... FAIL (501 ms)
+test move_cursor_left_combining_accents_contenteditable_a42e30a6 ... PASS (198 ms)
+--
+test move_cursor_right_repeated_keeps_resources_bounded_mixed_media_2e44facb ... FAIL (225 ms)
+test move_cursor_right_stale_index_after_remount_survives_713bc503 ... PASS (278 ms)
+--
+test override_css_properties_repeat_no_leak_editable_mixed_fixture_5a901799 ... FAIL (183 ms)
+test override_css_properties_repeated_no_leak_editable_fixture_0d402e75 ... FAIL (790 ms)
+test override_css_property_1000x_stays_stable_contenteditable_scroller_d07381cf ... PASS (843 ms)
+--
+test pick_screen_color_repeat_no_leak_editable_scroll_media_tree_350442b7 ... FAIL (284 ms)
+test pick_screen_color_repeat_resources_stable_mixed_fixture_78f1802d ... PASS (509 ms)
+--
+test play_haptic_flood_resources_bounded_mixed_fixture_73bfd5b9 ... FAIL (352 ms)
+test play_system_sound_flood_stays_sane_mixed_fixture_b83ba7aa ... PASS (349 ms)
+test play_system_sound_repeated_resources_bounded_mixed_fixture_2026d0dd ... FAIL (238 ms)
+test pointer_capture_release_spam_survives_mixed_fixture_8e3034cc ... PASS (212 ms)
+--
+test remove_selection_by_id_repeated_stays_stable_mixed_media_fixture_65b1a3c4 ... FAIL (240 ms)
+test remove_timer_bounded_relayouts_text_div_5198f30c ... PASS (185 ms)
+--
+test request_notification_permission_repeat_stable_mixed_media_fixture_74802285 ... FAIL (234 ms)
+test request_permission_repeat_resources_bounded_root_90b9149b ... PASS (206 ms)
+--
+test resize_same_size_noop_then_bg_override_x200_editable_textarea_2f0799d8 ... FAIL (342 ms)
+test resize_same_size_noop_then_deleted_target_grid_10x10_3b9884cb ... PASS (244 ms)
+--
+test scroll_node_by_repeat_resources_bounded_editable_scroller_media_49be2696 ... FAIL (29356 ms)
+test scroll_node_by_resources_return_baseline_scroll_box_ef708dad ... PASS (658 ms)
+--
+test scroll_state_repeat_scroll_survives_scroll_container_6bbf7d95 ... FAIL (6200 ms)
+test scroll_state_survives_dom_rebuild_overflow_list_376b9d80 ... PASS (219 ms)
+--
+test scroll_to_animated_repeat_no_leak_scroller_media_fixture_068f9ac3 ... FAIL (232 ms)
+test scroll_to_animated_repeat_resources_bounded_scroller_6a637668 ... PASS (453 ms)
+--
+test scroll_to_repeated_resources_bounded_scroller_fixture_aab2a431 ... FAIL (77 ms)
+test scroll_to_same_offset_converges_scroller_da2cc30d ... PASS (452 ms)
+--
+test scroll_to_unclamped_repeat_no_leak_scroller_fixture_0c55fd48 ... FAIL (210 ms)
+test scroll_to_unclamped_repeat_resources_bounded_scroller_2b75ada7 ... PASS (850 ms)
+--
+test set_accessibility_state_repeat_keeps_window_sane_editable_scroll_media_574e7f7f ... FAIL (242 ms)
+test set_accessibility_state_repeated_no_leak_editable_scroller_5bdab6de ... PASS (486 ms)
+--
+test set_drag_data_repeat_stays_bounded_contenteditable_scroller_b88a45cc ... FAIL (240 ms)
+test set_drag_image_1000_calls_no_leak_window_alive_editable_scroller_media_732b7095 ... PASS (356 ms)
+test set_drag_image_repeated_no_leak_mixed_fixture_38922f99 ... FAIL (237 ms)
+test set_drop_effect_no_damage_then_bg_control_box_04bb959f ... PASS (201 ms)
+--
+test set_focus_to_node_repeated_stable_resources_editable_scroller_4d30fced ... FAIL (266 ms)
+test set_focus_to_path_refreshes_frame_focus_style_3fce0708 ... PASS (222 ms)
+test set_focus_to_path_repeat_stable_mixed_media_tree_6727a753 ... FAIL (232 ms)
+test set_focus_to_path_repeat_survives_resources_mixed_root_878885ca ... PASS (1731 ms)
+--
+test set_route_param_repeat_resources_bounded_editable_scroll_media_0d298821 ... FAIL (503 ms)
+test set_select_all_range_deleted_target_refused_mixed_fixture_a832e849 ... PASS (78 ms)
+--
+test set_selection_owner_color_repeated_resources_bounded_mixed_dom_f5361633 ... FAIL (218 ms)
+test set_selection_repeated_no_leak_editable_mixed_fixture_3d60e2a1 ... XFAIL (511 ms) (expected failure)
+--
+test settle_scroll_gesture_repeat_resources_stable_mixed_media_0642e2af ... FAIL (612 ms)
+test settle_scroll_gesture_repeat_window_survives_scroll_media_webview_d4884966 ... PASS (234 ms)
+--
+test show_tooltip_at_repeated_resources_bounded_editable_scroll_media_webview_05d30572 ... FAIL (250 ms)
+test show_tooltip_repeated_1000_no_leak_mixed_fixture_61c4b9e5 ... PASS (531 ms)
+--
+test simulate_webview_title_repeat_50_bounded_webview_b091a3ec ... FAIL (32 ms)
+test smooth_scroll_agrees_with_pixels_in_transformed_container_07eada65 ... XFAIL (1371 ms) (expected failure)
+--
+test snapshot_resources_repeat_no_growth_text_fixture_e6f23a34 ... FAIL (47 ms)
+test soft_keyboard_hide_without_setup_window_survives_mixed_fixture_d5662066 ... PASS (227 ms)
+--
+test text_input_repeat_dirty_latch_contenteditable_205eac43 ... FAIL (945 ms)
+test text_input_repeat_no_latch_contenteditable_7771b304 ... PASS (1185 ms)
+--
+test text_selection_click_repeat_resources_stable_mixed_fixture_a958dd71 ... FAIL (219 ms)
+test text_selection_drag_gesture_drag_agree_x4_text_node_cf582435 ... XFAIL (201 ms) (expected failure)
+--
+test transient_torn_repeat_no_leak_mixed_fixture_2fd90636 ... FAIL (98 ms)
+test transient_torn_repeat_no_leak_mixed_fixture_416594fb ... PASS (647 ms)
+--
+test transient_window_open_repeat_no_leak_contenteditable_d7531ed4 ... FAIL (233 ms)
+test transient_window_open_repeat_stays_bounded_editable_root_3115dc5a ... PASS (418 ms)
+--
+test undo_structural_edit_1000x_stays_stable_editor_scroller_media_ec4bd554 ... FAIL (560 ms)
+test undo_structural_edit_repeated_stable_mixed_fixture_cafde636 ... PASS (234 ms)
+--
+test virtual_view_scroll_repeat_hostile_manager_invariants_5c990909 ... FAIL (13038 ms)
+test virtual_view_scroll_repeat_memory_bounded_list_94a7e2da ... PASS (15823 ms)
+test virtual_view_scroll_repeat_no_dirty_latch_7007d6a9 ... FAIL (17943 ms)
+test virtual_view_scroll_repeat_survives_refusal_list_267390ea ... PASS (17395 ms)
+--
+test webview_navigate_repeat_leak_free_mixed_fixture_451cfe52 ... FAIL (581 ms)
+test webview_navigate_repeat_load_finished_hostile_webview_fbfab6c4 ... PASS (199 ms)
+test webview_navigate_repeat_resources_bounded_mixed_fixture_230c2257 ... FAIL (362 ms)
+test webview_navigate_stale_index_after_remount_a021a56b ... PASS (317 ms)
