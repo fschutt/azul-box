@@ -1,0 +1,10 @@
+{
+ "id": "1796276602-bba7",
+ "ref": "b36177e8bf1385af520671a80c6d873934bbad09",
+ "sha": "b36177e8bf1385af520671a80c6d873934bbad09",
+ "cmd": "set +e\nfilt() { grep -a -E '^(test result|test .* (FAILED|ok)$|failures:|error(\\[|:)|warning: (unused|function|constant|struct|field|method|associated|variable|value|enum|type|import|variant)|thread .* panicked|   --> |.*never (used|read|constructed)|assertion|  left|  right|the |text )' | head -${1:-80}; }\necho \"=== text3_suite (all)\"\ntimeout 3000 cargo test -p azul-layout --test text3_suite 2>&1 | filt 150\necho \"=== all: the tests of the files I touched, and the gate (red until the last ignore goes)\"\ntimeout 3000 cargo test -p azul-layout --test all -- a_rebuild_of_an_unchanged no_test_is_ignored ribbon_tab_whitespace image_child_paint inline_atomic_after_block flex_intrinsic_text 2>&1 | filt 60\necho \"=== lib with e2e-server: the three ignored flex tests, run anyway\"\ntimeout 3000 cargo test -p azul-layout --lib --features e2e-server -- flex_item_ops_tests --include-ignored 2>&1 | filt 60\necho \"=== core: brush tests\"\ntimeout 3000 cargo test -p azul-core --lib -- resources_brush 2>&1 | filt 30",
+ "codegen": false,
+ "artifacts": [],
+ "by": "ignored",
+ "created": "2026-12-03T06:43:22+0100"
+}
