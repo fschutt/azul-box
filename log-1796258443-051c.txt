@@ -8,3 +8,4 @@ $ git fetch -q origin eae1562660f70b44441a611a62ba2e83d8b1cdc3
 $ git checkout -q -f --detach eae1562660f70b44441a611a62ba2e83d8b1cdc3
 $ git clean -fdxq
 === box: begins ===
+=== box: finished with exit 0 ===
