@@ -1,0 +1,12 @@
+box job 1796275510-cf7a on fs-To-be-filled-by-O-E-M (slot 1)
+ref: ff9d1506d97b291f2c214aa1f44cc91d80acef98 = ff9d1506d97b291f2c214aa1f44cc91d80acef98
+command: cargo build -r -p azul-doc 2>&1 | tail -3
+export AZ_BACKEND=headless AZ_PATCH_VERIFY=1
+./target/release/azul-doc e2e e2e --filter focus_change_undo_snapshot_per_keystroke_reaches_fixpoint_640e65d0 2>&1 | grep -a -v div-as-text | cut -c1-1500 | tail -30
+started: 2026-12-03T06:39:22+0100
+
+=== box: checkout ===
+$ git fetch -q origin ff9d1506d97b291f2c214aa1f44cc91d80acef98
+$ git checkout -q -f --detach ff9d1506d97b291f2c214aa1f44cc91d80acef98
+$ git clean -fdxq
+=== box: begins ===
