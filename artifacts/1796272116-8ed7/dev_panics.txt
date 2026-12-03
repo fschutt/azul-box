@@ -1,0 +1,3 @@
+== drag_select_hover_tab_swap_hostile_move_tabbed_text_ea6f86b1
+thread 'e2e-0' (238429) panicked at layout/src/solver3/getters.rs:3593:9:
+get_used_text_color: node 10 has no `color` in its resolved style although the UA pass ran — the themed root default did not reach it (theme-chain analysis 2026-09-12, R1)
