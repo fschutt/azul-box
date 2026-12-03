@@ -1,0 +1,51 @@
+box job 1796313777-aff0 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 98cf4b9d27309b89319ff9811d9c9f7e22c99e29 = 98cf4b9d27309b89319ff9811d9c9f7e22c99e29
+command: cargo publish -p azul-css -p azul-core -p azul-layout --dry-run --locked 2>&1 | tail -40
+started: 2026-12-03T17:03:06+0100
+
+=== box: checkout ===
+$ git fetch -q origin 98cf4b9d27309b89319ff9811d9c9f7e22c99e29
+$ git checkout -q -f --detach 98cf4b9d27309b89319ff9811d9c9f7e22c99e29
+$ git clean -fdxq
+=== box: begins ===
+warning: ignoring test `test_hint_vs_freetype` as `tests/test_hint_vs_freetype.rs` is not included in the published package
+warning: ignoring test `svg_path_parser` as `tests/svg_path_parser.rs` is not included in the published package
+warning: ignoring test `svg_render` as `tests/svg_render.rs` is not included in the published package
+warning: ignoring test `svg_xml_dom` as `tests/svg_xml_dom.rs` is not included in the published package
+warning: ignoring test `icu_parity` as `tests/icu_parity.rs` is not included in the published package
+warning: ignoring test `coretext_autoregression` as `tests/coretext_autoregression.rs` is not included in the published package
+warning: ignoring test `contenteditable_e2e` as `tests/contenteditable_e2e.rs` is not included in the published package
+warning: ignoring test `text3_suite` as `tests/text3/mod.rs` is not included in the published package
+warning: ignoring test `e2e_json` as `tests/e2e_json.rs` is not included in the published package
+warning: ignoring test `virtualview_hit_matches_render` as `tests/virtualview_hit_matches_render.rs` is not included in the published package
+warning: ignoring test `xml_equivalence` as `tests/xml_equivalence.rs` is not included in the published package
+warning: ignoring test `wpt` as `tests/wpt/main.rs` is not included in the published package
+warning: ignoring benchmark `fast_dom_bench` as `benches/fast_dom_bench.rs` is not included in the published package
+    Updating crates.io index
+    Packaged 665 files, 34.7MiB (8.3MiB compressed)
+   Verifying azul-css v0.0.22 (/home/fs/azul-box/slot1/src/css)
+   Compiling azul-css v0.0.22 (/home/fs/azul-box/slot1/target/package/azul-css-0.0.22)
+    Finished `dev` profile [unoptimized] target(s) in 18.21s
+   Verifying azul-core v0.0.22 (/home/fs/azul-box/slot1/src/core)
+    Updating crates.io index
+   Unpacking azul-css v0.0.22 (registry `/home/fs/azul-box/slot1/target/package/tmp-registry`)
+   Compiling serde_json v1.0.151
+   Compiling azul-css v0.0.22
+   Compiling rust-fontconfig v5.3.0
+   Compiling azul-core v0.0.22 (/home/fs/azul-box/slot1/target/package/azul-core-0.0.22)
+    Finished `dev` profile [unoptimized] target(s) in 53.14s
+   Verifying azul-layout v0.0.22 (/home/fs/azul-box/slot1/src/layout)
+    Updating crates.io index
+   Unpacking azul-core v0.0.22 (registry `/home/fs/azul-box/slot1/target/package/tmp-registry`)
+   Compiling azul-css v0.0.22
+   Compiling rust-fontconfig v5.3.0
+   Compiling azul-core v0.0.22
+   Compiling azul-layout v0.0.22 (/home/fs/azul-box/slot1/target/package/azul-layout-0.0.22)
+    Finished `dev` profile [unoptimized] target(s) in 2m 35s
+   Uploading azul-css v0.0.22 (/home/fs/azul-box/slot1/src/css)
+warning: aborting upload due to dry run
+   Uploading azul-core v0.0.22 (/home/fs/azul-box/slot1/src/core)
+warning: aborting upload due to dry run
+   Uploading azul-layout v0.0.22 (/home/fs/azul-box/slot1/src/layout)
+warning: aborting upload due to dry run
+=== box: finished with exit 0 ===
