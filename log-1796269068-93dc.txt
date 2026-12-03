@@ -11,3 +11,12 @@ $ git clean -fdxq
    Compiling azul-doc v0.0.8 (/home/fs/azul-box/slot1/src/doc)
     Finished `release` profile [optimized + debuginfo] target(s) in 7m 12s
 2638
+
+real	2m51,667s
+user	11m54,435s
+sys	2m59,086s
+rc=1
+test opacity_override_damage_pixel_identical_scroll_container_rows_ba90e55c ... XPASS (843 ms) (unexpectedly passed — remove the "expect":"fail" marker)
+test wheel_momentum_in_transform_agrees_rendered_scroll_container_0b1c1a61 ... XPASS (861 ms) (unexpectedly passed — remove the "expect":"fail" marker)
+test result: FAILED. 1815 passed; 0 failed; 709 xfailed; 2 xpassed; 0 skipped; 112 pending; 0 measured; 0 filtered out
+=== box: finished with exit 0 ===
