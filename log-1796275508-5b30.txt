@@ -1,0 +1,11 @@
+box job 1796275508-5b30 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: fb1b73bdb85bc719400f85037cdb7ee33837d721 = fb1b73bdb85bc719400f85037cdb7ee33837d721
+command: set +e
+cargo test -p azul-layout --test text3_suite --test all --lib --no-fail-fast -- --ignored 2>&1 | grep -a -v -E '^\s*(Compiling|Downloaded|Downloading|Finished|Running|warning)' | cut -c1-400 | tail -330
+started: 2026-12-03T06:33:45+0100
+
+=== box: checkout ===
+$ git fetch -q origin fb1b73bdb85bc719400f85037cdb7ee33837d721
+$ git checkout -q -f --detach fb1b73bdb85bc719400f85037cdb7ee33837d721
+$ git clean -fdxq
+=== box: begins ===
