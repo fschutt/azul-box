@@ -14,3 +14,5 @@ $ git fetch -q origin d9155fbcf5a39e72c9f55e502a5cc316fea02499
 $ git checkout -q -f --detach d9155fbcf5a39e72c9f55e502a5cc316fea02499
 $ git clean -fdxq
 === box: begins ===
+    Finished `release` profile [optimized + debuginfo] target(s) in 7m 10s
+selected: 7190 files: 7190
