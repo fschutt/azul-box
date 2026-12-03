@@ -20,3 +20,101 @@ $ git clean -fdxq
 === box: begins ===
 === clippy, the two lines of the CI job (rust.yml, job clippy), -D warnings; every finding with its place
 default features: exit 0; errors: 0
+test features: exit 101; errors: 49
+error: lifetime parameter `'de` only used once
+  --> layout/src/e2e/float_words.rs:71:10
+error: item in documentation is missing backticks
+    --> layout/src/e2e/full.rs:3741:17
+error: item in documentation is missing backticks
+    --> layout/src/e2e/full.rs:3741:31
+error: item in documentation is missing backticks
+    --> layout/src/e2e/full.rs:3741:45
+error: item in documentation is missing backticks
+    --> layout/src/e2e/full.rs:3741:60
+error: item in documentation is missing backticks
+    --> layout/src/e2e/full.rs:3741:75
+error: item in documentation is missing backticks
+    --> layout/src/e2e/full.rs:3741:83
+error: this could be a `const fn`
+    --> layout/src/e2e/full.rs:7524:1
+error: this `map_or` can be simplified
+     --> layout/src/e2e/full.rs:16601:36
+error: the following explicit lifetimes could be elided: 'de
+  --> layout/src/e2e/float_words.rs:71:10
+error: item in documentation is missing backticks
+   --> layout/src/e2e/float_words.rs:135:5
+error: item in documentation is missing backticks
+   --> layout/src/e2e/float_words.rs:145:31
+error: item in documentation is missing backticks
+   --> layout/src/e2e/float_words.rs:166:31
+error: unnecessary structure name repetition
+   --> layout/src/e2e/float_words.rs:285:57
+error: item in documentation is missing backticks
+ --> layout/src/e2e/callback_api/mod.rs:3:52
+error: unnecessary structure name repetition
+  --> layout/src/e2e/callback_api/mod.rs:91:49
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:113:48
+error: you seem to be trying to use `match` for destructuring a single pattern. Consider using `if let`
+   --> layout/src/e2e/callback_api/mod.rs:129:9
+error: item in documentation is missing backticks
+   --> layout/src/e2e/callback_api/mod.rs:145:62
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:219:39
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:226:12
+error: called `map(<f>).unwrap_or_else(<g>)` on an `Option` value
+   --> layout/src/e2e/callback_api/mod.rs:475:25
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:514:29
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:515:33
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:516:30
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:517:29
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:518:29
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:519:27
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:520:29
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:521:29
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:522:30
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:523:18
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:547:37
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:548:37
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:549:32
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:583:12
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:664:36
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:665:58
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:666:55
+error: unnecessary structure name repetition
+   --> layout/src/e2e/callback_api/mod.rs:667:49
+error: unnecessary structure name repetition
+    --> layout/src/e2e/callback_api/mod.rs:1031:13
+error: unnecessary structure name repetition
+    --> layout/src/e2e/callback_api/mod.rs:1032:13
+error: this could be a `const fn`
+   --> layout/src/e2e/limits.rs:392:5
+error: this could be a `const fn`
+   --> layout/src/e2e/gamepad_ops.rs:152:1
+error: non-binding let on a type that has a destructor
+    --> layout/src/e2e/runner.rs:1273:13
+error: non-binding let on a type that has a destructor
+    --> layout/src/e2e/runner.rs:1282:13
+error: non-binding let on a type that has a destructor
+    --> layout/src/e2e/runner.rs:1283:13
+error: could not compile `azul-layout` (lib) due to 47 previous errors
+error: could not compile `azul-layout` (lib test) due to 1 previous error
+=== box: finished with exit 1 ===
