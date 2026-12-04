@@ -1,0 +1,26 @@
+box job 1796349546-36a9 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 3af65fb63c = 3af65fb63c16751a6c983a5927a6e71c4a264d3b
+command: cargo build --release -p azul-doc && AZ_BACKEND=headless AZ_PATCH_VERIFY=1 ./target/release/azul-doc e2e e2e --filter reset_editor_content_repeated_survives_editing_host_mixed_fixture_cbd38234
+started: 2026-12-04T02:59:21+0100
+
+=== box: checkout ===
+$ git fetch -q origin 3af65fb63c16751a6c983a5927a6e71c4a264d3b
+$ git checkout -q -f --detach 3af65fb63c16751a6c983a5927a6e71c4a264d3b
+$ git clean -fdxq
+=== box: begins ===
+    Updating crates.io index
+   Compiling getrandom v0.3.4
+   Compiling azul-css v0.0.22 (/home/fs/azul-box/slot1/src/css)
+   Compiling rust-fontconfig v5.3.0
+   Compiling tempfile v3.27.0
+   Compiling azul-core v0.0.22 (/home/fs/azul-box/slot1/src/core)
+   Compiling azul-layout v0.0.22 (/home/fs/azul-box/slot1/src/layout)
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
