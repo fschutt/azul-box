@@ -1,0 +1,28 @@
+box job 1796349461-9f91 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 8fe9a38188 = 8fe9a381883fa03f6b7ba36ac4490a1129e1b146
+command: AZ_BACKEND=headless AZ_PATCH_VERIFY=1 ./target/release/azul-doc e2e e2e --filter reset_editor_content_repeated_survives_editing_host_mixed_fixture_cbd38234
+started: 2026-12-04T02:58:01+0100
+
+=== box: checkout ===
+$ git fetch -q origin 8fe9a381883fa03f6b7ba36ac4490a1129e1b146
+$ git checkout -q -f --detach 8fe9a381883fa03f6b7ba36ac4490a1129e1b146
+$ git clean -fdxq
+=== box: begins ===
+
+running 1 e2e scenario(s) in parallel on 8 thread(s)
+[test=reset_editor_content_repeated_survives_editing_host_mixed_fixture_cbd38234] [azul][div-as-text] node 70 is a <div> whose only child is the text "other". A div is a generic container and says nothing about what the text IS. Use create_span_with_text for a label or a control's text (inline, stays inside its line box) or create_p_with_text for prose (block, announced as a paragraph). Assistive technology reads the element to decide what a thing is, and a div tells it nothing. (suppress with AZ_SUPPRESS=div_as_text)
+[test=reset_editor_content_repeated_survives_editing_host_mixed_fixture_cbd38234] [azul][a11y-shape] IMAGES with no accessibility info (1 node: node 67 (#i)). A screen reader announces nothing where a sighted user sees a picture. Give it .with_accessibility_info(AccessibilityInfo::named("what it shows", AccessibilityRole::Graphic)), or, when it only decorates something named elsewhere, mark it decorative with `role: AccessibilityRole::Nothing` and no name. (suppress with AZ_SUPPRESS=a11y_shape)
+
+test reset_editor_content_repeated_survives_editing_host_mixed_fixture_cbd38234 ... [31mFAIL[0m (10282 ms)
+
+failures:
+
+---- reset_editor_content_repeated_survives_editing_host_mixed_fixture_cbd38234 (FAIL) ----
+  step 1017: assert_manager_invariants → FAILED: assert_manager_invariants: 1 invariant violation(s): expected no dangling manager state, got X6: text_edit_manager.multi_cursor is Some but focus_manager.focused_node is None — blur must clear both
+
+failures:
+    reset_editor_content_repeated_survives_editing_host_mixed_fixture_cbd38234 (FAIL)
+
+test result: [31mFAILED[0m. 0 passed; 1 failed; 0 xfailed; 0 xpassed; 0 skipped; 0 pending; 0 measured; 0 filtered out
+wall clock: 10.31s
+=== box: finished with exit 1 ===
