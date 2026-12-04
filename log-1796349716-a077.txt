@@ -1,0 +1,31 @@
+box job 1796349716-a077 on fs-To-be-filled-by-O-E-M (slot 1)
+ref: 3af65fb63c = 3af65fb63c16751a6c983a5927a6e71c4a264d3b
+command: cargo build --release -p azul-doc && AZ_BACKEND=headless AZ_PATCH_VERIFY=1 ./target/release/azul-doc e2e e2e --filter long_press_delete_self_mouse_up_repeat_200_fuzz_72122558
+started: 2026-12-04T03:08:27+0100
+
+=== box: checkout ===
+$ git fetch -q origin 3af65fb63c16751a6c983a5927a6e71c4a264d3b
+$ git checkout -q -f --detach 3af65fb63c16751a6c983a5927a6e71c4a264d3b
+$ git clean -fdxq
+=== box: begins ===
+warning: extern crate `gl_context_loader` is unused in crate `azul_layout`
+   |
+   = help: remove the dependency or add `use gl_context_loader as _;` to the crate root
+note: the lint level is defined here
+  --> layout/src/lib.rs:41:5
+   |
+41 |     unused_crate_dependencies,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `azul-layout` (lib) generated 1 warning
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.59s
+
+running 1 e2e scenario(s) in parallel on 8 thread(s)
+[test=long_press_delete_self_mouse_up_repeat_200_fuzz_72122558] [azul][div-as-text] node 3 is a <div> whose only child is the text "Hold". A div is a generic container and says nothing about what the text IS. Use create_span_with_text for a label or a control's text (inline, stays inside its line box) or create_p_with_text for prose (block, announced as a paragraph). Assistive technology reads the element to decide what a thing is, and a div tells it nothing. (suppress with AZ_SUPPRESS=div_as_text)
+[test=long_press_delete_self_mouse_up_repeat_200_fuzz_72122558] [azul][div-as-text] node 5 is a <div> whose only child is the text "Other". A div is a generic container and says nothing about what the text IS. Use create_span_with_text for a label or a control's text (inline, stays inside its line box) or create_p_with_text for prose (block, announced as a paragraph). Assistive technology reads the element to decide what a thing is, and a div tells it nothing. (suppress with AZ_SUPPRESS=div_as_text)
+
+test long_press_delete_self_mouse_up_repeat_200_fuzz_72122558 ... [32mPASS[0m (28056 ms)
+
+test result: [32mok[0m. 1 passed; 0 failed; 0 xfailed; 0 xpassed; 0 skipped; 0 pending; 0 measured; 0 filtered out
+wall clock: 28.22s
+=== box: finished with exit 0 ===
