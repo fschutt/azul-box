@@ -1,0 +1,10 @@
+{
+ "id": "1796393016-1145",
+ "ref": "e4549a8148c2277188523f444c46f7786dedf4f2",
+ "sha": "e4549a8148c2277188523f444c46f7786dedf4f2",
+ "cmd": "cargo build --release -p azul-doc && AZ_BACKEND=headless AZ_PATCH_VERIFY=1 ./target/release/azul-doc e2e e2e",
+ "codegen": false,
+ "artifacts": [],
+ "by": "eng-mgr",
+ "created": "2026-12-04T15:03:36+0100"
+}
